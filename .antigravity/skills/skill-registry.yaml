@@ -1,0 +1,999 @@
+registry: Operational Skill Registry
+version: 1.0.0
+skills:
+- id: legal-drafting
+  file: legal-drafting.yaml
+  status: READY
+- id: archival-retrieval
+  file: archival-retrieval.yaml
+  status: READY
+- id: osint-harvesting
+  file: osint-harvesting.yaml
+  status: READY
+- id: red-team-stress-test
+  file: red-team-stress-test.yaml
+  status: READY
+- id: international-law
+  file: international-law.yaml
+  status: READY
+- id: evidentiary-chain-mapping
+  file: evidentiary-chain-mapping.yaml
+  status: READY
+- id: sun-tzu-entrapment
+  file: sun-tzu-entrapment.yaml
+  status: READY
+- id: cryptographic-hashing
+  file: cryptographic-hashing.yaml
+  status: READY
+- id: autonomous-expansion
+  file: autonomous-expansion.yaml
+  status: READY
+- id: coalition-mobilization
+  file: coalition-mobilization.yaml
+  status: READY
+- id: hydra-mirroring
+  file: hydra-mirroring.yaml
+  status: READY
+- id: opsec-evasion
+  file: opsec-evasion.yaml
+  status: READY
+- id: damages-quantum-modeling
+  file: damages-quantum-modeling.yaml
+  status: READY
+- id: maritime-in-rem-execution
+  file: maritime-in-rem-execution.yaml
+  status: READY
+- id: arbitral-exequatur-enforcement
+  file: arbitral-exequatur-enforcement.yaml
+  status: READY
+- id: corporate-forensic-accounting
+  file: corporate-forensic-accounting.yaml
+  status: READY
+- id: prejudgment-attachment-execution
+  file: prejudgment-attachment-execution.yaml
+  status: READY
+- id: constructive-trust-tracing
+  file: constructive-trust-tracing.yaml
+  status: READY
+- id: multilateral-treaty-negotiation
+  file: multilateral-treaty-negotiation.yaml
+  status: READY
+- id: bilateral-investment-arbitrage
+  file: bilateral-investment-arbitrage.yaml
+  status: READY
+- id: transnational-offset-execution
+  file: transnational-offset-execution.yaml
+  status: READY
+- id: trial-adjudication-mastery
+  file: trial-adjudication-mastery.yaml
+  status: READY
+- id: jury-charge-formulation
+  file: jury-charge-formulation.yaml
+  status: READY
+- id: certiorari-jurisprudence
+  file: certiorari-jurisprudence.yaml
+  status: READY
+- id: class-claims-administration
+  file: class-claims-administration.yaml
+  status: READY
+- id: zero-knowledge-fiduciary-execution
+  file: zero-knowledge-fiduciary-execution.yaml
+  status: READY
+- id: post-judgment-garnishment-cascade
+  file: post-judgment-garnishment-cascade.yaml
+  status: READY
+- id: fincen-section-311-interdiction
+  file: fincen-section-311-interdiction.yaml
+  status: READY
+- id: dark-fleet-maritime-interdiction
+  file: dark-fleet-maritime-interdiction.yaml
+  status: READY
+- id: title-iv-executive-exclusion
+  file: title-iv-executive-exclusion.yaml
+  status: READY
+- id: fsia-1605a-terrorism-litigation
+  file: fsia-1605a-terrorism-litigation.yaml
+  status: READY
+- id: tria-blocked-asset-execution
+  file: tria-blocked-asset-execution.yaml
+  status: READY
+- id: usvsst-fund-allocation-mastery
+  file: usvsst-fund-allocation-mastery.yaml
+  status: READY
+- id: mineral-and-hydrocarbon-disgorgement
+  file: mineral-and-hydrocarbon-disgorgement.yaml
+  status: READY
+- id: agrarian-title-quieting-and-restitution
+  file: agrarian-title-quieting-and-restitution.yaml
+  status: READY
+- id: forced-labor-trade-interdiction
+  file: forced-labor-trade-interdiction.yaml
+  status: READY
+- id: sovereign-debt-arbitrage-and-conversion
+  file: sovereign-debt-arbitrage-and-conversion.yaml
+  status: READY
+- id: paris-london-club-judgment-annexation
+  file: paris-london-club-judgment-annexation.yaml
+  status: READY
+- id: clearinghouse-garnishment-execution
+  file: clearinghouse-garnishment-execution.yaml
+  status: READY
+- id: telecom-settlement-garnishment
+  file: telecom-settlement-garnishment.yaml
+  status: READY
+- id: subsea-cable-admiralty-attachment
+  file: subsea-cable-admiralty-attachment.yaml
+  status: READY
+- id: itu-orbital-spectrum-interdiction
+  file: itu-orbital-spectrum-interdiction.yaml
+  status: READY
+- id: tvpra-forced-labor-litigation
+  file: tvpra-forced-labor-litigation.yaml
+  status: READY
+- id: paho-intermediary-liability-execution
+  file: paho-intermediary-liability-execution.yaml
+  status: READY
+- id: sovereign-labor-contract-garnishment
+  file: sovereign-labor-contract-garnishment.yaml
+  status: READY
+- id: iata-clearinghouse-settlement-garnishment
+  file: iata-clearinghouse-settlement-garnishment.yaml
+  status: READY
+- id: havana-fir-overflight-fee-interdiction
+  file: havana-fir-overflight-fee-interdiction.yaml
+  status: READY
+- id: sovereign-aircraft-arrest-and-grounding
+  file: sovereign-aircraft-arrest-and-grounding.yaml
+  status: READY
+- id: port-concession-trafficking-interdiction
+  file: port-concession-trafficking-interdiction.yaml
+  status: READY
+- id: container-demurrage-and-freight-garnishment
+  file: container-demurrage-and-freight-garnishment.yaml
+  status: READY
+- id: transshipment-logistics-veil-piercing
+  file: transshipment-logistics-veil-piercing.yaml
+  status: READY
+- id: section-211-trademark-annihilation
+  file: section-211-trademark-annihilation.yaml
+  status: READY
+- id: multinational-jv-royalty-garnishment
+  file: multinational-jv-royalty-garnishment.yaml
+  status: READY
+- id: luxury-brand-title-iii-disgorgement
+  file: luxury-brand-title-iii-disgorgement.yaml
+  status: READY
+- id: hotel-management-contract-disgorgement
+  file: hotel-management-contract-disgorgement.yaml
+  status: READY
+- id: travel-clearinghouse-and-merchant-garnishment
+  file: travel-clearinghouse-and-merchant-garnishment.yaml
+  status: READY
+- id: gaviota-sovereign-tourism-veil-piercing
+  file: gaviota-sovereign-tourism-veil-piercing.yaml
+  status: READY
+- id: biopharma-patent-portfolio-execution
+  file: biopharma-patent-portfolio-execution.yaml
+  status: READY
+- id: clinical-trial-escrow-garnishment
+  file: clinical-trial-escrow-garnishment.yaml
+  status: READY
+- id: biocubafarma-veil-piercing-and-disgorgement
+  file: biocubafarma-veil-piercing-and-disgorgement.yaml
+  status: READY
+- id: refinery-expropriation-title-iii-execution
+  file: refinery-expropriation-title-iii-execution.yaml
+  status: READY
+- id: power-barge-and-grid-settlement-garnishment
+  file: power-barge-and-grid-settlement-garnishment.yaml
+  status: READY
+- id: cupet-une-sovereign-energy-veil-piercing
+  file: cupet-une-sovereign-energy-veil-piercing.yaml
+  status: READY
+- id: remittance-corridor-interdiction-and-garnishment
+  file: remittance-corridor-interdiction-and-garnishment.yaml
+  status: READY
+- id: orbit-fincimex-alter-ego-annihilation
+  file: orbit-fincimex-alter-ego-annihilation.yaml
+  status: READY
+- id: sovereign-card-processing-and-mlc-disgorgement
+  file: sovereign-card-processing-and-mlc-disgorgement.yaml
+  status: READY
+- id: cultural-property-expropriation-and-replevin
+  file: cultural-property-expropriation-and-replevin.yaml
+  status: READY
+- id: sunken-galleon-salvage-and-carisub-admiralty-arrest
+  file: sunken-galleon-salvage-and-carisub-admiralty-arrest.yaml
+  status: READY
+- id: colonial-numismatic-and-auction-house-disgorgement
+  file: colonial-numismatic-and-auction-house-disgorgement.yaml
+  status: READY
+- id: rail-infrastructure-title-iii-execution
+  file: rail-infrastructure-title-iii-execution.yaml
+  status: READY
+- id: locomotive-procurement-and-export-credit-garnishment
+  file: locomotive-procurement-and-export-credit-garnishment.yaml
+  status: READY
+- id: intermodal-rail-freight-tariff-interdiction
+  file: intermodal-rail-freight-tariff-interdiction.yaml
+  status: READY
+- id: seafood-export-monopoly-disgorgement
+  file: seafood-export-monopoly-disgorgement.yaml
+  status: READY
+- id: eez-foreign-fishing-license-garnishment
+  file: eez-foreign-fishing-license-garnishment.yaml
+  status: READY
+- id: admiralty-reefer-cargo-in-rem-arrest
+  file: admiralty-reefer-cargo-in-rem-arrest.yaml
+  status: READY
+- id: military-construction-and-forced-labor-disgorgement
+  file: military-construction-and-forced-labor-disgorgement.yaml
+  status: READY
+- id: commercial-shipyard-and-drydock-tariff-garnishment
+  file: commercial-shipyard-and-drydock-tariff-garnishment.yaml
+  status: READY
+- id: geospatial-cartography-and-dual-use-procurement-interdiction
+  file: geospatial-cartography-and-dual-use-procurement-interdiction.yaml
+  status: READY
+- id: azcuba-corporate-alter-ego-and-jv-disgorgement
+  name: AZCUBA Corporate Alter Ego & Biomass Energy Joint-Venture Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/azcuba-corporate-alter-ego-and-jv-disgorgement.yaml
+- id: bulk-sugar-terminal-and-maritime-cargo-arrest
+  name: Bulk Sugar Export Terminal & Maritime Cargo In Rem Arrest
+  status: ACTIVE
+  manifest_file: .antigravity/skills/bulk-sugar-terminal-and-maritime-cargo-arrest.yaml
+- id: international-commodity-escrow-and-receivables-garnishment
+  name: International Commodity Escrow & Trade Receivables Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/international-commodity-escrow-and-receivables-garnishment.yaml
+- id: sovereign-banking-nationalization-and-fcsc-disgorgement
+  name: Sovereign Commercial Banking Nationalization & FCSC Certified Claims Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-banking-nationalization-and-fcsc-disgorgement.yaml
+- id: havin-bank-and-offshore-clearing-garnishment
+  name: Havana International Bank & Offshore Interbank Clearing Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/havin-bank-and-offshore-clearing-garnishment.yaml
+- id: tria-and-blocked-correspondent-wire-turnover
+  name: TRIA § 201(a) & Blocked Correspondent Wire Transfer Turnover
+  status: ACTIVE
+  manifest_file: .antigravity/skills/tria-and-blocked-correspondent-wire-turnover.yaml
+- id: gaesa-commercial-retail-and-mlc-disgorgement
+  name: GAESA Commercial Retail & Tiendas MLC Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/gaesa-commercial-retail-and-mlc-disgorgement.yaml
+- id: transnational-ecommerce-and-merchant-acquirer-garnishment
+  name: Transnational E-Commerce & Merchant Acquirer Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-ecommerce-and-merchant-acquirer-garnishment.yaml
+- id: free-zone-procurement-and-warehousing-interdiction
+  name: Free Zone Procurement & Bonded Warehousing Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/free-zone-procurement-and-warehousing-interdiction.yaml
+- id: cement-industrial-complex-and-jv-disgorgement
+  name: Cement Industrial Complex & Multinational JV Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/cement-industrial-complex-and-jv-disgorgement.yaml
+- id: bulk-cement-freighter-and-terminal-in-rem-arrest
+  name: Bulk Cement Freighter & Marine Terminal In Rem Arrest
+  status: ACTIVE
+  manifest_file: .antigravity/skills/bulk-cement-freighter-and-terminal-in-rem-arrest.yaml
+- id: building-materials-export-receivables-garnishment
+  name: Building Materials Export Receivables & Letters of Credit Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/building-materials-export-receivables-garnishment.yaml
+- id: csmc-commercial-healthcare-and-clinic-disgorgement
+  name: CSMC Commercial Healthcare & Specialized Clinic Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/csmc-commercial-healthcare-and-clinic-disgorgement.yaml
+- id: international-patient-escrow-and-wire-garnishment
+  name: International Patient Escrow & Wire Transfer Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/international-patient-escrow-and-wire-garnishment.yaml
+- id: medical-travel-insurance-and-agency-interdiction
+  name: Medical Travel Insurance & Assistance Agency Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/medical-travel-insurance-and-agency-interdiction.yaml
+- id: water-utility-and-aqueduct-joint-venture-disgorgement
+  name: Water Utility & Municipal Aqueduct Joint-Venture Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/water-utility-and-aqueduct-joint-venture-disgorgement.yaml
+- id: resort-hotel-utility-tariff-garnishment
+  name: Resort Hotel Commercial Utility Tariff Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/resort-hotel-utility-tariff-garnishment.yaml
+- id: hydroelectric-and-desalination-concession-interdiction
+  name: Hydroelectric & Desalination Concession Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/hydroelectric-and-desalination-concession-interdiction.yaml
+- id: duty-free-retail-and-concession-revenue-disgorgement
+  name: Sovereign Duty-Free Retail & Concession Revenue Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/duty-free-retail-and-concession-revenue-disgorgement.yaml
+- id: airline-catering-and-ground-handling-receivables-garnishment
+  name: International Airline Catering & Ground Handling Receivables Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/airline-catering-and-ground-handling-receivables-garnishment.yaml
+- id: marine-and-aviation-bunkering-contract-interdiction
+  name: Sovereign Marine & Aviation Bunkering Fuel Contract Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/marine-and-aviation-bunkering-contract-interdiction.yaml
+- id: postal-monopoly-and-parcel-clearance-disgorgement
+  name: Sovereign Postal Monopoly & Parcel Clearance Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/postal-monopoly-and-parcel-clearance-disgorgement.yaml
+- id: air-cargo-and-terminal-dues-receivables-garnishment
+  name: Air Cargo & Postal Terminal Dues Receivables Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/air-cargo-and-terminal-dues-receivables-garnishment.yaml
+- id: transnational-ecommerce-parcel-conduit-interdiction
+  name: Transnational Ecommerce Parcel Conduit & Remittance-in-Kind Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-ecommerce-parcel-conduit-interdiction.yaml
+- id: tourist-car-rental-monopoly-disgorgement
+  name: Tourist Car Rental Monopoly & Commercial Fleet Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/tourist-car-rental-monopoly-disgorgement.yaml
+- id: automotive-dealership-and-import-concession-interdiction
+  name: Commercial Automotive Dealership & Import Concession Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/automotive-dealership-and-import-concession-interdiction.yaml
+- id: prepaid-travel-voucher-and-merchant-settlement-garnishment
+  name: Prepaid Travel Voucher & Merchant Settlement Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/prepaid-travel-voucher-and-merchant-settlement-garnishment.yaml
+- id: commercial-brewery-and-beverage-jv-disgorgement
+  name: Commercial Brewery & Beverage Joint-Venture Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/commercial-brewery-and-beverage-jv-disgorgement.yaml
+- id: mineral-water-and-soft-drink-concession-interdiction
+  name: Mineral Water & Soft Drink Concession Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/mineral-water-and-soft-drink-concession-interdiction.yaml
+- id: multinational-beverage-royalty-and-export-garnishment
+  name: Multinational Beverage Royalty & Export Receivables Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/multinational-beverage-royalty-and-export-garnishment.yaml
+- id: specialty-coffee-and-cocoa-monopoly-disgorgement
+  name: Specialty Coffee & Cocoa Monopoly Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/specialty-coffee-and-cocoa-monopoly-disgorgement.yaml
+- id: citrus-mega-plantation-and-concentrate-interdiction
+  name: Citrus Mega-Plantation & Concentrate Export Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/citrus-mega-plantation-and-concentrate-interdiction.yaml
+- id: agricultural-export-letter-of-credit-and-trade-garnishment
+  name: Agricultural Export Letter of Credit & Trade Receivables Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/agricultural-export-letter-of-credit-and-trade-garnishment.yaml
+- id: sovereign-tobacco-vegas-and-factory-disgorgement
+  name: Sovereign Tobacco Vegas & Factory Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-tobacco-vegas-and-factory-disgorgement.yaml
+- id: habanos-joint-venture-and-wholesale-interdiction
+  name: Habanos S.A. Transnational Joint-Venture & Wholesale Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/habanos-joint-venture-and-wholesale-interdiction.yaml
+- id: luxury-cigar-auction-and-franchise-royalty-garnishment
+  name: Luxury Cigar Auction & Franchise Royalty Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/luxury-cigar-auction-and-franchise-royalty-garnishment.yaml
+- id: sovereign-insurance-monopoly-and-esicuba-disgorgement
+  name: Sovereign Insurance Monopoly & ESICUBA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-insurance-monopoly-and-esicuba-disgorgement.yaml
+- id: transnational-reinsurance-treaty-and-syndicate-interdiction
+  name: Transnational Reinsurance Treaty & Syndicate Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-reinsurance-treaty-and-syndicate-interdiction.yaml
+- id: maritime-aviation-hull-escrow-and-claims-garnishment
+  name: Maritime & Aviation Hull Escrow & Claims Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/maritime-aviation-hull-escrow-and-claims-garnishment.yaml
+- id: sovereign-steel-mill-and-foundry-disgorgement
+  name: Sovereign Steel Mill & Foundry Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-steel-mill-and-foundry-disgorgement.yaml
+- id: scrap-metal-export-monopoly-and-cargo-interdiction
+  name: Scrap Metal Export Monopoly & Cargo Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/scrap-metal-export-monopoly-and-cargo-interdiction.yaml
+- id: transnational-metallurgy-trade-finance-and-credit-garnishment
+  name: Transnational Metallurgy Trade Finance & Credit Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-metallurgy-trade-finance-and-credit-garnishment.yaml
+- id: sovereign-merchant-fleet-and-mambisa-disgorgement
+  name: Sovereign Merchant Fleet & Mambisa Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-merchant-fleet-and-mambisa-disgorgement.yaml
+- id: drydock-joint-venture-and-ship-repair-interdiction
+  name: Drydock Joint Venture & Ship Repair Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/drydock-joint-venture-and-ship-repair-interdiction.yaml
+- id: maritime-charter-hire-and-freight-garnishment
+  name: Maritime Charter Hire & Freight Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/maritime-charter-hire-and-freight-garnishment.yaml
+- id: sovereign-chemical-complex-and-rayonitro-disgorgement
+  name: Sovereign Chemical Complex & Rayonitro Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-chemical-complex-and-rayonitro-disgorgement.yaml
+- id: fertilizer-mega-plant-and-agro-input-interdiction
+  name: Fertilizer Mega-Plant & Agro-Input Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/fertilizer-mega-plant-and-agro-input-interdiction.yaml
+- id: quimimport-trade-finance-and-precursor-garnishment
+  name: Quimimport Trade Finance & Precursor Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/quimimport-trade-finance-and-precursor-garnishment.yaml
+- id: sovereign-polymetallic-mine-and-geominsal-disgorgement
+  name: Sovereign Polymetallic Mine & Geominsal Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-polymetallic-mine-and-geominsal-disgorgement.yaml
+- id: trafigura-joint-venture-and-concentrate-interdiction
+  name: Trafigura Joint Venture & Concentrate Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/trafigura-joint-venture-and-concentrate-interdiction.yaml
+- id: precious-metals-and-industrial-mineral-export-garnishment
+  name: Precious Metals & Industrial Mineral Export Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/precious-metals-and-industrial-mineral-export-garnishment.yaml
+- id: sovereign-bonded-logistics-and-ausa-disgorgement
+  name: Sovereign Bonded Logistics & AUSA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-bonded-logistics-and-ausa-disgorgement.yaml
+- id: container-demurrage-and-terminal-tariff-interdiction
+  name: Container Demurrage & Terminal Tariff Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/container-demurrage-and-terminal-tariff-interdiction.yaml
+- id: cargo-surveying-inspection-fee-and-freight-garnishment
+  name: Cargo Surveying Inspection Fee & Freight Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/cargo-surveying-inspection-fee-and-freight-garnishment.yaml
+- id: sovereign-food-monopoly-and-alimport-disgorgement
+  name: Sovereign Food Monopoly & ALIMPORT Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-food-monopoly-and-alimport-disgorgement.yaml
+- id: tsra-cash-in-advance-escrow-interdiction
+  name: TSRA Cash in Advance Escrow Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/tsra-cash-in-advance-escrow-interdiction.yaml
+- id: bulk-grain-cargo-and-agribusiness-trade-garnishment
+  name: Bulk Grain Cargo & Agribusiness Trade Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/bulk-grain-cargo-and-agribusiness-trade-garnishment.yaml
+- id: sovereign-civil-aviation-and-cacsa-disgorgement
+  name: Sovereign Civil Aviation & CACSA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-civil-aviation-and-cacsa-disgorgement.yaml
+- id: iata-clearing-house-and-ticket-settlement-interdiction
+  name: IATA Clearing House & Ticket Settlement Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/iata-clearing-house-and-ticket-settlement-interdiction.yaml
+- id: overflight-airspace-fees-and-airport-tariff-garnishment
+  name: Overflight Airspace Fees & Airport Tariff Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/overflight-airspace-fees-and-airport-tariff-garnishment.yaml
+- id: sovereign-hydrocarbon-and-cupet-disgorgement
+  name: Sovereign Hydrocarbon & CUPET Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-hydrocarbon-and-cupet-disgorgement.yaml
+- id: energy-joint-venture-and-offshore-concession-interdiction
+  name: Energy Joint Venture & Offshore Concession Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/energy-joint-venture-and-offshore-concession-interdiction.yaml
+- id: tanker-cargo-arrest-and-fuel-trade-garnishment
+  name: Tanker Cargo Arrest & Fuel Trade Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/tanker-cargo-arrest-and-fuel-trade-garnishment.yaml
+- id: sovereign-electric-utility-and-une-disgorgement
+  name: Sovereign Electric Utility & UNE Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-electric-utility-and-une-disgorgement.yaml
+- id: karpowership-floating-plant-and-charter-interdiction
+  name: Karpowership Floating Plant & Charter Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/karpowership-floating-plant-and-charter-interdiction.yaml
+- id: power-grid-infrastructure-and-tariff-garnishment
+  name: Power Grid Infrastructure & Tariff Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/power-grid-infrastructure-and-tariff-garnishment.yaml
+- id: sovereign-telecom-monopoly-and-etecsa-disgorgement
+  name: Sovereign Telecom Monopoly & ETECSA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-telecom-monopoly-and-etecsa-disgorgement.yaml
+- id: subsea-fiber-cable-and-ip-transit-interdiction
+  name: Subsea Fiber Cable & IP Transit Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/subsea-fiber-cable-and-ip-transit-interdiction.yaml
+- id: international-roaming-and-mobile-topup-garnishment
+  name: International Roaming & Mobile Top-Up Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/international-roaming-and-mobile-topup-garnishment.yaml
+- id: sovereign-cement-monopoly-and-geicon-disgorgement
+  name: Sovereign Cement Monopoly & GEICON Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-cement-monopoly-and-geicon-disgorgement.yaml
+- id: cement-joint-venture-and-clinker-offtake-interdiction
+  name: Cement Joint Venture & Clinker Offtake Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/cement-joint-venture-and-clinker-offtake-interdiction.yaml
+- id: bulk-cement-carrier-and-quarry-concession-garnishment
+  name: Bulk Cement Carrier & Quarry Concession Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/bulk-cement-carrier-and-quarry-concession-garnishment.yaml
+- id: sovereign-nickel-monopoly-and-cubaniquel-disgorgement
+  name: Sovereign Nickel Monopoly & Cubaníquel Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-nickel-monopoly-and-cubaniquel-disgorgement.yaml
+- id: sherritt-joint-venture-and-slurry-offtake-interdiction
+  name: Sherritt Joint Venture & Slurry Offtake Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sherritt-joint-venture-and-slurry-offtake-interdiction.yaml
+- id: nickel-cargo-arrest-and-lme-warehouse-garnishment
+  name: Nickel Cargo Arrest & LME Warehouse Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/nickel-cargo-arrest-and-lme-warehouse-garnishment.yaml
+- id: sovereign-sugar-monopoly-and-azcuba-disgorgement
+  name: Sovereign Sugar Monopoly & AZCUBA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-sugar-monopoly-and-azcuba-disgorgement.yaml
+- id: bulk-sugar-export-and-cubazucar-interdiction
+  name: Bulk Sugar Export & CUBAZÚCAR Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/bulk-sugar-export-and-cubazucar-interdiction.yaml
+- id: sugar-cargo-arrest-and-broker-receivable-garnishment
+  name: Sugar Cargo Arrest & Broker Receivable Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sugar-cargo-arrest-and-broker-receivable-garnishment.yaml
+- id: sovereign-commercial-real-estate-and-almest-disgorgement
+  name: Sovereign Commercial Real Estate & Almest Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-commercial-real-estate-and-almest-disgorgement.yaml
+- id: miramar-trade-center-and-tenant-lease-interdiction
+  name: Miramar Trade Center & Tenant Lease Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/miramar-trade-center-and-tenant-lease-interdiction.yaml
+- id: urban-latifundia-receivership-and-rent-garnishment
+  name: Urban Latifundia Receivership & Rent Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/urban-latifundia-receivership-and-rent-garnishment.yaml
+- id: sovereign-port-agency-and-pilotage-disgorgement
+  name: Sovereign Port Agency & Pilotage Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-port-agency-and-pilotage-disgorgement.yaml
+- id: port-disbursement-account-and-shipping-agency-interdiction
+  name: Port Disbursement Account & Shipping Agency Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/port-disbursement-account-and-shipping-agency-interdiction.yaml
+- id: harbor-tug-salvage-and-admiralty-lien-garnishment
+  name: Harbor Tug Salvage & Admiralty Lien Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/harbor-tug-salvage-and-admiralty-lien-garnishment.yaml
+- id: sovereign-air-cargo-monopoly-and-aerovaradero-disgorgement
+  name: Sovereign Air Cargo Monopoly & Aerovaradero Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-air-cargo-monopoly-and-aerovaradero-disgorgement.yaml
+- id: iata-cass-cargo-settlement-and-airwaybill-interdiction
+  name: IATA CASS Cargo Settlement & Air Waybill Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/iata-cass-cargo-settlement-and-airwaybill-interdiction.yaml
+- id: air-cargo-charter-escrow-and-forwarder-garnishment
+  name: Air Cargo Charter Escrow & Forwarder Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/air-cargo-charter-escrow-and-forwarder-garnishment.yaml
+- id: sovereign-pharmaceutical-monopoly-and-medicuba-disgorgement
+  name: Sovereign Pharma Monopoly & MEDICUBA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-pharmaceutical-monopoly-and-medicuba-disgorgement.yaml
+- id: transnational-generic-drug-trade-and-farmacuba-interdiction
+  name: Transnational Generic Drug Trade & FARMACUBA Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-generic-drug-trade-and-farmacuba-interdiction.yaml
+- id: pharma-import-escrow-and-api-procurement-garnishment
+  name: Pharma Import Escrow & API Procurement Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/pharma-import-escrow-and-api-procurement-garnishment.yaml
+- id: sovereign-rum-monopoly-and-cuba-ron-disgorgement
+  name: Sovereign Rum Monopoly & Cuba Ron Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-rum-monopoly-and-cuba-ron-disgorgement.yaml
+- id: pernod-ricard-joint-venture-and-dividend-interdiction
+  name: Pernod Ricard Joint Venture & Dividend Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/pernod-ricard-joint-venture-and-dividend-interdiction.yaml
+- id: aged-spirits-cargo-arrest-and-royalty-garnishment
+  name: Aged Spirits Cargo Arrest & Royalty Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/aged-spirits-cargo-arrest-and-royalty-garnishment.yaml
+- id: sovereign-container-monopoly-and-melfi-marine-disgorgement
+  name: Sovereign Container Monopoly & Melfi Marine Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-container-monopoly-and-melfi-marine-disgorgement.yaml
+- id: ocean-freight-remittance-and-slot-charter-interdiction
+  name: Ocean Freight Remittance & Slot-Charter Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/ocean-freight-remittance-and-slot-charter-interdiction.yaml
+- id: intermodal-container-arrest-and-cargo-lien-garnishment
+  name: Intermodal Container Arrest & Cargo Lien Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/intermodal-container-arrest-and-cargo-lien-garnishment.yaml
+- id: sovereign-telecom-monopoly-and-etecsa-disgorgement
+  name: Sovereign Telecom Monopoly & ETECSA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-telecom-monopoly-and-etecsa-disgorgement.yaml
+- id: international-roaming-and-clearinghouse-settlement-interdiction
+  name: International Roaming & Clearinghouse Settlement Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/international-roaming-and-clearinghouse-settlement-interdiction.yaml
+- id: mobile-topup-remittance-and-subsea-bandwidth-garnishment
+  name: Mobile Top-Up Remittance & Subsea Bandwidth Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/mobile-topup-remittance-and-subsea-bandwidth-garnishment.yaml
+- id: sovereign-electric-power-monopoly-and-une-disgorgement
+  name: Sovereign Electric Power Monopoly & UNE Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-electric-power-monopoly-and-une-disgorgement.yaml
+- id: floating-power-plant-charter-and-lease-interdiction
+  name: Floating Power Plant Charter & Lease Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/floating-power-plant-charter-and-lease-interdiction.yaml
+- id: power-grid-hardware-and-fuel-clearing-garnishment
+  name: Power Grid Hardware & Fuel Clearing Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/power-grid-hardware-and-fuel-clearing-garnishment.yaml
+- id: sovereign-tobacco-monopoly-and-tabacuba-disgorgement
+  name: Sovereign Tobacco Monopoly & TABACUBA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-tobacco-monopoly-and-tabacuba-disgorgement.yaml
+- id: habanos-joint-venture-and-dividend-interdiction
+  name: Habanos Joint Venture & Dividend Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/habanos-joint-venture-and-dividend-interdiction.yaml
+- id: premium-cigar-cargo-arrest-and-distributor-garnishment
+  name: Premium Cigar Cargo Arrest & Distributor Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/premium-cigar-cargo-arrest-and-distributor-garnishment.yaml
+- id: sovereign-tourism-monopoly-and-gaviota-disgorgement
+  name: Sovereign Tourism Monopoly & Gaviota Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-tourism-monopoly-and-gaviota-disgorgement.yaml
+- id: helms-burton-title-iii-hotel-management-interdiction
+  name: Helms-Burton Title III Hotel Management Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/helms-burton-title-iii-hotel-management-interdiction.yaml
+- id: hotel-booking-clearinghouse-and-tour-escrow-garnishment
+  name: Hotel Booking Clearinghouse & Tour Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/hotel-booking-clearinghouse-and-tour-escrow-garnishment.yaml
+- id: sovereign-central-banking-and-bnc-asset-disgorgement
+  name: Sovereign Central Banking & BNC Asset Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-central-banking-and-bnc-asset-disgorgement.yaml
+- id: bfi-gaesa-hard-currency-treasury-interdiction
+  name: BFI GAESA Hard-Currency Treasury Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/bfi-gaesa-hard-currency-treasury-interdiction.yaml
+- id: havin-bank-london-and-correspondent-garnishment
+  name: Havin Bank London & Correspondent Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/havin-bank-london-and-correspondent-garnishment.yaml
+- id: sovereign-deepwater-port-monopoly-and-zedm-disgorgement
+  name: Sovereign Deepwater Port Monopoly & ZEDM Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-deepwater-port-monopoly-and-zedm-disgorgement.yaml
+- id: helms-burton-title-iii-maritime-port-trafficking-interdiction
+  name: Helms-Burton Title III Maritime Port Trafficking Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/helms-burton-title-iii-maritime-port-trafficking-interdiction.yaml
+- id: psa-terminal-concession-and-container-tariff-garnishment
+  name: PSA Terminal Concession & Container Tariff Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/psa-terminal-concession-and-container-tariff-garnishment.yaml
+- id: sovereign-hydrocarbon-monopoly-and-cupet-disgorgement
+  name: Sovereign Hydrocarbon Monopoly & CUPET Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-hydrocarbon-monopoly-and-cupet-disgorgement.yaml
+- id: helms-burton-title-iii-refinery-trafficking-interdiction
+  name: Helms-Burton Title III Refinery Trafficking Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/helms-burton-title-iii-refinery-trafficking-interdiction.yaml
+- id: supertanker-terminal-cargo-arrest-and-bunker-garnishment
+  name: Supertanker Terminal Cargo Arrest & Bunker Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/supertanker-terminal-cargo-arrest-and-bunker-garnishment.yaml
+- id: sovereign-cruise-terminal-monopoly-and-ausa-disgorgement
+  name: Sovereign Cruise Terminal Monopoly & AUSA Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-cruise-terminal-monopoly-and-ausa-disgorgement.yaml
+- id: helms-burton-title-iii-cruise-line-trafficking-enforcement
+  name: Helms-Burton Title III Cruise Line Trafficking Enforcement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/helms-burton-title-iii-cruise-line-trafficking-enforcement.yaml
+- id: passenger-port-dues-and-shore-excursion-escrow-garnishment
+  name: Passenger Port Dues & Shore Excursion Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/passenger-port-dues-and-shore-excursion-escrow-garnishment.yaml
+- id: sovereign-commercial-retail-monopoly-and-cimex-disgorgement
+  name: Sovereign Commercial Retail Monopolies, Hard-Currency Tiendas MLC & CIMEX
+    Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-commercial-retail-monopoly-and-cimex-disgorgement.yaml
+- id: department-store-expropriation-and-trademark-restitution
+  name: Department Store Expropriation, Helms-Burton Title III Trafficking & Trademark
+    Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/department-store-expropriation-and-trademark-restitution.yaml
+- id: colon-free-zone-procurement-and-pos-clearing-garnishment
+  name: Panama Colon Free Zone Procurement, POS Clearing & Commercial Float Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/colon-free-zone-procurement-and-pos-clearing-garnishment.yaml
+- id: sovereign-airport-monopoly-and-ecasa-disgorgement
+  name: Sovereign Commercial Airport Monopolies, ECASA Infrastructure & Concession
+    Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-airport-monopoly-and-ecasa-disgorgement.yaml
+- id: commercial-airspace-overflight-fee-interdiction
+  name: Commercial Airspace Overflight Navigation Fee Interdiction & Havana FIR Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/commercial-airspace-overflight-fee-interdiction.yaml
+- id: iata-clearinghouse-and-airline-settlement-garnishment
+  name: IATA Clearinghouse Interdiction & Multilateral Airline Settlement Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/iata-clearinghouse-and-airline-settlement-garnishment.yaml
+- id: sovereign-railway-monopoly-and-ufc-disgorgement
+  name: Sovereign Commercial Railway Monopolies, UFC Infrastructure & Freight Tariff
+    Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-railway-monopoly-and-ufc-disgorgement.yaml
+- id: railroad-right-of-way-expropriation-and-title-iii-enforcement
+  name: Railroad Right-of-Way Expropriation & Helms-Burton Title III Trafficking Enforcement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/railroad-right-of-way-expropriation-and-title-iii-enforcement.yaml
+- id: locomotive-procurement-and-export-credit-garnishment
+  name: Locomotive Supply Procurement, Export Credit & In Rem Maritime Equipment Arrest
+  status: ACTIVE
+  manifest_file: .antigravity/skills/locomotive-procurement-and-export-credit-garnishment.yaml
+- id: sovereign-brewing-monopoly-and-bucanero-disgorgement
+  name: Sovereign Commercial Brewing Monopolies, Bucanero Infrastructure & Distribution
+    Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-brewing-monopoly-and-bucanero-disgorgement.yaml
+- id: helms-burton-title-iii-brewing-trafficking-interdiction
+  name: Brewing Expropriation, Helms-Burton Title III Trafficking & Trademark Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/helms-burton-title-iii-brewing-trafficking-interdiction.yaml
+- id: brewery-joint-venture-dividend-and-malt-escrow-garnishment
+  name: Brewing Joint Venture Dividend Interdiction & Malt Supply Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/brewery-joint-venture-dividend-and-malt-escrow-garnishment.yaml
+- id: sovereign-food-monopoly-and-alimport-disgorgement
+  name: Sovereign Food Import Monopolies, ALIMPORT Procurement & Supply Concession
+    Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-food-monopoly-and-alimport-disgorgement.yaml
+- id: expropriated-food-processing-and-milling-restitution
+  name: Expropriated Food Processing Plants, Flour Mills & Helms-Burton Title III
+    Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-food-processing-and-milling-restitution.yaml
+- id: tsra-cash-in-advance-and-letter-of-credit-garnishment
+  name: TSRA Cash-in-Advance Escrow Interdiction & Commercial Letter-of-Credit Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/tsra-cash-in-advance-and-letter-of-credit-garnishment.yaml
+- id: sovereign-biocubafarma-monopoly-and-cimab-disgorgement
+  name: Sovereign Biotechnology Monopoly, BioCubaFarma Infrastructure & CIMAB Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-biocubafarma-monopoly-and-cimab-disgorgement.yaml
+- id: expropriated-pharmaceutical-laboratory-and-patent-restitution
+  name: Expropriated Pharmaceutical Laboratories, Chemical Plants & Patent Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-pharmaceutical-laboratory-and-patent-restitution.yaml
+- id: biotech-joint-venture-dividend-and-clinical-escrow-garnishment
+  name: Biotech Joint Venture Dividend, Clinical Trial Escrow & Patent Royalty Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/biotech-joint-venture-dividend-and-clinical-escrow-garnishment.yaml
+- id: sovereign-medical-labor-export-and-csmc-disgorgement
+  name: Sovereign Medical Labor Export Monopoly, CSMC S.A. Disgorgement & Contract
+    Auditing
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-medical-labor-export-and-csmc-disgorgement.yaml
+- id: tvpra-forced-labor-and-commercial-intermediary-interdiction
+  name: TVPRA Forced Labor Enforcement, Commercial Intermediary Liability & PAHO Interdiction
+  status: ACTIVE
+  manifest_file: .antigravity/skills/tvpra-forced-labor-and-commercial-intermediary-interdiction.yaml
+- id: bilateral-health-contract-receivable-and-escrow-garnishment
+  name: Bilateral Health Contract Receivable Garnishment, Diplomatic Wire Attachment
+    & QSF Distribution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/bilateral-health-contract-receivable-and-escrow-garnishment.yaml
+- id: sovereign-nickel-mining-monopoly-and-cubaniquel-disgorgement
+  name: Sovereign Nickel Mining Monopoly, Cubaníquel Disgorgement & Concession Auditing
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-nickel-mining-monopoly-and-cubaniquel-disgorgement.yaml
+- id: expropriated-mining-concession-and-mineral-title-restitution
+  name: Expropriated Mining Concession, Mineral Title Restitution & Title III Trafficking
+    Actions
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-mining-concession-and-mineral-title-restitution.yaml
+- id: transnational-cobalt-offtake-and-sherritt-dividend-escrow-garnishment
+  name: Transnational Cobalt Offtake Garnishment, Sherritt Dividend Interdiction &
+    QSF Trust Marshalling
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-cobalt-offtake-and-sherritt-dividend-escrow-garnishment.yaml
+- id: azcuba-holding-and-sugar-agroindustrial-disgorgement
+  name: AZCUBA Holding, Sugar Agro-Industrial Disgorgement & Corporate Auditing
+  status: ACTIVE
+  manifest_file: .antigravity/skills/azcuba-holding-and-sugar-agroindustrial-disgorgement.yaml
+- id: expropriated-sugar-latifundia-and-mill-restitution
+  name: Expropriated Sugar Latifundia, Mill Restitution & Title III Trafficking Actions
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-sugar-latifundia-and-mill-restitution.yaml
+- id: transnational-sugar-offtake-and-commodity-clearing-garnishment
+  name: Transnational Sugar Offtake Garnishment, Commodity Clearing Interdiction &
+    QSF Trust Marshalling
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-sugar-offtake-and-commodity-clearing-garnishment.yaml
+- id: cuba-ron-corporation-and-distillery-monopoly-disgorgement
+  name: Cuba Ron Corporation, Distillery Monopoly Disgorgement & Alter Ego Auditing
+  status: ACTIVE
+  manifest_file: .antigravity/skills/cuba-ron-corporation-and-distillery-monopoly-disgorgement.yaml
+- id: expropriated-arechabala-trademark-and-section-211-restitution
+  name: Expropriated Arechabala Trademark, Section 211 Invalidation & Title III Trafficking
+    Actions
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-arechabala-trademark-and-section-211-restitution.yaml
+- id: transnational-spirits-royalty-and-pernod-ricard-dividend-garnishment
+  name: Transnational Spirits Royalty Garnishment, Pernod Ricard Dividend Interdiction
+    & QSF Trust Marshalling
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-spirits-royalty-and-pernod-ricard-dividend-garnishment.yaml
+- id: melfi-marine-offshore-fleet-and-liner-disgorgement
+  name: Melfi Marine Offshore Fleet, Liner Disgorgement & Maritime Alter Ego Auditing
+  status: ACTIVE
+  manifest_file: .antigravity/skills/melfi-marine-offshore-fleet-and-liner-disgorgement.yaml
+- id: expropriated-maritime-fleet-and-seatrain-lines-restitution
+  name: Expropriated Maritime Fleet, Seatrain Lines Restitution & Admiralty Title
+    Actions
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-maritime-fleet-and-seatrain-lines-restitution.yaml
+- id: transnational-liner-charterparty-and-container-clearing-garnishment
+  name: Transnational Liner Charterparty Garnishment, Container Clearing Interdiction
+    & QSF Trust Marshalling
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-liner-charterparty-and-container-clearing-garnishment.yaml
+- id: etecsa-sovereign-telecom-network-and-subsea-cable-disgorgement
+  name: ETECSA Sovereign Telecom Network, Subsea Cable Disgorgement & Alter Ego Auditing
+  status: ACTIVE
+  manifest_file: .antigravity/skills/etecsa-sovereign-telecom-network-and-subsea-cable-disgorgement.yaml
+- id: expropriated-itt-telecom-infrastructure-and-spectrum-restitution
+  name: Expropriated ITT Telecom Infrastructure, Spectrum Restitution & Title III
+    Trafficking Actions
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-itt-telecom-infrastructure-and-spectrum-restitution.yaml
+- id: transnational-carrier-interconnect-and-roaming-escrow-garnishment
+  name: Transnational Carrier Interconnect Garnishment, Roaming Clearing Interdiction
+    & QSF Trust Marshalling
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-carrier-interconnect-and-roaming-escrow-garnishment.yaml
+- id: une-sovereign-electric-monopoly-and-grid-disgorgement
+  name: Unión Eléctrica Sovereign Grid Disgorgement, Power Tariff Auditing & Bancec
+    Alter Ego Forensics
+  status: ACTIVE
+  manifest_file: .antigravity/skills/une-sovereign-electric-monopoly-and-grid-disgorgement.yaml
+- id: expropriated-american-and-foreign-power-title-restitution
+  name: Expropriated American & Foreign Power Company Restitution, CCE Title Tracing
+    & Title III Trafficking Actions
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-american-and-foreign-power-title-restitution.yaml
+- id: transnational-powership-charter-and-bunker-escrow-garnishment
+  name: Transnational Powership Charter Hire Garnishment, Bunker Fuel Attachment &
+    QSF Trust Marshalling
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-powership-charter-and-bunker-escrow-garnishment.yaml
+- id: habanos-corporation-and-premium-cigar-monopoly-disgorgement
+  name: Corporación Habanos S.A. Premium Cigar Monopoly Disgorgement & Commercial
+    Veil-Piercing Forensics
+  status: ACTIVE
+  manifest_file: .antigravity/skills/habanos-corporation-and-premium-cigar-monopoly-disgorgement.yaml
+- id: expropriated-historic-cigar-trademark-and-palace-restitution
+  name: Expropriated Historic Cigar Trademarks, Rolling Palaces & Vegas Restitution
+    Protocol
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-historic-cigar-trademark-and-palace-restitution.yaml
+- id: transnational-cigar-distributor-royalty-and-auction-garnishment
+  name: Transnational Cigar Distributor Royalties, Bonded Inventory Attachment & Auction
+    Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-cigar-distributor-royalty-and-auction-garnishment.yaml
+- id: gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement
+  name: GAESA Gaviota Resort Monopoly Disgorgement, Beachfront Auditing & Bancec Alter
+    Ego Forensics
+  status: ACTIVE
+  manifest_file: .antigravity/skills/gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement.yaml
+- id: expropriated-historic-hotel-and-coastal-latifundia-restitution
+  name: Expropriated Historic Hotel Properties, Coastal Latifundia & Title III Restitution
+    Protocol
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-historic-hotel-and-coastal-latifundia-restitution.yaml
+- id: transnational-hotel-management-and-gds-escrow-garnishment
+  name: Transnational Hotel Management Fees, GDS Clearinghouses & Tour Operator Escrow
+    Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-hotel-management-and-gds-escrow-garnishment.yaml
+- id: sovereign-central-bank-disgorgement-and-bcc-forensics
+  name: Banco Central de Cuba Sovereign Disgorgement, Reserve Auditing & Bancec Alter
+    Ego Forensics
+  status: ACTIVE
+  manifest_file: .antigravity/skills/sovereign-central-bank-disgorgement-and-bcc-forensics.yaml
+- id: expropriated-commercial-bank-network-and-vault-restitution
+  name: Expropriated Commercial Bank Networks, Vault Specie & Law 891 Restitution
+    Protocol
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-commercial-bank-network-and-vault-restitution.yaml
+- id: transnational-interbank-clearing-and-havin-escrow-garnishment
+  name: Transnational Interbank Clearing, Havin Bank London & SWIFT Settlement Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-interbank-clearing-and-havin-escrow-garnishment.yaml
+- id: almest-real-estate-monopoly-and-gaesa-construction-disgorgement
+  name: Almest Real Estate Monopoly & GAESA Construction Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/almest-real-estate-monopoly-and-gaesa-construction-disgorgement.yaml
+- id: expropriated-urban-latifundia-and-commercial-tower-restitution
+  name: Expropriated Urban Latifundia & Commercial Tower Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-urban-latifundia-and-commercial-tower-restitution.yaml
+- id: transnational-construction-contract-and-bouygues-escrow-garnishment
+  name: Transnational Construction Contract & Bouygues Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-construction-contract-and-bouygues-escrow-garnishment.yaml
+- id: caribbean-drydock-monopoly-and-shipyard-disgorgement
+  name: Caribbean Drydock Monopoly & Shipyard Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/caribbean-drydock-monopoly-and-shipyard-disgorgement.yaml
+- id: expropriated-marine-railway-and-drydock-infrastructure-restitution
+  name: Expropriated Marine Railway & Drydock Infrastructure Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-marine-railway-and-drydock-infrastructure-restitution.yaml
+- id: transnational-ship-repair-contract-and-damen-escrow-garnishment
+  name: Transnational Ship Repair Contract & DAMEN Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-ship-repair-contract-and-damen-escrow-garnishment.yaml
+- id: mcv-comercial-monopoly-and-automotive-disgorgement
+  name: MCV Comercial Monopoly & Automotive Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/mcv-comercial-monopoly-and-automotive-disgorgement.yaml
+- id: expropriated-automotive-dealership-and-assembly-restitution
+  name: Expropriated Automotive Dealership & Assembly Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-automotive-dealership-and-assembly-restitution.yaml
+- id: transnational-automotive-contract-and-daimler-escrow-garnishment
+  name: Transnational Automotive Contract & Daimler Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-automotive-contract-and-daimler-escrow-garnishment.yaml
+- id: core-jurisprudential-pillars-and-precedent-hardening
+  name: Core Jurisprudential Pillars & Precedent Hardening
+  status: ACTIVE
+  manifest_file: .antigravity/skills/core-jurisprudential-pillars-and-precedent-hardening.yaml
+- id: transnational-statutory-enforcement-and-treaty-exequatur
+  name: Transnational Statutory Enforcement & Treaty Exequatur
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-statutory-enforcement-and-treaty-exequatur.yaml
+- id: unassailable-restitution-roadmap-and-qsf-trust-execution
+  name: Unassailable Restitution Roadmap & QSF Trust Execution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/unassailable-restitution-roadmap-and-qsf-trust-execution.yaml
+- id: suchel-monopoly-and-consumer-chemical-disgorgement
+  name: Suchel Monopoly & Consumer Chemical Disgorgement
+  status: ACTIVE
+  manifest_file: .antigravity/skills/suchel-monopoly-and-consumer-chemical-disgorgement.yaml
+- id: expropriated-detergent-and-toiletries-infrastructure-restitution
+  name: Expropriated Detergent & Toiletries Infrastructure Restitution
+  status: ACTIVE
+  manifest_file: .antigravity/skills/expropriated-detergent-and-toiletries-infrastructure-restitution.yaml
+- id: transnational-chemical-contract-and-unilever-escrow-garnishment
+  name: Transnational Chemical Contract & Unilever Escrow Garnishment
+  status: ACTIVE
+  manifest_file: .antigravity/skills/transnational-chemical-contract-and-unilever-escrow-garnishment.yaml
+total_skills: 261
