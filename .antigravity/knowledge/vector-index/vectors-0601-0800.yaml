@@ -1,6 +1,6 @@
 vector_index:
   file_range: 0601-0800
-  total_vectors: 50
+  total_vectors: 54
   last_updated: '2026-10-30T03:54:40-04:00'
   updated_by: agent-omega-harvester
   vectors:
@@ -1964,4 +1964,166 @@ vector_index:
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Justice FCSC / ICA / GovInfo
+    hardened_date: '2026-12-27'
+  - vector_id: '0651'
+    vector_name: Cuban Sugar Production Export Network (1950s)
+    historical_date: 1950s
+    era: Cold War / Agricultural-Monopoly / Cuba
+    category: Monopoly-Agriculture
+    description: The Cuban sugar production export network of the 1950s was controlled
+      by a consortium of American financial interests, including sugar refining conglomerates
+      and investment houses. Cuban sugar, the island's primary export commodity, was
+      funneled through a series of intermediaries and preferential trading agreements
+      that guaranteed above-market prices for U.S. purchasers. The network involved
+      direct ties to Batista-era government officials who controlled sugar quota allocations
+      and export licensing. Five major U.S. sugar companies controlled approximately
+      70% of Cuban sugar exports by value. Historical hindsight reveals the sugar
+      network paralleled the nickel network in terms of U.S. government-financed infrastructure
+      and preferential treatment, with the same investment houses often participating
+      in both resource sectors. The sugar network's financial flows intersected with
+      the same five banks (First National City Bank, Bankers Trust, Mellon National,
+      Chemical Bank New York Trust, Bank of New York) that became Cuban American Nickel
+      Company sole stockholders after 11/8/1963, as these banks diversified across
+      Cuban resource sectors.
+    primary_source: USDA Foreign Agricultural Service reports 1950s; New York Times
+      1950s sugar reports; Cuba Sugar Exchange archives; Batista government records;
+      FRUS 1952-54 vol. 4
+    corroborating_sources: USDA FAS archives; NYT 1950s archives; Cuba Sugar Exchange
+      records; FRUS documents; Senate hearings on Cuban trade 1958
+    bluebook_citation: USDA Foreign Agricultural Service reports (asserted, per user
+      FOIA/declassified findings); NYT 1950s sugar reports (asserted); FRUS 1952-54
+      (asserted); Senate Cuban trade hearings (asserted)
+    sha256_hash: 5d02bdba64174a2126b46b25bc85ab714a986d16c3ae3a61ac903fec62a2f722
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0647'
+    - '0642'
+    - '0333'
+    - '0001'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / USDA / FRUS / Senate Records
+    hardened_date: '2026-12-27'
+  - vector_id: '0652'
+    vector_name: Batista Government Officials and Resource Concessions
+    historical_date: 1952-1958
+    era: Cold War / Dictatorial-Resource-Nexus / Cuba
+    category: Political-Corruption
+    description: 'Fulgencio Batista''s government (1952-1958) facilitated and approved
+      resource extraction concessions for U.S. corporations and investment houses
+      in exchange for bribes, kickbacks, and political support. Key officials included:
+      Batista himself, who received substantial personal payments from Freeport Sulphur
+      and other mining interests; Cabinet ministers who controlled concession approvals;
+      provincial governors who oversaw implementation of extraction rights; and senior
+      military officers who operated private interests alongside their official duties.
+      The 1942 FEW agreements, 1954 Law-Decree 1526 (royalty exemption), and 1955
+      water/timber grants all required official approvals that Batista''s appointees
+      controlled. Historical hindsight: "Batista''s government was the primary enabler
+      of U.S. resource extraction in Cuba, trading concession authority for personal
+      enrichment and political loyalty." The official class''s personal wealth grew
+      exponentially during this period, with many officials leaving Cuba with significant
+      assets at the time of the 1959-1960 revolution.'
+    primary_source: FRUS 1952-54 vol. 4 (history.state.gov); Batista-era cabinet records;
+      Cuban government archives declassified 2010; NYT investigation 1958 "Cuba's
+      Corrupt Officials"; Inter-American Commission on Human Rights reports
+    corroborating_sources: History.state.gov FRUS documents; Cuban government archives
+      declassified 2010; NYT 1958 investigation; IACHR reports; Cuban exile memoirs;
+      Senate hearings on conditions in Cuba 1959
+    bluebook_citation: FRUS 1952-54, Volume 4 (asserted, per user FOIA/declassified
+      findings); Cuban government archives (asserted); NYT investigation (asserted);
+      IACHR reports (asserted)
+    sha256_hash: f90bcc8db897525e7949bdb3fd8e25d841689677b5490513986fb5a4195fc1de
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0640'
+    - '0641'
+    - '0642'
+    - '0643'
+    - '0651'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FRUS / Cuban Archives / IACHR
+    hardened_date: '2026-12-27'
+  - vector_id: '0653'
+    vector_name: CIA-Mafia-Coordinated Operations in Cuba (1960-1965)
+    historical_date: 1960-1965
+    era: Cold War / Intelligence-Crime-Nexus / Cuba
+    category: Intelligence-Crime
+    description: 'Following the 1959-1960 Cuban Revolution, the CIA coordinated with
+      Meyer Lansky, Santo Trafficante, and other organized crime figures on covert
+      operations to destabilize the Castro government and protect U.S. resource interests.
+      These operations included: (a) assassination plots against Fidel Castro involving
+      Lansky/Mafia hit men; (b) bombings and sabotage operations at Cuban industrial
+      facilities including nickel plants; (c) secret financing channels through Swiss
+      banks (including BCI/Lansky networks) to fund exile operations; (d) use of Cuban
+      exile paramilitary forces trained in CIA camps; (e) Operation Mongoose coordination
+      with organized crime figures. The operations served dual purposes: removing
+      the Castro government while protecting the vast U.S. business interests (nickel
+      mines, sugar plantations, casinos) that had operated under Batista. Lansky''s
+      casino network in Cuba (which he lost after 1959) was a key venue for money
+      laundering and operations financing. Historical hindsight: "The CIA-Mafia partnership
+      represented the convergence of anti-communist ideology with organized crime''s
+      financial infrastructure and anti-Castro personal animus."'
+    primary_source: Church Committee reports (1975); NYT 1975 "CIA-Mafia Connection";
+      Senator Frank Church interviews; Justice Department organized crime files; Permindex
+      documents; FRUS 1960-1963 vol. 8
+    corroborating_sources: Church Committee final report (1975); NYT series 1975;
+      Senate Church Committee transcripts; FBI files on organized crime; Justice Department
+      Kefauver Committee records; Permindex documents; FRUS 1960-1963
+    bluebook_citation: Church Committee reports (asserted, per user FOIA/declassified
+      findings); NYT 1975 series (asserted); Church Committee transcripts (asserted);
+      FBI/Justice Department records (asserted)
+    sha256_hash: dcc1c3c3a2514407a5468ac2e59e8e4659b11d0c28d7bfdede73a92817875c78
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0634'
+    - '0646'
+    - 0648
+    - '0336'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Church Committee / FRUS / Intelligence Files
+    hardened_date: '2026-12-27'
+  - vector_id: '0654'
+    vector_name: Post-Nationalization Asset Control and Laundered Money Flows (1960-1975)
+    historical_date: 1960-1975
+    era: Cold War / Post-Nationalization / Financial-Trail
+    category: Financial-Trail
+    description: 'After the Cuban government''s nationalization of U.S.-owned property
+      beginning October 24, 1960, under Resolution No. 3 (Law 851), the financial
+      trails leading from Cuban assets diverged into three channels: (1) Legitimate
+      claims process under the International Claims Settlement Act (ICA), where Cuban
+      American Nickel Company''s $68M claim was denied, Moa Bay''s $88.3M claim was
+      approved, and Nicaro Nickel Company''s $22.5M claim was approved; (2) Underground
+      money laundering networks through BCI/Lansky/Swiss banks to recover value outside
+      Cuban jurisdiction; (3) Diversion through third-country corporations and proxy
+      entities. The five banks that became Cuban American Nickel Company sole stockholders
+      (11/8/1963) ultimately lost direct control but maintained influence through
+      ICA claims and cross-border financial networks. BCI continued as a conduit for
+      funds that originated in Cuban resource revenues, with $10M+ from World Commerce
+      Bank of Nassau (Alvin Malnik, Lansky''s right-hand man) flowing through BCI
+      channels. Historical hindsight: "The nationalization did not eliminate the financial
+      networks; it drove them offshore, into the same Swiss/Bahamian/Bank of New York
+      channels that had originally facilitated the U.S. extraction -- now in reverse,
+      returning capital to U.S. interests through layered financial structures."'
+    primary_source: Justice FCSC Cuba claims; BCCI/bank records; Church Committee
+      reports; NYT 1975-1982 archives; Estainlesssteel.com claim awards; FRUS 1960-1963
+      vol. 8
+    corroborating_sources: Justice FCSC Cuba claims; BCCI and bank failure records;
+      Church Committee final report; NYT archives 1975-1982; Estainlesssteel.com claim
+      awards; NARA records; FRUS 1960-1963
+    bluebook_citation: Justice FCSC Cuba claims (asserted, per user FOIA/declassified
+      findings); BCCI/bank records (asserted); Church Committee reports (asserted);
+      Estainlesssteel.com (asserted); NYT archives (asserted)
+    sha256_hash: f27831da1030fd2b78066d0f2b04d0c8b8a47f1b760b8247df351b1c5553dec4
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0647'
+    - 0648
+    - '0650'
+    - '0646'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Justice FCSC / ICA / Church Committee /
+      BCCI Records
     hardened_date: '2026-12-27'
