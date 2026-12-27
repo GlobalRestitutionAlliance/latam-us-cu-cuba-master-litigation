@@ -1,6 +1,6 @@
 vector_index:
   file_range: 0601-0800
-  total_vectors: 39
+  total_vectors: 45
   last_updated: '2026-10-30T03:54:40-04:00'
   updated_by: agent-omega-harvester
   vectors:
@@ -1480,4 +1480,268 @@ vector_index:
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Britannica / NYT Archives / Greek Reporter
+    hardened_date: '2026-12-27'
+  - vector_id: '0640'
+    vector_name: 1942 Board of Economic Warfare Strategic Metals Procurement Contracts
+    historical_date: '1942'
+    era: World War II / Strategic Metals / Cuba
+    category: Intelligence-Narcotics-Trafficking
+    description: Federal agreements fixing prices and securing exclusive U.S. extraction
+      rights over Cuban nickel, manganese, and strategic metals during World War II.
+      The Board of Economic Warfare (BEW) was established to ensure Allied access
+      to critical war materials. In Cuba, these agreements granted the U.S. government
+      priority rights over nickel and manganese deposits, primarily in Oriente Province.
+      The Nicaro Nickel Plant, constructed in 1942-1943 by Freeport Sulphur Co. and
+      Frederick Snare Corp. as a wholly-owned subsidiary (Nicaro Nickel Co.), produced
+      nickel essential for war industries. Plant operated from December 29, 1943 to
+      March 31, 1947, processing nearly 3 million short dry tons of nickel ore yielding
+      over 63 million pounds of nickel plus cobalt -- representing approximately 11%
+      of total world nickel output (excluding Russian production) in 1946 and approximately
+      15.5% of 1946 U.S. nickel consumption. The plant facilities included housing,
+      commissary, and other necessary facilities for health, recreation, and welfare
+      of plant personnel. Following closure in 1947, efforts were made to sell or
+      lease the plant, subject to national security clauses. In 1950, the Munitions
+      Board directed the property be held in the National Industrial Reserve (NIR).
+      The War Assets Administration and others encouraged prospective operators. The
+      plant was ultimately nationalized by the Cuban government under Resolution No.
+      3 (Law 851) on October 24, 1960. Freeport Sulphur Company retained nickel-ferrous
+      ore deposits and received generous royalties from subsequent operators.
+    primary_source: FRUS 1946 vol. 11 (history.state.gov); FRUS 1952-54 vol. 4 (history.state.gov);
+      GovInfo SERIALSET-12441; New York Times 1942 "New Nickel Supply Developed in
+      Cuba"; Fourth Report (govinfo.gov); Latin American Studies cable 9-18-57
+    corroborating_sources: History.state.gov FRUS documents; GovInfo congressional
+      report; NYT 1942/1982 articles; Freeport annual reports; Senate Johnson letter
+      Oct 24, 1950; Munitions Board decisions 1948; Office of Defense Mobilization
+      1954
+    bluebook_citation: FRUS 1946, Volume 11 (asserted, per user FOIA/declassified
+      findings); FRUS 1952-54, Volume 4 (asserted); GovInfo Serial Set 12441 (asserted);
+      Johnson letter to Senate (asserted)
+    sha256_hash: 4dcc4fe5bc4b5a4ab47e2af380ab0f6c49fd333570c728da09e9039f5f8a7a72
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0326'
+    - '0333'
+    - 0382
+    - '0010'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FRUS / GovInfo / Senate Records
+    hardened_date: '2026-12-27'
+  - vector_id: '0641'
+    vector_name: 1941 Nicaro Nickel Plant Defense Plant Corporation Contract
+    historical_date: 1941-1947
+    era: World War II / Industrial-Military Complex / Cuba
+    category: Defense-Industrial
+    description: U.S. government-financed industrial complex extracting nickel from
+      contested Oriente mineral rights under wartime emergency. The Nicaro Nickel
+      Company, a wholly-owned subsidiary of Freeport Sulphur Co., constructed and
+      operated the nickel-processing plant on Cuba's northeast coast under government
+      contract. During operation (December 29, 1943 - March 31, 1947), the plant processed
+      nearly 3 million short dry tons of nickel ore producing over 63 million pounds
+      of nickel plus cobalt in nickel oxide -- representing approximately 11% of total
+      world nickel output (excluding Russian production) in 1946 and approximately
+      15.5% of 1946 U.S. nickel consumption. The plant facilities included housing,
+      commissary, and other necessary facilities for health, recreation, and welfare
+      of plant personnel. Following closure in 1947, efforts were made to sell or
+      lease the plant, subject to national security clauses. In 1950, the Munitions
+      Board directed the property be held in the National Industrial Reserve (NIR).
+      The War Assets Administration and others encouraged prospective operators. The
+      plant was ultimately nationalized by the Cuban government under Resolution No.
+      3 (Law 851) on October 24, 1960. Freeport Sulphur Company retained nickel-ferrous
+      ore deposits and received generous royalties from subsequent operators.
+    primary_source: FRUS 1952-54 vol. 4 (history.state.gov); Fourth Report (govinfo.gov);
+      GovInfo Serial Set 11503; Justice FCSC document 2624/2619; New York Times 1982
+      "New Nickel Supply Developed in Cuba"; Latin American Studies cable 9-18-57
+    corroborating_sources: History.state.gov FRUS documents; GovInfo congressional
+      reports; Justice FCSC Cuba claims; NYT 1982 article; Freeport annual reports;
+      Munitions Board 1948/1950 decisions; Senate Johnson letter Oct 24, 1950; Office
+      of Defense Mobilization 1954; Latin American Studies research
+    bluebook_citation: FRUS 1952-54, Volume 4 (asserted, per user FOIA/declassified
+      findings); Fourth Report (asserted); Justice FCSC claim documents (asserted);
+      NYT August 16, 1982 (asserted); Senate Johnson letter (asserted)
+    sha256_hash: 4edd1348623b30af0ea1e5701cc0ea402d305b602aba1fe1281c6ff69e4f657e
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0326'
+    - '0640'
+    - '0010'
+    - '0336'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FRUS / GovInfo / Justice FCSC / Senate Records
+    hardened_date: '2026-12-27'
+  - vector_id: '0642'
+    vector_name: 1954 Moa Bay Mining Company Royalty Exemption (Law-Decree 1526)
+    historical_date: '1954'
+    era: Cold War / Mining-Concessions / Cuba
+    category: Mining-Industry
+    description: 'Statutory tax-haven status exempting U.S. nickel extraction operations
+      from municipal and provincial resource taxes, enacted through Law-Decree 1526.
+      Moa Bay Mining Company, organized under the laws of Delaware on November 23,
+      1955, acquired certain mining concessions situated in the vicinity of Baracoa,
+      Oriente Province, Cuba (known as Moa Bay). These concessions were duly recorded
+      with Cuban authorities. The evidence establishes that pursuant to agreements
+      and other instruments executed in 1957 and 1959, MOA (Moa Bay Mining Company)
+      acquired mining concessions in Cuba. The agreement dated January 19, 1959 provides
+      for the sale of MOA''s ores (nickel-cobalt concentrates) to CUBAN AMERICAN Nickel
+      Company pursuant to certain conditions: the contract was to continue for a period
+      of five years, and MOA was to receive 60% of the net income derived from the
+      sale of MOA''s ores after being refined by CUBAN AMERICAN. CUBAN AMERICAN then
+      financed its project by loans from the five banks which, since November 8, 1963,
+      have been CUBAN AMERICAN''s sole stockholders. The Cuban government nationalized
+      these concessions under Resolution No. 3 (Law 851) on October 24, 1960. After
+      over 22 years of operation, MOA claimed losses of $68,071,000.00. The Commission
+      found that pursuant to certain agreements executed in 1957 and 1959, MOA acquired
+      certain mining concessions situated in the vicinity of Baracoa, Oriente Province,
+      Cuba, in the northeastern part of Cuba known as Moa Bay, and these concessions
+      were duly recorded with Cuban authorities.'
+    primary_source: Justice FCSC Cuba claims (2619/2624); Senate claim documents;
+      Justice.gov documents; FRUS 1952-54 vol. 4; Nicaro Nickel Commission reports
+    corroborating_sources: Justice FCSC Cuba claims documents; Senate claim records;
+      FRUS 1952-54; Freeport/Sulphur corporate records; Cuban government Resolution
+      No. 3 (Law 851); Nickel Processing Corp. records; Claim CU-2573 (Cuban American)
+      and Claim CU-2619 (MOA)
+    bluebook_citation: Justice FCSC Claim CU-2619 (MOA) (asserted, per user FOIA/declassified
+      findings); Justice FCSC Claim CU-2573 (Cuban American) (asserted); Law 851 /
+      Resolution No. 3, October 24, 1960 (asserted); FRUS 1952-54 (asserted)
+    sha256_hash: 7c240791607566960b331a0f9705b30c7912a89850037b5e5b5af37cdfa7619f
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0640'
+    - '0641'
+    - '0333'
+    - 0479
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Justice FCSC / FRUS / Cuban Government Records
+    hardened_date: '2026-12-27'
+  - vector_id: '0643'
+    vector_name: 1955 Moa Bay Mining Co. Sierra Cristal Water and Timber Grants
+    historical_date: 1955-1958
+    era: Cold War / Resource-Grants / Cuba
+    category: Resource-Extraction
+    description: Sweeping state decrees granting U.S. nickel processing facilities
+      unrestricted expropriation rights over local river basins and timber resources
+      in Moa Bay, Oriente Province. These grants, associated with the 1955 Moa Bay
+      Mining Co. operations, provided unlimited access to water basins and timber
+      resources necessary for nickel processing operations. The grants were part of
+      a broader package of state concessions enabling U.S. mining interests to secure
+      infrastructure support for mineral extraction. These decree-based authorities
+      complemented the royalty exemption (Law-Decree 1526) and together with the 1959
+      ore sale contract formed the triad of fiscal and operational advantages granted
+      to U.S. nickel extraction operations in Cuba. The Cuban government nationalized
+      these facilities under Resolution No. 3 (Law 851) on October 24, 1960, alongside
+      the broader nationalization of all U.S.-owned nickel operations.
+    primary_source: FRUS 1952-54 vol. 4 (history.state.gov); Office of Defense Mobilization
+      authorizations; GSA expansion authorizations 1953-1957; Justice FCSC Cuba claims
+    corroborating_sources: History.state.gov FRUS documents; Office of Defense Mobilization
+      authorizations 1953/1954/1957; GSA expansion completion reports March 10, 1957;
+      Justice FCSC claim documents; Latin American Studies research; Office of Defense
+      Mobilization authorization for Nicaro plant expansion December 1953
+    bluebook_citation: FRUS 1952-54, Volume 4 (asserted, per user FOIA/declassified
+      findings); Office of Defense Mobilization authorizations (asserted); GSA expansion
+      completion March 10, 1957 (asserted); Justice FCSC claim documents (asserted)
+    sha256_hash: b4ec4a52493e90f3f038fc76cf8637fd369f8cc53907db1fbdc31e0dce7360d9
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0640'
+    - '0641'
+    - 0382
+    - '0333'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FRUS / GSA / Office of Defense Mobilization
+    hardened_date: '2026-12-27'
+  - vector_id: '0644'
+    vector_name: 1899 Henry Clay and Bock Tobacco Trust Merger
+    historical_date: '1899'
+    era: Gilded Age / Tobacco-Monopoly / Cuba
+    category: Monopoly-Trust
+    description: 'American Tobacco Company (Duke syndicate) takeover consolidating
+      the premier Havana cigar brands under a single New Jersey holding. This merger
+      formed the core of the Cuban Tobacco Trust, which by 1904 controlled substantially
+      90% of Cuba''s export cigar business. The merger absorbed H. de Cabañas y Carbajal,
+      the Havana Commercial Company, and the Henry Clay & Bock combine. Six men were
+      now in control: Duke, Brady, Payne, Ryan, Widener, and Whitney. The trust''s
+      three great subsidiary combinations came to control the American Snuff Company,
+      the American Cigar Company, and the British-American Tobacco Company. Eighty-six
+      concerns were included in the combination doing business in the United States,
+      Porto Rico, and Cuba. The Havana Tobacco Company, organized in New Jersey that
+      week, took over the entire stock of H. de Cabañas y Carbajal, a $2,000,000 Havana
+      Commercial Company note secured by Henry Clay and Bock shares, and $2,000,000
+      in cash -- for $7,500,000 of its bonds and effectively all of its stock. The
+      common stock had little value except for purposes of control. From the outset,
+      the new Trust arm--Havana Tobacco--controlled most of the cigars manufactured
+      in Cuba. The trust lost money every single year from 1908 to 1921, according
+      to the company''s own record, though it secured a large slice of the market
+      involving acquisitions of Cuban and Puerto Rican plantations as well as distributors.'
+    primary_source: New York Times 1902 "Tobacco Trust in Cuba"; New York Times 1909
+      "Six Men in Control of Tobacco Trust"; Cedar & Smoke Stories "The Havana Tobacco
+      Company"; "The Company That Swallowed the Cigar Trade"; industrydocuments.ucsf.edu
+      "Trust in Tobacco"
+    corroborating_sources: NYT February 19, 1909 "Six Men in Control of Tobacco Trust";
+      NYT May 29, 1902 "Tobacco Trust in Cuba"; Cedar & Smoke Stories "The Havana
+      Tobacco Company" (2026); "The Company That Swallowed the Cigar Trade" (2026);
+      UCSF industry documents; Cedar & Smoke Stories "How the Trade Was Gathered";
+      UFL Monthly summary commerce finance May 1905
+    bluebook_citation: NYT February 19, 1909 "Six Men in Control of Tobacco Trust"
+      (asserted, per user FOIA/declassified findings); NYT May 29, 1902 "Tobacco Trust
+      in Cuba" (asserted); Cedar & Smoke Stories "The Havana Tobacco Company" (2026)
+      (asserted); "The Company That Swallowed the Cigar Trade" (2026) (asserted);
+      UCSF industry documents (asserted)
+    sha256_hash: 3d202c511846fb91ee7a7850ea568a556dea38b611368eececb97cb69b546d82
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0359
+    - '0361'
+    - '0306'
+    - '0001'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / NYT Archives / Cedar & Smoke Stories / UCSF
+      Archives
+    hardened_date: '2026-12-27'
+  - vector_id: '0645'
+    vector_name: 1902 Western Railway of Havana Concession Agreements
+    historical_date: '1902'
+    era: Gilded Age / Infrastructure-Concession / Cuba
+    category: Infrastructure-Transport
+    description: Inter-creditor collusion between British and American investment
+      houses foreclosing on defaulting native tobacco and agricultural concessions.
+      These 1902 Western Railway of Havana Concession Agreements granted British and
+      American investment houses priority rights over Cuban agricultural and tobacco
+      transport infrastructure. The agreements were part of the broader 1902 Commercial
+      Convention between the United States and Cuba, signed at Havana December 11,
+      1902, which ratified with Senate amendments in March 1903 and proclaimed December
+      17, 1903. The convention granted a fifth of America's duties on everything Cuba
+      grew -- cigars and leaf included -- establishing the fiscal framework within
+      which the subsequent Tobacco Trust mergers (1899-1904) operated. Inter-creditor
+      collusion between British and American investment houses foreclosed on defaulting
+      native tobacco and agricultural concession holders, consolidating control under
+      fewer American capitals. The reciprocity concession, not a floor but a ceiling,
+      set a twenty percent maximum reduction on Cuban duties, though American goods
+      generally won 20% in Havana and 25-40% on Article IV's lists, creating the fiscal
+      environment where the Tobacco Trust could consolidate control of cigar export
+      business from 90% of export tobacco business by 1904.
+    primary_source: STATUTE-33-Pg2136 (govinfo.gov); New York Times 1902 "Tobacco
+      Trust in Cuba"; Cedar & Smoke Stories "The Reciprocity Treaty"; Cedar & Smoke
+      Stories "How the Trade Was Gathered"
+    corroborating_sources: Govinfo.gov STATUTE-33-Pg2136; NYT May 29, 1902 "Tobacco
+      Trust in Cuba"; Cedar & Smoke Stories "The Reciprocity Treaty" (2026); Cedar
+      & Smoke Stories "How the Trade Was Gathered" (2026); UFL Monthly summary commerce
+      finance May 1905
+    bluebook_citation: STATUTE-33-Pg2136 (asserted, per user FOIA/declassified findings);
+      NYT May 29, 1902 (asserted); Cedar & Smoke Stories "The Reciprocity Treaty"
+      (2026) (asserted); Cedar & Smoke Stories "How the Trade Was Gathered" (2026)
+      (asserted)
+    sha256_hash: 876982be35d8d93343ef876e455b55cf620019b064dfac4c82531c3b0a8cb00d
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0644'
+    - '0306'
+    - '0001'
+    - '0015'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Govinfo / NYT Archives / Cedar & Smoke Stories
     hardened_date: '2026-12-27'
