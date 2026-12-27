@@ -187,7 +187,7 @@ bf22373d35028fb15caf45be0fe80ce240de4650383378dd5297d975d108bdaf  .antigravity/k
 57baa3599c3f3fa078e74a2acd9f269c40bc01287c74439fae0cadf1ede08338  .antigravity/knowledge/vector-index/vectors-0001-0200.yaml
 8217f2516d48d6e01be97d98e88ac3d3c9be858f88abbafbb17d27cc49d615f6  .antigravity/knowledge/vector-index/vectors-0201-0400.yaml
 0625aebe40d4768bdd4561b05a5d6fe20410ccb5000b16dc6c1aeb1bed97d0af  .antigravity/knowledge/vector-index/vectors-0401-0600.yaml
-1a77345a08897140c69824e3f3c884bb7b00d0f6fa9e7a853fb15a2c786f75e2  .antigravity/knowledge/vector-index/vectors-0601-0800.yaml
+70e10e32716209f41fbe33623e210a2524d62950b1aa9bef15adb2200c3f6c89  .antigravity/knowledge/vector-index/vectors-0601-0800.yaml
 643763855943ca68b1600c1b0983dc7a42a7597eb0c1e23ae2432a69bcee2d81  .antigravity/knowledge/vector-index/vectors-0801-1000.yaml
 abaef7af1e61854556cb247edd1b7917785166b5c42a7699264e4cb031311fed  .antigravity/knowledge/vector-index/vectors-1001-1200.yaml
 b0b172874c369bbd66c57b238fd6e7074161e51a3b57afbe3f4ce412995f2cee  .antigravity/knowledge/vector-index/vectors-1201-1400.yaml
