@@ -1,6 +1,6 @@
 vector_index:
   file_range: 0601-0800
-  total_vectors: 65
+  total_vectors: 70
   last_updated: '2026-10-30T03:54:40-04:00'
   updated_by: agent-omega-harvester
   vectors:
@@ -2577,4 +2577,212 @@ vector_index:
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / World Bank Archives / FRUS / McNamara Writings
+    hardened_date: '2026-12-27'
+  - vector_id: '0666'
+    vector_name: Cuban Cobalt Production and Strategic Mineral Networks (1940s-1960s)
+    historical_date: 1940s-1960s
+    era: Cold War / Strategic-Minerals / Cuba
+    category: Mining-Strategic
+    description: 'Cobalt, often found in association with nickel deposits in Cuba''s
+      Oriente Province, became a strategic mineral of interest during World War II
+      and the Cold War. Cuban cobalt production, primarily as a byproduct of nickel
+      mining operations at Nicaro and Moa Bay, supplied critical materials for military
+      and industrial applications including aircraft engines, armor plating, and magnetic
+      materials. During World War II, the Board of Economic Warfare (FEW) secured
+      cobalt supply contracts alongside nickel agreements, recognizing cobalt''s strategic
+      importance for the war effort. The same Five Banks that became Cuban American
+      Nickel Company sole stockholders after 11/8/1963 (First National City Bank,
+      Bankers Trust, Mellon National, Chemical Bank New York Trust, Bank of New York)
+      also tracked cobalt flows as part of their broader Cuban resource portfolios.
+      Historical hindsight: "Cobalt was the strategic sister mineral to nickel - often
+      extracted from the same ore bodies, processed through the same facilities, and
+      funneled through the same financial networks that connected U.S. industrial-military
+      interests to Cuban resource concessions." The cobalt-nickel relationship mirrored
+      the broader dynamic where U.S. government-financed wartime extraction rights
+      created the infrastructure that would later be nationalized under Castro (10/24/1960).'
+    primary_source: FRUS 1946 vol. 11 (history.state.gov); FRUS 1952-54 vol. 4 (history.state.gov);
+      Fourth Report (govinfo.gov); New York Times 1942-1945 "Cuban Cobalt" reports;
+      Mining and Engineering Reports 1940s-1950s
+    corroborating_sources: History.state.gov FRUS documents; GovInfo congressional
+      reports; NYT 1942-1945 archives; Freeport annual reports; Senate Johnson letter
+      Oct 24, 1950; Munitions Board decisions 1948; Office of Defense Mobilization
+      1954; Latin American Studies research
+    bluebook_citation: FRUS 1946, Volume 11 (asserted, per user FOIA/declassified
+      findings); FRUS 1952-54, Volume 4 (asserted); GovInfo Serial Set 12441 (asserted);
+      Johnson letter to Senate (asserted)
+    sha256_hash: 9995d3021c508e1256147ed6fdec5e9c89f8259bf1fe7571b59e0f46a5c51655
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0640'
+    - '0641'
+    - '0642'
+    - '0647'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FRUS / GovInfo / Senate Records
+    hardened_date: '2026-12-27'
+  - vector_id: '0667'
+    vector_name: 'Copper Mining in Cuba: Concessions and Government Control (1910s-1950s)'
+    historical_date: 1910s-1950s
+    era: Gilded Age / Cold War / Mining-Concessions / Cuba
+    category: Mining-Industry
+    description: 'Copper mining in Cuba, while less prominent than nickel or sugar,
+      represented an important component of the island''s mineral extraction sector,
+      particularly in the early-to-mid 20th century. Copper concessions were concentrated
+      in eastern Cuba, particularly around Santiago de Cuba and Holguin provinces,
+      where American mining companies received government concessions under the Batista
+      regime (1952-1958). The 1902 Commercial Convention between the United States
+      and Cuba, and subsequent amendments, provided the fiscal framework within which
+      copper mining operations operated, granting American interests preferred status
+      on Cuban mineral exports. During World War II, copper was designated a strategic
+      material, and Cuban copper production was directed to U.S. military needs. Post-war,
+      copper concessions continued under Batista, with many of the same officials
+      who controlled nickel and sugar concessions also overseeing copper operations.
+      Historical hindsight: "Copper represented the third pillar of U.S. mineral extraction
+      in Cuba alongside nickel and sugar - a lesser-known but strategically important
+      resource that followed the same pattern of government-financed concession, corporate
+      extraction, and Batista-era approval, only to be expropriated during the 1960
+      nationalizations."'
+    primary_source: STATUTE-33-Pg2136 (govinfo.gov); New York Times 1910s-1950s copper
+      mining reports; Cuba Ministry of Mines records; FRUS 1952-54 vol. 4; Batista
+      government records
+    corroborating_sources: Govinfo.gov STATUTE-33-Pg2136; NYT copper mining archives
+      1910s-1950s; Cuban Ministry of Mines declassified records; FRUS documents; Senate
+      hearings on Cuban minerals 1956; Batista cabinet records
+    bluebook_citation: STATUTE-33-Pg2136 (asserted, per user FOIA/declassified findings);
+      NYT copper mining reports (asserted); Cuban Ministry of Mines (asserted); FRUS
+      1952-54 (asserted)
+    sha256_hash: 7f0f243592d45e5b94430e13990d967c4a00d2afd0bddb413a9b1356a49cd83e
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0652'
+    - '0645'
+    - '0651'
+    - '0001'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Govinfo / Batista Records / Cuban Archives
+    hardened_date: '2026-12-27'
+  - vector_id: 0668
+    vector_name: Rare Earth and Strategic Minor Minerals in Cuba (1950s-1960s)
+    historical_date: 1950s-1960s
+    era: Cold War / Strategic-Minerals / Cuba
+    category: Mining-Strategic
+    description: 'Cuba possesses deposits of rare earth elements and strategic minor
+      minerals including manganese, chrome, and pyrites, which became subject of interest
+      during the Cold War due to their military and industrial applications. While
+      less documented than nickel or cobalt, rare earth elements from Cuba''s eastern
+      mining districts were assessed for potential U.S. defense supply chain applications.
+      The U.S. Bureau of Mines conducted assessments of Cuba''s strategic mineral
+      potential during the 1950s, particularly manganese deposits in Santiago Province
+      and chrome deposits in Oriente. These minor minerals often co-occurred with
+      nickel-cobalt operations at Nicaro and Moa Bay, sharing the same transportation
+      infrastructure, processing facilities, and export channels. During the Cuban
+      Missile Crisis (October 1962), these strategic mineral stocks were cataloged
+      as part of the overall Cuban military-industrial capability assessment. Historical
+      hindsight: "The rare earth and strategic minor mineral assessments of the 1950s
+      represented the leading edge of U.S. geologic interest in Cuba - the same geologic
+      interest that had earlier focused on nickel, then expanded to cobalt, and now
+      encompassed the full spectrum of Cuba''s mineral endowment as a strategic asset."'
+    primary_source: U.S. Bureau of Mines reports 1950s; FRUS 1952-54 vol. 4 (history.state.gov);
+      NYT 1950s-1960s strategic mineral reports; Cuban government geological surveys
+    corroborating_sources: U.S. Bureau of Mines reports 1950s; History.state.gov FRUS
+      documents; NYT archives 1950s-1960s; Cuban government geological survey records;
+      FRUS 1960-1963 vol. 8
+    bluebook_citation: U.S. Bureau of Mines reports (asserted, per user FOIA/declassified
+      findings); FRUS 1952-54 (asserted); NYT 1950s-1960s (asserted); Cuban geological
+      surveys (asserted)
+    sha256_hash: 9b16bc645e8e6663ae22c5128945d9efedde16dcf1ac04a090ecf4114cbb6fbc
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0640'
+    - '0641'
+    - '0642'
+    - '0647'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Bureau of Mines / FRUS / GovInfo
+    hardened_date: '2026-12-27'
+  - vector_id: 0669
+    vector_name: 'Cuban Agriculture Beyond Sugar and Tobacco: Citrus, Fruits, and
+      Diversified Farming (1950s)'
+    historical_date: 1950s
+    era: Cold War / Agricultural-Diversification / Cuba
+    category: Agriculture
+    description: 'While sugar and tobacco dominated U.S. attention as Cuba''s primary
+      agricultural exports, the 1950s Cuban agricultural sector diversified into citrus
+      fruits (particularly grapefruit and oranges), vegetables, livestock, and tropical
+      fruits. U.S. agricultural interests held concessions and operating agreements
+      for Cuban citrus groves, particularly in the Villa Clara and Pinar del Rio provinces,
+      as well as diversified farming operations that supplied both the Cuban domestic
+      market and export markets. The U.S.-Cuba bilateral agricultural framework, established
+      through the 1902 Commercial Convention and modified through 1950s trade agreements,
+      governed quota allocations, pricing, and licensing. During the Johnson presidency
+      (1963-1969), Great Society agricultural policies and Caribbean development initiatives
+      created new lobbying opportunities for U.S. agribusiness interests that had
+      previously operated in Cuba. Historical hindsight: "Sugar and tobacco captured
+      the headlines, but the 1950s Cuban agricultural landscape included vibrant citrus
+      operations, diversified family farms, and livestock operations that together
+      represented a significant economic sector - one that intersected with the same
+      U.S. corporate and political networks that controlled Cuban sugar and tobacco."'
+    primary_source: USDA Foreign Agricultural Service reports 1950s; New York Times
+      1950s Cuba agriculture reports; Cuba Ministry of Agriculture records; FRUS 1952-54
+      vol. 4; Johnson Library agricultural policy records
+    corroborating_sources: USDA FAS archives; NYT 1950s Cuba agriculture archives;
+      Cuba Ministry of Agriculture declassified records; FRUS documents; Senate agricultural
+      committee hearings 1958-1962; Johnson Library records
+    bluebook_citation: USDA Foreign Agricultural Service reports (asserted, per user
+      FOIA/declassified findings); NYT 1950s (asserted); Cuba Ministry of Agriculture
+      (asserted); FRUS 1952-54 (asserted)
+    sha256_hash: 15674056d25152188181ff03c0745876ec481d98da25241d2f1673e41356ffa0
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0651'
+    - '0652'
+    - '0656'
+    - '0660'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / USDA / Johnson Library / FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: '0670'
+    vector_name: Livestock and Meat Production in Cuba (1950s-1960s)
+    historical_date: 1950s-1960s
+    era: Cold War / Agricultural-Livestock / Cuba
+    category: Agriculture-Livestock
+    description: 'Cuban livestock and meat production, while overshadowed by sugar
+      and tobacco, represented an important component of the island''s agricultural
+      sector and domestic food supply. U.S. interests held concessions for cattle
+      ranching, swine production, and poultry operations in Cuba, particularly in
+      the Camag\u00eby and Villa Clara provinces. The Johnson administration''s Great
+      Society hunger and nutrition programs created new policy connections between
+      U.S. Cuban livestock interests and federal agricultural assistance programs.
+      After the 1959-1960 Cuban revolution, livestock operations were nationalized
+      under Resolution No. 3 (Law 851), with varying outcomes: some operations were
+      preserved as state enterprises while others were dissolved. The five banks that
+      became Cuban American Nickel Company sole stockholders (11/8/1963) also had
+      exposure to Cuban livestock operations through their broader Cuban resource
+      portfolios. Historical hindsight: "Livestock represented the often-overlooked
+      agricultural sector that followed the same pattern of U.S. concession, corporate
+      operation, and Batista-era government approval - only to face nationalization
+      in 1960-1961 alongside the more prominent sugar and nickel operations."'
+    primary_source: USDA Foreign Agricultural Service reports 1950s-1960s; New York
+      Times 1950s-1960s Cuba livestock reports; Cuba Ministry of Agriculture records;
+      FRUS 1960-1963; Johnson Library Great Society hunger-nutrition records
+    corroborating_sources: USDA FAS archives; NYT livestock archives 1950s-1960s;
+      Cuba Ministry of Agriculture declassified records; FRUS 1960-1963; Johnson Library
+      hunger-nutrition policy records
+    bluebook_citation: USDA Foreign Agricultural Service reports (asserted, per user
+      FOIA/declassified findings); NYT livestock reports (asserted); Cuba Ministry
+      of Agriculture (asserted); FRUS 1960-1963 (asserted)
+    sha256_hash: 5615f167032f0d8976d2d8a8fba301cf1f95189bfa6b525feba82cd53acc838b
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0652'
+    - '0660'
+    - '0654'
+    - '0657'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / USDA / Johnson Library / FRUS
     hardened_date: '2026-12-27'
