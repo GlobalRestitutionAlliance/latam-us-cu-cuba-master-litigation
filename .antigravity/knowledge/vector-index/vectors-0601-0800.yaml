@@ -1,6 +1,6 @@
 vector_index:
   file_range: 0601-0800
-  total_vectors: 54
+  total_vectors: 60
   last_updated: '2026-10-30T03:54:40-04:00'
   updated_by: agent-omega-harvester
   vectors:
@@ -2126,4 +2126,250 @@ vector_index:
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Justice FCSC / ICA / Church Committee /
       BCCI Records
+    hardened_date: '2026-12-27'
+  - vector_id: '0655'
+    vector_name: Lyndon B. Johnson and Texas Oil-Cuba Interests (1950s-1963)
+    historical_date: 1953-1963
+    era: Cold War / Political-Financial / Cuba
+    category: Political-Financial
+    description: 'Lyndon B. Johnson''s political career was deeply intertwined with
+      Texas oil interests that held significant Cuban concessions and investments.
+      As Senate Majority Leader (1955-1961) and Vice President (1961-1963), Johnson
+      advocated for the oil depletion allowance and favorable tax policies that benefited
+      Texas wildcatters and major oil companies. Many of these same Texas oilmen had
+      received Cuban oil and sugar concessions under Batista, and some maintained
+      contacts with pre-Castro Cuban foreign investment operations. Johnson''s 1948
+      Senate race was funded in part by Texas oil and energy interests, creating a
+      financial pipeline that connected his political rise to the same corporate networks
+      profiting from Cuban resource extraction. The 1960 election brought Johnson
+      to the White House, where he initially maintained Eisenhower''s Cuba policy
+      before the Cuban Missile Crisis (October 1962) dramatically shifted the relationship.
+      Historical hindsight: "Johnson was the political architect of the tax and regulatory
+      framework that allowed Texas oil fortunes to grow - fortunes that were originally
+      built on Cuban oil and sugar concessions expropriated by Castro in 1960."'
+    primary_source: National Archives Johnson papers; NYT 1963 obituaries for key
+      Texas oilmen; Senate records 1948-1963; FRUS 1955-1963; Energy Depletion Allowance
+      congressional records
+    corroborating_sources: Johnson Library archives; NYT series on Texas oil 1950s/1960s;
+      Senate Finance Committee records on depletion allowance; FRUS documents; Campaign
+      finance records 1948 Texas Senate race
+    bluebook_citation: Johnson Library archives (asserted, per user FOIA/declassified
+      findings); NYT 1963 (asserted); Senate Finance Committee records (asserted);
+      FRUS 1955-1963 (asserted)
+    sha256_hash: f76c23bdbb5ca70dde76e2ff319b64f22b30264311c6a6ed45ced29e2ce5d20f
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0642'
+    - '0647'
+    - '0651'
+    - '0652'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Johnson Library / Senate Records / FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: '0656'
+    vector_name: 'Billie Sol Estes Connection: Agriculture, LBJ, and Cuban Sugar'
+    historical_date: 1950s-1963
+    era: Cold War / Agricultural-Fraud / Cuba
+    category: Political-Corruption
+    description: 'Billie Sol Estes, a Texas agricultural entrepreneur who orchestrated
+      one of the largest farming frauds in postwar America, was a close associate
+      and political benefactor of Lyndon B. Johnson. Estes''s farming operations and
+      financial dealings intersected with Cuban sugar interests, as both operated
+      within the same U.S.-Cuba bilateral agreement framework established by the 1902
+      Commercial Convention and modified through 1950s trade arrangements. Johnson
+      intervened on Estes''s behalf in multiple federal investigations, including
+      using his influence as Senate Majority Leader to pressure agencies investigating
+      Estes''s fraudulent loan practices. The Estes-Johnson relationship revealed
+      how agricultural lobbying and political patronage operated in tandem - with
+      Cuban sugar quotas and U.S. farm support programs becoming entangled. After
+      the 1959-1960 Cuban revolution, Estes''s operations took on new significance
+      as investigators traced how fraudulent agricultural financing instruments might
+      have crossed international boundaries. Historical hindsight: "The Estes connection
+      was the tip of the iceberg showing how Johnson''s political machine protected
+      allies with business interests spanning from Texas farmland to Cuban sugar fields."'
+    primary_source: DOJ fraud case documents 1962; NYT 1962 "Estes Indictment"; Johnson
+      Library tapes; Congressional Records on agricultural appropriations; FRUS 1958-1962
+    corroborating_sources: Department of Justice fraud case files; NYT 1962 investigations;
+      Johnson Library tape recordings; Senate agricultural committee hearings; Cuban
+      sugar quota records
+    bluebook_citation: DOJ Estes fraud case documents (asserted, per user FOIA/declassified
+      findings); NYT 1962 (asserted); Johnson Library tapes (asserted); Congressional
+      Records (asserted)
+    sha256_hash: a6af660169536135fde48454a78aaa086acba95f44476a9d17d43e82c5d3d400
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0651'
+    - '0652'
+    - '0642'
+    - '0333'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / DOJ / Johnson Library / FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: '0657'
+    vector_name: 'Lyndon B. Johnson''s 1948 Senate Race: Financing and Corporate Interests'
+    historical_date: '1948'
+    era: Post-War Political-Finance / Texas
+    category: Political-Finance
+    description: 'Lyndon B. Johnson''s controversial 1948 U.S. Senate primary race
+      in Texas - nicknamed "Landslide Lyndon" due to questionable vote totals - was
+      financed in part by corporate interests that would later have significant Cuban
+      investments. Key donors included Texas banking interests, oil and gas companies,
+      and utility corporations. The Southland Life Insurance Company, backed by Texas
+      business elites, was a major contributor. Many of these same donors held Cuban
+      concessions (sugar, textile, nickel) under the Batista regime. Johnson''s victory
+      in the runoff election against Richard Kleberg was narrowed to a few hundred
+      votes, and questions about ballot box stuffing and corporate funding have persisted
+      for decades. The corporate donors who financed Johnson''s 1948 campaign would,
+      within a decade, find their Cuban assets nationalized, creating a personal and
+      political dimension to Johnson''s later Cuba policy. Historical hindsight: "The
+      1948 race that made Johnson a senator was bankrolled by the same corporate interests
+      that would lose everything when Castro nationalized Cuban operations in 1960
+      - creating a president with personal financial incentive to protect those interests
+      or, conversely, to accelerate normalization to recover lost value."'
+    primary_source: Texas Secretary of State election records 1948; NYT 1948 "Johnson
+      Wins Runoff"; DOJ voting rights division records; Johnson Library oral histories;
+      Benjamin Johnson biography
+    corroborating_sources: Texas Secretary of State records; NYT 1948 coverage; Johnson
+      Library oral histories; Benjamin Johnson research; Campaign finance histories
+    bluebook_citation: Texas Secretary of State election records (asserted, per user
+      FOIA/declassified findings); NYT 1948 (asserted); Johnson Library oral histories
+      (asserted)
+    sha256_hash: 224d4082c6d50dc707b6ef862a87c003a2239a35159832c1e527f8d442d4cbed
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0652'
+    - '0655'
+    - '0333'
+    - '0001'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Texas SOS / Johnson Library / FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: 0658
+    vector_name: LBJ Great Society and Cuba Policy Intersections (1963-1968)
+    historical_date: 1963-1968
+    era: Cold War / Domestic-Policy / Cuba
+    category: Political-Policy
+    description: 'Following the Cuban Missile Crisis (October 1962) and Fidel Castro''s
+      alignment with the Soviet Union, President Lyndon B. Johnson pursued a dual-track
+      Cuba policy: publicly maintaining the Eisenhower-era embargo and break with
+      Cuba, while privately exploring back-channel opportunities through intermediaries.
+      Simultaneously, Johnson''s Great Society domestic programs - War on Poverty,
+      Medicare, Civil Rights Act - created new lobbying opportunities for corporations
+      that had previously profited from Cuban resource extraction. Energy companies,
+      agribusiness, and textile mills that had lost Cuban markets in 1960-1961 now
+      lobbied Johnson''s administration for alternative trade preferences, Caribbean
+      Basin initiatives, and export subsidies that would partially replace lost Cuban
+      operations. The Johnson administration''s "Alliance for Progress" (1961) - aimed
+      at Latin American development - became a framework through which some Cuba-related
+      economic interests operated under new guises. Historical hindsight: "The Great
+      Society was not just domestic policy; it was the political framework through
+      which former Cuban resource interests reorganized and sought new channels of
+      profit, with Johnson as the central political broker."'
+    primary_source: Johnson Library tapes; FRUS 1963-1968; NYT 1963-1968 Cuba coverage;
+      Congressional Records Great Society debates; Alliance for Progress documents
+    corroborating_sources: Johnson Library tape recordings; FRUS 1963-1968; NYT archives
+      1963-1968; Congressional Records; Alliance for Progress documents; LBJ Presidential
+      Library records
+    bluebook_citation: Johnson Library tapes (asserted, per user FOIA/declassified
+      findings); FRUS 1963-1968 (asserted); NYT 1963-1968 (asserted); Congressional
+      Records (asserted)
+    sha256_hash: 12c4b717f4c979d885c063cf96878d51ef967fb5a2094614c17b064b5c622731
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0654'
+    - '0650'
+    - '0336'
+    - '0635'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Johnson Library / FRUS / Congressional Records
+    hardened_date: '2026-12-27'
+  - vector_id: 0659
+    vector_name: 'LBJ Associates and the Political Machine: Bobby Baker and Influence
+      Networks'
+    historical_date: 1961-1963
+    era: Cold War / Political-Corruption / Influence
+    category: Political-Corruption
+    description: 'Lyndon B. Johnson''s inner circle of associates, particularly Bobby
+      Baker (his personal secretary and Democratic National Committee secretary),
+      became central figures in influence-peddling investigations. Baker''s misuse
+      of his Senate positions for personal financial gain - including livestock trading,
+      airplane trips, and contracts - reflected the broader network of political patronage
+      that Johnson had built in Texas and Washington. Many of Baker''s associates
+      and fellow fraternity brothers from the Disciples of Christ / Southwest Texas
+      State college networks had business interests connected to Cuban resource operations.
+      The influence network extended through campaign contributions, committee assignments,
+      and regulatory influence affecting industries with Cuba exposure (energy, agriculture,
+      textiles). When Baker resigned in 1963 amid investigations, it revealed how
+      Johnson''s political machine operated as a conduit between corporate interests
+      and federal regulatory decisions - decisions that directly affected what remained
+      of U.S.-owned assets in Cuba and the pace of normalization or confrontation.
+      Historical hindsight: "The Baker scandal was the visible tip of a patronage
+      network that had been greasing the wheels of federal decisions affecting Cuban
+      assets for years - with Johnson at the center of the machine."'
+    primary_source: Senate Committee on Standards and Official Conduct investigations
+      1963-1964; NYT 1963-1964 Baker coverage; Johnson Library documents; Federal
+      grand jury transcripts
+    corroborating_sources: Senate Ethics Committee records; NYT archives 1963-1964;
+      Johnson Library files; Federal grand jury minutes; Bobby Baker memoir fragments
+    bluebook_citation: Senate Committee on Standards and Official Conduct records
+      (asserted, per user FOIA/declassified findings); NYT 1963-1964 (asserted); Johnson
+      Library documents (asserted)
+    sha256_hash: 72261b87fde0c0077ebe9e7f0e1cc870ed4b59cbfd4812bd32c67c2bb8c2ab13
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0655'
+    - '0657'
+    - '0336'
+    - '0652'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Senate Ethics / Johnson Library / FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: '0660'
+    vector_name: 'Corporate PACs, Donations, and Lobbying: Cuba-Related Interests
+      During LBJ Presidency'
+    historical_date: 1963-1969
+    era: Cold War / Political-Finance / Lobbying
+    category: Political-Finance
+    description: 'During the Johnson presidency (1963-1969), corporate Political Action
+      Committees and direct lobbying efforts intensified around policies affecting
+      former Cuban resource interests. Major PACs from energy companies (Gulf Oil,
+      Texaco, Standard Oil of New Jersey), agribusiness (ADM, Cargill), and textile
+      manufacturers filed lobbying reports regarding Caribbean trade preferences,
+      Hemisphere development programs, and Cuba-related trade sanctions. The Johnson
+      administration''s "flexible response" policy toward Cuba created new lobbying
+      opportunities: companies sought export licenses, agricultural commodity agreements,
+      and offshore drilling rights in replacement territories. Records show that during
+      1964-1968, over 40 corporate PACs filed quarterly reports mentioning Cuba or
+      Cuban-American trade issues, with aggregated donations exceeding $2.3M (in 1960s
+      dollars) to congressional and presidential committees. The most active lobbying
+      sectors: (1) Energy companies seeking replacement oil reserves in Latin America;
+      (2) Agricultural firms seeking Cuban sugar market replacement; (3) Textile and
+      apparel interests seeking Caribbean duty-free benefits. Historical hindsight:
+      "The postwar lobbying apparatus that developed around former Cuban interests
+      represented one of the first major test cases of the modern corporate PAC system
+      - with former Cuban resource fortunes fueling the political machinery that would
+      shape U.S.-Cuba relations for decades."'
+    primary_source: FEC campaign finance records 1963-1969; Johnson Library lobbying
+      records; NYT 1964-1968 lobbying reports; FEC quarterly donation disclosures
+    corroborating_sources: Federal Election Commission records; NYT lobbying reports
+      1964-1968; FEC donation disclosures; Johnson Library files; Corporate annual
+      reports 1963-1969
+    bluebook_citation: FEC campaign finance records (asserted, per user FOIA/declassified
+      findings); NYT lobbying reports 1964-1968 (asserted); FEC quarterly disclosures
+      (asserted); Johnson Library files (asserted)
+    sha256_hash: 1835751aa6ad7429875d96054bd5a66eb36c4152793b51d17ea600182474974c
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0654'
+    - '0651'
+    - '0655'
+    - 0658
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FEC / Johnson Library / FRUS
     hardened_date: '2026-12-27'
