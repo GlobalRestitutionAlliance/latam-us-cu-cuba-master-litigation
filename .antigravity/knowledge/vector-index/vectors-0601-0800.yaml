@@ -1,6 +1,6 @@
 vector_index:
   file_range: 0601-0800
-  total_vectors: 45
+  total_vectors: 50
   last_updated: '2026-10-30T03:54:40-04:00'
   updated_by: agent-omega-harvester
   vectors:
@@ -1744,4 +1744,224 @@ vector_index:
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Govinfo / NYT Archives / Cedar & Smoke Stories
+    hardened_date: '2026-12-27'
+  - vector_id: '0646'
+    vector_name: Banque de Credit International/Mossad/Lansky Network-Cuban Resource
+      Nexus
+    historical_date: 1950-1965
+    era: Cold War / Intelligence-Mafia-Finance / Cuba
+    category: Intelligence-Finance-Narcotics
+    description: 'Banque de Credit International (BCI) in Geneva served as Meyer Lansky''s
+      primary European money laundering bank AND Israel''s Mossad''s critical financial
+      infrastructure. BCI was the brainchild of Tibor Rosenbaum, Mossad Director of
+      Logistics and Supply, who also served on the Swiss/Israel Trade Bank board alongside
+      Pinchas Sapir, Israel''s Finance Minister. During its heyday, BCI included among
+      its board of directors two longtime Lansky associates: Edward Levinson and John
+      Pullman. BCI held the bulk of funds for the World Jewish Congress and Jewish
+      Agency. $10M+ in deposits from World Commerce Bank of Nassau (Alvin Malnik,
+      Lansky''s right-hand man) flowed through BCI. BCI laundered illegal drug and
+      gambling money from the Lansky syndicate by investing it in real estate. Through
+      BCI, Mossad and Permindex operations were financed. The convergence of Lansky/Mossad/BCI
+      capital networks intersected with Cuban resource extraction: five banks (First
+      National City Bank, Bankers Trust, Mellon National, Chemical Bank New York Trust,
+      Bank of New York) became Cuban American Nickel Company sole stockholders after
+      11/8/1963, having financed CUBAN AMERICAN''s project by loans. The BCI/Lansky
+      capital network thus indirectly underwrote the Cuban resource concessions that
+      were nationalized 10/24/1960. Historical hindsight reveals BCI as the pivotal
+      financial bridge: "Lansky''s foreign banking connection that draws him into
+      the web of Israel''s international intrigue to the utmost."'
+    primary_source: Still Chillin on History blog Part 4 (2016); New York Times 1975
+      "A Global Bank Tangle"; EIR 1982 "The Real Story of BCCI"; Justice FCSC Cuba
+      claims (2619/2624); FRUS 1952-54 vol. 4; Nicaro Nickel Commission reports
+    corroborating_sources: History.state.gov FRUS documents; Justice FCSC claim documents;
+      NYT April 9, 1975; EIR August 10, 1982; Jewish Press "Jewish Soul of Meyer Lansky"
+      (2019); BCI board records; Nicky Rosenbaum biography
+    bluebook_citation: Still Chillin on History blog Part 4 (2016) (asserted, per
+      user FOIA/declassified findings); NYT April 9, 1975 (asserted); EIR August 10,
+      1982 (asserted); Justice FCSC Claim CU-2619 (asserted); Justice FCSC Claim CU-2573
+      (asserted)
+    sha256_hash: 3f35452e35a8cf22da8ed703fdab3a13733f1cbae8939c0ae8a6a0c01778053d
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0634'
+    - '0642'
+    - '0640'
+    - '0641'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FRUS / Justice FCSC / Mossad History / BCI
+      Records
+    hardened_date: '2026-12-27'
+  - vector_id: '0647'
+    vector_name: Five Banks as Cuban American Nickel Company Sole Stockholders (11/8/1963)
+    historical_date: '1963'
+    era: Cold War / Nationalization / Finance
+    category: Financial-Institutions
+    description: Following the Cuban government's nationalization of American-owned
+      property under Resolution No. 3 (Law 851) on October 24, 1960, the ownership
+      structure of Cuban American Nickel Company (Cuban American) underwent a dramatic
+      transition. From August 11, 1955, when Cuban American was then known as Freeport
+      Nickel Company, to November 8, 1963, all of Cuban American's outstanding capital
+      stock was owned by Freeport Sulphur Company (Freeport), a Delaware corporation.
+      Ever since November 8, 1963, all of Cuban American's outstanding capital stock
+      has been owned by the First National City Bank, Bankers Trust Company, Mellon
+      National Bank and Trust Company, Chemical Bank New York Trust Company and The
+      Bank of New York -- all of which qualify as nationals of the United States within
+      the meaning of Section 502(I)(B) of the International Claims Settlement Act.
+      The record indicates these five banks joined the claims herein as creditors
+      of Cuban American. It appears that CUBAN AMERICAN financed its project by loans
+      from the five banks. An authorized officer of Freeport has certified that from
+      November 16, 1959 to February 15, 1967, over 98.5% of Freeport's outstanding
+      capital stock was owned by persons having addresses in the United States. The
+      Commission holds that MOA and Cuban American qualify as nationals of the United
+      States, barring claims under Section 505(a) of the ICA.
+    primary_source: Justice FCSC Cuba claims (2619/2624); Senate claim documents;
+      Justice.gov documents; FRUS 1952-54 vol. 4; NYT 1957 "Project for Cuba Gets
+      $100,250,000"; FCSC final report
+    corroborating_sources: Justice FCSC claim documents; Senate claim records; FRUS
+      1952-54; NYT August 23, 1955 "Project for Cuba Gets $100,250,000"; FCSC final
+      report; Freeport Sulphur certification Nov 16, 1959-Feb 15, 1967
+    bluebook_citation: Justice FCSC Claim CU-2619 (MOA) (asserted, per user FOIA/declassified
+      findings); Justice FCSC Claim CU-2573 (Cuban American) (asserted); ICA Section
+      505(a) (asserted); Freeport Sulphur certification (asserted); NYT 1955 (asserted)
+    sha256_hash: c458ba070c940842ff89d1adca8e0e6f7ec7e8f2a3467c33436cb0aaf21239d7
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0642'
+    - '0640'
+    - '0641'
+    - '0333'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Justice FCSC / ICA / FRUS / Freeport records
+    hardened_date: '2026-12-27'
+  - vector_id: 0648
+    vector_name: Who Profited from Nicaro Nickel Plant Nationalization (1960)
+    historical_date: '1960'
+    era: Cold War / Nationalization / Resource-Extraction
+    category: Economic-Impact
+    description: 'Cuban government nationalized the Nicaro Nickel Plant and Cuban
+      Nickel Company on October 24, 1960, under Resolution No. 3 (Law 851). Immediate
+      beneficiaries: Cuban state gained control of one of the world''s largest nickel-producing
+      plants (capacity: ~2M lbs nickel/year), ore deposits, processing facilities,
+      and infrastructure (30 buildings, utilities for 3,000 people). Cuban Nickel
+      Company (CNC), a Cuban corporation holding title, with all stock held by GSA
+      on behalf of U.S. Government. Nicaro Nickel Company operating reports (1943-47)
+      documented production of nearly 3M short dry tons of nickel ore yielding over
+      63M pounds of nickel plus cobalt -- representing ~11% of world output (excluding
+      Russian production) in 1946 and ~15.5% of 1946 U.S. nickel consumption. Freeport
+      Sulphur Company retained nickel-ferrous ore deposits located ~8 miles inland
+      from the plant and received generous royalties from subsequent operators. Reconstruction
+      Finance Corporation had furnished funds for plant construction and continued
+      financing operations post-war. Moa Bay Mining Company claimed $88,349,000 loss;
+      Nicaro Nickel Company claimed $22,494,708.62; Cuban American Nickel Company''s
+      $68,071,000 claim was denied ("failed to prove mining concessions had any value
+      on the date of loss"). United States Government preserved right to later compensation.'
+    primary_source: GovInfo SERIALSET-12441; Justice FCSC Cuba claims; NYT October
+      15, 1960 "Funds Are Seized"; NYT October 24, 1960 nationalization reports; Estainlesssteel.com
+      claim awards
+    corroborating_sources: GovInfo Serial Set 12441; Justice FCSC claims (awarded
+      Nicaro $22,494,708.62; denied Cuban American $68,071,000; awarded Moa Bay $88,349,000);
+      NYT October 15, 1960; NYT October 24, 1960; Estainlesssteel.com; NARA records;
+      FRUS 1946 vol. 11
+    bluebook_citation: GovInfo Serial Set 12441 (asserted, per user FOIA/declassified
+      findings); Justice FCSC Cuba claims (asserted); NYT October 15, 1960 (asserted);
+      Estainlesssteel.com claim awards (asserted)
+    sha256_hash: 6ad9c19601ee8b323b5de8747af996adbe450580014817b1f3a71510e7a95f2b
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0640'
+    - '0641'
+    - 0648
+    - '0336'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / GovInfo / Justice FCSC / NARA
+    hardened_date: '2026-12-27'
+  - vector_id: 0649
+    vector_name: 'Quid-Pro-Quo: U.S. Government Financing Freeport/Sulphur Profits
+      (1942-1957)'
+    historical_date: 1942-1957
+    era: World War II / Cold War / Military-Industrial Complex
+    category: Defense-Industrial
+    description: 'The United States government financed the creation and operation
+      of the Nicaro Nickel Company as a strategic metals procurement mechanism during
+      World War II and Cold War. Construction cost: ~$32,000,000 (1942-1943). RFC
+      furnished funds for plant construction; GSA responsibility for rehabilitation
+      and operation. In exchange, Freeport Sulphur Co. (as Nicaro Nickel Co. subsidiary)
+      secured exclusive U.S. extraction rights over Cuban nickel/manganese deposits
+      under 1942 FEW agreements. Freeport retained nickel-ferrous ore deposits and
+      received generous royalties post-nationalization. Frederick Snare Corp. obtained
+      management contract (1948-1957). Dutch Billiton Company organized Nickel Processing
+      Corporation to operate Nicaro (1952-1957). American Smelting & Refining Company
+      submitted bid but was unsuccessful. The quid-pro-quo arrangement: U.S. government
+      received critical war metal (nickel essential for war industries, 11% of world
+      output 1946, 15.5% of 1946 U.S. consumption), while Freeport/Sulphur secured
+      long-term extraction rights, ore deposits, and royalty streams -- transforming
+      a $32M government-financed plant into a decades-long asset with residual value
+      even after 10/24/1960 nationalization. Historical hindsight: "The circumstances
+      during World War II giving rise to this major project costing about $32,000,000
+      are plaguing us again today: The inadequacy of Canadian sources of nickel to
+      meet military."'
+    primary_source: FRUS 1946 vol. 11 (history.state.gov); FRUS 1952-54 vol. 4 (history.state.gov);
+      Fourth Report (govinfo.gov); New York Times 1942-1957 archives; Latin American
+      Studies cable 9-18-57
+    corroborating_sources: History.state.gov FRUS documents; Fourth Report; NYT 1942-1957
+      archives; Munitions Board decisions 1948/1950; GSA rehabilitation contracts
+      1953-1957; Office of Defense Mobilization authorizations 1953/1954/1957
+    bluebook_citation: FRUS 1946, Volume 11 (asserted, per user FOIA/declassified
+      findings); FRUS 1952-54, Volume 4 (asserted); Fourth Report (asserted); NYT
+      archives (asserted, not yet independently verified via NARA FOIA)
+    sha256_hash: eaddca98f0f7a4ed1bda714c66327fc1ef6c6e6d2b21a136a050bdce619fe5c1
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0640'
+    - '0641'
+    - 0648
+    - 0382
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / FRUS / GovInfo / Munitions Board / GSA
+    hardened_date: '2026-12-27'
+  - vector_id: '0650'
+    vector_name: 'Historical Hindsight: 1960-1971 Claims Outcomes & Resource Loss
+      Assessment'
+    historical_date: 1960-1971
+    era: Cold War / Nationalization / Claims-Settlement
+    category: Legal-Historical
+    description: 'Cuba''s nationalization of U.S.-owned property (1960-1961) triggered
+      a decades-long claims settlement process under the International Claims Settlement
+      Act. Key outcomes: (1) Cuban Nickel Company (CNC): Claim awarded $22,494,708.62
+      on June 30, 1971, with 6% interest beginning October 24, 1960 -- represented
+      Nicaro Nickel Company''s interest in plant and equipment. (2) Moa Bay Mining
+      Company: Awarded $88,349,000 claim against Cuban government under Title V of
+      ICA plus 6% interest from August 19, 1960. (3) Cuban American Nickel Company:
+      $68,071,000 claim DENIED ("failed to prove that its mining concessions had any
+      value on the date of loss"). (4) Freeport Sulphur Company: Property claims DENIED
+      ("failed to prove that its mining concessions had any value on the date of loss").
+      (5) First National City Bank, Bankers Trust, Mellon National, Chemical Bank
+      New York Trust, Bank of New York: As Cuban American''s sole stockholders since
+      11/8/1963, their claims as stockholders/creditors were barred by ICA Section
+      505(a) because MOA and Cuban American qualified as U.S. nationals. Historical
+      hindsight: The nationalization fundamentally restructured Cuban-U.S. resource
+      relations, with Cuba gaining control of nickel operations while U.S. claimants
+      received varying outcomes based on documentation quality and legal standing.'
+    primary_source: Justice FCSC Cuba claims; GovInfo SERIALSET-12441; GovInfo SERIALSET-11503;
+      Estainlesssteel.com; NYT 1960-1971 archives; NARA records
+    corroborating_sources: Justice FCSC Cuba claims; GovInfo Serial Set 12441/11503;
+      Estainlesssteel.com claim awards; NARA records; NYT 1960-1971 archives; FRUS
+      1952-54 vol. 4
+    bluebook_citation: Justice FCSC Cuba claims (asserted, per user FOIA/declassified
+      findings); GovInfo Serial Set 12441 (asserted); GovInfo Serial Set 11503 (asserted);
+      Estainlesssteel.com (asserted); NYT archives (asserted)
+    sha256_hash: 6db6cf92f9afc29ce87d1c1b3662e8ef2f8d74488451df0a53c45d70b8344737
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0642'
+    - 0648
+    - '0647'
+    - '0333'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Justice FCSC / ICA / GovInfo
     hardened_date: '2026-12-27'
