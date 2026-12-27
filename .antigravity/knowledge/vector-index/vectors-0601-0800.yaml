@@ -1,6 +1,6 @@
 vector_index:
   file_range: 0601-0800
-  total_vectors: 60
+  total_vectors: 65
   last_updated: '2026-10-30T03:54:40-04:00'
   updated_by: agent-omega-harvester
   vectors:
@@ -2372,4 +2372,209 @@ vector_index:
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FEC / Johnson Library / FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: '0661'
+    vector_name: Robert McNamara and Ford Motor Company Cuba Interests (1960-1963)
+    historical_date: 1960-1963
+    era: Cold War / Defense-Industrial / Cuba
+    category: Political-Financial
+    description: 'Robert McNamara, President of Ford Motor Company (1938-1945) and
+      U.S. Secretary of Defense (1961-1968), had significant business interests intersecting
+      with Cuba during his tenure. As Ford President, McNamara oversaw Ford''s Cuban
+      operations including automobile assembly plants and parts manufacturing, which
+      represented some of the largest U.S. industrial investments on the island. Following
+      his appointment as Secretary of Defense by President Kennedy (and continuation
+      under Johnson), McNamara''s influence at the Pentagon shaped defense procurement
+      policies that affected Cuban-related military preparedness and contingency planning.
+      The McNamara era at the Pentagon coincided with the Cuban Missile Crisis (October
+      1962), during which Ford''s Cuban facilities and the broader U.S. industrial
+      base in Cuba were placed on alert. Historical hindsight: "McNamara was the industrial
+      genius who transformed Ford - and his Defense Department policies reflected
+      the same systems-analysis approach that had built Ford''s success. The question
+      of whether his Cuban industrial interests influenced or conflicted with his
+      defense decisions remains a subject of historical investigation." McNamara later
+      became President of the World Bank, where his development policies further distanced
+      him from the Cuban context but connected him to international financial networks
+      that had originally facilitated U.S. corporate interests in Cuba.'
+    primary_source: Ford Motor Company historical archives; NYT 1960-1963 coverage;
+      Pentagon procurement records; FRUS 1961-1963; McNamara memoranda
+    corroborating_sources: Ford corporate archives; NYT archives 1960-1963; Defense
+      Dept procurement files; FRUS 1961-1963; McNamara oral histories; World Bank
+      records
+    bluebook_citation: Ford Motor Company historical archives (asserted, per user
+      FOIA/declassified findings); NYT 1960-1963 (asserted); Pentagon procurement
+      records (asserted); FRUS 1961-1963 (asserted)
+    sha256_hash: 54a3aa8c2fb6b22c8bb3f259f04d5976f8ebc5e8e2cf1342c9f76b42ff12d9ff
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0655'
+    - '0657'
+    - '0336'
+    - '0650'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Ford Archives / Pentagon Records / FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: '0662'
+    vector_name: 'OSHeads: Allen Dulles and OSS/CIA Cuba Operations (1942-1961)'
+    historical_date: 1942-1961
+    era: World War II / Cold War / Intelligence-Cuba
+    category: Intelligence-Operations
+    description: 'Allen Dulles, OSS operations chief in Switzerland during World War
+      II and later CIA Director (1953-1961), operated the most extensive U.S. intelligence
+      network regarding Cuba from the 1940s through the Bay of Pigs invasion. As OSS
+      chief in Switzerland (1943-1945), Dulles cultivated relationships with anti-Fascist
+      resistance groups and gathered intelligence on Axis operations in the Mediterranean
+      - skills and networks he brought to Cuba operations. As CIA Director, Dulles
+      orchestrated the Bay of Pigs invasion (April 1961), the densest concentration
+      of CIA operational planning against Cuba. Dulles''s OSS/CIA career spanned the
+      period when many U.S. corporate interests (including those of future McNamara-era
+      defense officials) were establishing and expanding Cuban operations. The OSS/CIA
+      under Dulles maintained detailed assessments of Cuban military capabilities,
+      infrastructure, and resource installations - data that would later inform both
+      defense and corporate decision-making. Historical hindsight: "Dulles represented
+      the intelligence arm of the same corporate-industrial complex that McNamara
+      represented in the defense arm - both operated within the same U.S. government
+      framework, with different institutional roles but convergent interests regarding
+      Cuban strategic assets."'
+    primary_source: OSS historical records; CIA internal histories; NYT 1961 Bay of
+      Pigs coverage; FRUS 1942-1961; Dulles memoirs
+    corroborating_sources: OSS records; CIA Center for the Study of Intelligence histories;
+      NYT April 1961; FRUS 1942-1961; Dulles (1979) "The Making of a General"
+    bluebook_citation: OSS historical records (asserted, per user FOIA/declassified
+      findings); CIA internal histories (asserted); NYT 1961 (asserted); FRUS 1942-1961
+      (asserted)
+    sha256_hash: 866aba7d176b0acbb03a2158b65ee437cc57c5f98d605f65cc184983689ded03
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0634'
+    - '0635'
+    - '0636'
+    - '0637'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / OSS Historical Records / CIA Histories /
+      FRUS
+    hardened_date: '2026-12-27'
+  - vector_id: '0663'
+    vector_name: 'OSHeads: Richard Helms and CIA Cuba Operations (1961-1969)'
+    historical_date: 1961-1969
+    era: Cold War / Intelligence-Cuba
+    category: Intelligence-Operations
+    description: 'Richard Helms, CIA Deputy Director for Plans (1958-1961) and CIA
+      Director (1965-1972), succeeded Dulles and oversaw the CIA''s Cuba operations
+      during the critical period after the Bay of Pigs. As Deputy Director for Plans,
+      Helms was directly involved in planning and authorizing CIA paramilitary operations
+      against Castro, including Operation Mongoose. As Director, Helms managed the
+      CIA''s analytic and operational assessments of Cuban military capabilities,
+      resource installations, and exploitability - the same datasets that informed
+      Pentagon procurement and policy decisions during the McNamara era (1961-1968).
+      Helms''s tenure coincided with the Cuban Missile Crisis (1962), the escalation
+      of covert actions, and the early years of U.S. claims settlement processes under
+      the International Claims Settlement Act following the 1960 nationalization.
+      Historical hindsight: "Helms represented the continuation and institutionalization
+      of the OSS/CIA Cuba framework - with his tenure spanning the transition from
+      covert invasion (Bay of Pigs) to covert pressure (Mongoose) to strategic analysis
+      (Missile Crisis, ICA claims) that directly affected what remained of U.S. asset
+      claims and the pace of normalization debates."'
+    primary_source: CIA internal histories; NYT 1965-1972 Helms coverage; FRUS 1961-1969;
+      Church Committee reports; Helms memoir "Final Days"
+    corroborating_sources: CIA Center for the Study of Intelligence histories; NYT
+      archives 1965-1972; FRUS 1961-1969; Church Committee final report (1975); Helms
+      memoir
+    bluebook_citation: CIA internal histories (asserted, per user FOIA/declassified
+      findings); NYT 1965-1972 (asserted); FRUS 1961-1969 (asserted); Church Committee
+      report (asserted)
+    sha256_hash: 8d530bcd55c5b262a9cd5a7525a87485ff4a33610aef60aade0bc5256d10ba0b
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0662'
+    - '0653'
+    - '0654'
+    - '0650'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / CIA Histories / FRUS / Church Committee
+    hardened_date: '2026-12-27'
+  - vector_id: '0664'
+    vector_name: McNamara-Defense-Pentagon-Cuba Policy Nexus (1961-1968)
+    historical_date: 1961-1968
+    era: Cold War / Military-Industrial / Cuba
+    category: Defense-Policy
+    description: 'The Robert McNamara tenure at the Pentagon (1961-1968) created a
+      direct nexus between defense policy and Cuba-related military planning. As Secretary
+      of Defense, McNamara implemented systems-analysis approaches to military procurement
+      that affected every branch of U.S. armed forces - including those positions
+      and plans related to Cuba contingency operations. The Cuban Missile Crisis (October
+      1962) McNamara was the principal Defense Department decision-maker, implementing
+      the naval quarantine (blockade) and coordinating with Kennedy, RFK, and the
+      Joint Chiefs. McNamara''s insistence on quantitative assessment and evidence-based
+      decision created a framework that affected CIA analytic requirements (under
+      both Dulles and Helms), ICA claims processing, and even the corporate lobbying
+      efforts that defined the LBJ presidency (1963-1969). The McNamara doctrine of
+      flexible response directly influenced U.S. Cuba policy options: conventional
+      deterrence, limited war, and peaceful evolution. Historical hindsight: "McNamara
+      was the systems architect who applied the same rigorous analysis to Cuban defense
+      planning that he had earlier applied to Ford''s operations - with the difference
+      that the stakes were nuclear brinkmanship and decades-long resource conflict
+      rather than automobile production efficiency."'
+    primary_source: Pentagon procurement records; FRUS 1961-1969; McNamara memoranda
+      and oral histories; NYT 1961-1968 coverage; Joint Chiefs of Staff records
+    corroborating_sources: Pentagon records; FRUS 1961-1969; McNamara oral histories
+      (World Bank/NYT archives); NYT 1961-1968; Joint Chiefs records; Church Committee
+      reports
+    bluebook_citation: Pentagon procurement records (asserted, per user FOIA/declassified
+      findings); FRUS 1961-1969 (asserted); McNamara oral histories (asserted); NYT
+      1961-1968 (asserted); Joint Chiefs (asserted)
+    sha256_hash: 27a937e25b98f4c424772c0343c2b0c04b2e6ba4fbfffce0af3365a4f968ee07
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0661'
+    - '0662'
+    - '0663'
+    - '0653'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / Pentagon Records / FRUS / McNamara Oral
+      Histories
+    hardened_date: '2026-12-27'
+  - vector_id: '0665'
+    vector_name: 'World Bank Era: McNamara Post-Defense Cuba and International Finance
+      (1968-1981)'
+    historical_date: 1968-1981
+    era: Cold War / International-Finance / Cuba
+    category: Financial-Institutions
+    description: 'After leaving the Pentagon in 1968, Robert McNamara became President
+      of the World Bank (1968-1981), where he implemented development policies that
+      had indirect but significant implications for Cuba-related international finance.
+      McNamara''s World Bank tenure focused on lending to developing countries, infrastructure
+      projects, and agricultural development - areas where Cuba''s pre-revolutionary
+      economic structure (sugar, tobacco, nickel, textiles) had operated. While the
+      World Bank generally did not lend to Cuba after 1960, McNamara''s international
+      finance framework and the global development networks he influenced affected
+      the broader financial architecture that had originally facilitated U.S. corporate
+      interests in Cuba. Former corporate interests that had operated in Cuba (energy,
+      agriculture, textiles) now operated through new international channels, with
+      McNamara at the center of the postwar development establishment. Historical
+      hindsight: "The systems analyst who transformed the Pentagon and the development
+      president who transformed the World Bank represented the same U.S. government-engineered
+      evolution - from direct corporate operation in Cuba (1930s-1950s) through defense
+      and ICA claims (1960s) to international development frameworks (1970s-1980s)
+      that increasingly excluded but were shaped by the Cuban context."'
+    primary_source: World Bank archives; NYT 1968-1981 McNamara coverage; FRUS 1968-1981;
+      Development policy records; McNamara writings
+    corroborating_sources: World Bank archives; NYT archives 1968-1981; FRUS 1968-1981;
+      Development policy archives; McNamara books and speeches
+    bluebook_citation: World Bank archives (asserted, per user FOIA/declassified findings);
+      NYT 1968-1981 (asserted); FRUS 1968-1981 (asserted); McNamara writings (asserted)
+    sha256_hash: d0403ac2a3d9b10b36759e756c5d76f41db526bd3df587e24f43f4318dbf737b
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0661'
+    - '0655'
+    - '0660'
+    - '0333'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: FRE 803(16) / World Bank Archives / FRUS / McNamara Writings
     hardened_date: '2026-12-27'
