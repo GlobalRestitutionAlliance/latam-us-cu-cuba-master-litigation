@@ -31,4 +31,10 @@ Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA 
 - [x] All 5 Tier-2 sidecar entities PROMOTED to Tier-1 prose-traceable (matrix: 1,047 entities)
 - [x] Vector/Node Construction Doctrine hard-encoded on 3 surfaces (global AGENTS.md, W:\Legal\AGENTS.md, GEMINI.md)
 - [x] Omega audit re-run post-expansion: 1,883 vectors, 0 hard/rich gaps, 0 hash mismatches, single status value — CLEAN
-- [ ] gh account removal (operator directive): logout all 3 accounts + remove gh credential-helper wiring AFTER push
+- [x] gh account removal (operator directive): all 3 accounts logged out, gh credential-helper wiring unset, stale gh:github.com cmdkey entries purged — ZERO agent-side GitHub credentials remain; MonolithBeta Windows GCM entry deleted on direct user order (2026-12-28)
+- [x] PHASE 2 batch B: 21 vectors (1884-1904) covering INTERDICT-004..025 (Habaguanex, AUSA/Mariel, BFI, RAFIN, FinCIMEX/AIS, BCC/BNC debt, Havin, PDVSA shuttle, dark-fleet AIS, flags-of-convenience, Cienfuegos, Antillana/Mariel berths, Melia, Sherritt/Binedell, Blue Diamond/Sunwing, Trafigura/Vitol, Accor/Kempinski, BCC gold at BIS, ALBA-1, Paris Club offsets, DOJ kleptocracy capstone) — corpus 1,883 -> 1,904
+- [x] Red-team fix: 1878 citation defect corrected (McCarthy paired with Alejandre reporter cite -> verified McCarthy 2005 N.Y. Slip Op. 25351 only)
+- [x] Wiring integration: 494 reverse links across 230 target vectors (research-layer scope; canonical-canonical closure = Phase 3 option, 10,718 asymmetries measured)
+- [x] Matrix curation v2: DENY_EXACT phrase-set bug fixed (.split() had tokenized phrases), over-pruning caught+reverted (463 -> 1,172), accent folding in normalize, STOP/GENERIC_SINGLE separation fix (industry terms were blocking run extension), canonical-name promotion (56 registry rows), hyphen-artifact rejection, sentence-period run break
+- [x] Omega audit re-run post-expansion: 1,904 vectors, 0 hard/rich gaps, 0 hash mismatches, single status — CLEAN
+- [ ] OPEN: GRA push credential (none on machine by design) — push pending operator re-auth

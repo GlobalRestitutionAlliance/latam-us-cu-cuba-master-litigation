@@ -1,6 +1,6 @@
 # MASTER CHRONOLOGICAL VECTOR TIMELINE — ALL VECTORS
 
-**Generated:** 2026-12-27 | **Corpus:** 1883 omega-hardened vectors across 10 shards (`vectors-0001-0200.yaml` … `vectors-1806-2000.yaml`) | **Omega audit:** CLEAN (PHENOMENA Addendum 3)
+**Generated:** 2026-12-27 | **Corpus:** 1904 omega-hardened vectors across 10 shards (`vectors-0001-0200.yaml` … `vectors-1806-2000.yaml`) | **Omega audit:** CLEAN (PHENOMENA Addendum 3)
 
 - **Span:** 1780–2026 (227 distinct years)
 - **Machine-readable twin:** `Master_Chronological_Vector_Timeline.csv` (one row per vector)
@@ -1810,7 +1810,7 @@
 - **1538** — The Declassified Joint Intelligence Committee (JIC) Report (1959-0518)  _[Cold War Covert Operations & Blockade Codification Era · Financial & Corporate Extraction]_
 - **1551** — The 1959 CIA Intelligence Directorate Memorandum 44-59  _[Cold War Covert Operations & Blockade Codification Era · Covert Operations & State-Sponsored Sabotage]_
 
-### 1960  (41)
+### 1960  (42)
 
 - **0012** — The 1960 Mallory Memorandum (State-Induced Economic Siege)  _[Cold War Covert Operations & Blockade Codification Era · State Responsibility & Sovereign Takings]_
 - **0075** — The 1960 Eisenhower Directive for the Covert Training of Cuban Exiles (CIA Directive 5412/2)  _[Cold War Covert Operations & Blockade Codification Era · Covert Operations & State-Sponsored Sabotage]_
@@ -1853,6 +1853,7 @@
 - **1828** — Post-Nationalization Asset Control and Laundered Money Flows (1960-1975)  _[Cold War / Post-Nationalization / Financial-Trail · Financial-Trail]_
 - **1835** — Robert McNamara and Ford Motor Company Cuba Interests (1960-1963)  _[Cold War / Defense-Industrial / Cuba · Political-Financial]_
 - **1858** — IMF, World Bank and Cuba: Structural Adjustment and Resource Relations (1960-2026)  _[Cold War / International-Finance / Cuba · International-Finance]_
+- **1889** — Banco Central de Cuba & Banco Nacional Commercial Debt Stack  _[Sovereign Banking & Military-Finance Era · Sovereign Banking & Military-Finance]_
 
 ### 1961  (25)
 
@@ -2163,12 +2164,19 @@
 - **0216** — The 1994 U.S.-Cuba Migration Joint Communiqué  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1587** — The 1994 Declassified NSC Interagency Working Group Review  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 
-### 1995  (4)
+### 1995  (11)
 
 - **0217** — The 1995 Clinton Administration "Wet Foot, Dry Foot" Policy  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0881** — The 1995 House International Relations Committee Hearings  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Legislative Mandates & Congressional Inquiries]_
 - **1588** — The 1995 Declassified House Committee Intelligence Briefs  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Legislative Mandates & Congressional Inquiries]_
 - **1868** — GAESA Founding: 1995 Special Period Delegation of the Economy to the Revolutionary Armed Forces  _[Special Period & Military-Conglomerate Era · Military-Commercial Complex & Origins]_
+- **1884** — Habaguanex S.A. & Old Havana (La Habana Vieja) Commercial Exploitation Architecture  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Old Havana Commerce]_
+- **1886** — Banco Financiero Internacional (BFI): Military-Affiliated Commercial Banking  _[Sovereign Banking & Military-Finance Era · Sovereign Banking & Military-Finance]_
+- **1893** — Flags-of-Convenience Registries: Panama, Liberia, Cook Islands Routing  _[Sanctions Evasion & Maritime Dark-Fleet Era · Sanctions Evasion & Registry Routing]_
+- **1894** — Cienfuegos Oil Refinery (Refinería Camilo Cienfuegos) & Fuel Swap Flows  _[Energy Concessions & Military-Commercial Era · Energy Concessions & Refining]_
+- **1895** — Antillana de Acero & Mariel Industrial Export Berths  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Port Logistics]_
+- **1897** — Sherritt International Leadership & Moa Nickel-Cobalt JV Exposure  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Mineral Extraction]_
+- **1903** — European Development Funds & Paris Club Bilateral Offsets  _[Sovereign Debt & Offset Architecture Era · Sovereign Debt & Offsets]_
 
 ### 1996  (23)
 
@@ -2214,7 +2222,7 @@
 - **0220** — The 1999 Section 211 of the Omnibus Appropriations Act ("Bacardi Act")  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1592** — The 1999 Declassified Federal Reserve Board Audits  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Financial & Corporate Extraction]_
 
-### 2000  (11)
+### 2000  (16)
 
 - **0091** — The 2000 Trade Sanctions Reform and Export Enhancement Act (TSRA)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0221** — The 2000 WTO Dispute Settlement Panel Report (WT/DS176/R)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
@@ -2227,6 +2235,11 @@
 - **0882** — The 2000 House Agriculture Committee Hearings  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Legislative Mandates & Congressional Inquiries]_
 - **0942** — The 2000 Michael G. Kozak Special Envoy Dispatches  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 - **1593** — The 2000 Declassified State Department Special Envoy Dossier  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
+- **1885** — Almacenes Universales S.A. (AUSA) & Port of Mariel Container Logistics  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Port Logistics]_
+- **1887** — RAFIN S.A. & Non-Bank Financial Intermediation Channel  _[Sovereign Banking & Military-Finance Era · Sovereign Banking & Military-Finance]_
+- **1890** — Havin Bank Ltd (Havana International Bank UK): Offshore Clearing Node  _[Sovereign Banking & Military-Finance Era · Sovereign Banking & Military-Finance]_
+- **1891** — PDVSA-Cuba Crude Shuttle Fleet: Oil-for-Loyalty Logistics  _[Sanctions Evasion & Maritime Dark-Fleet Era · Sanctions Evasion & Energy Logistics]_
+- **1901** — Banco Central de Cuba Gold Reserves at BIS (Basel): Reserve Tracing Node  _[Sovereign Banking & Reserve Architecture Era · Sovereign Reserves & Tracing]_
 
 ### 2001  (5)
 
@@ -2248,7 +2261,7 @@
 - **0587** — The 2003 FinCEN Section 311 "Primary Money Laundering Concern" Special Measures  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 - **1596** — The 2003 Department of State INR Declassified Briefings  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 
-### 2004  (13)
+### 2004  (14)
 
 - **0092** — The 2004 Commission for Assistance to a Free Cuba (Bush Administration Transition Plans)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0225** — The 2004 Government Accountability Office (GAO) Report (GAO-04-351)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
@@ -2263,6 +2276,7 @@
 - **1597** — The 2004 Treasury Department Office of Foreign Assets Control Audit Ledgers  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Financial & Corporate Extraction]_
 - **1776** — The 2004 PCA Sovereign Asset Immunity Guidelines  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 - **1796** — The 2004 Bush Proclamation 7757  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Executive Sanctions & Regulatory Freezes]_
+- **1902** — ALBA-1 Trans-Caribbean Subsea Fiber-Optic Cable Architecture  _[Infrastructure & Connectivity Era · Infrastructure & Connectivity]_
 
 ### 2005  (5)
 
@@ -2424,7 +2438,7 @@
 - **1875** — Transval Armored Cash Logistics: The BNC-CIMEX Currency Pipeline  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Cash Logistics]_
 - **1876** — Executive Order 13851 & the Cuba Restricted List: Designation of Military-Controlled Entities  _[Sanctions Escalation Era · Sanctions & Designation Architecture]_
 
-### 2019  (20)
+### 2019  (24)
 
 - **0095** — The 2019 Title III Helms-Burton Waiver Suspensions Lifted by the Trump Administration  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0239** — The 2019 Title III Helms-Burton Suspension Termination  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
@@ -2446,8 +2460,12 @@
 - **1681** — The 2019 OECD Investment Policy Reviews  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1779** — The 2019 Federal District Court Valuation Rulings  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 - **1879** — Helms-Burton Title III Activation (2019): § 6082 Trafficking Claims Against GAESA-Linked Chains  _[Sanctions Escalation Era · Legal Doctrine & Title III Enforcement]_
+- **1896** — Meliá Hotels International: C-Suite & Board Title III Exposure Theory  _[Title III Counterparty Exposure Era · Title III Counterparty Exposure]_
+- **1898** — Blue Diamond Resorts & Sunwing Travel Group: Executives as Title III Surface  _[Title III Counterparty Exposure Era · Title III Counterparty Exposure]_
+- **1899** — Trafigura & Vitol Energy Trading Desks: Cuba Crude/Products Flows  _[Sanctions Evasion & Energy Trading Era · Energy Trading & Sanctions Surface]_
+- **1900** — Accor S.A. & Kempinski Executive Management: JV Hospitality Exposure  _[Title III Counterparty Exposure Era · Title III Counterparty Exposure]_
 
-### 2020  (10)
+### 2020  (12)
 
 - **0241** — The 2020 State Department Prohibition on Western Union Remittances  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0242** — The 2020 DOT Charter Flight Cancellation Order  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
@@ -2459,6 +2477,8 @@
 - **1682** — The 2020 Inter-American Court of Human Rights Jurisprudence  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1695** — The 2020 Southern District of New York Judgments  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1874** — FinCIMEX & Remittance Corridor Interdiction: Military-Linked FX Capture of Diaspora Flows  _[Post-Special Period / Military-Commercial Complex Era · Sanctions & Remittance Corridors]_
+- **1888** — Fincimex S.A. & AIS Remittance Processing Corridors  _[Sanctions & Remittance Corridors · Sanctions & Remittance Corridors]_
+- **1892** — Dark Fleet AIS Spoofing & Ship-to-Ship Lightering Evasion Architecture  _[Sanctions Evasion & Maritime Dark-Fleet Era · Sanctions Evasion & Maritime Dark-Fleet]_
 
 ### 2021  (16)
 
@@ -2527,7 +2547,7 @@
 - **1687** — The 2025 ILC Working Papers on Successor States  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1698** — The 2025 Federal District Court Final Injunction Orders  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 
-### 2026  (45)
+### 2026  (46)
 
 - **0045** — Adjusted 2026 Replacement Value Economic Inflation Multipliers  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0250** — The 2026 Southern District of Florida Class Certification Standards  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
@@ -2574,4 +2594,5 @@
 - **1854** — 2026 BCI/Swiss Banking Network: Cuba-Related Assets  _[Modern / Financial-Surveillance / Cuba · Financial-Surveillance]_
 - **1880** — Restitution Quantum Architecture: GAESA $100B / CIMEX $45B / Gaviota $40B Wave 1 Target Valuations  _[Modern / Military-Commercial Restitution Era · Restitution & Asset-Tracing Architecture]_
 - **1883** — Post-2021 Continuity: GAESA as Succession Obstacle & the Restitution Horizon (2026)  _[Modern / Military-Commercial Restitution Era · Modern / Military-Commercial Continuity & Restitution]_
+- **1904** — Unified DOJ Kleptocracy Restitution Redirection Decree Architecture ($525B)  _[Restitution & Kleptocracy Architecture Era · Restitution & Kleptocracy Architecture]_
 

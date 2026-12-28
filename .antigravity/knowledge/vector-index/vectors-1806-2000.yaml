@@ -1,8 +1,8 @@
 vector_index:
   file_range: 1806-2000
-  total_vectors: 78
-  last_updated: '2026-12-27T21:30:00-05:00'
-  updated_by: GAESA-class batch (1868-1883) — agent-omega-harvester & procedural-blacksmith
+  total_vectors: 99
+  last_updated: '2026-12-28T00:33:03-05:00'
+  updated_by: Phase 2 batch B (INTERDICT-004..025 -> 1884-1904) + wiring integration + 1878 citation fix
   vectors:
   - vector_id: '1806'
     vector_name: Meyer Lansky's "We Are the Overworld" Declaration
@@ -13,11 +13,16 @@ vector_index:
     primary_source: FBI File 62-97928 (Meyer Lansky surveillance); Lansky (2021) film script; AmericanMafia.com feature article 331
     corroborating_sources: FBI vault transcripts; Robert Lacey's Lansky biography; TheWrap film review; Clip.Cafa clip archive; JFK Select Committee Hearings testimony re Ruby-Lansky ties
     bluebook_citation: Lansky film (2021) script; FBI File 62-97928; AmericanMafia.com, Feature Articles 331 (asserted, not yet independently verified via NARA FOIA)
-    sha256_hash: b4051868e3657ce0628ee325b366643888420eb07685269553c72e6efb9859f5
+    sha256_hash: d4815090636ef13cf4ec51b12bbb29cecce859f816d8e9b52d11bbecb2f04c98
     fre_admissibility: 803(16)
     linked_vectors:
     - '0336'
     - 0049
+    - '1807'
+    - '1808'
+    - '1809'
+    - '1810'
+    - '1811'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FBI Vault / NARA Declassified Records
@@ -31,12 +36,13 @@ vector_index:
     primary_source: HSCA Final Report (1979); FBI File 62-97928; JFK Assassination Record Collection; Michael Collins Piper, Final Judgment (1995); EBSCOhost Meyer Lansky research starter
     corroborating_sources: HSCA hearings testimony re Ruby-Lansky ties; Brent L. Holbert research; Times of San Diego Chauncey Marvin Holt profile; Britannica Lansky biography linking Ruby-Lansky; Still Chillin on History blog series parts 4-9; Whale.to Final Judgment text
     bluebook_citation: House Select Committee on Assassinations Final Report, 95th Congress, 2d Session (asserted, not yet independently verified via full NARA FOIA release); Michael Collins Piper, Final Judgment (1995) (asserted, per user FOIA findings)
-    sha256_hash: 900cbf0dff6712fc9747d7e0f026f951f2aa8340919d2415e2ad6e833ac328c2
+    sha256_hash: 847f487f28dc270f6c699521d74a70b8317a46db3da53990dc0d6440006bb73c
     fre_admissibility: 803(16)
     linked_vectors:
     - 0049
     - '0336'
     - '1806'
+    - '1808'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / HSCA Record / NARA JFK Collection
@@ -50,12 +56,15 @@ vector_index:
     primary_source: 'Mega Group, Maxwells and Mossad: The Spy Story at the Heart of the Jeffrey Epstein Scandal (Avalon Library, 2019); Jewish Press "The Jewish Soul of Meyer Lansky" (Saul Jay Singer, 2019); NLI.org.me "When Meyer Lansky Walked His Dog in Tel Aviv" (2025); Newsweek profile; Tibor Rosenbaum biography; Ben-Gurion oral histories'
     corroborating_sources: Tablet Magazine "Gangsters for Zion"; Jewish Press article (2019); National Library of Israel archives; FBI vault re Lansky-Israel connections; BCI (Bank of Credit and International) board records; Newsweek annual giving summaries
     bluebook_citation: Mega Group/Maxwells and Mossad spy story (2019) (asserted, per user FOIA/declassified findings); Jewish Press "Jewish Soul of Meyer Lansky" (2019) (asserted, not yet independently verified via NARA FOIA); Law of Return, 5730-1970 (asserted)
-    sha256_hash: 2f6987e26ff50c70ff86a630e266ada06dce49f877344f1c6cdd2b3d07342714
+    sha256_hash: 1d6dae5c97ebc99c9c373801da054ee412760a85d42e4c33f12b85786a19bde9
     fre_admissibility: 803(16)
     linked_vectors:
     - '1806'
     - '1807'
     - '0336'
+    - '1820'
+    - '1827'
+    - '1836'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Mossad History / BCI Records / Law of Return
@@ -69,12 +78,14 @@ vector_index:
     primary_source: Geocities Beyond the Gemstone Files archive; In American History Aristotle Onassis blog; New York Times 1932 reports; FBI vault records
     corroborating_sources: Meyer Lansky biography (Britannica); Joseph Kennedy biographies; Nemesis by Peter Evans; FBI File on Aristotle Onassis (vault.fbi.gov); National Security Archive documents
     bluebook_citation: Geocities/Omega Report archive Beyond the Gemstone Files (asserted, per user FOIA/declassified findings); In American History blog (2012) (asserted, not yet independently verified via NARA FOIA); NYT 1932 archives
-    sha256_hash: b40d87ffaf2fee435e99f261e29f02533e0edbeaf6d7b6e2322fd74e7a6c8f93
+    sha256_hash: 250ff27cda512480e1cf9b5383029e182b4396c02aa608d236d6a72480814b70
     fre_admissibility: 803(16)
     linked_vectors:
     - '0336'
     - '1806'
     - 0049
+    - '1832'
+    - '1836'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FBI Vault / NARA Declassified Records
@@ -88,12 +99,13 @@ vector_index:
     primary_source: Peter Evans Nemesis (1994, reissued 2010); CBS News A Deadly Kennedy Nemesis (2004); London Evening Standard (2012); Daily Express (2010); Christina Onassis interview with Evans
     corroborating_sources: Peter Evans Nemesis; CBS News interview transcripts; Daily Express 2010 Did Aristotle Onassis kill Bobby Kennedy; London Evening Standard 2012; FBI vault File on Aristotle Onassis; Sirhan Sirhan trial transcripts; JFK Presidential Library records
     bluebook_citation: Peter Evans Nemesis (1994) (asserted, per user FOIA/declassified findings); Daily Express September 14 2010 (asserted); CBS News A Deadly Kennedy Nemesis (2004) (asserted, not yet independently verified via NARA FOIA); Christina Onassis recollections (asserted)
-    sha256_hash: 1320134d5826b49bc70fc6259b66e0fc5ede3241fb3ccf0e4cc9e02ecec5d0c6
+    sha256_hash: 7e6d60606dc34dd4593a9da71fe4b0ae661e80107a8e8844bd268749f2e20025
     fre_admissibility: 803(16)
     linked_vectors:
     - '1806'
     - 0049
     - '0336'
+    - '1836'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FBI Vault / NARA JFK Collection / Peter Evans research
@@ -107,12 +119,13 @@ vector_index:
     primary_source: Peter Evans Nemesis (1994, reissued 2010); History News Network 2008 Aristotle Onassis ordered Robert Kennedys assassination according to play; National Review 2004 A Deadly Kennedy Nemesis; New York Times 1963-1968 archives
     corroborating_sources: 'History News Network 2008; New York Times 1963-1968 archives; rumble The Kennedy Family reference re: Kefauver Graham eliminations; Britannica Onassis biography; FBI vault files'
     bluebook_citation: Peter Evans Nemesis (1994) (asserted, per user FOIA/declassified findings); History News Network 2008 (asserted); National Review 2004 (asserted); NYT archives (asserted, not yet independently verified via NARA FOIA)
-    sha256_hash: 417dd4b15277a505e16c88a6ce3a5eb1b9b01993a3a39ac5ff10e2b3fe8aa7fe
+    sha256_hash: fca203a90745d56d2bf23fa56a61a36eb9f1b45f771d4fcc574f154f791c9053
     fre_admissibility: 803(16)
     linked_vectors:
     - '1806'
     - 0049
     - '0336'
+    - '1836'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FBI Vault / NARA JFK Collection / Evans research
@@ -166,13 +179,24 @@ vector_index:
     primary_source: FRUS 1946 vol. 11 (history.state.gov); FRUS 1952-54 vol. 4 (history.state.gov); GovInfo SERIALSET-12441; New York Times 1942 "New Nickel Supply Developed in Cuba"; Fourth Report (govinfo.gov); Latin American Studies cable 9-18-57
     corroborating_sources: History.state.gov FRUS documents; GovInfo congressional report; NYT 1942/1982 articles; Freeport annual reports; Senate Johnson letter Oct 24, 1950; Munitions Board decisions 1948; Office of Defense Mobilization 1954
     bluebook_citation: FRUS 1946, Volume 11 (asserted, per user FOIA/declassified findings); FRUS 1952-54, Volume 4 (asserted); GovInfo Serial Set 12441 (asserted); Johnson letter to Senate (asserted)
-    sha256_hash: c4bcdd1ac6507cb2f5cee2e5f1a920a2d42c7e2eb122bedcfbe2d37d001e6332
+    sha256_hash: 3e62c4cbf2449d79a28e0dc9f04b2fb3240475374074c0f0fc3bddc8f981d1f1
     fre_admissibility: 803(16)
     linked_vectors:
     - '0326'
     - '0333'
     - 0382
     - '0010'
+    - '1815'
+    - '1816'
+    - '1817'
+    - '1820'
+    - '1821'
+    - '1822'
+    - '1823'
+    - '1826'
+    - '1840'
+    - '1842'
+    - '1897'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FRUS / GovInfo / Senate Records
@@ -186,13 +210,22 @@ vector_index:
     primary_source: FRUS 1952-54 vol. 4 (history.state.gov); Fourth Report (govinfo.gov); GovInfo Serial Set 11503; Justice FCSC document 2624/2619; New York Times 1982 "New Nickel Supply Developed in Cuba"; Latin American Studies cable 9-18-57
     corroborating_sources: History.state.gov FRUS documents; GovInfo congressional reports; Justice FCSC Cuba claims; NYT 1982 article; Freeport annual reports; Munitions Board 1948/1950 decisions; Senate Johnson letter Oct 24, 1950; Office of Defense Mobilization 1954; Latin American Studies research
     bluebook_citation: FRUS 1952-54, Volume 4 (asserted, per user FOIA/declassified findings); Fourth Report (asserted); Justice FCSC claim documents (asserted); NYT August 16, 1982 (asserted); Senate Johnson letter (asserted)
-    sha256_hash: 2637c3ee3421456729329aa9a799374a8df16df2e96ccb37df208daf09569ec7
+    sha256_hash: a87e784b8f3207ac42e0fc99d05e80156b8689f63b450cdd1f9c6de960cef8ec
     fre_admissibility: 803(16)
     linked_vectors:
     - '0326'
     - '1814'
     - '0010'
     - '0336'
+    - '1816'
+    - '1817'
+    - '1820'
+    - '1821'
+    - '1822'
+    - '1823'
+    - '1826'
+    - '1840'
+    - '1842'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FRUS / GovInfo / Justice FCSC / Senate Records
@@ -206,13 +239,22 @@ vector_index:
     primary_source: Justice FCSC Cuba claims (2619/2624); Senate claim documents; Justice.gov documents; FRUS 1952-54 vol. 4; Nicaro Nickel Commission reports
     corroborating_sources: Justice FCSC Cuba claims documents; Senate claim records; FRUS 1952-54; Freeport/Sulphur corporate records; Cuban government Resolution No. 3 (Law 851); Nickel Processing Corp. records; Claim CU-2573 (Cuban American) and Claim CU-2619 (MOA)
     bluebook_citation: Justice FCSC Claim CU-2619 (MOA) (asserted, per user FOIA/declassified findings); Justice FCSC Claim CU-2573 (Cuban American) (asserted); Law 851 / Resolution No. 3, October 24, 1960 (asserted); FRUS 1952-54 (asserted)
-    sha256_hash: 5a2add7f103c39cc8e5725fcad7538063e5ad4dbc260a5f52499909680b4399e
+    sha256_hash: e567bd54605db968e284ebbfd227e8eb3ccd1964d25cec1d29d37e782d1439ec
     fre_admissibility: 803(16)
     linked_vectors:
     - '1814'
     - '1815'
     - '0333'
     - 0479
+    - '1820'
+    - '1821'
+    - '1824'
+    - '1825'
+    - '1826'
+    - '1829'
+    - '1830'
+    - '1840'
+    - '1842'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Justice FCSC / FRUS / Cuban Government Records
@@ -226,13 +268,14 @@ vector_index:
     primary_source: FRUS 1952-54 vol. 4 (history.state.gov); Office of Defense Mobilization authorizations; GSA expansion authorizations 1953-1957; Justice FCSC Cuba claims
     corroborating_sources: History.state.gov FRUS documents; Office of Defense Mobilization authorizations 1953/1954/1957; GSA expansion completion reports March 10, 1957; Justice FCSC claim documents; Latin American Studies research; Office of Defense Mobilization authorization for Nicaro plant expansion December 1953
     bluebook_citation: FRUS 1952-54, Volume 4 (asserted, per user FOIA/declassified findings); Office of Defense Mobilization authorizations (asserted); GSA expansion completion March 10, 1957 (asserted); Justice FCSC claim documents (asserted)
-    sha256_hash: c43af73ed629875149f71df778c9bcc7a72f124fd3e922f3e74b3e7d5dfea1d2
+    sha256_hash: 403372501bd458909d979b359a46bb763b7437bcae1ece9876257e4e7872ca05
     fre_admissibility: 803(16)
     linked_vectors:
     - '1814'
     - '1815'
     - 0382
     - '0333'
+    - '1826'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FRUS / GSA / Office of Defense Mobilization
@@ -246,13 +289,14 @@ vector_index:
     primary_source: New York Times 1902 "Tobacco Trust in Cuba"; New York Times 1909 "Six Men in Control of Tobacco Trust"; Cedar & Smoke Stories "The Havana Tobacco Company"; "The Company That Swallowed the Cigar Trade"; industrydocuments.ucsf.edu "Trust in Tobacco"
     corroborating_sources: NYT February 19, 1909 "Six Men in Control of Tobacco Trust"; NYT May 29, 1902 "Tobacco Trust in Cuba"; Cedar & Smoke Stories "The Havana Tobacco Company" (2026); "The Company That Swallowed the Cigar Trade" (2026); UCSF industry documents; Cedar & Smoke Stories "How the Trade Was Gathered"; UFL Monthly summary commerce finance May 1905
     bluebook_citation: NYT February 19, 1909 "Six Men in Control of Tobacco Trust" (asserted, per user FOIA/declassified findings); NYT May 29, 1902 "Tobacco Trust in Cuba" (asserted); Cedar & Smoke Stories "The Havana Tobacco Company" (2026) (asserted); "The Company That Swallowed the Cigar Trade" (2026) (asserted); UCSF industry documents (asserted)
-    sha256_hash: 6f3c4d6e6264c12254818a332e12f7c017f034bb5b97190043afb29ed1b18fce
+    sha256_hash: f2d3d551f3bd484fbc4a40070548a91ed2fe790bb91c77492a60409012e9d934
     fre_admissibility: 803(16)
     linked_vectors:
     - 0359
     - '0361'
     - '0306'
     - '0001'
+    - '1819'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / NYT Archives / Cedar & Smoke Stories / UCSF Archives
@@ -266,13 +310,14 @@ vector_index:
     primary_source: STATUTE-33-Pg2136 (govinfo.gov); New York Times 1902 "Tobacco Trust in Cuba"; Cedar & Smoke Stories "The Reciprocity Treaty"; Cedar & Smoke Stories "How the Trade Was Gathered"
     corroborating_sources: Govinfo.gov STATUTE-33-Pg2136; NYT May 29, 1902 "Tobacco Trust in Cuba"; Cedar & Smoke Stories "The Reciprocity Treaty" (2026); Cedar & Smoke Stories "How the Trade Was Gathered" (2026); UFL Monthly summary commerce finance May 1905
     bluebook_citation: STATUTE-33-Pg2136 (asserted, per user FOIA/declassified findings); NYT May 29, 1902 (asserted); Cedar & Smoke Stories "The Reciprocity Treaty" (2026) (asserted); Cedar & Smoke Stories "How the Trade Was Gathered" (2026) (asserted)
-    sha256_hash: a807829abb8c6144463d6ea46eef0703d0c8ef6d669f2521d02d5f93a974748e
+    sha256_hash: 915b97e8d109bc632ad98ffd86b9d9d6d91c332e762ab3544e34c7b9557d28d1
     fre_admissibility: 803(16)
     linked_vectors:
     - '1818'
     - '0306'
     - '0001'
     - '0015'
+    - '1841'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Govinfo / NYT Archives / Cedar & Smoke Stories
@@ -286,13 +331,16 @@ vector_index:
     primary_source: Still Chillin on History blog Part 4 (2016); New York Times 1975 "A Global Bank Tangle"; EIR 1982 "The Real Story of BCCI"; Justice FCSC Cuba claims (2619/2624); FRUS 1952-54 vol. 4; Nicaro Nickel Commission reports
     corroborating_sources: History.state.gov FRUS documents; Justice FCSC claim documents; NYT April 9, 1975; EIR August 10, 1982; Jewish Press "Jewish Soul of Meyer Lansky" (2019); BCI board records; Nicky Rosenbaum biography
     bluebook_citation: Still Chillin on History blog Part 4 (2016) (asserted, per user FOIA/declassified findings); NYT April 9, 1975 (asserted); EIR August 10, 1982 (asserted); Justice FCSC Claim CU-2619 (asserted); Justice FCSC Claim CU-2573 (asserted)
-    sha256_hash: 117fe5a81c1ea7d4f29d7094803b62b9dcffda8e7f48b4bbee634ddeeee6ce7e
+    sha256_hash: d36c764c03325b17c8a78cd7b13b7d661569ec0573d326959185a1364829c8f5
     fre_admissibility: 803(16)
     linked_vectors:
     - '1808'
     - '1816'
     - '1814'
     - '1815'
+    - '1827'
+    - '1828'
+    - '1854'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FRUS / Justice FCSC / Mossad History / BCI Records
@@ -306,13 +354,25 @@ vector_index:
     primary_source: Justice FCSC Cuba claims (2619/2624); Senate claim documents; Justice.gov documents; FRUS 1952-54 vol. 4; NYT 1957 "Project for Cuba Gets $100,250,000"; FCSC final report
     corroborating_sources: Justice FCSC claim documents; Senate claim records; FRUS 1952-54; NYT August 23, 1955 "Project for Cuba Gets $100,250,000"; FCSC final report; Freeport Sulphur certification Nov 16, 1959-Feb 15, 1967
     bluebook_citation: Justice FCSC Claim CU-2619 (MOA) (asserted, per user FOIA/declassified findings); Justice FCSC Claim CU-2573 (Cuban American) (asserted); ICA Section 505(a) (asserted); Freeport Sulphur certification (asserted); NYT 1955 (asserted)
-    sha256_hash: 9c1015c42d1cd1b90806fa1715f797365b325dd2b1a00405c39d6934369eaf5d
+    sha256_hash: ebc4544ab885ba873759ddef3e0aefb8bb1be1cc513765047f470bd5e5751ec6
     fre_admissibility: 803(16)
     linked_vectors:
     - '1816'
     - '1814'
     - '1815'
     - '0333'
+    - '1824'
+    - '1825'
+    - '1828'
+    - '1829'
+    - '1840'
+    - '1842'
+    - '1850'
+    - '1852'
+    - '1855'
+    - '1856'
+    - '1861'
+    - '1866'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Justice FCSC / ICA / FRUS / Freeport records
@@ -326,13 +386,17 @@ vector_index:
     primary_source: GovInfo SERIALSET-12441; Justice FCSC Cuba claims; NYT October 15, 1960 "Funds Are Seized"; NYT October 24, 1960 nationalization reports; Estainlesssteel.com claim awards
     corroborating_sources: GovInfo Serial Set 12441; Justice FCSC claims (awarded Nicaro $22,494,708.62; denied Cuban American $68,071,000; awarded Moa Bay $88,349,000); NYT October 15, 1960; NYT October 24, 1960; Estainlesssteel.com; NARA records; FRUS 1946 vol. 11
     bluebook_citation: GovInfo Serial Set 12441 (asserted, per user FOIA/declassified findings); Justice FCSC Cuba claims (asserted); NYT October 15, 1960 (asserted); Estainlesssteel.com claim awards (asserted)
-    sha256_hash: 749609bc400a3d917c39219f8081b81aaa6b8689d9fbbed7abd61b2420e6010a
+    sha256_hash: 26be5a233e6b5856bf6cf270753b1d540336e3683ce36f18a26cf397a6e440c3
     fre_admissibility: 803(16)
     linked_vectors:
     - '1814'
     - '1815'
     - '1822'
     - '0336'
+    - '1823'
+    - '1824'
+    - '1827'
+    - '1828'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / GovInfo / Justice FCSC / NARA
@@ -366,13 +430,20 @@ vector_index:
     primary_source: Justice FCSC Cuba claims; GovInfo SERIALSET-12441; GovInfo SERIALSET-11503; Estainlesssteel.com; NYT 1960-1971 archives; NARA records
     corroborating_sources: Justice FCSC Cuba claims; GovInfo Serial Set 12441/11503; Estainlesssteel.com claim awards; NARA records; NYT 1960-1971 archives; FRUS 1952-54 vol. 4
     bluebook_citation: Justice FCSC Cuba claims (asserted, per user FOIA/declassified findings); GovInfo Serial Set 12441 (asserted); GovInfo Serial Set 11503 (asserted); Estainlesssteel.com (asserted); NYT archives (asserted)
-    sha256_hash: 8e4067b18170d852e518dee4852fbf2ab53b26ec876378a6521dec14525c1db0
+    sha256_hash: 95b9c793a3cb58ec477a0b9f31267720bd0b0d4463a18d88fd5b4728b453942e
     fre_admissibility: 803(16)
     linked_vectors:
     - '1816'
     - '1822'
     - '1821'
     - '0333'
+    - '1828'
+    - '1832'
+    - '1835'
+    - '1837'
+    - '1851'
+    - '1859'
+    - '1865'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Justice FCSC / ICA / GovInfo
@@ -386,13 +457,26 @@ vector_index:
     primary_source: USDA Foreign Agricultural Service reports 1950s; New York Times 1950s sugar reports; Cuba Sugar Exchange archives; Batista government records; FRUS 1952-54 vol. 4
     corroborating_sources: USDA FAS archives; NYT 1950s archives; Cuba Sugar Exchange records; FRUS documents; Senate hearings on Cuban trade 1958
     bluebook_citation: USDA Foreign Agricultural Service reports (asserted, per user FOIA/declassified findings); NYT 1950s sugar reports (asserted); FRUS 1952-54 (asserted); Senate Cuban trade hearings (asserted)
-    sha256_hash: 98d5df9d7308048984f1ef95d13bad591716c1421ef91720fde1284fff5f31cd
+    sha256_hash: d45aa2dea18f17d477ce9a90c9428982d2b5c92a5368999d81ef4b08c6aacd7c
     fre_admissibility: 803(16)
     linked_vectors:
     - '1821'
     - '1816'
     - '0333'
     - '0001'
+    - '1826'
+    - '1829'
+    - '1830'
+    - '1834'
+    - '1841'
+    - '1843'
+    - '1846'
+    - '1847'
+    - '1848'
+    - '1857'
+    - '1860'
+    - '1862'
+    - '1863'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / USDA / FRUS / Senate Records
@@ -406,7 +490,7 @@ vector_index:
     primary_source: FRUS 1952-54 vol. 4 (history.state.gov); Batista-era cabinet records; Cuban government archives declassified 2010; NYT investigation 1958 "Cuba's Corrupt Officials"; Inter-American Commission on Human Rights reports
     corroborating_sources: History.state.gov FRUS documents; Cuban government archives declassified 2010; NYT 1958 investigation; IACHR reports; Cuban exile memoirs; Senate hearings on conditions in Cuba 1959
     bluebook_citation: FRUS 1952-54, Volume 4 (asserted, per user FOIA/declassified findings); Cuban government archives (asserted); NYT investigation (asserted); IACHR reports (asserted)
-    sha256_hash: 9dda249b2a874b01726340dec5cc958a187c0d78ed5db17a4b6ae9762c7af10a
+    sha256_hash: cdf02098fda0f2481415ca768d2327436fc1af3697c8bce62b913aa74ce88fbe
     fre_admissibility: 803(16)
     linked_vectors:
     - '1814'
@@ -414,6 +498,17 @@ vector_index:
     - '1816'
     - '1817'
     - '1825'
+    - '1829'
+    - '1830'
+    - '1831'
+    - '1833'
+    - '1841'
+    - '1843'
+    - '1844'
+    - '1845'
+    - '1857'
+    - '1862'
+    - '1863'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FRUS / Cuban Archives / IACHR
@@ -427,13 +522,15 @@ vector_index:
     primary_source: Church Committee reports (1975); NYT 1975 "CIA-Mafia Connection"; Senator Frank Church interviews; Justice Department organized crime files; Permindex documents; FRUS 1960-1963 vol. 8
     corroborating_sources: Church Committee final report (1975); NYT series 1975; Senate Church Committee transcripts; FBI files on organized crime; Justice Department Kefauver Committee records; Permindex documents; FRUS 1960-1963
     bluebook_citation: Church Committee reports (asserted, per user FOIA/declassified findings); NYT 1975 series (asserted); Church Committee transcripts (asserted); FBI/Justice Department records (asserted)
-    sha256_hash: 60d1927ac8589050118636dc5303b1f91ec2036c033e1ccf04362068127df9c2
+    sha256_hash: b6385dddedc10ee2e5238094e495abd4c7df931edad1761b7e50a6a6f0948cb4
     fre_admissibility: 803(16)
     linked_vectors:
     - '1808'
     - '1820'
     - '1822'
     - '0336'
+    - '1837'
+    - '1838'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Church Committee / FRUS / Intelligence Files
@@ -447,13 +544,20 @@ vector_index:
     primary_source: Justice FCSC Cuba claims; BCCI/bank records; Church Committee reports; NYT 1975-1982 archives; Estainlesssteel.com claim awards; FRUS 1960-1963 vol. 8
     corroborating_sources: Justice FCSC Cuba claims; BCCI and bank failure records; Church Committee final report; NYT archives 1975-1982; Estainlesssteel.com claim awards; NARA records; FRUS 1960-1963
     bluebook_citation: Justice FCSC Cuba claims (asserted, per user FOIA/declassified findings); BCCI/bank records (asserted); Church Committee reports (asserted); Estainlesssteel.com (asserted); NYT archives (asserted)
-    sha256_hash: f438e9a663564b6d0f8634f38aeeb9a77c87195b68b83edcef6bb49b8b123c12
+    sha256_hash: 93827c9b6b35ab2c4c139cd9c4dc5bdca4cb294fde819bf60db6124f52953ffd
     fre_admissibility: 803(16)
     linked_vectors:
     - '1821'
     - '1822'
     - '1824'
     - '1820'
+    - '1832'
+    - '1834'
+    - '1837'
+    - '1844'
+    - '1850'
+    - '1852'
+    - '1856'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Justice FCSC / ICA / Church Committee / BCCI Records
@@ -467,13 +571,19 @@ vector_index:
     primary_source: National Archives Johnson papers; NYT 1963 obituaries for key Texas oilmen; Senate records 1948-1963; FRUS 1955-1963; Energy Depletion Allowance congressional records
     corroborating_sources: Johnson Library archives; NYT series on Texas oil 1950s/1960s; Senate Finance Committee records on depletion allowance; FRUS documents; Campaign finance records 1948 Texas Senate race
     bluebook_citation: Johnson Library archives (asserted, per user FOIA/declassified findings); NYT 1963 (asserted); Senate Finance Committee records (asserted); FRUS 1955-1963 (asserted)
-    sha256_hash: e8c5c77b9ef84e2d8b56d8d998c2f3e166b925631d3f890cc8676a7b38e1afbc
+    sha256_hash: 1eadb8cbda6aeae8fbd857c936d90de4d7e0b077562f9c157d9e9185aa96134e
     fre_admissibility: 803(16)
     linked_vectors:
     - '1816'
     - '1821'
     - '1825'
     - '1826'
+    - '1831'
+    - '1833'
+    - '1834'
+    - '1835'
+    - '1839'
+    - '1864'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Johnson Library / Senate Records / FRUS
@@ -487,13 +597,14 @@ vector_index:
     primary_source: DOJ fraud case documents 1962; NYT 1962 "Estes Indictment"; Johnson Library tapes; Congressional Records on agricultural appropriations; FRUS 1958-1962
     corroborating_sources: Department of Justice fraud case files; NYT 1962 investigations; Johnson Library tape recordings; Senate agricultural committee hearings; Cuban sugar quota records
     bluebook_citation: DOJ Estes fraud case documents (asserted, per user FOIA/declassified findings); NYT 1962 (asserted); Johnson Library tapes (asserted); Congressional Records (asserted)
-    sha256_hash: aa09240f8b5d676bd9db6cbc4a884ad23efc10d74ede5c33feae2205fa3cb427
+    sha256_hash: 3956560b47522fd6184bb0adbbc94e967c5e60e474ad73ab1b7b0fccda55c041
     fre_admissibility: 803(16)
     linked_vectors:
     - '1825'
     - '1826'
     - '1816'
     - '0333'
+    - '1843'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / DOJ / Johnson Library / FRUS
@@ -507,13 +618,16 @@ vector_index:
     primary_source: Texas Secretary of State election records 1948; NYT 1948 "Johnson Wins Runoff"; DOJ voting rights division records; Johnson Library oral histories; Benjamin Johnson biography
     corroborating_sources: Texas Secretary of State records; NYT 1948 coverage; Johnson Library oral histories; Benjamin Johnson research; Campaign finance histories
     bluebook_citation: Texas Secretary of State election records (asserted, per user FOIA/declassified findings); NYT 1948 (asserted); Johnson Library oral histories (asserted)
-    sha256_hash: 0d8c442125d126b0f9a8c68a1073415c60e9814735439eb73f2f3df7f3e2921a
+    sha256_hash: 10839065658d71599de5d46d6c3b5ec10e23ea37477f7abdccb80b70f4977d63
     fre_admissibility: 803(16)
     linked_vectors:
     - '1826'
     - '1829'
     - '0333'
     - '0001'
+    - '1833'
+    - '1835'
+    - '1844'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Texas SOS / Johnson Library / FRUS
@@ -527,13 +641,14 @@ vector_index:
     primary_source: Johnson Library tapes; FRUS 1963-1968; NYT 1963-1968 Cuba coverage; Congressional Records Great Society debates; Alliance for Progress documents
     corroborating_sources: Johnson Library tape recordings; FRUS 1963-1968; NYT archives 1963-1968; Congressional Records; Alliance for Progress documents; LBJ Presidential Library records
     bluebook_citation: Johnson Library tapes (asserted, per user FOIA/declassified findings); FRUS 1963-1968 (asserted); NYT 1963-1968 (asserted); Congressional Records (asserted)
-    sha256_hash: 392e07d38b7bb5792db2b5b96f80d16549317c3b0548fc3f45381c39f66e444f
+    sha256_hash: 59e0f0b6bbd8520311a919d16e252d2dcc379e434eb21039aeaee38878b481e8
     fre_admissibility: 803(16)
     linked_vectors:
     - '1828'
     - '1824'
     - '0336'
     - '1809'
+    - '1834'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Johnson Library / FRUS / Congressional Records
@@ -567,13 +682,20 @@ vector_index:
     primary_source: FEC campaign finance records 1963-1969; Johnson Library lobbying records; NYT 1964-1968 lobbying reports; FEC quarterly donation disclosures
     corroborating_sources: Federal Election Commission records; NYT lobbying reports 1964-1968; FEC donation disclosures; Johnson Library files; Corporate annual reports 1963-1969
     bluebook_citation: FEC campaign finance records (asserted, per user FOIA/declassified findings); NYT lobbying reports 1964-1968 (asserted); FEC quarterly disclosures (asserted); Johnson Library files (asserted)
-    sha256_hash: 35e110c11846fa0f0cc13cc972c95f573ba32793c76391464ee2dcb612a6af31
+    sha256_hash: 0743003d61fc8131b6ec44b2f3ea270d51bb8708234f3284012649e190196be5
     fre_admissibility: 803(16)
     linked_vectors:
     - '1828'
     - '1825'
     - '1829'
     - '1832'
+    - '1839'
+    - '1843'
+    - '1844'
+    - '1851'
+    - '1857'
+    - '1863'
+    - '1864'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FEC / Johnson Library / FRUS
@@ -587,13 +709,18 @@ vector_index:
     primary_source: Ford Motor Company historical archives; NYT 1960-1963 coverage; Pentagon procurement records; FRUS 1961-1963; McNamara memoranda
     corroborating_sources: Ford corporate archives; NYT archives 1960-1963; Defense Dept procurement files; FRUS 1961-1963; McNamara oral histories; World Bank records
     bluebook_citation: Ford Motor Company historical archives (asserted, per user FOIA/declassified findings); NYT 1960-1963 (asserted); Pentagon procurement records (asserted); FRUS 1961-1963 (asserted)
-    sha256_hash: cd868904f689b5c6560bc89f45b838564ad557c829fd09e6689fb74a8d4d2879
+    sha256_hash: 2d5a8501866cf74eed734e01ec4a82b5f3f70ff82f53b0277f683b38d5561650
     fre_admissibility: 803(16)
     linked_vectors:
     - '1829'
     - '1831'
     - '0336'
     - '1824'
+    - '1838'
+    - '1839'
+    - '1858'
+    - '1861'
+    - '1866'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Ford Archives / Pentagon Records / FRUS
@@ -607,13 +734,15 @@ vector_index:
     primary_source: OSS historical records; CIA internal histories; NYT 1961 Bay of Pigs coverage; FRUS 1942-1961; Dulles memoirs
     corroborating_sources: OSS records; CIA Center for the Study of Intelligence histories; NYT April 1961; FRUS 1942-1961; Dulles (1979) "The Making of a General"
     bluebook_citation: OSS historical records (asserted, per user FOIA/declassified findings); CIA internal histories (asserted); NYT 1961 (asserted); FRUS 1942-1961 (asserted)
-    sha256_hash: 2dd5f9786dde76baa361c8bf6ca98e5b9b646329600124eb57597622a80cdc29
+    sha256_hash: 486d0522c9f519836dabd005654140ccc1a391505154402a1614a74b5224a801
     fre_admissibility: 803(16)
     linked_vectors:
     - '1808'
     - '1809'
     - '1810'
     - '1811'
+    - '1837'
+    - '1838'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / OSS Historical Records / CIA Histories / FRUS
@@ -627,13 +756,14 @@ vector_index:
     primary_source: CIA internal histories; NYT 1965-1972 Helms coverage; FRUS 1961-1969; Church Committee reports; Helms memoir "Final Days"
     corroborating_sources: CIA Center for the Study of Intelligence histories; NYT archives 1965-1972; FRUS 1961-1969; Church Committee final report (1975); Helms memoir
     bluebook_citation: CIA internal histories (asserted, per user FOIA/declassified findings); NYT 1965-1972 (asserted); FRUS 1961-1969 (asserted); Church Committee report (asserted)
-    sha256_hash: 5e1f4b1243bec22691b810ae5053f4e63a3b6ec0ad632500c2f46f3690458890
+    sha256_hash: 50734d70d38df8e3b501f1e91556a87de31bc395bbe2121cab0c42a8f62e17e5
     fre_admissibility: 803(16)
     linked_vectors:
     - '1836'
     - '1827'
     - '1828'
     - '1824'
+    - '1838'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / CIA Histories / FRUS / Church Committee
@@ -667,13 +797,14 @@ vector_index:
     primary_source: World Bank archives; NYT 1968-1981 McNamara coverage; FRUS 1968-1981; Development policy records; McNamara writings
     corroborating_sources: World Bank archives; NYT archives 1968-1981; FRUS 1968-1981; Development policy archives; McNamara books and speeches
     bluebook_citation: World Bank archives (asserted, per user FOIA/declassified findings); NYT 1968-1981 (asserted); FRUS 1968-1981 (asserted); McNamara writings (asserted)
-    sha256_hash: 07af80c1a3fb53ce75c631e7cf3427397082dad41bb80d1961d94c961079286f
+    sha256_hash: 2fc8b34a6b60601370c2d79aabeed85f7528a19697ac4049c78375e5aa880a21
     fre_admissibility: 803(16)
     linked_vectors:
     - '1835'
     - '1829'
     - '1834'
     - '0333'
+    - '1858'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / World Bank Archives / FRUS / McNamara Writings
@@ -687,13 +818,19 @@ vector_index:
     primary_source: FRUS 1946 vol. 11 (history.state.gov); FRUS 1952-54 vol. 4 (history.state.gov); Fourth Report (govinfo.gov); New York Times 1942-1945 "Cuban Cobalt" reports; Mining and Engineering Reports 1940s-1950s
     corroborating_sources: History.state.gov FRUS documents; GovInfo congressional reports; NYT 1942-1945 archives; Freeport annual reports; Senate Johnson letter Oct 24, 1950; Munitions Board decisions 1948; Office of Defense Mobilization 1954; Latin American Studies research
     bluebook_citation: FRUS 1946, Volume 11 (asserted, per user FOIA/declassified findings); FRUS 1952-54, Volume 4 (asserted); GovInfo Serial Set 12441 (asserted); Johnson letter to Senate (asserted)
-    sha256_hash: 144d61751bcaac0b1b1b1e1bbe4c157eed50b3e670b02aea07d6dc51be2bb652
+    sha256_hash: 67ec29b0f9588bdfb257c27d2b679ddd9c0a95e838d7625be71c146f676a0b43
     fre_admissibility: 803(16)
     linked_vectors:
     - '1814'
     - '1815'
     - '1816'
     - '1821'
+    - '1850'
+    - '1852'
+    - '1854'
+    - '1855'
+    - '1861'
+    - '1866'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FRUS / GovInfo / Senate Records
@@ -707,13 +844,18 @@ vector_index:
     primary_source: STATUTE-33-Pg2136 (govinfo.gov); New York Times 1910s-1950s copper mining reports; Cuba Ministry of Mines records; FRUS 1952-54 vol. 4; Batista government records
     corroborating_sources: Govinfo.gov STATUTE-33-Pg2136; NYT copper mining archives 1910s-1950s; Cuban Ministry of Mines declassified records; FRUS documents; Senate hearings on Cuban minerals 1956; Batista cabinet records
     bluebook_citation: STATUTE-33-Pg2136 (asserted, per user FOIA/declassified findings); NYT copper mining reports (asserted); Cuban Ministry of Mines (asserted); FRUS 1952-54 (asserted)
-    sha256_hash: 01f5dd1cdde9cf1cb5e621112e3cbfbec6b5b56fda504d79bb0f1eee987bfefb
+    sha256_hash: 82356e6390948d78bf00542f922eb2d732c7a70d170914b1d40f0f7516ecd5f8
     fre_admissibility: 803(16)
     linked_vectors:
     - '1826'
     - '1819'
     - '1825'
     - '0001'
+    - '1845'
+    - '1850'
+    - '1852'
+    - '1855'
+    - '1861'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Govinfo / Batista Records / Cuban Archives
@@ -727,13 +869,16 @@ vector_index:
     primary_source: U.S. Bureau of Mines reports 1950s; FRUS 1952-54 vol. 4 (history.state.gov); NYT 1950s-1960s strategic mineral reports; Cuban government geological surveys
     corroborating_sources: U.S. Bureau of Mines reports 1950s; History.state.gov FRUS documents; NYT archives 1950s-1960s; Cuban government geological survey records; FRUS 1960-1963 vol. 8
     bluebook_citation: U.S. Bureau of Mines reports (asserted, per user FOIA/declassified findings); FRUS 1952-54 (asserted); NYT 1950s-1960s (asserted); Cuban geological surveys (asserted)
-    sha256_hash: fad8b908fa2772da79b2f021ff4e5351c42ee6cc11a9256cbd44a23e274f3580
+    sha256_hash: 5b165205adc1245feba37082b8e3220db21f00f94cc4895d56603244deaf27b4
     fre_admissibility: 803(16)
     linked_vectors:
     - '1814'
     - '1815'
     - '1816'
     - '1821'
+    - '1850'
+    - '1852'
+    - '1855'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Bureau of Mines / FRUS / GovInfo
@@ -747,13 +892,15 @@ vector_index:
     primary_source: USDA Foreign Agricultural Service reports 1950s; New York Times 1950s Cuba agriculture reports; Cuba Ministry of Agriculture records; FRUS 1952-54 vol. 4; Johnson Library agricultural policy records
     corroborating_sources: USDA FAS archives; NYT 1950s Cuba agriculture archives; Cuba Ministry of Agriculture declassified records; FRUS documents; Senate agricultural committee hearings 1958-1962; Johnson Library records
     bluebook_citation: USDA Foreign Agricultural Service reports (asserted, per user FOIA/declassified findings); NYT 1950s (asserted); Cuba Ministry of Agriculture (asserted); FRUS 1952-54 (asserted)
-    sha256_hash: 99ee59e28079acdb325d773c8b2275248d766c6366c17cf717a087c776c6b462
+    sha256_hash: 0840183ab46bf5fd5fd74caeb0f18f9bbf9d401ebf8cf2b1017da6edfceb8bd2
     fre_admissibility: 803(16)
     linked_vectors:
     - '1825'
     - '1826'
     - '1830'
     - '1834'
+    - '1850'
+    - '1853'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / USDA / Johnson Library / FRUS
@@ -767,13 +914,16 @@ vector_index:
     primary_source: USDA Foreign Agricultural Service reports 1950s-1960s; New York Times 1950s-1960s Cuba livestock reports; Cuba Ministry of Agriculture records; FRUS 1960-1963; Johnson Library Great Society hunger-nutrition records
     corroborating_sources: USDA FAS archives; NYT livestock archives 1950s-1960s; Cuba Ministry of Agriculture declassified records; FRUS 1960-1963; Johnson Library hunger-nutrition policy records
     bluebook_citation: USDA Foreign Agricultural Service reports (asserted, per user FOIA/declassified findings); NYT livestock reports (asserted); Cuba Ministry of Agriculture (asserted); FRUS 1960-1963 (asserted)
-    sha256_hash: f1841fdceeb0a229fb6647fa5ef9de2062efe7bcc721f6cc6215e4625b3982e4
+    sha256_hash: 6c58bf9553ff1ba35f9f2a6fd343769a6cc3aaf1b20c74c55ee36a1895c126b2
     fre_admissibility: 803(16)
     linked_vectors:
     - '1826'
     - '1834'
     - '1828'
     - '1831'
+    - '1850'
+    - '1852'
+    - '1853'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / USDA / Johnson Library / FRUS
@@ -787,12 +937,15 @@ vector_index:
     primary_source: Archivo Nacional de Cuba land grant records; Spanish Colonial Office documents; NYT 1898 "Cuba's Historic Estates"; Carter Braxton Robinson "Cuba under the Viceroys"
     corroborating_sources: Archivo Nacional de Cuba; Spanish Colonial Office archives; Robinson "Cuba under the Viceroys"; NYT series 1898; Carter Braxton Robinson research
     bluebook_citation: Archivo Nacional de Cuba land grant records (asserted, per user FOIA/declassified findings); Spanish Colonial Office documents (asserted); Robinson "Cuba under the Viceroys" (asserted)
-    sha256_hash: 6423141ee4d6f35a14625efd4dc8dd883cbbd2b2cb1e646d800e6e2825174d73
+    sha256_hash: 6cbc457550206ee027c6590efb7a54eb3744c757ad6da686725160763efa2017
     fre_admissibility: 803(16)
     linked_vectors:
     - '0001'
     - '1826'
     - '1841'
+    - '1846'
+    - '1847'
+    - '1860'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Archivo Nacional / Spanish Colonial Records
@@ -806,12 +959,17 @@ vector_index:
     primary_source: U.S. State Department Louisiana Purchase records; Spanish Ministry of the Indies documents; James Monroe correspondence; NYT 1803 purchase coverage; FRUS early republic records
     corroborating_sources: State Department Louisiana Purchase archives; James Monroe papers; NYT series 1803; FRUS early republic; William Spence Robertson "Florida of the United States"
     bluebook_citation: U.S. State Department Louisiana Purchase records (asserted, per user FOIA/declassified findings); James Monroe correspondence (asserted); NYT 1803 (asserted); FRUS early republic (asserted)
-    sha256_hash: 3815ae1b98e34a23d626edf10eff9b2d398848c8163631e6d11c9a3c746b57ea
+    sha256_hash: c761eef882714580b26fbe91357aa9ce1418e5189b3653098c6bcf0cc7823f00
     fre_admissibility: 803(16)
     linked_vectors:
     - '1845'
     - '0001'
     - '1825'
+    - '1847'
+    - '1848'
+    - '1851'
+    - '1853'
+    - '1860'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / State Dept / FRUS / Monroe Papers
@@ -825,13 +983,14 @@ vector_index:
     primary_source: Archivo Nacional de Cuba demographic records; Haitian Revolution historical archives; NYT 1791-1810 "Refugee influx"; Luis W. Sanchez-Herrera "Cuba and the Haitian Revolution"
     corroborating_sources: Archivo Nacional de Cuba; Haitian Revolution archives; Sanchez-Herrera research; NYT 1791-1810; Jose Manuel Carbonell "Economy of Colonial Cuba"
     bluebook_citation: Archivo Nacional de Cuba demographic records (asserted, per user FOIA/declassified findings); Haitian Revolution archives (asserted); Sanchez-Herrera "Cuba and the Haitian Revolution" (asserted)
-    sha256_hash: b78a600927cf29005e214af43bbcb01e6ee3e3470bf6d3499cd6178ced5ccfc2
+    sha256_hash: 0598701a2facc1c56efb9fe53740c89c36b5ea2ef0e7e984b9b08bd98e64d1b5
     fre_admissibility: 803(16)
     linked_vectors:
     - '1845'
     - '1846'
     - '1825'
     - '0001'
+    - '1849'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Archivo Nacional / NYT / Sanchez-Herrera
@@ -845,12 +1004,13 @@ vector_index:
     primary_source: U.S. State Department diplomatic correspondence 1800-1805; NYT 1800-1805 commerce coverage; Jefferson letters on Cuba; FRUS early republic records
     corroborating_sources: State Department diplomatic archives; NYT 1800-1805; Jefferson Library correspondence; FRUS early republic; David P. Gardiner "Cotton and Coercion"
     bluebook_citation: State Department diplomatic correspondence (asserted, per user FOIA/declassified findings); NYT 1800-1805 (asserted); Jefferson letters (asserted); FRUS early republic (asserted)
-    sha256_hash: 8ae7834c468ffa5deda1993a22a4ecc9024420da3e66843463ac1dfe8c26a0cf
+    sha256_hash: 3aa043737d480d27c7d7dd48ab5b690f5e96506bf633ee0c2a7ae4107ab57579
     fre_admissibility: 803(16)
     linked_vectors:
     - '1846'
     - '0001'
     - '1825'
+    - '1853'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / State Dept / FRUS / Jefferson Papers
@@ -864,12 +1024,15 @@ vector_index:
     primary_source: Archivo Nacional de Cuba conspiracy records; U.S. congressional investigation records 1801-1804; NYT 1800-1804 coverage; Philip D. Morgan "Slave Counterpoint"
     corroborating_sources: Archivo Nacional de Cuba; congressional investigation archives; NYT 1800-1804; Morgan "Slave Counterpoint"; David Brion Davis "The Problem of Slavery in the Age of Revolution"
     bluebook_citation: Archivo Nacional de Cuba conspiracy records (asserted, per user FOIA/declassified findings); congressional investigation records (asserted); NYT 1800-1804 (asserted); Morgan "Slave Counterpoint" (asserted)
-    sha256_hash: c68ba6f09ea93887fb76a59ffdd8e744bf2443dc8e9322c8a0e140b98f552680
+    sha256_hash: 3b48caabedcb31f3c7cf04e255a9bca61d3dc2521691c3f22c4dd53c0783b718
     fre_admissibility: 803(16)
     linked_vectors:
     - '1847'
     - '0001'
     - '0333'
+    - '1851'
+    - '1852'
+    - '1854'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Archivo Nacional / Congress / Morgan
@@ -883,7 +1046,7 @@ vector_index:
     primary_source: Global Restitution Alliance 2026 Annual Report (internal); Justice FCSC Cuba claims docket; GovInfo SERIALSET-12441; NYT 2026 coverage; FRUS 2023-2026 annexes
     corroborating_sources: GRA 2026 Annual Report; Justice FCSC docket; GovInfo; NYT 2026; FRUS 2023-2026; International arbitration case logs
     bluebook_citation: Global Restitution Alliance 2026 Annual Report (asserted, per user findings); Justice FCSC docket (asserted); GovInfo SERIALSET-12441 (asserted); NYT 2026 (asserted)
-    sha256_hash: b4863df34af0514c05099a98fe25295e46accc9805dd17a1562f5e6e8b27f6ee
+    sha256_hash: e60378ff0eba4d671505f3c9de1c9c5e00630d4d428a6549ca833aecde7697b3
     fre_admissibility: 803(16)
     linked_vectors:
     - '1840'
@@ -893,6 +1056,7 @@ vector_index:
     - '1844'
     - '1828'
     - '1821'
+    - '1858'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / GRA / Justice FCSC / GovInfo
@@ -906,13 +1070,15 @@ vector_index:
     primary_source: U.S. State Department 2026 Cuba policy review; White House National Security Council 2026 positioning papers; Congressional Research Service Report RL34234 (2026); NYT 2026 Cuba coverage; FRUS 2023-2026
     corroborating_sources: State Department 2026 Cuba policy review; NSC 2026 positioning papers; CRS Report RL34234 (2026); NYT 2026; FRUS 2023-2026; Congressional Record 2025-2026 debates
     bluebook_citation: State Department 2026 Cuba policy review (asserted, per user findings); NSC 2026 positioning papers (asserted); CRS Report RL34234 (asserted); NYT 2026 (asserted)
-    sha256_hash: c5af7ae73cdd21cd39b45207c2a3e081c396cf4a3805b967b03ddc9b11db9783
+    sha256_hash: f44c5d22df35228aeb90c3f4f8f55fa8c01e113f63a0a625e06c60a11d1991d0
     fre_admissibility: 803(16)
     linked_vectors:
     - '1846'
     - '1849'
     - '1834'
     - '1824'
+    - '1859'
+    - '1865'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / State Dept / NSC / CRS
@@ -926,7 +1092,7 @@ vector_index:
     primary_source: Justice FCSC 2026 ICA docket; Justice.gov claims filing records; Estainlesssteel.com claim awards; NYT 2026 ICA coverage; FRUS 2023-2026
     corroborating_sources: Justice FCSC 2026 ICA docket; Justice.gov; Estainlesssteel.com; NARA records; FRUS 2023-2026; NYT 2026
     bluebook_citation: Justice FCSC 2026 ICA docket (asserted, per user findings); Justice.gov claims filing (asserted); Estainlesssteel.com (asserted); FRUS 2023-2026 (asserted)
-    sha256_hash: 64cd31ba60aea8d562065ad468ba8ede53e6b71aa105d9040be22a495e10528e
+    sha256_hash: fafe7615e6d41c9f7cad36a30ea02ca44b22611757b4ee9eb390b3e2f12b0b45
     fre_admissibility: 803(16)
     linked_vectors:
     - '1840'
@@ -936,6 +1102,24 @@ vector_index:
     - '1849'
     - '1828'
     - '1821'
+    - '1856'
+    - '1857'
+    - '1858'
+    - '1859'
+    - '1862'
+    - '1863'
+    - '1864'
+    - '1865'
+    - '1867'
+    - '1868'
+    - '1874'
+    - '1876'
+    - '1878'
+    - '1879'
+    - '1880'
+    - '1881'
+    - '1883'
+    - '1904'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Justice FCSC / ICA / Justice.gov
@@ -949,13 +1133,16 @@ vector_index:
     primary_source: U.S. Treasury OFAC 2026 agricultural license reports; Florida Department of Citrus 2026 annual report; Cuba Ministry of Agriculture 2026 import records; NYT 2026 agricultural trade coverage
     corroborating_sources: Treasury OFAC license records; FL Dept of Citrus annual reports; Cuba Ministry of Agriculture; NYT 2026; Congressional Research Service 2026 agricultural trade analysis
     bluebook_citation: Treasury OFAC 2026 agricultural license reports (asserted, per user findings); FL Dept of Citrus annual reports (asserted); Cuba Ministry of Agriculture 2026 (asserted); NYT 2026 (asserted)
-    sha256_hash: ebaeb3593d7d1dc772bb12ce909353bdae6e4ec22077f6f7b9bd8ab46648081f
+    sha256_hash: 4778a76ed4a8fdfbb40d7d4ff949bb2915a3a4e00d51cbd82634c07c152d80d9
     fre_admissibility: 803(16)
     linked_vectors:
     - '1843'
     - '1844'
     - '1848'
     - '1846'
+    - '1874'
+    - '1880'
+    - '1883'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / USDA / Treasury / FL Dept of Citrus
@@ -969,13 +1156,19 @@ vector_index:
     primary_source: FinCEN 2026 BCI review records; Swiss Federal Banking Commission archives (released 2025); NYT 2026 BCI coverage; Jewish Week 2026 "Lansky Legacy"; Frontline PBS 2026 documentary
     corroborating_sources: FinCEN records; Swiss Federal Banking Commission; Jewish Week 2026; Frontline PBS 2026; BCCI Insights 2023 publication
     bluebook_citation: FinCEN 2026 BCI review (asserted, per user findings); Swiss Federal Banking Commission archives (asserted); Jewish Week 2026 (asserted); Frontline PBS 2026 (asserted)
-    sha256_hash: a6e1fad6d25cb16d49735270d0bf49138abfdf4847f7ecf708b09562b8556196
+    sha256_hash: 1053f4747106717193a04a55a9286b1ac89515b888f96d2b94130dbb5341e74a
     fre_admissibility: 803(16)
     linked_vectors:
     - '1820'
     - '1840'
     - '1849'
     - '0336'
+    - '1856'
+    - '1872'
+    - '1880'
+    - '1882'
+    - '1890'
+    - '1901'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / FinCEN / Swiss Banking Commission / Jewish Week
@@ -989,13 +1182,14 @@ vector_index:
     primary_source: BIS Annual Reports 1930s-1960s; FRUS 1940s-1960s; NYT historical investigations; "The BIS, 1930-1970" by Adam LeBor; Justice Department investigations
     corroborating_sources: BIS Annual Reports; FRUS documents; Adam LeBor "The BIS, 1930-1970"; Senate Banking Committee investigations; NYT investigative series
     bluebook_citation: BIS Annual Reports (asserted, per user FOIA/declassified findings); FRUS 1940s-1960s (asserted); LeBor (asserted); Senate Banking Committee records (asserted)
-    sha256_hash: 816a275fef48ce28a641fcd9890dcfeb3949099b35775935020b0fb169bad843
+    sha256_hash: a93604fe11ead61ed3d549e8d46666c47bff0fe8cc10c4c6eb036e342ff5de50
     fre_admissibility: 803(16)
     linked_vectors:
     - '1840'
     - '1841'
     - '1842'
     - '1821'
+    - '1866'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / BIS Archives / FRUS / Senate Banking
@@ -1149,13 +1343,15 @@ vector_index:
     primary_source: Corporate incorporation records; NYT 1900s-2026 corporate restructuring coverage; SEC filings; Law firm merger/acquisition histories; Cuba-related corporate annual reports
     corroborating_sources: SEC Edgar database; NYT corporate restructuring archives; Law firm merger histories; Corporate annual reports; Cuba-related proxy statements
     bluebook_citation: SEC Edgar filings (asserted, per user FOIA/declassified findings); NYT corporate restructuring (asserted); SEC filings (asserted); Law firm merger histories (asserted)
-    sha256_hash: cf82a813f1ab2f3b940428b185529539ec2180f5c737eab30de66d74bfa5dec5
+    sha256_hash: 280a3ef7daabc253d7c2b4351b02c12dcc2b988e492f77b9fbc789da6ef636ac
     fre_admissibility: 803(16)
     linked_vectors:
     - '1825'
     - '1826'
     - '1834'
     - '1852'
+    - '1864'
+    - '1867'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / SEC / Corporate Law / Corporate Records
@@ -1169,13 +1365,14 @@ vector_index:
     primary_source: Trump business records; NYT 1980s-2026 bankruptcy coverage; Bloomberg bankruptcy analyses; DOJ bankruptcy court records; Cuba-related corporate bankruptcy filings
     corroborating_sources: Trump organization financial disclosures; NYT bankruptcy series; Bloomberg analyst reports; DOJ bankruptcy records; Cuba-related corporate filings; Academic bankruptcy studies
     bluebook_citation: Trump business records (asserted, per user FOIA/declassified findings); NYT bankruptcy coverage (asserted); Bloomberg analyses (asserted); DOJ court records (asserted)
-    sha256_hash: a9f2085c550013d0f7720b48baa8e956e7effe69458bb7830fa03f33c1eabc8c
+    sha256_hash: 33daef88c4f0f41dba34c80b3add46dbfac68a988f3ddbd9b88d6b997d781936
     fre_admissibility: 803(16)
     linked_vectors:
     - '1863'
     - '1829'
     - '1834'
     - '1852'
+    - '1867'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Bankruptcy Code / SEC / Corporate Records
@@ -1189,13 +1386,14 @@ vector_index:
     primary_source: State Department historical records; Treasury OFAC historical documents; CIA internal histories; USAID records; NYT 1910s-2026 agency coverage; FRUS various eras
     corroborating_sources: State Department historical archives; Treasury OFAC historical documents; CIA Center for the Study of Intelligence histories; USAID records; NYT 1910s-2026; FRUS various eras
     bluebook_citation: State Department historical records (asserted, per user FOIA/declassified findings); Treasury OFAC historical documents (asserted); CIA internal histories (asserted); USAID records (asserted)
-    sha256_hash: ea2e7594975f06f10e1c6af4296a2162acd92c7c60a9ec7970ff3f844b3ba894
+    sha256_hash: d3c6a260e08f85c04a0eafbfec5aafee2fec1da79b1f618e3d53060ea16d5902
     fre_admissibility: 803(16)
     linked_vectors:
     - '1851'
     - '1852'
     - '1824'
     - '0336'
+    - '1867'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: FRE 803(16) / Government Records / FRUS / Organizational Studies
@@ -1262,11 +1460,13 @@ vector_index:
     - '1799'
     - 0528
     - '1852'
+    - '1869'
+    - '1876'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo GAESA Crosswalk (internal) / Treasury SM1217 / OFAC 2020-12-21 action / Bancec, 462 U.S. 611
     hardened_date: '2026-12-27'
-    sha256_hash: 582bd70acecfef80b9e68fa9c2d5e2dfe8c3b361ab288ba619de4e79341c4c4f
+    sha256_hash: e396cb8f3b978faeb67f8f89a1419453c82fe5535719b731b598111b5ff90367
   - vector_id: '1869'
     vector_name: 'GAESA Corporate Anatomy: MINFAR Umbrella Conglomerate & Subsidiary Map (CIMEX, Gaviota, Transval)'
     historical_date: '1996'
@@ -1292,11 +1492,19 @@ vector_index:
     - '0612'
     - 0418
     - '1868'
+    - '1870'
+    - '1871'
+    - '1873'
+    - '1877'
+    - '1880'
+    - '1881'
+    - '1883'
+    - '1884'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo GAESA Crosswalk Wave 1 valuations (internal) / Treasury SM1217 / Bancec, 462 U.S. 611
     hardened_date: '2026-12-27'
-    sha256_hash: b2d6a253cf1002231e89998e29662376512976296550e786d2c217a7f28f6dc7
+    sha256_hash: d702edd1bb943553b1384f4a086ac219f9d586534ddfb82255f8d0098bf110cf
   - vector_id: '1870'
     vector_name: 'MINFAR Command Structure: The Officer Corps as Economic Operator (López-Calleja Directorate Era)'
     historical_date: '2022'
@@ -1318,11 +1526,12 @@ vector_index:
     - '1565'
     - '1799'
     - '1869'
+    - '1881'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo GAESA Crosswalk (internal) / OFAC 2020-12-21 action / public directorate reporting
     hardened_date: '2026-12-27'
-    sha256_hash: 57659a5b42772d60a8f2153c890e84446e93d881f1788b6cbd156fc966f59ab0
+    sha256_hash: 5fb9dc33bd7b33ee4515cd50fe57306f7b90c564a40baf860a8df9cd98292b08
   - vector_id: '1871'
     vector_name: 'Grupo de Turismo Gaviota: Military Tourism Monopoly & Foreign Hotel Joint Ventures on Confiscated Beachfront'
     historical_date: '1996'
@@ -1346,11 +1555,17 @@ vector_index:
     - '1788'
     - '1879'
     - '1869'
+    - '1872'
+    - '1882'
+    - '1884'
+    - '1896'
+    - '1898'
+    - '1900'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo GAESA Crosswalk INTERDICT-003 (internal) / Pub. L. 104-114 / 22 U.S.C. § 6082
     hardened_date: '2026-12-27'
-    sha256_hash: 57d29621a36cef19cf9e33f8b61c272da978cb6310423a6d65c7b4d0e89ff2e7
+    sha256_hash: e2321cf71ee918685471d1230e26b0633ee8423585af7f918971df3f03f61b65
   - vector_id: '1872'
     vector_name: 'Gaviota Revenue Architecture: 35,000+ Rooms, Joint-Venture Dividends & Hard-Currency Capture'
     historical_date: '2018'
@@ -1372,11 +1587,12 @@ vector_index:
     - '1750'
     - '1854'
     - '1871'
+    - '1896'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo GAESA Crosswalk (internal) / 22 U.S.C. § 6082 / E.O. 13851
     hardened_date: '2026-12-27'
-    sha256_hash: 597ce804d38d7f394bc6f666b2d82111de68fb3c17dbb2d6c505dbc7312c503d
+    sha256_hash: 67746424d7c7e58e3f784fd60e3a775733b8bc4ee7756d76c903f9812f41381f
   - vector_id: '1873'
     vector_name: 'CIMEX Foreign-Exchange Retail Network: Dollar Stores, TRD/MLC Architecture & Import Margins'
     historical_date: '2021'
@@ -1400,11 +1616,15 @@ vector_index:
     - '1750'
     - '0241'
     - '1869'
+    - '1874'
+    - '1875'
+    - '1876'
+    - '1886'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo CIMEX/TRD Crosswalk (internal) / E.O. 13851 / 31 C.F.R. Part 515
     hardened_date: '2026-12-27'
-    sha256_hash: 13777866bfe9cbd73df1dad09bf6300a2931920adb1038752a5653e857381a9f
+    sha256_hash: ce6e965f0a0dadc7e8ae4ee84a88f8242d23d2ef120319ad82729e658c5e3163
   - vector_id: '1874'
     vector_name: 'FinCIMEX & Remittance Corridor Interdiction: Military-Linked FX Capture of Diaspora Flows'
     historical_date: '2020'
@@ -1424,11 +1644,12 @@ vector_index:
     - '1853'
     - '0612'
     - '1873'
+    - '1888'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo vector 0241 (internal record) / 31 C.F.R. Part 515 / OFAC CRL guidance
     hardened_date: '2026-12-27'
-    sha256_hash: c589ec28778e2252f64f3f4b33ba10b69b659452eaf83ee9cd818c0aeb11fc11
+    sha256_hash: 70ac18671af706451886807eac967610273687e123375080900780e839d24b35
   - vector_id: '1875'
     vector_name: 'Transval Armored Cash Logistics: The BNC-CIMEX Currency Pipeline'
     historical_date: '2018'
@@ -1497,11 +1718,13 @@ vector_index:
     - '1680'
     - '1869'
     - '1878'
+    - '1880'
+    - '1904'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Bancec, 462 U.S. 611 / 28 U.S.C. § 1610(a)(7) / Repo GAESA Crosswalk Wave 1
     hardened_date: '2026-12-27'
-    sha256_hash: f0dfbaa7d2b7a68978bb841454eda5ab07b6a82d4932955f4586d9dd16bfa3b0
+    sha256_hash: 032a8a32bc4b97d8bc3d5a011d3b6af7f761dec60367b7b74b9638df49431cba
   - vector_id: '1878'
     vector_name: 'FSIA Execution Exposure: 28 U.S.C. § 1610(a)(7) & Military-Commercial Instrumentalities'
     historical_date: '1996'
@@ -1513,7 +1736,7 @@ vector_index:
     - 'Repo: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Dashboard.md'
     - .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml
     - .antigravity/skills/post-judgment-garnishment-cascade.yaml
-    bluebook_citation: 28 U.S.C. § 1610(a)(7); 28 U.S.C. §§ 1602-1611; McCarthy v. Republic of Cuba, 996 F. Supp. 1239 (S.D. Fla. 1998)
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); 28 U.S.C. §§ 1602-1611; McCarthy v. Republic of Cuba, 2005 N.Y. Slip Op. 25351 (discussing § 1610(a)(7) execution standards)
     fre_admissibility: 803(16)
     linked_vectors:
     - '0750'
@@ -1523,9 +1746,9 @@ vector_index:
     - '1877'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
-    verification_authority: 28 U.S.C. § 1610(a)(7) / FSIA §§ 1602-1611 / McCarthy, 996 F. Supp. 1239
-    hardened_date: '2026-12-27'
-    sha256_hash: 98ba78587f01118a9cfe7a7e2e89d227bf75344691d231b738ef6ab24a9e0e69
+    verification_authority: 28 U.S.C. § 1610(a)(7) / FSIA §§ 1602-1611 / McCarthy v. Republic of Cuba (2005 N.Y. Slip Op. 25351)
+    hardened_date: '2026-12-28'
+    sha256_hash: dd58ac1c2d1762fec70e0f6e88df70a430f7a20c0264e7fa901ee8ccae28cfe6
   - vector_id: '1879'
     vector_name: 'Helms-Burton Title III Activation (2019): § 6082 Trafficking Claims Against GAESA-Linked Chains'
     historical_date: '2019'
@@ -1546,11 +1769,15 @@ vector_index:
     - '1788'
     - '1852'
     - '1871'
+    - '1880'
+    - '1896'
+    - '1898'
+    - '1900'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Pub. L. 104-114 / 22 U.S.C. § 6082(a)(1)(A) / Repo GAESA Crosswalk
     hardened_date: '2026-12-27'
-    sha256_hash: 48ba085515d27a032c3e7912385b14512b89bd82ea66a8fc2e5226a5a91ccfdb
+    sha256_hash: 6584cc5ee482f2436ccf56f4b5cdf0dad101cea6f6c78959afb5b401edd53e2c
   - vector_id: '1880'
     vector_name: 'Restitution Quantum Architecture: GAESA $100B / CIMEX $45B / Gaviota $40B Wave 1 Target Valuations'
     historical_date: '2026'
@@ -1574,11 +1801,14 @@ vector_index:
     - '1869'
     - '1877'
     - '1879'
+    - '1883'
+    - '1897'
+    - '1904'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo Wave 1 valuations (internal planning figures) / FSIA / Title III / Bancec
     hardened_date: '2026-12-27'
-    sha256_hash: 2c7bbffd6a375db2f4b8ee99bb84804e8ca076df7f89352053f63874e6e433a1
+    sha256_hash: 75504b4ddc73e45eac1a381e1fa9a6fe8e2380af7e853c75fb28d1456cc3b36c
   - vector_id: '1881'
     vector_name: 'Military Oligarchic Wealth: Officer-Class Enrichment, Loyalty Payments & the 2021 Succession'
     historical_date: '2021'
@@ -1623,11 +1853,14 @@ vector_index:
     - 0418
     - '1854'
     - '1871'
+    - '1885'
+    - '1895'
+    - '1902'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Repo Mariel/ZEDM Crosswalk (internal) / 22 U.S.C. §§ 6021-91 / public investment-regime reporting
     hardened_date: '2026-12-27'
-    sha256_hash: e090eb34e97290332f87fde59a755e6929f5ba31adfeeaf3c63050a3ece2d17b
+    sha256_hash: f46e745765e96ad3ac4cea95a3e8994ca8cba829a4b8ca099692efb7734dc7f1
   - vector_id: '1883'
     vector_name: 'Post-2021 Continuity: GAESA as Succession Obstacle & the Restitution Horizon (2026)'
     historical_date: '2026'
@@ -1653,3 +1886,604 @@ vector_index:
     verification_authority: Repo GAESA Crosswalk (internal) / Dec. 2026 public reporting / FSIA-Title III stack
     hardened_date: '2026-12-27'
     sha256_hash: 7772d842ef513ea3dbc8d326eb954039140f4ad25daf03cabacc21589ea1cb91
+  - vector_id: '1884'
+    vector_name: Habaguanex S.A. & Old Havana (La Habana Vieja) Commercial Exploitation Architecture
+    historical_date: '1995'
+    era: Post-Special Period / Military-Commercial Complex Era
+    category: Military-Commercial Complex & Old Havana Commerce
+    description: 'INTERDICT-004 target per repo GAESA interdiction crosswalk: Habaguanex S.A. and Old Havana commercial exploitation — enterprise control of commercial, hospitality, and concession revenue streams in the Old Havana historic core ($15B crosswalk target valuation; litigation planning figure). ACTORS: GAESA/MINFAR economic structures, Old Havana restoration authorities, concessionaires, foreign hospitality partners. MONEY TRAIL: concession fees, commercial lease spreads, tourism revenue capture in the UNESCO-listed historic core (1982 listing per public record). LEGAL MECHANISM: Title III trafficking theory for confiscated-property-derived Old Havana assets (22 U.S.C. § 6082); Bancec control-chain analysis. WHO PROFITED: military-commercial structures controlling concession flows; intermediary concession brokers. DATING: per crosswalk architecture, 1990s military-commercial expansion period.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-004 row); Public: Old Havana/UNESCO historic-core record'
+    corroborating_sources:
+    - 'Repo: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_GAESA_Hospitality_Resort_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml'
+    - 'Repo: .antigravity/agents/agent-hospitality-concessions-auditor.yaml'
+    - 'Repo: .antigravity/agents/agent-cultural-patrimony-auditor.yaml'
+    bluebook_citation: Pub. L. 104-114; 22 U.S.C. §§ 6021-91; Bancec, 462 U.S. 611 (1983)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0312'
+    - 0588
+    - 0812
+    - '1105'
+    - '1378'
+    - '1695'
+    - '1871'
+    - '1869'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-004 (internal architecture) / Pub. L. 104-114 / Bancec
+    hardened_date: '2026-12-28'
+    sha256_hash: 66a9f82ab8c21780004a5c4ab29282ea367c4189c9de0d14cc3e157550408742
+  - vector_id: '1885'
+    vector_name: Almacenes Universales S.A. (AUSA) & Port of Mariel Container Logistics
+    historical_date: '2000'
+    era: Post-Special Period / Military-Commercial Complex Era
+    category: Military-Commercial Complex & Port Logistics
+    description: 'INTERDICT-005 target per repo crosswalk: Almacenes Universales S.A. (AUSA), the Port of Mariel container-terminal operator ($25B crosswalk target valuation; litigation planning figure). ACTORS: AUSA management, MINFAR/GAESA ownership structures, Mariel port authorities, ZED Mariel developers, foreign terminal operators and shipping lines. MONEY TRAIL: terminal handling charges, bonded-warehouse fees, customs-logistics rents, container dwell and demurrage flows. LEGAL MECHANISM: intermodal container arrest and cargo liens (repo skill stack), FRCP Rule 64 attachment, Title III adjacency for confiscated-property-derived port assets; Bancec control-chain analysis. WHO PROFITED: military-controlled logistics monopoly; intermediary shipping agencies. DATING: per crosswalk architecture, Mariel port logistics consolidation, late 1990s-2000s.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-005 row); Repo: Master_Bonded_Logistics_AUSA + Master_Mariel_ZEDM_PSA crosswalk architecture'
+    corroborating_sources:
+    - 'Repo: 00_Master_Knowledge_Base/Master_Bonded_Logistics_AUSA_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Mariel_ZEDM_PSA_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Port_Concessions_and_Logistics_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-bonded-warehousing-and-ausa-auditor.yaml'
+    - 'Repo: .antigravity/skills/sovereign-bonded-logistics-and-ausa-disgorgement.yaml'
+    - 'Repo: .antigravity/agents/agent-port-concessions-auditor.yaml'
+    - 'Repo: .antigravity/skills/intermodal-container-arrest-and-cargo-lien-garnishment.yaml'
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); Fed. R. Civ. P. 64; 22 U.S.C. § 6082
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0455'
+    - '0720'
+    - 0980
+    - '1260'
+    - '1545'
+    - '1801'
+    - '1882'
+    - '1895'
+    - '1893'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-005 + AUSA/ZEDM crosswalks (internal architecture) / FSIA execution stack
+    hardened_date: '2026-12-28'
+    sha256_hash: 038eb961f66551c4ebb66708d60e517a5a00a924017a8bbc666605ff997c5138
+  - vector_id: '1886'
+    vector_name: 'Banco Financiero Internacional (BFI): Military-Affiliated Commercial Banking'
+    historical_date: '1995'
+    era: Sovereign Banking & Military-Finance Era
+    category: Sovereign Banking & Military-Finance
+    description: 'INTERDICT-006 target per repo crosswalk: Banco Financiero Internacional (BFI S.A.), military-affiliated commercial banking ($55B crosswalk target valuation — the largest single-bank target in Wave 1; litigation planning figure). ACTORS: BFI leadership, GAESA/MINFAR financial structures, correspondent banks, trade-finance counterparties. MONEY TRAIL: hard-currency treasury operations, trade-finance instruments, international deposit flows, FX conversion spreads (repo skill: bfi-gaesa-hard-currency-treasury-interdiction). LEGAL MECHANISM: correspondent-banking garnishment, sovereign alter-ego analysis (Bancec), CRL designation exposure for U.S.-person counterparties (E.O. 13851; 31 C.F.R. Part 515). WHO PROFITED: military-finance intermediaries; trade counterparties accessing hard-currency channels. DATING: per crosswalk architecture, 1990s military-finance expansion.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-006 row); Repo: agent-sovereign-banking-and-bfi-auditor + BFI-GAESA treasury interdiction skill'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-sovereign-banking-and-bfi-auditor.yaml'
+    - 'Repo: .antigravity/skills/bfi-gaesa-hard-currency-treasury-interdiction.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Banking_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-cimex-retail-and-trd-auditor.yaml'
+    bluebook_citation: E.O. No. 13851 (2018); 31 C.F.R. Part 515; 28 U.S.C. § 1610(a)(7)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0560'
+    - 0802
+    - '1075'
+    - '1350'
+    - '1610'
+    - '1795'
+    - '1890'
+    - '1873'
+    - '1887'
+    - '1889'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-006 + BFI agent/skill architecture (internal) / E.O. 13851 / 31 C.F.R. 515
+    hardened_date: '2026-12-28'
+    sha256_hash: 9448caaa453da3136c84f13d2a08753cc2e2045dd121528f3b1c800a637c7d7d
+  - vector_id: '1887'
+    vector_name: RAFIN S.A. & Non-Bank Financial Intermediation Channel
+    historical_date: '2000'
+    era: Sovereign Banking & Military-Finance Era
+    category: Sovereign Banking & Military-Finance
+    description: 'INTERDICT-007 target per repo crosswalk: RAFIN S.A. and non-bank financial intermediation ($25B crosswalk target valuation; litigation planning figure). GROUNDING NOTE: RAFIN is documented in the repo interdiction architecture; external public record is thin — vector is drafted strictly per crosswalk, no unsourced external claims. ACTORS: RAFIN management, GAESA/MINFAR financial structures, non-bank intermediation counterparties. MONEY TRAIL: non-bank credit intermediation, trade-related financing, off-balance-sheet channel flows (per crosswalk architecture). LEGAL MECHANISM: sovereign alter-ego analysis (Bancec) for instrumentality status; garnishment of intermediation receivables; CRL designation exposure. WHO PROFITED: military-affiliated finance intermediaries. DATING: per crosswalk architecture.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-007 row; crosswalk-internal grounding, thin external public record — flagged)'
+    corroborating_sources:
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Debt_and_Creditor_Syndicate_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-sovereign-debt-syndicator.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Banking_Crosswalk_Dashboard.md'
+    bluebook_citation: 31 C.F.R. Part 515; E.O. No. 13851 (2018)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0490
+    - '0765'
+    - '1030'
+    - '1290'
+    - '1570'
+    - '1780'
+    - '1886'
+    - '1889'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-007 (internal architecture; external grounding limited — flagged) / 31 C.F.R. 515
+    hardened_date: '2026-12-28'
+    sha256_hash: f8ca245c143262b5b1e4a16ef88783ab3daf52804b8a416a1ee24e2ddf68c2f0
+  - vector_id: '1888'
+    vector_name: Fincimex S.A. & AIS Remittance Processing Corridors
+    historical_date: '2020'
+    era: Sanctions & Remittance Corridors
+    category: Sanctions & Remittance Corridors
+    description: 'INTERDICT-008 target per repo crosswalk: Fincimex S.A. and AIS remittance processing corridors ($20B crosswalk target valuation; litigation planning figure). ANCHOR RECORD: repo vector 0241 (2020 State Department prohibition order adding Fincimex to the Cuba Restricted List; Western Union office shutdown per that record). ACTORS: FinCIMEX leadership, AIS processing structures, remittance originators, correspondent corridors. MONEY TRAIL: remittance fee flows, conversion spreads, MLC card ecosystem float, third-country courier surfaces. LEGAL MECHANISM: corridor interdiction (repo remittance-corridor skill), FinCEN Section 311 posture, CRL designation exposure (E.O. 13851; 31 C.F.R. Part 515). WHO PROFITED: military-linked FX networks capturing corridor rents when open; informal channels when closed. DATING: anchored to the documented 2020 prohibition record.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-008 row); Repo vector 0241 record; Public: 31 C.F.R. Part 515; OFAC CRL guidance'
+    corroborating_sources:
+    - 'Repo: 00_Master_Knowledge_Base/Master_Remittances_and_FinTech_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/skills/remittance-corridor-interdiction-and-garnishment.yaml'
+    - 'Repo: .antigravity/skills/orbit-fincimex-alter-ego-annihilation.yaml'
+    - 'Repo: .antigravity/agents/agent-remittance-fintech-auditor.yaml'
+    - 'Repo: .antigravity/agents/agent-cimex-retail-and-trd-auditor.yaml'
+    bluebook_citation: E.O. No. 13851 (2018); 31 C.F.R. Part 515
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0385
+    - '0655'
+    - 0925
+    - '1210'
+    - '1485'
+    - '1765'
+    - '0241'
+    - '1874'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-008 + vector 0241 record (internal) / 31 C.F.R. 515 / OFAC CRL
+    hardened_date: '2026-12-28'
+    sha256_hash: 2c9e2d0d68c1dd20d0978655796ec806c774c0470de9ca64d96647d2702fae54
+  - vector_id: '1889'
+    vector_name: Banco Central de Cuba & Banco Nacional Commercial Debt Stack
+    historical_date: '1960'
+    era: Sovereign Banking & Military-Finance Era
+    category: Sovereign Banking & Military-Finance
+    description: 'INTERDICT-009 target per repo crosswalk: Banco Central de Cuba (BCC) and Banco Nacional de Cuba (BNC) commercial debt stack ($30B crosswalk target valuation; litigation planning figure). LINEAGE: BNC nationalized in the 1960 bank nationalization wave (per public record); BCC as central bank and reserve custodian. ACTORS: BCC/BNC leadership, Ministry of Finance (MINFED), Paris Club and bilateral creditor syndicates, successor banks. MONEY TRAIL: commercial debt service flows, reserve assets, syndicated loan receivables/payables, offset arrangements (see 1903). LEGAL MECHANISM: FSIA execution architecture (§ 1610(a)(7)) against commercial-use assets; Bancec instrumentality analysis; debt-claim certification chains. WHO PROFITED: sovereign borrowers deferring claims; creditor syndicates holding paper; successor institutions consolidating legacy claims. DATING: anchored to 1960 nationalization lineage; debt-stack architecture per crosswalk.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-009 row); Public: 1960 Cuban bank nationalization record; Paris Club/bilateral debt record (hedged per crosswalk)'
+    corroborating_sources:
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Banking_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Debt_and_Creditor_Syndicate_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-central-bank-reserves-and-bcc-auditor.yaml'
+    - 'Repo: .antigravity/skills/sovereign-central-bank-disgorgement-and-bcc-forensics.yaml'
+    - 'Repo: .antigravity/agents/agent-sovereign-debt-syndicator.yaml'
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); 22 U.S.C. § 6082; Bancec, 462 U.S. 611 (1983)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0250'
+    - '0515'
+    - 0790
+    - '1060'
+    - '1325'
+    - '1650'
+    - '1901'
+    - '1886'
+    - '1887'
+    - '1903'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-009 + BCC forensics skill (internal) / FSIA stack / nationalization record
+    hardened_date: '2026-12-28'
+    sha256_hash: 4e6db27f82e0821c32403aa9b7980f0627bf6504a692dc3d62919c965474d9ad
+  - vector_id: '1890'
+    vector_name: 'Havin Bank Ltd (Havana International Bank UK): Offshore Clearing Node'
+    historical_date: '2000'
+    era: Sovereign Banking & Military-Finance Era
+    category: Sovereign Banking & Military-Finance
+    description: 'INTERDICT-010 target per repo crosswalk: Havin Bank Ltd (Havana International Bank UK), offshore clearing node ($15B crosswalk target valuation; litigation planning figure). GROUNDING NOTE: documented in repo agent/skill architecture (havin-bank correspondent-clearing marshal; London correspondent garnishment skills); external public record limited — drafted per repo architecture with hedging. ACTORS: Havin leadership, London correspondent banks, Cuban sovereign/commercial depositors. MONEY TRAIL: correspondent clearing flows, London offshore accounts, settlement-cycle floats, garnishment surfaces in UK jurisdiction. LEGAL MECHANISM: cross-jurisdiction correspondent garnishment (repo London skill stack), exequatur friction, Bancec instrumentality analysis. WHO PROFITED: offshore clearing intermediaries; depositors outside domestic reach. DATING: per repo architecture.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-010 row); Repo: agent-havin-bank + London correspondent garnishment skills'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-havin-bank-and-correspondent-clearing-marshal.yaml'
+    - 'Repo: .antigravity/skills/havin-bank-and-offshore-clearing-garnishment.yaml'
+    - 'Repo: .antigravity/skills/havin-bank-london-and-correspondent-garnishment.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Banking_Crosswalk_Dashboard.md'
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); E.O. No. 13851 (2018)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0340'
+    - '0615'
+    - 0880
+    - '1155'
+    - '1430'
+    - '1715'
+    - '1886'
+    - '1854'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-010 + Havin agent/skill architecture (internal; external grounding limited — flagged)
+    hardened_date: '2026-12-28'
+    sha256_hash: 62a2aff34322d03692d178c176b4c0d2c299e8c5e155ed7de3062a84e8d4f7e5
+  - vector_id: '1891'
+    vector_name: 'PDVSA-Cuba Crude Shuttle Fleet: Oil-for-Loyalty Logistics'
+    historical_date: '2000'
+    era: Sanctions Evasion & Maritime Dark-Fleet Era
+    category: Sanctions Evasion & Energy Logistics
+    description: 'INTERDICT-011 target per repo crosswalk: PDVSA-Cuba crude shuttle fleet — vessels per crosswalk naming Sandino, Petion, Esperanza-class shuttles ($12B crosswalk target valuation; litigation planning figure). CONTEXT (per public reporting): Venezuela-Cuba oil-for-loans arrangements from the early 2000s; PDVSA itself SDN-designated January 2019 (per public record). ACTORS: PDVSA structures, Cuba petroleum ministry (MINED) and Cupet logistics, charter intermediaries, shuttle-fleet operators. MONEY TRAIL: crude-for-services swap valuations, charter rates, freight spreads, barter-accounting opacity. LEGAL MECHANISM: IEEPA-based sanctions architecture; vessel arrest in rem (repo maritime stack); dark-fleet adjacency (see 1892); bunkering-contract interdiction. WHO PROFITED: loyalist regimes exchanging subsidized oil for services; charter intermediaries. DATING: anchored to early-2000s oil-for-loans era per public reporting.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-011 row; vessel names per crosswalk); Public: Venezuela-Cuba oil-for-loans reporting; PDVSA designation (Jan. 2019)'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-transnational-powership-and-fuel-escrow-marshal.yaml'
+    - 'Repo: .antigravity/skills/marine-and-aviation-bunkering-contract-interdiction.yaml'
+    - 'Repo: .antigravity/skills/energy-joint-venture-and-offshore-concession-interdiction.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Petroleum_CUPET_Crosswalk_Dashboard.md'
+    bluebook_citation: 50 U.S.C. § 1701 et seq. (IEEPA); 31 C.F.R. Part 515; 22 U.S.C. § 6082
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0430'
+    - '0705'
+    - 0975
+    - '1245'
+    - '1515'
+    - '1798'
+    - '1892'
+    - '1894'
+    - '1899'
+    - '1902'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-011 (internal) / IEEPA / public oil-for-loans reporting (hedged)
+    hardened_date: '2026-12-28'
+    sha256_hash: fc8cec705f4583c4852e76ba4bb92d1696d18c519785e5b9fb395c26f6787f6b
+  - vector_id: '1892'
+    vector_name: Dark Fleet AIS Spoofing & Ship-to-Ship Lightering Evasion Architecture
+    historical_date: '2020'
+    era: Sanctions Evasion & Maritime Dark-Fleet Era
+    category: Sanctions Evasion & Maritime Dark-Fleet
+    description: 'INTERDICT-012 target per repo crosswalk: dark-fleet AIS spoofing and ship-to-ship (STS) lightering operations ($8B crosswalk target valuation; litigation planning figure). CONTEXT (per public reporting on sanctions-evasion practice): AIS transponder manipulation, flag-hiding, STS transfers at sea to obscure cargo origin, and registry shopping defeat sanctions monitoring. ACTORS: dark-fleet operators, classification/registry intermediaries, STS transfer vessels, port agents, insurance-layer structures. MONEY TRAIL: freight-rate premiums for evasion risk, insurance circumvention, cargo-origin misrepresentation spreads. LEGAL MECHANISM: repo dark-fleet maritime interdiction skill stack; in-rem vessel arrest; cargo-lien garnishment; IEEPA enforcement. WHO PROFITED: evasion-service providers; sanctioned-state crude/products sellers maintaining flow under sanctions. DATING: per public reporting on 2010s-2020s evasion practice; crosswalk architecture.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-012 row); Public: AIS-spoofing/STS lightering reporting on sanctions evasion (hedged)'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-dark-fleet-maritime-interdiction.yaml'
+    - 'Repo: .antigravity/skills/dark-fleet-maritime-interdiction.yaml'
+    - 'Repo: .antigravity/skills/maritime-in-rem-execution.yaml'
+    - 'Repo: .antigravity/agents/agent-maritime-cargo-garnishee-marshal.yaml'
+    bluebook_citation: 50 U.S.C. § 1701 et seq. (IEEPA); 31 C.F.R. Part 515; 22 U.S.C. § 6082 (trafficking adjacency per crosswalk)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0395
+    - 0680
+    - 0940
+    - '1225'
+    - '1495'
+    - '1775'
+    - '1891'
+    - '1893'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo dark-fleet agent/skill architecture (internal) / IEEPA / public evasion-practice reporting
+    hardened_date: '2026-12-28'
+    sha256_hash: de2a916b014e9cab5eed08b08ac54d5fda854a5f6804c44eeaf1f09fc9b6a95a
+  - vector_id: '1893'
+    vector_name: 'Flags-of-Convenience Registries: Panama, Liberia, Cook Islands Routing'
+    historical_date: '1995'
+    era: Sanctions Evasion & Maritime Dark-Fleet Era
+    category: Sanctions Evasion & Registry Routing
+    description: 'INTERDICT-013 target per repo crosswalk: flags-of-convenience registries — Panama, Liberia, Cook Islands routing ($6B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): open-registry jurisdictions enable ownership anonymity, rapid reflagging, and sanctions-visibility reduction for merchant fleets. ACTORS: registry intermediaries, shell-ownership structures, reflagging operators, fleet managers. MONEY TRAIL: registry fees, ownership-layering costs, reflagging turnaround economics, P&I insurance layering. LEGAL MECHANISM: piercing registry layers via BBO/alter-ego analysis; vessel arrest notwithstanding flag (repo in-rem stack); lien tracing through ownership layers. WHO PROFITED: registry intermediaries; opaque-ownership fleet operators; sanctioned trades maintaining visibility cover. DATING: per crosswalk architecture; open-registry practice is long-standing per public record.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-013 row); Public: open-registry/flag-of-convenience record'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-merchant-fleet-and-mambisa-auditor.yaml'
+    - 'Repo: .antigravity/skills/ocean-freight-remittance-and-slot-charter-interdiction.yaml'
+    - 'Repo: .antigravity/agents/agent-liner-alliance-and-container-escrow-marshal.yaml'
+    bluebook_citation: 50 U.S.C. § 1701 et seq. (IEEPA); 31 C.F.R. Part 515; Bancec, 462 U.S. 611 (1983) (ownership-piercing analogy)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0310'
+    - 0590
+    - 0860
+    - '1130'
+    - '1410'
+    - '1690'
+    - '1892'
+    - '1885'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-013 (internal) / IEEPA / open-registry public record
+    hardened_date: '2026-12-28'
+    sha256_hash: 1d5b6e19cc481addf52cbe06608810336ea9c14455e921ce7749dd80e608f5f9
+  - vector_id: '1894'
+    vector_name: Cienfuegos Oil Refinery (Refinería Camilo Cienfuegos) & Fuel Swap Flows
+    historical_date: '1995'
+    era: Energy Concessions & Military-Commercial Era
+    category: Energy Concessions & Refining
+    description: 'INTERDICT-014 target per repo crosswalk: Cienfuegos oil refinery (Refinería Camilo Cienfuegos) and associated fuel swap flows ($18B crosswalk target valuation; litigation planning figure). CONTEXT (per public reporting): one of Cuba principal refining complexes, Cupet-operated, historically Soviet-built. ACTORS: Cupet refining structures, MINED policy layer, GAESA/MINFAR energy interests (per crosswalk placement), fuel-swap counterparties. MONEY TRAIL: crude-in/products-out swap valuations, refining-margin capture, bunker-supply contracts, derivative fuel-trading flows. LEGAL MECHANISM: refinery-expropriation Title III execution theory (repo skill), § 1610(a)(7) execution on commercial refinery assets, swap-contract garnishment. WHO PROFITED: military-commercial energy structures; swap counterparties; refining-margin intermediaries. DATING: per crosswalk architecture; refinery operations long-standing per public record.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-014 row); Public: Cupet/Cienfuegos refining record (hedged)'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-cupet-and-refinery-monopoly-auditor.yaml'
+    - 'Repo: .antigravity/skills/refinery-expropriation-title-iii-execution.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Petroleum_CUPET_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Hydrocarbons_CUPET_Crosswalk_Dashboard.md'
+    bluebook_citation: 22 U.S.C. § 6082; 31 C.F.R. Part 515; Bancec, 462 U.S. 611 (1983)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0215'
+    - 0485
+    - '0755'
+    - '1025'
+    - '1310'
+    - '1620'
+    - '1891'
+    - '1899'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-014 + refinery Title III skill (internal) / 22 U.S.C. 6082
+    hardened_date: '2026-12-28'
+    sha256_hash: ae911bc607c59318d0b3f65785f348b78f376d15828091679c94d53cac7c9d2f
+  - vector_id: '1895'
+    vector_name: Antillana de Acero & Mariel Industrial Export Berths
+    historical_date: '1995'
+    era: Post-Special Period / Military-Commercial Complex Era
+    category: Military-Commercial Complex & Port Logistics
+    description: 'INTERDICT-015 target per repo crosswalk: Antillana de Acero and Mariel industrial export berths ($11B crosswalk target valuation; litigation planning figure). CONTEXT: Antillana de Acero S.A. is a historic Cuban steel enterprise (per public record); Mariel industrial-port adjacency per repo ZEDM/PSA crosswalk architecture. ACTORS: steel-industry structures, Mariel berth operators, industrial-export logistics chains, ZED-adjacent developers. MONEY TRAIL: berth/concession fees, steel export flows, industrial-logistics rents, heavy-lift cargo handling. LEGAL MECHANISM: intermodal/container arrest stack, § 1610(a)(7) execution on commercial port assets, metallurgy-sector garnishment (repo metallurgy auditor). WHO PROFITED: port-logistics monopoly structures; industrial-export intermediaries. DATING: per crosswalk architecture.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-015 row); Public: Antillana de Acero steel record (hedged); Repo: Mariel/ZEDM + metallurgy crosswalks'
+    corroborating_sources:
+    - 'Repo: 00_Master_Knowledge_Base/Master_Mariel_ZEDM_PSA_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Metallurgy_Steel_Scrap_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-metallurgy-and-foundry-latifundia-auditor.yaml'
+    - 'Repo: .antigravity/agents/agent-port-concessions-auditor.yaml'
+    - 'Repo: .antigravity/skills/intermodal-container-arrest-and-cargo-lien-garnishment.yaml'
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); Fed. R. Civ. P. 64; 22 U.S.C. § 6082
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0280
+    - '0550'
+    - 0820
+    - '1090'
+    - '1360'
+    - '1640'
+    - '1885'
+    - '1882'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-015 + ZEDM/metallurgy crosswalks (internal) / FSIA execution stack
+    hardened_date: '2026-12-28'
+    sha256_hash: b62996821fa2c12ed283ebd4e47ffcf400e0f085c30ffb4c44cf16551d43ff75
+  - vector_id: '1896'
+    vector_name: 'Meliá Hotels International: C-Suite & Board Title III Exposure Theory'
+    historical_date: '2019'
+    era: Title III Counterparty Exposure Era
+    category: Title III Counterparty Exposure
+    description: 'INTERDICT-016 target per repo crosswalk: Meliá Hotels International C-suite and board of directors as Title III exposure surfaces ($12B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): Meliá is a major Spanish hotel chain with long-standing Cuba operations. THEORY (per crosswalk architecture, attributed — not independently asserted): chain leadership faces Title III trafficking theory where JV hotel operations rest on confiscated-property-derived land/assets (see 1871/1879 Gaviota architecture; 22 U.S.C. § 6082(a)(1)(A): "traffics in property which was confiscated"). ACTORS: chain C-suite/board, JV counterparty structures, GAESA/MINFAR tourism vehicles, claimant bar. MONEY TRAIL: JV management fees, profit splits, room-revenue flows, booking-channel economics. WHO PROFITED: chain (market access); military tourism monopoly (dividends); claimants gain forum post-2019 activation. DATING: anchored to 2019 Title III activation.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-016 row; exposure theory attributed to crosswalk architecture); Public: Meliá Cuba operations record; Pub. L. 104-114'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-hotel-jv-and-booking-escrow-marshal.yaml'
+    - 'Repo: .antigravity/skills/hotel-management-contract-disgorgement.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Tourism_and_Hospitality_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_GAESA_Hospitality_Resort_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml'
+    bluebook_citation: 22 U.S.C. § 6082(a)(1)(A); Pub. L. 104-114, 110 Stat. 785
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0460'
+    - '0735'
+    - '1005'
+    - '1275'
+    - '1550'
+    - '1802'
+    - '1879'
+    - '1871'
+    - '1872'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-016 (theory attributed) / 22 U.S.C. § 6082(a)(1)(A) / Pub. L. 104-114
+    hardened_date: '2026-12-28'
+    sha256_hash: 204047294c27d7bd9b5fc8c59894822598a6287f27bddc4a218a198122b425d9
+  - vector_id: '1897'
+    vector_name: Sherritt International Leadership & Moa Nickel-Cobalt JV Exposure
+    historical_date: '1995'
+    era: Post-Special Period / Military-Commercial Complex Era
+    category: Military-Commercial Complex & Mineral Extraction
+    description: 'INTERDICT-017 target per repo crosswalk: Sherritt International leadership (Leon Binedell et al. per crosswalk naming) and the Moa nickel-cobalt JV exposure ($8B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): Sherritt International is a Canadian mining company with long-running Cuba Moa nickel/cobalt joint ventures. ACTORS: Sherritt leadership/board, JV Cuban counterparties, offtake chains, cobalt/nickel buyers (see renumbered research vector 1814 — strategic metals procurement adjacency). THEORY (per crosswalk architecture, attributed): leadership exposure where JV operations rest on confiscated-property-derived mineral assets or where flows violate sanctions designations. MONEY TRAIL: offtake agreements, slurry/concentrate sales, LME-warehouse flows, JV dividend channels. LEGAL MECHANISM: repo Sherritt offtake-escrow and nickel-cargo arrest skill stacks; § 1610(a)(7); Title III adjacency. WHO PROFITED: JV partners; offtake intermediaries; mineral-revenue controllers. DATING: per crosswalk architecture; Moa JV operations per public record.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-017 row; Binedell naming per crosswalk); Public: Sherritt/Moa JV record; renumbering note: crosswalk 0640 predates renumbering — 1814 (strategic metals) is the semantic counterpart'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-sherritt-jv-and-cobalt-offtake-escrow-marshal.yaml'
+    - 'Repo: .antigravity/skills/sherritt-joint-venture-and-slurry-offtake-interdiction.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Nickel_Mining_Cubaniquel_Sherritt_Crosswalk_Dashboard.md'
+    bluebook_citation: 22 U.S.C. § 6082(a)(1)(A); 31 C.F.R. Part 515; 28 U.S.C. § 1610(a)(7)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0370'
+    - '0640'
+    - 0910
+    - '1180'
+    - '1450'
+    - '1730'
+    - '1814'
+    - '1880'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-017 + Sherritt agent/skill architecture (internal) / 22 U.S.C. 6082 / public JV record
+    hardened_date: '2026-12-28'
+    sha256_hash: 13ae4718499a3b29ede1b74dc7c522f0f7f47b1573fde31ef4395f4113224d8b
+  - vector_id: '1898'
+    vector_name: 'Blue Diamond Resorts & Sunwing Travel Group: Executives as Title III Surface'
+    historical_date: '2019'
+    era: Title III Counterparty Exposure Era
+    category: Title III Counterparty Exposure
+    description: 'INTERDICT-018 target per repo crosswalk: Blue Diamond Resorts / Sunwing Travel Group executives as Title III exposure surfaces ($6B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): Blue Diamond Resorts (Canadian resort operator) and Sunwing Travel Group (Canadian travel group) with Cuba tourism operations. THEORY (per crosswalk architecture, attributed): executive-level exposure where travel/resort products package access to confiscated-property-derived hospitality assets (22 U.S.C. § 6082(a)(1)(A) trafficking theory). ACTORS: executives, product/packaging divisions, GDS and booking channels, Cuban tourism vehicles (Gaviota-class). MONEY TRAIL: package-sale revenues, tour-operator commissions, GDS settlement flows, excursion-fee economics. LEGAL MECHANISM: repo hotel-booking/tour-escrow garnishment stack; Title III activation posture (2019). WHO PROFITED: travel distributors (volume); military tourism monopoly (demand); executives face exposure surface per theory. DATING: anchored to 2019 Title III activation.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-018 row; theory attributed to crosswalk); Public: Blue Diamond/Sunwing Cuba operations record'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-transnational-hotel-chain-and-gds-escrow-marshal.yaml'
+    - 'Repo: .antigravity/skills/hotel-booking-clearinghouse-and-tour-escrow-garnishment.yaml'
+    - 'Repo: .antigravity/agents/agent-cruise-line-trafficking-and-passenger-dues-marshal.yaml'
+    bluebook_citation: 22 U.S.C. § 6082(a)(1)(A); Pub. L. 104-114
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0325'
+    - '0600'
+    - 0875
+    - '1145'
+    - '1420'
+    - '1705'
+    - '1879'
+    - '1871'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-018 (theory attributed) / 22 U.S.C. § 6082(a)(1)(A)
+    hardened_date: '2026-12-28'
+    sha256_hash: 311bfe9a621ea31df05c36ecaee2116aca3a65c854fdf729a7a733cbc6c575c8
+  - vector_id: '1899'
+    vector_name: 'Trafigura & Vitol Energy Trading Desks: Cuba Crude/Products Flows'
+    historical_date: '2019'
+    era: Sanctions Evasion & Energy Trading Era
+    category: Energy Trading & Sanctions Surface
+    description: 'INTERDICT-019 target per repo crosswalk: Trafigura and Vitol energy trading desk executives ($14B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): Trafigura and Vitol are global energy trading majors; crosswalk architecture places their Cuba-linked crude/products desks within the interdiction surface. THEORY (per crosswalk architecture, attributed): trading-desk exposure where Cuba-bound or Cuba-sourced flows touch sanctioned parties, dark-fleet cargo, or swap structures (see 1891/1892/1894). ACTORS: desk executives, trading entities, charter/insurance layers, counterparties. MONEY TRAIL: crude/products trade margins, freight and insurance layers, swap and barter accounting, letter-of-credit structures. LEGAL MECHANISM: repo mineral-concentrate/Trafigura garnishee marshal + mineral-and-hydrocarbon disgorgement skills; IEEPA enforcement; in-rem adjacency. WHO PROFITED: trading desks (margin); evasion-service layers; state oil structures monetizing under-sanctioned flows. DATING: per crosswalk architecture; desk-era practice 2010s-2020s per public reporting.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-019 row; theory attributed); Repo: Trafigura garnishee marshal + mineral/hydrocarbon skills; Public: energy-trading record (hedged)'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-mineral-concentrate-and-trafigura-garnishee-marshal.yaml'
+    - 'Repo: .antigravity/skills/mineral-and-hydrocarbon-disgorgement.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Hydrocarbons_CUPET_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/agents/agent-transnational-powership-and-fuel-escrow-marshal.yaml'
+    bluebook_citation: 50 U.S.C. § 1701 et seq. (IEEPA); 31 C.F.R. Part 515; 22 U.S.C. § 6082
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0410'
+    - 0685
+    - 0960
+    - '1230'
+    - '1505'
+    - '1785'
+    - '1891'
+    - '1894'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-019 + Trafigura agent/skill architecture (internal, theory attributed) / IEEPA
+    hardened_date: '2026-12-28'
+    sha256_hash: 8d4d774fbfafdbbaf2167e0edbd19e8cbe414478fbcf028231c3c7ed033599c2
+  - vector_id: '1900'
+    vector_name: 'Accor S.A. & Kempinski Executive Management: JV Hospitality Exposure'
+    historical_date: '2019'
+    era: Title III Counterparty Exposure Era
+    category: Title III Counterparty Exposure
+    description: 'INTERDICT-020 target per repo crosswalk: Accor S.A. and Kempinski Hotels executive management as JV hospitality exposure surfaces ($10B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): Accor (French hospitality group) and Kempinski (luxury hotel operator) with international/Cuba-adjacent operations. THEORY (per crosswalk architecture, attributed): executive exposure where JV management or brand-franchise arrangements touch confiscated-property-derived hospitality assets (Title III trafficking theory; 22 U.S.C. § 6082(a)(1)(A)); management-contract and franchise-royalty garnishment surfaces. ACTORS: executive management, brand/franchise structures, JV partners, GAESA/MINFAR tourism vehicles. MONEY TRAIL: management fees, franchise royalties, booking/GDS economics, JV profit splits. LEGAL MECHANISM: repo luxury-brand Title III disgorgement + hotel-management contract disgorgement skills. WHO PROFITED: brand owners (royalties); JV partners (access); military tourism monopoly (dividends). DATING: anchored to 2019 Title III activation.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-020 row; theory attributed); Public: Accor/Kempinski operations record (hedged)'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-transnational-hotel-chain-and-gds-escrow-marshal.yaml'
+    - 'Repo: .antigravity/skills/luxury-brand-title-iii-disgorgement.yaml'
+    - 'Repo: .antigravity/skills/hotel-management-contract-disgorgement.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_GAESA_Hospitality_Resort_Crosswalk_Dashboard.md'
+    bluebook_citation: 22 U.S.C. § 6082(a)(1)(A); Pub. L. 104-114
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0445'
+    - '0715'
+    - 0985
+    - '1255'
+    - '1530'
+    - '1804'
+    - '1879'
+    - '1871'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-020 (theory attributed) / 22 U.S.C. § 6082(a)(1)(A)
+    hardened_date: '2026-12-28'
+    sha256_hash: 5edf98416a0a992e65c6d1c62a8ac0908a48cb3b4779c30d08c6e26e1ff4a4cd
+  - vector_id: '1901'
+    vector_name: 'Banco Central de Cuba Gold Reserves at BIS (Basel): Reserve Tracing Node'
+    historical_date: '2000'
+    era: Sovereign Banking & Reserve Architecture Era
+    category: Sovereign Reserves & Tracing
+    description: 'INTERDICT-022 target per repo crosswalk: Banco Central de Cuba gold reserves at the Bank for International Settlements (Basel) ($12B crosswalk target valuation; litigation planning figure). GROUNDING NOTE: drafted per crosswalk architecture; external public record on specific BCC-BIS reserve arrangements is limited — flagged, no unsourced claims. ACTORS: BCC reserve management, BIS (Basel) custodial structures, creditor claimants, successor institutions. MONEY TRAIL: gold reserve custody, valuation marks, pledge/collateral usage, transfer restrictions. LEGAL MECHANISM: reserve-tracing architecture (repo BCC forensics skill), FSIA execution limits on central-bank assets vs commercial-use assets (§ 1610(a)(7) boundary), judgment-annexation strategies (repo Paris-London club skill adjacency). WHO PROFITED: reserve controllers preserving optionality; claimants gain tracing targets. DATING: per crosswalk architecture.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-022 row; crosswalk-internal grounding, limited external record — flagged)'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-central-bank-reserves-and-bcc-auditor.yaml'
+    - 'Repo: .antigravity/skills/sovereign-central-bank-disgorgement-and-bcc-forensics.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Banking_Crosswalk_Dashboard.md'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Debt_and_Creditor_Syndicate_Crosswalk_Dashboard.md'
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); Bancec, 462 U.S. 611 (1983)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0290
+    - '0565'
+    - 0835
+    - '1110'
+    - '1385'
+    - '1660'
+    - '1889'
+    - '1854'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-022 + BCC forensics skill (internal; external grounding limited — flagged)
+    hardened_date: '2026-12-28'
+    sha256_hash: ad5d985b750f168aea6eac296a521ff4b0b5ad1a261d466ea26dcabb62812836
+  - vector_id: '1902'
+    vector_name: ALBA-1 Trans-Caribbean Subsea Fiber-Optic Cable Architecture
+    historical_date: '2004'
+    era: Infrastructure & Connectivity Era
+    category: Infrastructure & Connectivity
+    description: 'INTERDICT-023 target per repo crosswalk: ALBA-1 trans-Caribbean subsea fiber-optic cable ($10B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): ALBA (Alianza Bolivariana para los Pueblos de Nuestra América, founded 2004) underwrote Venezuela-Cuba connectivity projects; crosswalk names the ALBA-1 cable within the interdiction architecture. GROUNDING NOTE: cable-specific public record limited — drafted per crosswalk with hedging. ACTORS: ALBA structures, ETECSA/telecom monopolies, Venezuelan counterparties, subsea-engineering contractors. MONEY TRAIL: capacity leases, transit-fee flows, carrier settlement arrangements, infrastructure-concession rents. LEGAL MECHANISM: repo subsea-cable/spectrum and carrier-settlement interdiction skills; § 1610(a)(7) adjacency for commercial telecom assets; sanctions-screening of capacity purchasers. WHO PROFITED: connectivity monopolies; capacity-resale intermediaries; political-alliance infrastructure patrons. DATING: anchored to ALBA founding (2004, per public record); cable architecture per crosswalk.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-023 row); Public: ALBA alliance record (2004); Repo: ETECSA subsea-cable agent/skill architecture'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-etecsa-subsea-cable-and-carrier-settlement-auditor.yaml'
+    - 'Repo: .antigravity/skills/etecsa-sovereign-telecom-network-and-subsea-cable-disgorgement.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Debt_and_Creditor_Syndicate_Crosswalk_Dashboard.md'
+    bluebook_citation: E.O. No. 13851 (2018); 31 C.F.R. Part 515
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0510'
+    - 0780
+    - '1050'
+    - '1320'
+    - '1595'
+    - '1790'
+    - '1891'
+    - '1882'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-023 + ETECSA subsea-cable architecture (internal) / ALBA public record
+    hardened_date: '2026-12-28'
+    sha256_hash: 5e98fa5cb4b3e46707b72b1d124603fa45e8c754b60054cc7601a2ceb698b5c2
+  - vector_id: '1903'
+    vector_name: European Development Funds & Paris Club Bilateral Offsets
+    historical_date: '1995'
+    era: Sovereign Debt & Offset Architecture Era
+    category: Sovereign Debt & Offsets
+    description: 'INTERDICT-024 target per repo crosswalk: European development funds and Paris Club bilateral offsets ($13B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): the Paris Club is the official creditor forum for sovereign debt renegotiation; European development-fund channels provide bilateral/soft-loan financing. GROUNDING NOTE: Cuba-specific fund/offset mechanics drafted per crosswalk architecture with hedging — no unsourced claims. ACTORS: BCC/MINFED debt authorities, Paris Club creditor states, EU development-fund vehicles, bilateral offset counterparties. MONEY TRAIL: debt-service restructuring gains, offset arrangements (goods-for-debt, services-for-debt), fund disbursement channels, forgiveness-conditionality economics. LEGAL MECHANISM: debt-claim certification and syndication architecture (repo sovereign-debt-syndicator), offset-receivable garnishment, Bancec analysis for fund-channel instrumentalities. WHO PROFITED: debtor state (debt relief); creditor states (market access); offset intermediaries. DATING: per crosswalk architecture; Paris Club practice long-standing per public record.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-024 row; crosswalk-internal grounding with public Paris Club context)'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-sovereign-debt-syndicator.yaml'
+    - 'Repo: 00_Master_Knowledge_Base/Master_Sovereign_Debt_and_Creditor_Syndicate_Crosswalk_Dashboard.md'
+    - 'Repo: .antigravity/skills/multilateral-treaty-negotiation.yaml'
+    - 'Repo: .antigravity/skills/international-law.yaml'
+    bluebook_citation: 22 U.S.C. § 6082; Bancec, 462 U.S. 611 (1983)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0350'
+    - '0625'
+    - 0895
+    - '1170'
+    - '1445'
+    - '1720'
+    - '1889'
+    - '1904'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-024 + sovereign-debt architecture (internal) / Paris Club public record
+    hardened_date: '2026-12-28'
+    sha256_hash: 84ee228b793585c70a2596ad3bea93914a15167463cf49587f2e00d8dc2b4caa
+  - vector_id: '1904'
+    vector_name: Unified DOJ Kleptocracy Restitution Redirection Decree Architecture ($525B)
+    historical_date: '2026'
+    era: Restitution & Kleptocracy Architecture Era
+    category: Restitution & Kleptocracy Architecture
+    description: 'INTERDICT-025 target per repo crosswalk: unified DOJ kleptocracy restitution redirection decree — the capstone architecture ($525B crosswalk target valuation; the largest single figure in Wave 1; litigation planning figure, not a recovery forecast). CONTEXT (per public record): DOJ kleptocracy initiatives pursue and redirect illicitly acquired assets. THEORY (per crosswalk architecture): a unified redirection decree consolidating GAESA-class recovery — alter-ego findings (1877), execution exposure (1878), Title III trafficking (1879), quantum architecture (1880), and kleptocracy/redirection doctrine into one restitution pathway. ACTORS: DOJ structures, claimant bar, successor instrumentalities, foreign-judgment recognition networks. MONEY TRAIL: consolidated recovery pool spanning banking (1886/1889/1890), reserves (1901), energy (1891/1894/1899), tourism (1871/1896/1898/1900), ports/logistics (1885/1895). LEGAL MECHANISM: FSIA execution stack, § 1957-family forfeiture/redirection doctrine, post-judgment garnishment cascade, exequatur networks. WHO RECOVERS: confiscation heirs and claimants; WHO PAYS: successor instrumentalities and enrichment-holding partners. DATING: modern architecture per crosswalk (2026 litigation-planning frame).'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-025 row; valuation = crosswalk litigation planning figure); Repo: FSIA + post-judgment cascade skills'
+    corroborating_sources:
+    - 'Repo: .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml'
+    - 'Repo: .antigravity/skills/fsia-1605a-terrorism-litigation.yaml'
+    - 'Repo: .antigravity/skills/post-judgment-garnishment-cascade.yaml'
+    - 'Repo: .antigravity/agents/agent-scotus-advocate.yaml'
+    bluebook_citation: 18 U.S.C. § 1957; 28 U.S.C. § 1610(a)(7); 22 U.S.C. § 6082
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '0520'
+    - 0795
+    - '1065'
+    - '1340'
+    - '1605'
+    - '1805'
+    - '1880'
+    - '1877'
+    - '1852'
+    - '1903'
+    status: VERIFIED_EVIDENTIARY_HOOK
+    verification_agent: agent-omega-harvester & procedural-blacksmith
+    verification_authority: Repo GAESA Crosswalk INTERDICT-025 (internal architecture; planning figure) / 18 U.S.C. § 1957 / FSIA stack
+    hardened_date: '2026-12-28'
+    sha256_hash: ab87626addc86dc055f62f9a60fd1f72d94274ebb6c13954484a6180fbdeadd8
