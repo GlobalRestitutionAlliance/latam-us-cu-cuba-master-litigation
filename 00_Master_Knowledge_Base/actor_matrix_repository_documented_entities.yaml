@@ -1,0 +1,160 @@
+repository_documented_entities:
+  title: 'Tier-2 Registry: Repository-Documented Entities Absent From Vector Prose'
+  amended: '2026-12-27'
+  amendment_authority: 'Operator directive (user, direct): tiered traceability replaces the strict prose-only exclusion that misfired on GAESA-class entities.'
+  rule: 'TIER 1 (prose-traceable): mentioned in >=1 vector prose -> matrix row with vector_ids. TIER 2 (repo-documented): real entity documented in repo evidence files (crosswalks, agent/skill definitions, dashboards) but absent from vector prose -> matrix row with traceability_tier=2, repository_sources, relational_vector_ids (verified mappings). TIER 3 (forbidden): entities supported by NEITHER corpus prose NOR in-repo documentation must never be added. Inclusion is never an assertion of guilt.'
+  entities:
+  - entity: GAESA (Grupo de Administracion Empresarial S.A.)
+    category: STATE_ENTERPRISE_CUBA
+    what_it_is: 'Cuban military (MINFAR) economic conglomerate: tourism (Gaviota), dollar retail/imports (CIMEX), armored cash logistics (Transval), construction, oil distribution. Wave 1 target #1 per repo crosswalk.'
+    traceability_tier: 2
+    repository_sources:
+    - .antigravity/agents/agent-agroforestry-and-export-crops-auditor.yaml
+    - .antigravity/agents/agent-alimport-and-food-monopoly-auditor.yaml
+    - .antigravity/agents/agent-alimport-and-food-procurement-auditor.yaml
+    - .antigravity/agents/agent-almest-real-estate-and-gaesa-construction-auditor.yaml
+    - .antigravity/agents/agent-automotive-fleet-and-rental-auditor.yaml
+    - .antigravity/agents/agent-bonded-warehousing-and-ausa-auditor.yaml
+    - .antigravity/agents/agent-bucanero-and-brewing-monopoly-auditor.yaml
+    - .antigravity/agents/agent-cacsa-and-civil-aviation-auditor.yaml
+    - .antigravity/agents/agent-caribbean-drydock-and-asticar-shipyard-auditor.yaml
+    - .antigravity/agents/agent-cement-building-materials-auditor.yaml
+    - .antigravity/agents/agent-cimex-retail-and-trd-auditor.yaml
+    - .antigravity/agents/agent-colon-free-zone-and-pos-escrow-marshal.yaml
+    - .antigravity/agents/agent-commercial-brewing-and-beverage-auditor.yaml
+    - .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml
+    - .antigravity/agents/agent-correspondent-banking-garnishee-marshal.yaml
+    relational_vector_ids:
+    - 0528
+    - '0731'
+    - 0892
+    - '1140'
+    - '1422'
+    - '1680'
+    - 0480
+    - '0750'
+    - '1020'
+    - '1295'
+    - '1565'
+    - '1799'
+    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    relational_vectors_missing_from_corpus: []
+    legal_mechanisms:
+    - Bancec alter-ego doctrine (462 U.S. 611); 28 U.S.C. § 1610(a)(7) execution on military commercial instrumentalities.
+    - Global Magnitsky E.O. 13818 OFAC designation package; worldwide freeze on personal luxury real estate, Swiss accounts, and yacht charters.
+    target_valuation:
+    - $100,000,000,000.00
+    - $15,000,000,000.00
+  - entity: Grupo de Turismo Gaviota
+    category: STATE_ENTERPRISE_CUBA
+    what_it_is: GAESA-owned tourism joint-venture resort monopoly (35,000+ hotel rooms per repo crosswalk); Helms-Burton Title III disgorgement target.
+    traceability_tier: 2
+    repository_sources:
+    - .antigravity/agents/agent-automotive-fleet-and-rental-auditor.yaml
+    - .antigravity/agents/agent-aviation-fleet-marshal.yaml
+    - .antigravity/agents/agent-cacsa-and-civil-aviation-auditor.yaml
+    - .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml
+    - .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml
+    - .antigravity/agents/agent-gaviota-tourism-monopoly-auditor.yaml
+    - .antigravity/agents/agent-hospitality-concessions-auditor.yaml
+    - .antigravity/agents/agent-hotel-jv-and-booking-escrow-marshal.yaml
+    - .antigravity/agents/agent-lloyds-broker-and-claims-garnishee-marshal.yaml
+    - .antigravity/agents/agent-registry.yaml
+    - .antigravity/skills/bfi-gaesa-hard-currency-treasury-interdiction.yaml
+    - .antigravity/skills/core-jurisprudential-pillars-and-precedent-hardening.yaml
+    - .antigravity/skills/gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement.yaml
+    - .antigravity/skills/gaviota-sovereign-tourism-veil-piercing.yaml
+    - .antigravity/skills/helms-burton-title-iii-hotel-management-interdiction.yaml
+    relational_vector_ids:
+    - 0418
+    - '0670'
+    - 0915
+    - '1204'
+    - '1492'
+    - '1788'
+    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    relational_vectors_missing_from_corpus: []
+    legal_mechanisms:
+    - Helms-Burton Title III (22 U.S.C. § 6082) disgorgement on 35,000+ hotel rooms operated with foreign chains on confiscated land.
+    target_valuation:
+    - $40,000,000,000.00
+  - entity: CIMEX (Inversiones y Servicios Comerciales, S.A.)
+    category: STATE_ENTERPRISE_CUBA
+    what_it_is: 'GAESA-affiliated foreign-currency retail/import network; dollar pipeline target. Note: FinCIMEX (separate Cuban state FX enterprise) IS prose-mentioned in vector 0241 and carries a Tier-1 row.'
+    traceability_tier: 2
+    repository_sources:
+    - .antigravity/agents/agent-cimex-retail-and-trd-auditor.yaml
+    - .antigravity/agents/agent-colon-free-zone-and-pos-escrow-marshal.yaml
+    - .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml
+    - .antigravity/agents/agent-correspondent-banking-garnishee-marshal.yaml
+    - .antigravity/agents/agent-cupet-and-refinery-monopoly-auditor.yaml
+    - .antigravity/agents/agent-energy-infrastructure-auditor.yaml
+    - .antigravity/agents/agent-mcv-comercial-and-cimex-automotive-auditor.yaml
+    - .antigravity/agents/agent-oil-tanker-and-bunkering-escrow-marshal.yaml
+    - .antigravity/agents/agent-petroleum-concessions-garnishee-marshal.yaml
+    - .antigravity/agents/agent-registry.yaml
+    - .antigravity/agents/agent-remittance-fintech-auditor.yaml
+    - .antigravity/agents/agent-sanctions-interdictor.yaml
+    - .antigravity/agents/agent-sovereign-retail-monopoly-auditor.yaml
+    - .antigravity/agents/agent-suchel-consumer-chemicals-and-detergent-auditor.yaml
+    - .antigravity/agents/agent-transnational-precedent-and-exequatur-marshal.yaml
+    relational_vector_ids:
+    - '0612'
+    - 0845
+    - '1021'
+    - '1334'
+    - '1589'
+    - '1750'
+    - 0385
+    - '0655'
+    - 0925
+    - '1210'
+    - '1485'
+    - '1765'
+    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    relational_vectors_missing_from_corpus: []
+    legal_mechanisms:
+    - FRCP Rule 64 Prejudgment Attachment & Constructive Trust on retail foreign currency flows and armored logistics fleet.
+    - Interception of Western Union corridors, AIS debit card reserves, and 30%+ exchange conversion surcharge accounts.
+    target_valuation:
+    - $20,000,000,000.00
+    - $45,000,000,000.00
+  - entity: Transval (armored transport)
+    category: CORPORATION_COMMERCIAL_INDUSTRIAL
+    what_it_is: GAESA-linked armored cash logistics arm of the CIMEX currency pipeline.
+    traceability_tier: 2
+    repository_sources:
+    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml
+    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix_Dashboard.md
+    - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Dashboard.md
+    - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv
+    relational_vector_ids: []
+    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    relational_vectors_missing_from_corpus: []
+    legal_mechanisms: []
+    target_valuation: []
+  - entity: MINFAR (Ministerio de las Fuerzas Armadas Revolucionarias)
+    category: GOVERNMENT_CUBA
+    what_it_is: Cuban Revolutionary Armed Forces ministry; GAESA parent; the military-commercial structure at the center of the restitution/alter-ego theory.
+    traceability_tier: 2
+    repository_sources:
+    - .antigravity/agents/agent-almest-real-estate-and-gaesa-construction-auditor.yaml
+    - .antigravity/agents/agent-defense-industry-auditor.yaml
+    - .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml
+    - .antigravity/skills/almest-real-estate-monopoly-and-gaesa-construction-disgorgement.yaml
+    - .antigravity/skills/bfi-gaesa-hard-currency-treasury-interdiction.yaml
+    - .antigravity/skills/gaesa-commercial-retail-and-mlc-disgorgement.yaml
+    - .antigravity/skills/gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement.yaml
+    - .antigravity/skills/gaviota-sovereign-tourism-veil-piercing.yaml
+    - .antigravity/skills/mcv-comercial-monopoly-and-automotive-disgorgement.yaml
+    - .antigravity/skills/sovereign-tourism-monopoly-and-gaviota-disgorgement.yaml
+    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml
+    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix_Dashboard.md
+    - 00_Master_Knowledge_Base/Master_Almest_Bouygues_RealEstate_Crosswalk_Dashboard.md
+    - 00_Master_Knowledge_Base/Master_Almest_Bouygues_RealEstate_Crosswalk_Matrix.csv
+    - 00_Master_Knowledge_Base/Master_Banking_BNC_BFI_Crosswalk_Dashboard.md
+    relational_vector_ids: []
+    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    relational_vectors_missing_from_corpus: []
+    legal_mechanisms: []
+    target_valuation: []
