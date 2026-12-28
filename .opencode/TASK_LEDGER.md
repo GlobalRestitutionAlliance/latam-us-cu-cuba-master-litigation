@@ -12,4 +12,10 @@ Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA 
 - [x] Regenerate content-hash manifest for 10 shard files
 - [x] Commit + push reconciliation — `fa254a1`, pushed to origin/main
 - [x] PHENOMENA addendum resolution section + registry status update + manifest hashes refreshed
-- [ ] Operator action: rotate GRA token (plaintext in .git/config remote URL)
+- [x] Operator revoked exposed GRA token via GitHub UI (2026-12-27)
+- [x] Plaintext token stripped from .git/config remote URL; gh keyring + GCM wired; dead GRA keyring entry purged
+- [x] New R03LV1S PAT stored in gh keyring (encrypted); documented in local registry (C:\Users\User\.config\opencode\CREDENTIALS_AND_AUTHORITY.md — never committed)
+- [x] Authority protocol codified: global AGENTS.md, ~/.gemini/GEMINI.md, W:\Legal\AGENTS.md + GEMINI.md (user-direct confirmation; triple authorization; account separation)
+- [x] Verified platform-enforced separation: R03LV1S push:false on both GRA repos
+- [x] PHENOMENA Addendum 2 (credential rotation, sanitized) + manifest refresh — COMMITTED LOCALLY
+- [ ] **BLOCKED (by design):** push to GRA origin — no valid GRA credential; requires operator re-authorization (gh auth login device flow)
