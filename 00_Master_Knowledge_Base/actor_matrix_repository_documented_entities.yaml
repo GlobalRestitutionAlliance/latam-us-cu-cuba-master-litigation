@@ -2,7 +2,7 @@ repository_documented_entities:
   title: 'Tier-2 Registry: Repository-Documented Entities Absent From Vector Prose'
   amended: '2026-12-27'
   amendment_authority: 'Operator directive (user, direct): tiered traceability replaces the strict prose-only exclusion that misfired on GAESA-class entities.'
-  rule: 'TIER 1 (prose-traceable): mentioned in >=1 vector prose -> matrix row with vector_ids. TIER 2 (repo-documented): real entity documented in repo evidence files (crosswalks, agent/skill definitions, dashboards) but absent from vector prose -> matrix row with traceability_tier=2, repository_sources, relational_vector_ids (verified mappings). TIER 3 (forbidden): entities supported by NEITHER corpus prose NOR in-repo documentation must never be added. Inclusion is never an assertion of guilt.'
+  rule: 'TIER 1 (prose-traceable): mentioned in >=1 vector prose -> matrix row with vector_ids. TIER 2 (repo-documented): real entity documented in repo evidence files (crosswalks, agent/skill definitions, dashboards) but absent from vector prose -> matrix row with traceability_tier=2, repository_sources, relational_vector_ids (verified mappings). TIER 3 (user-confirmation gate — amended 2026-12-27 by operator directive; NOT forbidden): entities supported by NEITHER corpus prose NOR in-repo documentation must never be silently added; the agent must surface the candidate to the USER and obtain direct confirmation/verification before inclusion; user-confirmed additions carry traceability_tier=3 with user attestation (date + verifier); absent confirmation, exclude. Inclusion is never an assertion of guilt.'
   entities:
   - entity: GAESA (Grupo de Administracion Empresarial S.A.)
     category: STATE_ENTERPRISE_CUBA
@@ -124,10 +124,12 @@ repository_documented_entities:
     what_it_is: GAESA-linked armored cash logistics arm of the CIMEX currency pipeline.
     traceability_tier: 2
     repository_sources:
+    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.csv
     - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml
     - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix_Dashboard.md
     - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Dashboard.md
     - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv
+    - 00_Master_Knowledge_Base/actor_matrix_repository_documented_entities.yaml
     relational_vector_ids: []
     relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
     relational_vectors_missing_from_corpus: []
@@ -148,11 +150,11 @@ repository_documented_entities:
     - .antigravity/skills/gaviota-sovereign-tourism-veil-piercing.yaml
     - .antigravity/skills/mcv-comercial-monopoly-and-automotive-disgorgement.yaml
     - .antigravity/skills/sovereign-tourism-monopoly-and-gaviota-disgorgement.yaml
+    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.csv
     - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml
     - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix_Dashboard.md
     - 00_Master_Knowledge_Base/Master_Almest_Bouygues_RealEstate_Crosswalk_Dashboard.md
     - 00_Master_Knowledge_Base/Master_Almest_Bouygues_RealEstate_Crosswalk_Matrix.csv
-    - 00_Master_Knowledge_Base/Master_Banking_BNC_BFI_Crosswalk_Dashboard.md
     relational_vector_ids: []
     relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
     relational_vectors_missing_from_corpus: []

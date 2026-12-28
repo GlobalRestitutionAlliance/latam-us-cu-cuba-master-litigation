@@ -1,6 +1,6 @@
 # MASTER CHRONOLOGICAL VECTOR TIMELINE — ALL VECTORS
 
-**Generated:** 2026-12-27 | **Corpus:** 1867 omega-hardened vectors across 10 shards (`vectors-0001-0200.yaml` … `vectors-1806-2000.yaml`) | **Omega audit:** CLEAN (PHENOMENA Addendum 3)
+**Generated:** 2026-12-27 | **Corpus:** 1883 omega-hardened vectors across 10 shards (`vectors-0001-0200.yaml` … `vectors-1806-2000.yaml`) | **Omega audit:** CLEAN (PHENOMENA Addendum 3)
 
 - **Span:** 1780–2026 (227 distinct years)
 - **Machine-readable twin:** `Master_Chronological_Vector_Timeline.csv` (one row per vector)
@@ -2080,12 +2080,13 @@
 - **1575** — The 1982 CIA Declassified National Intelligence Estimate  _[Cold War Covert Operations & Blockade Codification Era · Covert Operations & State-Sponsored Sabotage]_
 - **1793** — The 1982 Reagan Determination 82-4  _[Cold War Covert Operations & Blockade Codification Era · Financial & Corporate Extraction]_
 
-### 1983  (4)
+### 1983  (5)
 
 - **0211** — The 1983 Radio Martí Act (Public Law 98-111)  _[Cold War Covert Operations & Blockade Codification Era · State Responsibility & Sovereign Takings]_
 - **0488** — The 1983 Caribbean Basin Initiative (CBI) Exclusion Mandates  _[Cold War Covert Operations & Blockade Codification Era · State Responsibility & Sovereign Takings]_
 - **0879** — The 1983 House Foreign Affairs Committee Hearings  _[Cold War Covert Operations & Blockade Codification Era · Legislative Mandates & Congressional Inquiries]_
 - **1576** — The 1983 Declassified State Department Bureau Memorandum  _[Cold War Covert Operations & Blockade Codification Era · State Responsibility & Sovereign Takings]_
+- **1877** — Bancec Alter-Ego Doctrine Applied to GAESA Instrumentalities: 462 U.S. 611 Control Chain  _[Sovereign-Immunity Doctrine Era · Legal Doctrine & Sovereign Alter-Ego]_
 
 ### 1984  (2)
 
@@ -2162,13 +2163,14 @@
 - **0216** — The 1994 U.S.-Cuba Migration Joint Communiqué  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1587** — The 1994 Declassified NSC Interagency Working Group Review  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 
-### 1995  (3)
+### 1995  (4)
 
 - **0217** — The 1995 Clinton Administration "Wet Foot, Dry Foot" Policy  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0881** — The 1995 House International Relations Committee Hearings  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Legislative Mandates & Congressional Inquiries]_
 - **1588** — The 1995 Declassified House Committee Intelligence Briefs  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Legislative Mandates & Congressional Inquiries]_
+- **1868** — GAESA Founding: 1995 Special Period Delegation of the Economy to the Revolutionary Armed Forces  _[Special Period & Military-Conglomerate Era · Military-Commercial Complex & Origins]_
 
-### 1996  (20)
+### 1996  (23)
 
 - **0089** — The 1996 Helms-Burton Act (Libertad Act  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0218** — The 1996 Federal Court Ruling in Alejandre v. Republic of Cuba (996 F. Supp. 1239)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
@@ -2190,6 +2192,9 @@
 - **1589** — The 1996 Declassified State Department Protocol Files  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Diplomatic & Consular Administration]_
 - **1775** — The 1996 Helms-Burton Act Title III Multiplier Provisions  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1795** — The 1996 Helms-Burton Act (Libertad Act)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Legislative Mandates & Congressional Inquiries]_
+- **1869** — GAESA Corporate Anatomy: MINFAR Umbrella Conglomerate & Subsidiary Map (CIMEX, Gaviota, Transval)  _[Special Period & Military-Conglomerate Era · Military-Commercial Complex & Corporate Architecture]_
+- **1871** — Grupo de Turismo Gaviota: Military Tourism Monopoly & Foreign Hotel Joint Ventures on Confiscated Beachfront  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Tourism Extraction]_
+- **1878** — FSIA Execution Exposure: 28 U.S.C. § 1610(a)(7) & Military-Commercial Instrumentalities  _[Sovereign-Immunity Doctrine Era · Legal Doctrine & Execution Architecture]_
 
 ### 1997  (2)
 
@@ -2348,7 +2353,7 @@
 - **1656** — The 2013 ICSID Arbitral Awards on Indirect Expropriation  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1675** — The 2013 International Law Commission Draft Articles  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 
-### 2014  (9)
+### 2014  (10)
 
 - **0093** — The 2014 Obama-Castro Historic Detente and Diplomatic Restoration  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0233** — The 2014 Department of Justice BNP Paribas $8.9 Billion Forfeiture  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Financial & Corporate Extraction]_
@@ -2359,6 +2364,7 @@
 - **1657** — The 2014 PCA Sovereign Immunity Determinations  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 - **1676** — The 2014 World Bank Legal Department Guidelines  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Financial & Corporate Extraction]_
 - **1692** — The 2014 D.C. Circuit Decisions on Commercial Exceptions  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
+- **1882** — Foreign Investment Regime Interface: Joint Ventures, ZED Mariel & Military-Linked Concessions  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Investment Regime]_
 
 ### 2015  (11)
 
@@ -2404,7 +2410,7 @@
 - **1679** — The 2017 UNCITRAL Working Group III Memoranda  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · International Arbitral & Claims Adjudication]_
 - **1798** — The 2017 Trump National Security Presidential Memorandum 5  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 
-### 2018  (8)
+### 2018  (11)
 
 - **0238** — The 2018 Société Générale $1.3 Billion FinCEN / OFAC Settlement  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 - **0298** — The 2018 FinCEN Advisory FIN-2018-A005 on Extraterritorial Shell Routing  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Financial & Corporate Extraction]_
@@ -2414,8 +2420,11 @@
 - **1661** — The 2018 PCA Working Papers on Sovereign Debt  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1680** — The 2018 ILC Study Group Reports on Fragmentation  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1694** — The 2018 Federal Circuit Rulings on Tucker Act Jurisdiction  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
+- **1872** — Gaviota Revenue Architecture: 35,000+ Rooms, Joint-Venture Dividends & Hard-Currency Capture  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Revenue Flows]_
+- **1875** — Transval Armored Cash Logistics: The BNC-CIMEX Currency Pipeline  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & Cash Logistics]_
+- **1876** — Executive Order 13851 & the Cuba Restricted List: Designation of Military-Controlled Entities  _[Sanctions Escalation Era · Sanctions & Designation Architecture]_
 
-### 2019  (19)
+### 2019  (20)
 
 - **0095** — The 2019 Title III Helms-Burton Waiver Suspensions Lifted by the Trump Administration  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0239** — The 2019 Title III Helms-Burton Suspension Termination  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
@@ -2436,8 +2445,9 @@
 - **1662** — The 2019 International Court of Justice Precedents  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1681** — The 2019 OECD Investment Policy Reviews  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1779** — The 2019 Federal District Court Valuation Rulings  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
+- **1879** — Helms-Burton Title III Activation (2019): § 6082 Trafficking Claims Against GAESA-Linked Chains  _[Sanctions Escalation Era · Legal Doctrine & Title III Enforcement]_
 
-### 2020  (9)
+### 2020  (10)
 
 - **0241** — The 2020 State Department Prohibition on Western Union Remittances  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0242** — The 2020 DOT Charter Flight Cancellation Order  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
@@ -2448,8 +2458,9 @@
 - **1663** — The 2020 UNCITRAL Arbitration Awards  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Covert Operations & State-Sponsored Sabotage]_
 - **1682** — The 2020 Inter-American Court of Human Rights Jurisprudence  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1695** — The 2020 Southern District of New York Judgments  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
+- **1874** — FinCIMEX & Remittance Corridor Interdiction: Military-Linked FX Capture of Diaspora Flows  _[Post-Special Period / Military-Commercial Complex Era · Sanctions & Remittance Corridors]_
 
-### 2021  (14)
+### 2021  (16)
 
 - **0096** — The 2021 Re-Designation of Cuba as a State Sponsor of Terrorism Days Before Inauguration  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0243** — The 2021 Eleventh Circuit Holding in Herederos de Roberto Gomez Cabrera v. Teck Resources (43 F.4th 1303)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
@@ -2465,8 +2476,10 @@
 - **1664** — The 2021 ICSID Jurisprudence on Valuation Methods  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 - **1683** — The 2021 World Bank Inspection Panel Rulings  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Financial & Corporate Extraction]_
 - **1799** — The 2021 State Department Terrorist Re-listing Determination  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Financial & Corporate Extraction]_
+- **1873** — CIMEX Foreign-Exchange Retail Network: Dollar Stores, TRD/MLC Architecture & Import Margins  _[Post-Special Period / Military-Commercial Complex Era · Military-Commercial Complex & FX Commerce]_
+- **1881** — Military Oligarchic Wealth: Officer-Class Enrichment, Loyalty Payments & the 2021 Succession  _[Modern / Military-Commercial Restitution Era · Military-Commercial Complex & Wealth Structure]_
 
-### 2022  (8)
+### 2022  (9)
 
 - **0244** — The 2022 Eleventh Circuit Landmark Holding in Havana Docks Corp. v. Royal Caribbean / Carnival / Norwegian (592 F. Supp. 3d 1088)  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0245** — The 2022 IACHR Country Report on Extraterritorial Coercive Sanctions  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · International Arbitral & Claims Adjudication]_
@@ -2476,6 +2489,7 @@
 - **1665** — The 2022 PCA Protocols on Award Enforcement  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Diplomatic & Consular Administration]_
 - **1684** — The 2022 PCA Compendium of Sovereign Debt Awards  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · International Arbitral & Claims Adjudication]_
 - **1696** — The 2022 Federal Circuit Precedents on Inter-Temporal Causation  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
+- **1870** — MINFAR Command Structure: The Officer Corps as Economic Operator (López-Calleja Directorate Era)  _[Special Period & Military-Conglomerate Era · Military-Commercial Complex & Command Structure]_
 
 ### 2023  (11)
 
@@ -2513,7 +2527,7 @@
 - **1687** — The 2025 ILC Working Papers on Successor States  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **1698** — The 2025 Federal District Court Final Injunction Orders  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · Judicial Precedents & Admiralty Prize Law]_
 
-### 2026  (43)
+### 2026  (45)
 
 - **0045** — Adjusted 2026 Replacement Value Economic Inflation Multipliers  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
 - **0250** — The 2026 Southern District of Florida Class Certification Standards  _[Helms-Burton Extraterritorial Sanctions & Modern Takings Era · State Responsibility & Sovereign Takings]_
@@ -2558,4 +2572,6 @@
 - **1852** — 2026 ICA Claims Docket: Active Cuban Resource Claims  _[Modern / International-Claims / Cuba · Legal-Docket]_
 - **1853** — 2026 Florida-Cuba Agricultural Trade: Citrus and Livestock Exports  _[Modern / Agricultural-Trade / Cuba · Trade-Agriculture]_
 - **1854** — 2026 BCI/Swiss Banking Network: Cuba-Related Assets  _[Modern / Financial-Surveillance / Cuba · Financial-Surveillance]_
+- **1880** — Restitution Quantum Architecture: GAESA $100B / CIMEX $45B / Gaviota $40B Wave 1 Target Valuations  _[Modern / Military-Commercial Restitution Era · Restitution & Asset-Tracing Architecture]_
+- **1883** — Post-2021 Continuity: GAESA as Succession Obstacle & the Restitution Horizon (2026)  _[Modern / Military-Commercial Restitution Era · Modern / Military-Commercial Continuity & Restitution]_
 

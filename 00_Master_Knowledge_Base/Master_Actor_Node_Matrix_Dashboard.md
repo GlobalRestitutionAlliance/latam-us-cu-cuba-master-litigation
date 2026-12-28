@@ -1,10 +1,10 @@
 # MASTER ACTOR/NODE MATRIX — US-CUBA LITIGATION NEXUS
 
-**Generated:** 2026-12-27 | **Corpus:** 1867 omega-hardened vectors (1780–2026) | **Entities:** 986 (Tier 1 prose-traceable: 981 · Tier 2 repo-documented: 5)
+**Generated:** 2026-12-27 | **Corpus:** 1883 omega-hardened vectors (1780–2026) | **Entities:** 1047 (Tier 1 prose-traceable: 1047 · Tier 2 repo-documented: 0)
 
 > **Integrity framing:** Tier-1 nodes are mention-derived from vector prose and list the vector IDs that evidence them. Tier-2 nodes are real entities documented in repo evidence files (crosswalks/agents/skills) that vector prose never names — they carry `repository_sources` and verified `relational_vector_ids` instead (see `actor_matrix_repository_documented_entities.yaml`). Counts are corpus statistics — inclusion is not an assertion of guilt or verified fact. Expand/curate with the regeneration prompt embedded in `Master_Actor_Node_Matrix.yaml`.
 
-> **Traceability rule (amended 2026-12-27, operator directive):** Tier 1 = prose mention → `vector_ids`. Tier 2 = repo-documented, prose-absent → `repository_sources` + `relational_vector_ids`. Tier 3 = invented (neither) → forbidden. The earlier strict prose-only exclusion misfired on GAESA-class entities and is superseded.
+> **Traceability rule (amended 2026-12-27, operator directive):** Tier 1 = prose mention → `vector_ids`. Tier 2 = repo-documented, prose-absent → `repository_sources` + `relational_vector_ids`. Tier 3 = neither → **user-confirmation gate** (never silently added; surfaced to the USER for direct confirmation/verification; user-confirmed additions carry `traceability_tier=3` + attestation). The earlier strict prose-only exclusion misfired on GAESA-class entities and is superseded.
 
 **Files:** `Master_Actor_Node_Matrix.csv` (flat machine-readable) · `Master_Actor_Node_Matrix.yaml` (schema + regeneration prompt) · this dashboard.
 
@@ -14,37 +14,38 @@
 
 | Category | Entities | Top mention count |
 | :--- | ---: | ---: |
-| PERSON_POLITICAL_GOVERNMENT | 154 | 58 |
-| PERSON_INTELLIGENCE_MILITARY | 23 | 24 |
+| PERSON_POLITICAL_GOVERNMENT | 155 | 58 |
+| PERSON_INTELLIGENCE_MILITARY | 24 | 24 |
 | PERSON_BUSINESS_FINANCE | 14 | 16 |
-| PERSON_CRIME_ORGANIZED | 22 | 253 |
+| PERSON_CRIME_ORGANIZED | 21 | 263 |
 | PERSON_WHISTLEBLOWER_INTERMEDIARY | 2 | 15 |
-| PERSON_UNCLASSIFIED | 7 | 26 |
-| GOVERNMENT_US | 277 | 26 |
-| GOVERNMENT_CUBA | 2 | 3 |
-| STATE_ENTERPRISE_CUBA | 4 | 1 |
+| PERSON_UNCLASSIFIED | 7 | 27 |
+| GOVERNMENT_US | 279 | 27 |
+| GOVERNMENT_CUBA | 6 | 11 |
+| STATE_ENTERPRISE_CUBA | 25 | 26 |
 | AGENCY_US_INTELLIGENCE | 55 | 14 |
 | AGENCY_FOREIGN_INTELLIGENCE | 8 | 2 |
-| AGENCY_REGULATORY_ENFORCEMENT | 35 | 9 |
-| BANK_FINANCIAL_INSTITUTION | 34 | 16 |
+| AGENCY_REGULATORY_ENFORCEMENT | 37 | 12 |
+| BANK_FINANCIAL_INSTITUTION | 50 | 16 |
 | CORPORATION_INDUSTRIAL | 10 | 16 |
-| CORPORATION_COMMERCIAL_INDUSTRIAL | 7 | 16 |
+| CORPORATION_COMMERCIAL_INDUSTRIAL | 9 | 16 |
 | MULTILATERAL_ORGANIZATION | 29 | 6 |
-| LEGAL_POLICY_INSTRUMENT | 125 | 9 |
-| LOCATION_NODE | 75 | 85 |
-| OTHER_UNCLASSIFIED | 103 | 18 |
+| LEGAL_POLICY_INSTRUMENT | 128 | 12 |
+| LOCATION_NODE | 73 | 85 |
+| OTHER_UNCLASSIFIED | 115 | 21 |
 
 ---
 
-## PERSON_POLITICAL_GOVERNMENT (154)
+## PERSON_POLITICAL_GOVERNMENT (155)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
 | Southern | 1 | 58 | 58 | 1800–1959 | role-context |
 | Batista | 1 | 32 | 25 | 1780–1980 | seed-exact |
-| Executive | 1 | 27 | 27 | 1828–2021 | role-context |
+| Executive | 1 | 28 | 28 | 1828–2021 | role-context |
 | Johnson | 1 | 22 | 8 | 1948–1963 | role-context |
 | Madrid | 1 | 15 | 14 | 1826–1897 | role-context |
+| U.S.C | 1 | 14 | 11 | 1898–2019 | role-context |
 | Florida Straits | 1 | 14 | 14 | 1810–2015 | role-context |
 | BCI | 1 | 13 | 4 | 1948–2026 | role-context |
 | McNamara | 1 | 13 | 5 | 1942–1968 | role-context |
@@ -56,7 +57,6 @@
 | Castro | 1 | 10 | 9 | 1780–1961 | seed-exact |
 | American-owned | 1 | 9 | 9 | 1820–1963 | role-context |
 | India Squadron | 1 | 9 | 9 | 1815–1865 | role-context |
-| U.S.C | 1 | 8 | 7 | 1898–2001 | role-context |
 | Congressional | 1 | 8 | 8 | 1891–2026 | role-context |
 | Cuba-related | 1 | 8 | 8 | 1900–2026 | role-context |
 | State Sponsor of Terrorism | 1 | 7 | 6 | 1982–2026 | role-context |
@@ -81,9 +81,9 @@
 | Historic | 1 | 3 | 3 | 1960–2016 | role-context |
 | Cabinet | 1 | 3 | 3 | 1805–1952 | role-context |
 
-_… 114 more in CSV/YAML._
+_… 115 more in CSV/YAML._
 
-## PERSON_INTELLIGENCE_MILITARY (23)
+## PERSON_INTELLIGENCE_MILITARY (24)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
@@ -99,6 +99,7 @@ _… 114 more in CSV/YAML._
 | Helms | 1 | 4 | 1 | 1961 | seed-exact |
 | First | 1 | 3 | 2 | 1899–1915 | role-context |
 | Daiquirí | 1 | 3 | 2 | 1898–1905 | role-context |
+| Command | 1 | 3 | 3 | 1898–2022 | role-context |
 | Allen Dulles CIA Post-Mortem | 1 | 2 | 1 | 1961 | seed-substring |
 | Dulles State Department Antillean Coup Recognition | 1 | 1 | 1 | 1953 | seed-substring |
 | Dulles Antillean Claims Commission Proposals State | 1 | 1 | 1 | 1953 | seed-substring |
@@ -130,16 +131,15 @@ _… 114 more in CSV/YAML._
 | Onassis. Despite | 1 | 1 | 1 | 1968 | seed-substring |
 | Onassis and Jackie | 1 | 1 | 1 | 1968 | seed-substring |
 
-## PERSON_CRIME_ORGANIZED (22)
+## PERSON_CRIME_ORGANIZED (21)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
-| U.S | 1 | 253 | 206 | 1780–2026 | role-context |
-| Cuba | 1 | 234 | 177 | 1780–2026 | role-context |
+| U.S | 1 | 263 | 212 | 1780–2026 | role-context |
+| Cuba | 1 | 238 | 180 | 1780–2026 | role-context |
 | Antillean | 1 | 67 | 67 | 1805–2023 | role-context |
 | Lansky | 1 | 20 | 5 | 1948–1963 | seed-exact |
 | Matanzas | 1 | 9 | 9 | 1847–1922 | role-context |
-| National City Bank | 1 | 8 | 4 | 1900–1928 | role-context |
 | Meyer Lansky | 1 | 8 | 7 | 1932–2026 | seed-exact |
 | Following the | 1 | 4 | 4 | 1800–1960 | role-context |
 | Santo Trafficante | 1 | 2 | 2 | 1960–1963 | seed-substring |
@@ -168,7 +168,7 @@ _… 114 more in CSV/YAML._
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
-| European | 1 | 26 | 26 | 1823–2026 | role-context |
+| European | 1 | 27 | 27 | 1823–2026 | role-context |
 | Spain | 1 | 15 | 11 | 1803–1880 | role-context |
 | Group | 1 | 13 | 13 | 1898–1960 | role-context |
 | Comprehensive | 1 | 5 | 5 | 1873–2022 | role-context |
@@ -176,14 +176,14 @@ _… 114 more in CSV/YAML._
 | Instructions | 1 | 4 | 4 | 1853–1909 | role-context |
 | Division | 1 | 3 | 3 | 1898–1912 | role-context |
 
-## GOVERNMENT_US (277)
+## GOVERNMENT_US (279)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
-| United States | 1 | 26 | 24 | 1800–1963 | seed-exact |
+| United States | 1 | 27 | 25 | 1800–1996 | seed-exact |
 | FCSC | 1 | 17 | 14 | 1898–2023 | seed-exact |
+| State Department | 1 | 14 | 14 | 1815–2020 | seed-exact |
 | Senate Committee | 1 | 14 | 14 | 1845–1934 | seed-substring |
-| State Department | 1 | 13 | 13 | 1815–2017 | seed-exact |
 | NARA | 1 | 13 | 13 | 1898–1960 | seed-exact |
 | House Committee | 1 | 9 | 9 | 1870–1965 | keyword-rule |
 | Senate | 1 | 7 | 7 | 1859–2026 | seed-exact |
@@ -193,6 +193,7 @@ _… 114 more in CSV/YAML._
 | Congress | 1 | 3 | 3 | 1858–1998 | seed-exact |
 | U.S. Supreme Court Decision | 1 | 3 | 3 | 1891–1907 | seed-substring |
 | State Department Working Group Succession | 1 | 3 | 3 | 1958 | seed-substring |
+| U.S. Treasury | 1 | 3 | 3 | 1950–1996 | keyword-rule |
 | Foreign Affairs Hearings Congressional | 1 | 3 | 3 | 1870–1965 | keyword-rule |
 | Senate Investigation | 1 | 3 | 3 | 1878–1908 | seed-substring |
 | House Select Committee | 1 | 3 | 3 | 1856–1963 | keyword-rule |
@@ -219,25 +220,49 @@ _… 114 more in CSV/YAML._
 | White House | 1 | 2 | 2 | 1953–1963 | seed-exact |
 | United States and Cuba | 1 | 2 | 2 | 1902–1910 | seed-substring |
 | Senate Majority Leader | 1 | 2 | 2 | 1950–1953 | seed-substring |
-| Library of Congress | 1 | 1 | 1 | 1898 | seed-substring |
 
-_… 237 more in CSV/YAML._
+_… 239 more in CSV/YAML._
 
-## GOVERNMENT_CUBA (2)
+## GOVERNMENT_CUBA (6)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
+| MINFAR | 1 | 11 | 9 | 1983–2022 | seed-exact |
 | Cuban Ministry of Finance | 1 | 3 | 3 | 1921 | keyword-rule |
-| MINFAR (Ministerio de las Fuerzas Armadas Revolucionarias) | 2 | 0 | 0 |  | repo-documentation |
+| Cuban Government | 1 | 2 | 2 | 1996–2019 | seed-exact |
+| MINFAR Umbrella Conglomerate | 1 | 1 | 1 | 1996 | seed-substring |
+| MINFAR Command Structure | 1 | 1 | 1 | 2022 | seed-substring |
+| MINFAR-controlled | 1 | 1 | 1 | 2018 | seed-substring |
 
-## STATE_ENTERPRISE_CUBA (4)
+## STATE_ENTERPRISE_CUBA (25)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
-| Fincimex | 1 | 1 | 1 | 2020 | seed-exact |
-| GAESA (Grupo de Administracion Empresarial S.A.) | 2 | 0 | 0 |  | repo-documentation |
-| Grupo de Turismo Gaviota | 2 | 0 | 0 |  | repo-documentation |
-| CIMEX (Inversiones y Servicios Comerciales, S.A.) | 2 | 0 | 0 |  | repo-documentation |
+| GAESA | 1 | 26 | 13 | 1983–2026 | seed-exact |
+| CIMEX | 1 | 9 | 5 | 1996–2026 | seed-exact |
+| Gaviota | 1 | 8 | 5 | 1996–2026 | seed-exact |
+| APPLICATION TO GAESA CLASS | 1 | 3 | 3 | 1996–2019 | seed-substring |
+| GAESA-class | 1 | 3 | 3 | 1996–2026 | seed-substring |
+| Fincimex | 1 | 2 | 2 | 2020 | seed-exact |
+| Grupo de Turismo Gaviota | 1 | 2 | 2 | 1996 | seed-exact |
+| GAESA Holding | 1 | 2 | 2 | 1996–2026 | seed-substring |
+| FinCIMEX | 1 | 2 | 1 | 2020 | seed-exact |
+| GAESA Founding | 1 | 1 | 1 | 1995 | seed-substring |
+| GAESA Corporate Anatomy | 1 | 1 | 1 | 1996 | seed-substring |
+| Confiscated Beachfront Grupo de Turismo Gaviota | 1 | 1 | 1 | 1996 | seed-substring |
+| GAESA-owned | 1 | 1 | 1 | 1996 | seed-substring |
+| Gaviota Revenue Architecture | 1 | 1 | 1 | 2018 | seed-substring |
+| CIMEX Foreign-Exchange Retail Network | 1 | 1 | 1 | 2021 | seed-substring |
+| Import Margins CIMEX | 1 | 1 | 1 | 2021 | seed-substring |
+| GAESA-affiliated | 1 | 1 | 1 | 2021 | seed-substring |
+| CIMEX-class | 1 | 1 | 1 | 2021 | seed-substring |
+| BNC-CIMEX Currency Pipeline Transval | 1 | 1 | 1 | 2018 | seed-substring |
+| GAESA-linked | 1 | 1 | 1 | 2018 | seed-substring |
+| BNC-CIMEX | 1 | 1 | 1 | 2018 | seed-substring |
+| GAESA Instrumentalities | 1 | 1 | 1 | 1983 | seed-substring |
+| CIMEX Gaviota Transval | 1 | 1 | 1 | 1983 | seed-substring |
+| Trafficking Claims Against GAESA-Linked Chains Title | 1 | 1 | 1 | 2019 | seed-substring |
+| MINFAR Gaviota | 1 | 1 | 1 | 2019 | seed-substring |
 
 ## AGENCY_US_INTELLIGENCE (55)
 
@@ -299,11 +324,11 @@ _… 15 more in CSV/YAML._
 | Mossad and Permindex | 1 | 1 | 1 | 1950 | seed-substring |
 | Israeli Mossad | 1 | 1 | 1 | 2026 | seed-substring |
 
-## AGENCY_REGULATORY_ENFORCEMENT (35)
+## AGENCY_REGULATORY_ENFORCEMENT (37)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
-| OFAC | 1 | 9 | 9 | 1950–2026 | seed-exact |
+| OFAC | 1 | 12 | 12 | 1950–2026 | seed-exact |
 | OFAC General License Exemptions and Private | 1 | 2 | 1 | 2023 | seed-substring |
 | FinCEN Guidance | 1 | 2 | 2 | 2021 | seed-substring |
 | Treasury OFAC | 1 | 2 | 2 | 2005–2009 | seed-substring |
@@ -338,13 +363,16 @@ _… 15 more in CSV/YAML._
 | OFAC Administrative Settlement Dockets Regulatory | 1 | 1 | 1 | 2023 | seed-substring |
 | OFAC Interim Final | 1 | 1 | 1 | 2008 | seed-substring |
 | Treasurys OFAC | 1 | 1 | 1 | 1910 | seed-substring |
+| OFAC Cuba | 1 | 1 | 1 | 1995 | seed-substring |
+| OFAC CUBA RESTRICTED LIST | 1 | 1 | 1 | 2021 | seed-substring |
 
-## BANK_FINANCIAL_INSTITUTION (34)
+## BANK_FINANCIAL_INSTITUTION (50)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
 | Speyer | 1 | 16 | 16 | 1903–1930 | seed-exact |
 | First National City Bank | 1 | 9 | 9 | 1800–2026 | seed-substring |
+| National City Bank | 1 | 8 | 4 | 1900–1928 | seed-exact |
 | Bank of New York | 1 | 8 | 8 | 1800–2026 | keyword-rule |
 | J.P. Morgan | 1 | 7 | 7 | 1908–1925 | seed-exact |
 | Bankers Trust | 1 | 7 | 7 | 1800–2026 | seed-exact |
@@ -353,30 +381,37 @@ _… 15 more in CSV/YAML._
 | Chase Manhattan | 1 | 3 | 2 | 1900–1960 | seed-exact |
 | Chase National Bank | 1 | 3 | 3 | 1925 | seed-substring |
 | Chase National Bank Public Debt Restructuring | 1 | 2 | 1 | 1931 | seed-substring |
+| National City Bank of New York | 1 | 2 | 2 | 1882–1900 | seed-substring |
+| Wall Street and National City Bank | 1 | 1 | 1 | 1898 | seed-substring |
+| National City Bank Mortgage Consolidations Massive | 1 | 1 | 1 | 1926 | seed-substring |
 | J.P. Morgan Forced | 1 | 1 | 1 | 1930 | seed-substring |
+| National City Bank Havana Branch Establishment | 1 | 1 | 1 | 1915 | seed-substring |
 | Chase National Bank Emergency Loan Conditions | 1 | 1 | 1 | 1931 | seed-substring |
+| National City Bank Commercial | 1 | 1 | 1 | 1917 | seed-substring |
 | Chase National Bank Secret Credit Bulletins | 1 | 1 | 1 | 1931 | seed-substring |
+| National City Bank Receivership Protocols | 1 | 1 | 1 | 1911 | seed-substring |
 | Chase National Bank Sinking Fund Default | 1 | 1 | 1 | 1931 | seed-substring |
 | Chase National Bank Antillean Loan Portfolio | 1 | 1 | 1 | 1952 | seed-substring |
 | First National City Bank Havana Branch | 1 | 1 | 1 | 1955 | seed-substring |
 | Chase Manhattan Bank Debt Restructuring | 1 | 1 | 1 | 1974 | seed-substring |
 | Chase National Bank Emergency Debt Restructuring | 1 | 1 | 1 | 1931 | seed-substring |
+| National City Bank Havana Branch Syndicated | 1 | 1 | 1 | 1905 | seed-substring |
 | Chase National Bank Antillean Debt Refunding | 1 | 1 | 1 | 1915 | seed-substring |
+| National City Bank Antillean | 1 | 1 | 1 | 1922 | seed-substring |
 | Chase National Bank Antillean Railway Equipment | 1 | 1 | 1 | 1928 | seed-substring |
 | Chase National Bank Antillean | 1 | 1 | 1 | 1952 | seed-substring |
 | First National City Bank Antillean Industrial | 1 | 1 | 1 | 1955 | seed-substring |
 | Chase Manhattan Bank Antillean Subsidiary Debt | 1 | 1 | 1 | 1974 | seed-substring |
 | Banco Nacional de Cuba and | 1 | 1 | 1 | 1950 | seed-substring |
+| National City Bank Foreclosures | 1 | 1 | 1 | 1920 | seed-substring |
+| National City Bank Foreclosure Dockets | 1 | 1 | 1 | 1922 | seed-substring |
+| National City Bank Havana Branch Supervisory | 1 | 1 | 1 | 1911 | seed-substring |
+| National City Bank Latifundia Foreclosure | 1 | 1 | 1 | 1922 | seed-substring |
 | Chase National Bank Internal Memoranda Bank | 1 | 1 | 1 | 1930 | seed-substring |
 | Chase Manhattan Bank Third-Party Subsidiary Debt | 1 | 1 | 1 | 1974 | seed-substring |
-| Chase National Bank Debt Refunding Indentures | 1 | 1 | 1 | 1915 | seed-substring |
-| J.P. Morgan External Debt Prospectuses Public | 1 | 1 | 1 | 1925 | seed-substring |
-| Chase National Bank Equipment Trust Certificates | 1 | 1 | 1 | 1928 | seed-substring |
-| Chase National Bank Harvest Credit | 1 | 1 | 1 | 1952 | seed-substring |
-| First National City Bank Industrial Loans | 1 | 1 | 1 | 1955 | seed-substring |
-| Chase Manhattan Bank Restructuring | 1 | 1 | 1 | 1974 | seed-substring |
-| Bankers Trust Company | 1 | 1 | 1 | 1963 | seed-substring |
-| Mellon National Bank and Trust Company | 1 | 1 | 1 | 1963 | seed-substring |
+| National City Bank Havana Loan Portfolios | 1 | 1 | 1 | 1905 | seed-substring |
+
+_… 10 more in CSV/YAML._
 
 ## CORPORATION_INDUSTRIAL (10)
 
@@ -393,7 +428,7 @@ _… 15 more in CSV/YAML._
 | United Fruit Company Labor Relations Studies | 1 | 1 | 1 | 1947 | seed-substring |
 | United Fruit Company Land Acquisitions Corporate | 1 | 1 | 1 | 1905 | seed-substring |
 
-## CORPORATION_COMMERCIAL_INDUSTRIAL (7)
+## CORPORATION_COMMERCIAL_INDUSTRIAL (9)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
@@ -401,9 +436,11 @@ _… 15 more in CSV/YAML._
 | Freeport Sulphur Company | 1 | 6 | 6 | 1941–2026 | keyword-rule |
 | Nicaro Nickel Company | 1 | 6 | 6 | 1941–2026 | keyword-rule |
 | Corporate | 1 | 4 | 4 | 1840–1947 | keyword-rule |
+| Transval | 1 | 4 | 3 | 1996–2026 | seed-exact |
 | Refining Company | 1 | 3 | 3 | 1887–1942 | keyword-rule |
 | Cuban Nickel Company | 1 | 3 | 3 | 1960–2026 | keyword-rule |
-| Transval (armored transport) | 2 | 0 | 0 |  | repo-documentation |
+| Transval Armored Cash Logistics | 1 | 1 | 1 | 2018 | seed-substring |
+| Transval Armored Transport Monopoly | 1 | 1 | 1 | 2018 | seed-substring |
 
 ## MULTILATERAL_ORGANIZATION (29)
 
@@ -439,13 +476,13 @@ _… 15 more in CSV/YAML._
 | World Bank and Cuba | 1 | 1 | 1 | 1960 | seed-substring |
 | IMF and World Bank | 1 | 1 | 1 | 1960 | seed-substring |
 
-## LEGAL_POLICY_INSTRUMENT (125)
+## LEGAL_POLICY_INSTRUMENT (128)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
+| Title III | 1 | 12 | 11 | 1898–2026 | keyword-rule |
+| Helms-Burton Title III | 1 | 10 | 10 | 1995–2026 | keyword-rule |
 | Law | 1 | 9 | 9 | 1898–1963 | keyword-rule |
-| Helms-Burton Title III | 1 | 9 | 9 | 1995–2026 | keyword-rule |
-| Title III | 1 | 8 | 7 | 1898–2024 | keyword-rule |
 | Presidential Proclamation | 1 | 8 | 6 | 1962–2003 | keyword-rule |
 | TSRA | 1 | 8 | 7 | 2000 | seed-exact |
 | Resolution | 1 | 8 | 8 | 1941–1963 | keyword-rule |
@@ -458,6 +495,7 @@ _… 15 more in CSV/YAML._
 | Mutual Security Act | 1 | 5 | 4 | 1951 | keyword-rule |
 | Cuban Democracy Act | 1 | 5 | 5 | 1990–1993 | seed-exact |
 | Helms-Burton | 1 | 5 | 5 | 2011–2025 | keyword-rule |
+| Bancec | 1 | 5 | 5 | 1983–2026 | seed-exact |
 | Cuban Constitution | 1 | 4 | 3 | 1901–1940 | keyword-rule |
 | UN General Assembly Resolution | 1 | 4 | 3 | 1803–2024 | keyword-rule |
 | Helms-Burton Act | 1 | 4 | 4 | 1898–1996 | seed-exact |
@@ -482,11 +520,10 @@ _… 15 more in CSV/YAML._
 | Kennedy Presidential Proclamation | 1 | 3 | 3 | 1962–1963 | keyword-rule |
 | Treaty of Paris | 1 | 2 | 1 | 1898 | seed-exact |
 | McKinley Tariff Act Reversal and | 1 | 2 | 1 | 1891 | keyword-rule |
-| Abrogation of the Platt Amendment Replaced | 1 | 2 | 1 | 1934 | keyword-rule |
 
-_… 85 more in CSV/YAML._
+_… 88 more in CSV/YAML._
 
-## LOCATION_NODE (75)
+## LOCATION_NODE (73)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
@@ -510,7 +547,7 @@ _… 85 more in CSV/YAML._
 | Mariel | 1 | 2 | 2 | 1980 | seed-exact |
 | Matanzas and Havana | 1 | 2 | 2 | 1857 | seed-substring |
 | Guantánamo | 1 | 2 | 2 | 1898 | seed-exact |
-| Wall Street and National City Bank | 1 | 1 | 1 | 1898 | seed-substring |
+| ZED Mariel | 1 | 2 | 1 | 2014 | seed-substring |
 | Oriente Direct U.S. Marine | 1 | 1 | 1 | 1912 | seed-substring |
 | Operational Betrayal Bay of Pigs | 1 | 1 | 1 | 1961 | seed-substring |
 | Matanzas and Oriente | 1 | 1 | 1 | 1898 | seed-substring |
@@ -526,18 +563,19 @@ _… 85 more in CSV/YAML._
 | Havana Club | 1 | 1 | 1 | 1998 | seed-substring |
 | Port of Mariel | 1 | 1 | 1 | 2019 | seed-substring |
 | United Railways of Havana Consolidation British-American | 1 | 1 | 1 | 1903 | seed-substring |
-| National City Bank Havana Branch Establishment | 1 | 1 | 1 | 1915 | seed-substring |
 | United Railways of Havana Network Consolidations | 1 | 1 | 1 | 1908 | seed-substring |
 | Camagüey and Oriente | 1 | 1 | 1 | 1954 | seed-substring |
 | Havana Branch Clearances Immediate | 1 | 1 | 1 | 1962 | seed-substring |
+| Santiago de Cuba and Havana | 1 | 1 | 1 | 1898 | seed-substring |
 
-_… 35 more in CSV/YAML._
+_… 33 more in CSV/YAML._
 
-## OTHER_UNCLASSIFIED (103)
+## OTHER_UNCLASSIFIED (115)
 
 | Entity | Tier | Mentions | Vectors | Span | Method |
 | :--- | :-: | ---: | ---: | :--- | :--- |
-| ICA | 1 | 18 | 13 | 1900–2026 | frequency |
+| ICA | 1 | 21 | 16 | 1900–2026 | frequency |
+| WHO PROFITED | 1 | 10 | 10 | 1995–2022 | frequency |
 | Latin American | 1 | 9 | 9 | 1800–2012 | frequency |
 | Western Hemisphere | 1 | 7 | 7 | 1895–1990 | frequency |
 | Israel | 1 | 7 | 3 | 1948–1963 | frequency |
@@ -545,9 +583,14 @@ _… 35 more in CSV/YAML._
 | World War II | 1 | 6 | 6 | 1800–1945 | frequency |
 | MOA | 1 | 6 | 1 | 1954 | frequency |
 | Cuban American | 1 | 6 | 2 | 1960–1963 | frequency |
+| Wave | 1 | 6 | 5 | 1983–2026 | frequency |
+| INTERDICT | 1 | 6 | 4 | 1996–2026 | frequency |
+| Stat | 1 | 5 | 5 | 1871–2019 | frequency |
 | ILC Article | 1 | 5 | 3 | 1898 | frequency |
 | Non-Intervention Norms | 1 | 5 | 4 | 1933–1948 | frequency |
 | Inter-American Coffee and | 1 | 5 | 4 | 1941 | frequency |
+| Cuba Restricted List | 1 | 5 | 4 | 2017–2020 | frequency |
+| Special | 1 | 5 | 4 | 1868–1995 | frequency |
 | Regulatory | 1 | 5 | 5 | 1964–1988 | frequency |
 | Indies | 1 | 5 | 5 | 1827–1882 | frequency |
 | Second | 1 | 5 | 5 | 1986–2010 | frequency |
@@ -556,8 +599,8 @@ _… 35 more in CSV/YAML._
 | Consular | 1 | 5 | 5 | 1867–1951 | frequency |
 | Louisiana Purchase | 1 | 5 | 4 | 1800–2026 | frequency |
 | HSBC | 1 | 5 | 1 | 1950 | frequency |
-| Stat | 1 | 4 | 4 | 1871–1901 | frequency |
 | Article | 1 | 4 | 2 | 1898 | frequency |
+| C.F.R | 1 | 4 | 3 | 1898–2020 | frequency |
 | Relations | 1 | 4 | 3 | 1900–2026 | frequency |
 | Commission for Assistance | 1 | 4 | 3 | 2004–2006 | frequency |
 | Service | 1 | 4 | 3 | 1898–1953 | frequency |
@@ -571,12 +614,6 @@ _… 35 more in CSV/YAML._
 | Savannah | 1 | 4 | 4 | 1817–1855 | frequency |
 | Obama | 1 | 4 | 4 | 1990–2026 | frequency |
 | Field | 1 | 4 | 4 | 1843–1956 | frequency |
-| General Claims Commission | 1 | 4 | 4 | 1928–1930 | frequency |
-| Axis | 1 | 4 | 4 | 1898–1942 | frequency |
-| Cold War | 1 | 4 | 4 | 1800–2026 | frequency |
-| U.S. Consular | 1 | 4 | 4 | 1829–1867 | frequency |
-| Moses Taylor | 1 | 4 | 3 | 1882 | frequency |
-| Legal | 1 | 4 | 4 | 1859–2016 | frequency |
 
-_… 63 more in CSV/YAML._
+_… 75 more in CSV/YAML._
 

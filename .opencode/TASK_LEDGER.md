@@ -26,3 +26,9 @@ Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA 
 - [x] Master_Chronological_Vector_Timeline (.csv + .md): all 1,867 vectors, 1780–2026, sorted, unique IDs verified
 - [x] Master_Actor_Node_Matrix (.csv + .yaml + Dashboard): 980 entities, prose-only extraction, seed registry + role-context + keyword classification, regen prompt embedded, every node traceable to vector_ids
 - [x] Manifest entries for 5 new KB artifacts
+- [x] Tier-3 rule amended (operator directive): forbidden -> user-confirmation gate (sidecar + regen prompt + dashboard)
+- [x] GAESA-class batch: 16 omega vectors (1868-1883) naming GAESA/Gaviota/CIMEX/Transval/MINFAR in prose; corpus 1,867 -> 1,883
+- [x] All 5 Tier-2 sidecar entities PROMOTED to Tier-1 prose-traceable (matrix: 1,047 entities)
+- [x] Vector/Node Construction Doctrine hard-encoded on 3 surfaces (global AGENTS.md, W:\Legal\AGENTS.md, GEMINI.md)
+- [x] Omega audit re-run post-expansion: 1,883 vectors, 0 hard/rich gaps, 0 hash mismatches, single status value — CLEAN
+- [ ] gh account removal (operator directive): logout all 3 accounts + remove gh credential-helper wiring AFTER push

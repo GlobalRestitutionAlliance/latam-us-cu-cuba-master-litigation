@@ -2,12 +2,12 @@ actor_node_matrix:
   title: Master Actor/Node Matrix — US-Cuba Litigation Nexus
   generated: '2026-12-27'
   corpus:
-    vectors: 1867
+    vectors: 1883
     shards: 10
     year_span: 1780-2026
-  entity_count: 986
-  entity_count_tier1_prose: 981
-  entity_count_tier2_repo_documented: 5
+  entity_count: 1047
+  entity_count_tier1_prose: 1047
+  entity_count_tier2_repo_documented: 0
   extraction_scope: prose fields only (vector_name + description); citation/source metadata excluded
   tier2_registry: actor_matrix_repository_documented_entities.yaml (sidecar; real entities documented in repo evidence files but absent from vector prose — GAESA, Gaviota, CIMEX, Transval, MINFAR)
   category_legend:
@@ -24,7 +24,7 @@ actor_node_matrix:
     LOCATION_NODE: geographic nodes
     OTHER_UNCLASSIFIED: high-frequency candidates pending curation
   integrity_note: 'Tier-1 nodes derive from mention-extraction over vector prose; Tier-2 nodes derive from repo evidence-file documentation (crosswalks/agents/skills) with relational vector mappings verified against the corpus. Inclusion is NOT an assertion of guilt or verified fact. Every node is traceable (Tier 1: vector_ids; Tier 2: repository_sources + relational_vector_ids). Corpus omega-audit CLEAN (PHENOMENA Addendum 3). Traceability rule amended 2026-12-27 by operator directive.'
-  regeneration_prompt: 'REGENERATION / EXTENSION PROMPT (machine-usable): SOURCE: the 10 omega-hardened shard files in .antigravity/knowledge/vector-index/ (vectors-0001-0200.yaml … vectors-1806-2000.yaml; schema: vector_index.vectors[] with fields vector_id, vector_name, era, category, historical_date, description, primary_source, corroborating_sources, bluebook_citation, linked_vectors, sha256_hash, fre_admissibility, status, verification_agent, verification_authority, hardened_date). METHOD: (1) extract text from PROSE FIELDS ONLY (vector_name + description) — never from citation/source metadata (bluebook_citation, primary_source, corroborating_sources), which contain archival boilerplate (Sess./FR Doc/NARA RG/Exec. Doc.) that pollutes entity space; (2) extract capitalized word-runs (max 6 tokens, lowercase connectors of/the/de/... allowed, runs break at any gap > 1 space so sentences never merge); (3) drop stop-words and generic single tokens (adjectives/nouns/role-words valid only inside multi-word runs); (4) count mentions, collect vector_id/era/year mappings; (5) include entity if mention_count >= 3 or seed-listed; (6) classify in strict order: seed registry exact -> LEGAL instrument keywords (Act/Amendment/Treaty/Executive Order/Decree/Memorandum/Title III/Agreement/Accord/Embargo) -> seed registry token-substring -> role-context windows (sentence contains a role keyword like President/Senator/Director/Mobster/Journalist/Whistleblower adjacent to a name-like run; VETO any run containing title/event/instrument words like Government/Company/Committee/Crisis/Accord/Assassination/Connection/Framework) -> PERSON_* subcategories -> organizational keyword rules (Bank/Banco/Banque/Trust/Syndicate -> BANK; Congress/Senate/Committee/State Department -> GOVERNMENT_US; Cuban Government/Ministry of -> GOVERNMENT_CUBA; Cuban State/State Enterprise -> STATE_ENTERPRISE_CUBA; GAESA/CIMEX/CUPET/ETECSA seeds; CIA/OSS/OFAC/FinCEN -> AGENCY; United Nations/IMF/World Bank/Inter-American Court -> MULTILATERAL; Inc/Corp/Company/Sugar/Petroleum -> CORPORATION; Times/Herald/Press -> MEDIA) -> OTHER_UNCLASSIFIED; (7) emit CSV+YAML with columns entity, category, detection_method, traceability_tier, mention_count, vector_count, vector_ids, first_year, last_year, eras, role_hints, repository_sources, relational_vector_ids, relational_vector_note. TRACEABILITY RULE (tiered — amended 2026-12-27 by operator directive; the earlier strict prose-only reading misfired on real repo-documented entities like GAESA): TIER 1 (prose-traceable) = entity mentioned in >=1 vector prose field -> row carries vector_ids (mention evidence). TIER 2 (repo-documented) = real entity documented in repo evidence files (crosswalk matrices, agent/skill definitions, dashboards) but absent from vector prose -> row carries traceability_tier=2, repository_sources (in-repo file paths), relational_vector_ids (verified crosswalk mappings), detection_method=repo-documentation; Tier-2 rows are sourced from the sidecar registry actor_matrix_repository_documented_entities.yaml, whose relational vector IDs MUST be verified to exist in the corpus. TIER 3 (forbidden) = entities supported by NEITHER corpus prose NOR in-repo documentation must never be added ("no invention" applies only to Tier 3). INTEGRITY: every node must be traceable (Tier 1 via vector_ids, Tier 2 via repository_sources + relational_vector_ids); mention counts are corpus statistics, not findings of fact or guilt; verify against sha256_manifest.txt after generation.'
+  regeneration_prompt: 'REGENERATION / EXTENSION PROMPT (machine-usable): SOURCE: the 10 omega-hardened shard files in .antigravity/knowledge/vector-index/ (vectors-0001-0200.yaml … vectors-1806-2000.yaml; schema: vector_index.vectors[] with fields vector_id, vector_name, era, category, historical_date, description, primary_source, corroborating_sources, bluebook_citation, linked_vectors, sha256_hash, fre_admissibility, status, verification_agent, verification_authority, hardened_date). METHOD: (1) extract text from PROSE FIELDS ONLY (vector_name + description) — never from citation/source metadata (bluebook_citation, primary_source, corroborating_sources), which contain archival boilerplate (Sess./FR Doc/NARA RG/Exec. Doc.) that pollutes entity space; (2) extract capitalized word-runs (max 6 tokens, lowercase connectors of/the/de/... allowed, runs break at any gap > 1 space so sentences never merge); (3) drop stop-words and generic single tokens (adjectives/nouns/role-words valid only inside multi-word runs); (4) count mentions, collect vector_id/era/year mappings; (5) include entity if mention_count >= 3 or seed-listed; (6) classify in strict order: seed registry exact -> LEGAL instrument keywords (Act/Amendment/Treaty/Executive Order/Decree/Memorandum/Title III/Agreement/Accord/Embargo) -> seed registry token-substring -> role-context windows (sentence contains a role keyword like President/Senator/Director/Mobster/Journalist/Whistleblower adjacent to a name-like run; VETO any run containing title/event/instrument words like Government/Company/Committee/Crisis/Accord/Assassination/Connection/Framework) -> PERSON_* subcategories -> organizational keyword rules (Bank/Banco/Banque/Trust/Syndicate -> BANK; Congress/Senate/Committee/State Department -> GOVERNMENT_US; Cuban Government/Ministry of -> GOVERNMENT_CUBA; Cuban State/State Enterprise -> STATE_ENTERPRISE_CUBA; GAESA/CIMEX/CUPET/ETECSA seeds; CIA/OSS/OFAC/FinCEN -> AGENCY; United Nations/IMF/World Bank/Inter-American Court -> MULTILATERAL; Inc/Corp/Company/Sugar/Petroleum -> CORPORATION; Times/Herald/Press -> MEDIA) -> OTHER_UNCLASSIFIED; (7) emit CSV+YAML with columns entity, category, detection_method, traceability_tier, mention_count, vector_count, vector_ids, first_year, last_year, eras, role_hints, repository_sources, relational_vector_ids, relational_vector_note. TRACEABILITY RULE (tiered — amended 2026-12-27 by operator directive; the earlier strict prose-only reading misfired on real repo-documented entities like GAESA): TIER 1 (prose-traceable) = entity mentioned in >=1 vector prose field -> row carries vector_ids (mention evidence). TIER 2 (repo-documented) = real entity documented in repo evidence files (crosswalk matrices, agent/skill definitions, dashboards) but absent from vector prose -> row carries traceability_tier=2, repository_sources (in-repo file paths), relational_vector_ids (verified crosswalk mappings), detection_method=repo-documentation; Tier-2 rows are sourced from the sidecar registry actor_matrix_repository_documented_entities.yaml, whose relational vector IDs MUST be verified to exist in the corpus. TIER 3 (user-confirmation gate — amended 2026-12-27 by operator directive; NOT forbidden) = entities supported by NEITHER corpus prose NOR in-repo documentation must never be silently added; surface the candidate to the USER and require direct confirmation/verification before inclusion; user-confirmed additions carry traceability_tier=3 with user attestation (date + verifier); absent confirmation, exclude. INTEGRITY: every node must be traceable (Tier 1 via vector_ids, Tier 2 via repository_sources + relational_vector_ids); mention counts are corpus statistics, not findings of fact or guilt; verify against sha256_manifest.txt after generation.'
   entities:
   - entity: Southern
     category: PERSON_POLITICAL_GOVERNMENT
@@ -165,8 +165,8 @@ actor_node_matrix:
     category: PERSON_POLITICAL_GOVERNMENT
     detection_method: role-context
     traceability_tier: 1
-    mention_count: 27
-    vector_count: 27
+    mention_count: 28
+    vector_count: 28
     vector_ids:
     - '0212'
     - '0235'
@@ -195,6 +195,7 @@ actor_node_matrix:
     - '1793'
     - '1796'
     - '1798'
+    - '1876'
     first_year: 1828
     last_year: 2021
     eras:
@@ -202,6 +203,7 @@ actor_node_matrix:
     - Cold War Covert Operations & Blockade Codification Era
     - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
     - Platt Amendment Protectorate & Wall Street Receivership Era
+    - Sanctions Escalation Era
     - Spanish-American War & Military Occupation Era
     - Ten Years' War & Sugar Latifundia Consolidation Era
     role_hints:
@@ -275,6 +277,38 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: U.S.C
+    category: PERSON_POLITICAL_GOVERNMENT
+    detection_method: role-context
+    traceability_tier: 1
+    mention_count: 14
+    vector_count: 11
+    vector_ids:
+    - 0018
+    - 0038
+    - 0039
+    - '0040'
+    - '0222'
+    - 0293
+    - 0294
+    - '1871'
+    - '1877'
+    - '1878'
+    - '1879'
+    first_year: 1898
+    last_year: 2019
+    eras:
+    - Cold War Covert Operations & Blockade Codification Era
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
+    - Spanish-American War & Military Occupation Era
+    role_hints:
+      Presidential: 1
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Florida Straits
     category: PERSON_POLITICAL_GOVERNMENT
     detection_method: role-context
@@ -328,8 +362,8 @@ actor_node_matrix:
     - Cold War / Post-Nationalization / Financial-Trail
     - Modern / Financial-Surveillance / Cuba
     role_hints:
-      Director: 1
       Minister: 1
+      Director: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -596,31 +630,6 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: U.S.C
-    category: PERSON_POLITICAL_GOVERNMENT
-    detection_method: role-context
-    traceability_tier: 1
-    mention_count: 8
-    vector_count: 7
-    vector_ids:
-    - 0018
-    - 0038
-    - 0039
-    - '0040'
-    - '0222'
-    - 0293
-    - 0294
-    first_year: 1898
-    last_year: 2001
-    eras:
-    - Cold War Covert Operations & Blockade Codification Era
-    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
-    - Spanish-American War & Military Occupation Era
-    role_hints:
-      Presidential: 1
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
   - entity: Congressional
     category: PERSON_POLITICAL_GOVERNMENT
     detection_method: role-context
@@ -800,8 +809,8 @@ actor_node_matrix:
     - Platt Amendment Protectorate & Wall Street Receivership Era
     - Spanish-American War & Military Occupation Era
     role_hints:
-      President: 1
       Governor: 1
+      President: 1
       Secretary: 1
     repository_sources: []
     relational_vector_ids: []
@@ -1230,8 +1239,8 @@ actor_node_matrix:
     - World War II / Industrial-Military Complex / Cuba
     - World War II / Strategic Metals / Cuba
     role_hints:
-      Secretary: 1
       President: 1
+      Secretary: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -1252,6 +1261,28 @@ actor_node_matrix:
     - Cold War / Agricultural-Monopoly / Cuba
     - Gilded Age / Cold War / Mining-Concessions / Cuba
     role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Fidel Castro
+    category: PERSON_POLITICAL_GOVERNMENT
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '1827'
+    - '1832'
+    - '1868'
+    first_year: 1960
+    last_year: 1995
+    eras:
+    - Cold War / Domestic-Policy / Cuba
+    - Cold War / Intelligence-Crime-Nexus / Cuba
+    - Special Period & Military-Conglomerate Era
+    role_hints:
+      Mafia: 1
+      President: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -1744,26 +1775,6 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: Fidel Castro
-    category: PERSON_POLITICAL_GOVERNMENT
-    detection_method: seed-exact
-    traceability_tier: 1
-    mention_count: 2
-    vector_count: 2
-    vector_ids:
-    - '1827'
-    - '1832'
-    first_year: 1960
-    last_year: 1963
-    eras:
-    - Cold War / Domestic-Policy / Cuba
-    - Cold War / Intelligence-Crime-Nexus / Cuba
-    role_hints:
-      Mafia: 1
-      President: 1
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
   - entity: Lyndon B. Johnson
     category: PERSON_POLITICAL_GOVERNMENT
     detection_method: seed-exact
@@ -1796,6 +1807,22 @@ actor_node_matrix:
     eras:
     - Cold War / Agricultural-Fraud / Cuba
     - Cold War / Military-Industrial / Cuba
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Raúl Castro
+    category: PERSON_POLITICAL_GOVERNMENT
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 2
+    vector_count: 1
+    vector_ids:
+    - '1868'
+    first_year: 1995
+    last_year: 1995
+    eras:
+    - Special Period & Military-Conglomerate Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -2182,8 +2209,8 @@ actor_node_matrix:
     eras:
     - Spanish-American War & Military Occupation Era
     role_hints:
-      President: 1
       Governor: 1
+      President: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -2971,8 +2998,8 @@ actor_node_matrix:
     eras:
     - Cold War / Defense-Industrial / Cuba
     role_hints:
-      Secretary: 1
       President: 1
+      Secretary: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -3279,6 +3306,28 @@ actor_node_matrix:
     - Spanish-American War & Military Occupation Era
     role_hints:
       General: 1
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Command
+    category: PERSON_INTELLIGENCE_MILITARY
+    detection_method: role-context
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '1528'
+    - '1560'
+    - '1870'
+    first_year: 1898
+    last_year: 2022
+    eras:
+    - Cold War Covert Operations & Blockade Codification Era
+    - Spanish-American War & Military Occupation Era
+    - Special Period & Military-Conglomerate Era
+    role_hints:
+      General: 1
+      Officer: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -3707,8 +3756,8 @@ actor_node_matrix:
     category: PERSON_CRIME_ORGANIZED
     detection_method: role-context
     traceability_tier: 1
-    mention_count: 253
-    vector_count: 206
+    mention_count: 263
+    vector_count: 212
     vector_ids:
     - '0001'
     - '0005'
@@ -3916,6 +3965,12 @@ actor_node_matrix:
     - '1858'
     - '1860'
     - '1861'
+    - '1874'
+    - '1876'
+    - '1877'
+    - '1879'
+    - '1880'
+    - '1883'
     first_year: 1780
     last_year: 2026
     eras:
@@ -3951,10 +4006,14 @@ actor_node_matrix:
     - Modern / Agricultural-Trade / Cuba
     - Modern / Diplomatic-Policy / Cuba
     - Modern / International-Claims / Cuba
+    - Modern / Military-Commercial Restitution Era
     - Modern / Restitution-Report / Cuba
     - Platt Amendment Protectorate & Wall Street Receivership Era
+    - Post-Special Period / Military-Commercial Complex Era
     - Revolutionary / Demographic-Shift / Cuba
     - Revolutionary / Slave-Revolt / Cuba-U.S.
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
     - Spanish-American War & Military Occupation Era
     - Ten Years' War & Sugar Latifundia Consolidation Era
     - World War II / Cold War / Intelligence-Cuba
@@ -3979,8 +4038,8 @@ actor_node_matrix:
     category: PERSON_CRIME_ORGANIZED
     detection_method: role-context
     traceability_tier: 1
-    mention_count: 234
-    vector_count: 177
+    mention_count: 238
+    vector_count: 180
     vector_ids:
     - '0001'
     - '0002'
@@ -4159,6 +4218,9 @@ actor_node_matrix:
     - '1865'
     - '1866'
     - '1867'
+    - '1876'
+    - '1877'
+    - '1878'
     first_year: 1780
     last_year: 2026
     eras:
@@ -4204,6 +4266,8 @@ actor_node_matrix:
     - Post-War Political-Finance / Texas
     - Revolutionary / Demographic-Shift / Cuba
     - Revolutionary / Slave-Revolt / Cuba-U.S.
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
     - Spanish-American War & Military Occupation Era
     - Ten Years' War & Sugar Latifundia Consolidation Era
     - World War II / Cold War / Intelligence-Cuba
@@ -4361,27 +4425,6 @@ actor_node_matrix:
     - Platt Amendment Protectorate & Wall Street Receivership Era
     - Spanish-American War & Military Occupation Era
     - Ten Years' War & Sugar Latifundia Consolidation Era
-    role_hints:
-      Syndicate: 1
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: National City Bank
-    category: PERSON_CRIME_ORGANIZED
-    detection_method: role-context
-    traceability_tier: 1
-    mention_count: 8
-    vector_count: 4
-    vector_ids:
-    - '0315'
-    - '0372'
-    - '0464'
-    - '1861'
-    first_year: 1900
-    last_year: 1928
-    eras:
-    - Gilded Age / Banking-Cuba / Relations
-    - Platt Amendment Protectorate & Wall Street Receivership Era
     role_hints:
       Syndicate: 1
     repository_sources: []
@@ -4722,8 +4765,8 @@ actor_node_matrix:
     category: PERSON_UNCLASSIFIED
     detection_method: role-context
     traceability_tier: 1
-    mention_count: 26
-    vector_count: 26
+    mention_count: 27
+    vector_count: 27
     vector_ids:
     - '0233'
     - '0341'
@@ -4751,6 +4794,7 @@ actor_node_matrix:
     - '1719'
     - '1820'
     - '1854'
+    - '1871'
     first_year: 1823
     last_year: 2026
     eras:
@@ -4761,6 +4805,7 @@ actor_node_matrix:
     - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
     - Modern / Financial-Surveillance / Cuba
     - Platt Amendment Protectorate & Wall Street Receivership Era
+    - Post-Special Period / Military-Commercial Complex Era
     - Ten Years' War & Sugar Latifundia Consolidation Era
     role_hints:
       Justice: 1
@@ -4921,8 +4966,8 @@ actor_node_matrix:
     category: GOVERNMENT_US
     detection_method: seed-exact
     traceability_tier: 1
-    mention_count: 26
-    vector_count: 24
+    mention_count: 27
+    vector_count: 25
     vector_ids:
     - '0004'
     - '0020'
@@ -4948,14 +4993,16 @@ actor_node_matrix:
     - '1823'
     - '1846'
     - '1849'
+    - '1878'
     first_year: 1800
-    last_year: 1963
+    last_year: 1996
     eras:
     - Antebellum Slave-Trade & Filibuster Era
     - Cold War / Nationalization / Finance
     - Early-Republic / Geopolitical-Realignment / Cuba
     - Gilded Age / Tobacco-Monopoly / Cuba
     - Revolutionary / Slave-Revolt / Cuba-U.S.
+    - Sovereign-Immunity Doctrine Era
     - Spanish-American War & Military Occupation Era
     - Ten Years' War & Sugar Latifundia Consolidation Era
     - World War II / Cold War / Military-Industrial Complex
@@ -4997,6 +5044,43 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: State Department
+    category: GOVERNMENT_US
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 14
+    vector_count: 14
+    vector_ids:
+    - '0043'
+    - '0223'
+    - '0237'
+    - '0340'
+    - '0467'
+    - 0822
+    - 0890
+    - 0941
+    - '1114'
+    - '1134'
+    - '1198'
+    - '1211'
+    - '1355'
+    - '1874'
+    first_year: 1815
+    last_year: 2020
+    eras:
+    - Antebellum Slave-Trade & Filibuster Era
+    - Civil War Diplomacy & Confederate Safe-Haven Era
+    - Cold War Covert Operations & Blockade Codification Era
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Spanish-American War & Military Occupation Era
+    - Ten Years' War & Sugar Latifundia Consolidation Era
+    role_hints:
+      Secretary: 2
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Senate Committee
     category: GOVERNMENT_US
     detection_method: seed-substring
@@ -5028,41 +5112,6 @@ actor_node_matrix:
     - Spanish-American War & Military Occupation Era
     - Ten Years' War & Sugar Latifundia Consolidation Era
     role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: State Department
-    category: GOVERNMENT_US
-    detection_method: seed-exact
-    traceability_tier: 1
-    mention_count: 13
-    vector_count: 13
-    vector_ids:
-    - '0043'
-    - '0223'
-    - '0237'
-    - '0340'
-    - '0467'
-    - 0822
-    - 0890
-    - 0941
-    - '1114'
-    - '1134'
-    - '1198'
-    - '1211'
-    - '1355'
-    first_year: 1815
-    last_year: 2017
-    eras:
-    - Antebellum Slave-Trade & Filibuster Era
-    - Civil War Diplomacy & Confederate Safe-Haven Era
-    - Cold War Covert Operations & Blockade Codification Era
-    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
-    - Platt Amendment Protectorate & Wall Street Receivership Era
-    - Spanish-American War & Military Occupation Era
-    - Ten Years' War & Sugar Latifundia Consolidation Era
-    role_hints:
-      Secretary: 2
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -5171,8 +5220,8 @@ actor_node_matrix:
     - Cold War / International-Finance / Cuba
     - Cold War / Military-Industrial / Cuba
     role_hints:
-      Secretary: 1
       President: 2
+      Secretary: 1
       Director: 1
     repository_sources: []
     relational_vector_ids: []
@@ -5271,6 +5320,26 @@ actor_node_matrix:
     last_year: 1958
     eras:
     - Batista Regimes & Neo-Colonial Agrarian Dependency Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: U.S. Treasury
+    category: GOVERNMENT_US
+    detection_method: keyword-rule
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '0566'
+    - 0585
+    - '1868'
+    first_year: 1950
+    last_year: 1996
+    eras:
+    - Batista Regimes & Neo-Colonial Agrarian Dependency Era
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Special Period & Military-Conglomerate Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -5729,6 +5798,24 @@ actor_node_matrix:
     - Cold War / Political-Financial / Cuba
     role_hints:
       President: 1
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Party-congress
+    category: GOVERNMENT_US
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 2
+    vector_count: 2
+    vector_ids:
+    - '1870'
+    - '1882'
+    first_year: 2014
+    last_year: 2022
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -8260,9 +8347,9 @@ actor_node_matrix:
     eras:
     - Civil War Diplomacy & Confederate Safe-Haven Era
     role_hints:
+      Justice: 1
       General: 1
       Attorney: 1
-      Justice: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -9548,6 +9635,35 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: MINFAR
+    category: GOVERNMENT_CUBA
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 11
+    vector_count: 9
+    vector_ids:
+    - '1868'
+    - '1869'
+    - '1870'
+    - '1871'
+    - '1873'
+    - '1877'
+    - '1878'
+    - '1881'
+    - '1882'
+    first_year: 1983
+    last_year: 2022
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sovereign-Immunity Doctrine Era
+    - Special Period & Military-Conglomerate Era
+    role_hints:
+      President: 1
+      Officer: 2
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Cuban Ministry of Finance
     category: GOVERNMENT_CUBA
     detection_method: keyword-rule
@@ -9566,168 +9682,515 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: MINFAR (Ministerio de las Fuerzas Armadas Revolucionarias)
+  - entity: Cuban Government
     category: GOVERNMENT_CUBA
-    detection_method: repo-documentation
-    traceability_tier: 2
-    mention_count: 0
-    vector_count: 0
-    vector_ids: []
-    first_year: ''
-    last_year: ''
-    eras: []
-    role_hints: {}
-    repository_sources:
-    - .antigravity/agents/agent-almest-real-estate-and-gaesa-construction-auditor.yaml
-    - .antigravity/agents/agent-defense-industry-auditor.yaml
-    - .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml
-    - .antigravity/skills/almest-real-estate-monopoly-and-gaesa-construction-disgorgement.yaml
-    - .antigravity/skills/bfi-gaesa-hard-currency-treasury-interdiction.yaml
-    - .antigravity/skills/gaesa-commercial-retail-and-mlc-disgorgement.yaml
-    - .antigravity/skills/gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement.yaml
-    - .antigravity/skills/gaviota-sovereign-tourism-veil-piercing.yaml
-    - .antigravity/skills/mcv-comercial-monopoly-and-automotive-disgorgement.yaml
-    - .antigravity/skills/sovereign-tourism-monopoly-and-gaviota-disgorgement.yaml
-    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml
-    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix_Dashboard.md
-    - 00_Master_Knowledge_Base/Master_Almest_Bouygues_RealEstate_Crosswalk_Dashboard.md
-    - 00_Master_Knowledge_Base/Master_Almest_Bouygues_RealEstate_Crosswalk_Matrix.csv
-    - 00_Master_Knowledge_Base/Master_Banking_BNC_BFI_Crosswalk_Dashboard.md
-    relational_vector_ids: []
-    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
-  - entity: Fincimex
-    category: STATE_ENTERPRISE_CUBA
     detection_method: seed-exact
     traceability_tier: 1
-    mention_count: 1
-    vector_count: 1
+    mention_count: 2
+    vector_count: 2
     vector_ids:
-    - '0241'
-    first_year: 2020
-    last_year: 2020
+    - '1871'
+    - '1879'
+    first_year: 1996
+    last_year: 2019
     eras:
-    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: GAESA (Grupo de Administracion Empresarial S.A.)
-    category: STATE_ENTERPRISE_CUBA
-    detection_method: repo-documentation
-    traceability_tier: 2
-    mention_count: 0
-    vector_count: 0
-    vector_ids: []
-    first_year: ''
-    last_year: ''
-    eras: []
+  - entity: MINFAR Umbrella Conglomerate
+    category: GOVERNMENT_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1869'
+    first_year: 1996
+    last_year: 1996
+    eras:
+    - Special Period & Military-Conglomerate Era
     role_hints: {}
-    repository_sources:
-    - .antigravity/agents/agent-agroforestry-and-export-crops-auditor.yaml
-    - .antigravity/agents/agent-alimport-and-food-monopoly-auditor.yaml
-    - .antigravity/agents/agent-alimport-and-food-procurement-auditor.yaml
-    - .antigravity/agents/agent-almest-real-estate-and-gaesa-construction-auditor.yaml
-    - .antigravity/agents/agent-automotive-fleet-and-rental-auditor.yaml
-    - .antigravity/agents/agent-bonded-warehousing-and-ausa-auditor.yaml
-    - .antigravity/agents/agent-bucanero-and-brewing-monopoly-auditor.yaml
-    - .antigravity/agents/agent-cacsa-and-civil-aviation-auditor.yaml
-    - .antigravity/agents/agent-caribbean-drydock-and-asticar-shipyard-auditor.yaml
-    - .antigravity/agents/agent-cement-building-materials-auditor.yaml
-    - .antigravity/agents/agent-cimex-retail-and-trd-auditor.yaml
-    - .antigravity/agents/agent-colon-free-zone-and-pos-escrow-marshal.yaml
-    - .antigravity/agents/agent-commercial-brewing-and-beverage-auditor.yaml
-    - .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml
-    - .antigravity/agents/agent-correspondent-banking-garnishee-marshal.yaml
-    relational_vector_ids:
-    - 0528
-    - '0731'
-    - 0892
-    - '1140'
-    - '1422'
-    - '1680'
-    - 0480
-    - '0750'
-    - '1020'
-    - '1295'
-    - '1565'
-    - '1799'
-    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: MINFAR Command Structure
+    category: GOVERNMENT_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1870'
+    first_year: 2022
+    last_year: 2022
+    eras:
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: MINFAR-controlled
+    category: GOVERNMENT_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1872'
+    first_year: 2018
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 26
+    vector_count: 13
+    vector_ids:
+    - '1868'
+    - '1869'
+    - '1870'
+    - '1871'
+    - '1872'
+    - '1875'
+    - '1876'
+    - '1877'
+    - '1878'
+    - '1880'
+    - '1881'
+    - '1882'
+    - '1883'
+    first_year: 1983
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
+    - Special Period & Military-Conglomerate Era
+    role_hints:
+      Officer: 2
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: CIMEX
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 9
+    vector_count: 5
+    vector_ids:
+    - '1869'
+    - '1873'
+    - '1875'
+    - '1876'
+    - '1880'
+    first_year: 1996
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Gaviota
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 8
+    vector_count: 5
+    vector_ids:
+    - '1869'
+    - '1872'
+    - '1876'
+    - '1879'
+    - '1880'
+    first_year: 1996
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: APPLICATION TO GAESA CLASS
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '1876'
+    - '1878'
+    - '1879'
+    first_year: 1996
+    last_year: 2019
+    eras:
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA-class
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '1878'
+    - '1880'
+    - '1883'
+    first_year: 1996
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Fincimex
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 2
+    vector_count: 2
+    vector_ids:
+    - '0241'
+    - '1874'
+    first_year: 2020
+    last_year: 2020
+    eras:
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Grupo de Turismo Gaviota
     category: STATE_ENTERPRISE_CUBA
-    detection_method: repo-documentation
-    traceability_tier: 2
-    mention_count: 0
-    vector_count: 0
-    vector_ids: []
-    first_year: ''
-    last_year: ''
-    eras: []
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 2
+    vector_count: 2
+    vector_ids:
+    - '1869'
+    - '1871'
+    first_year: 1996
+    last_year: 1996
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    - Special Period & Military-Conglomerate Era
     role_hints: {}
-    repository_sources:
-    - .antigravity/agents/agent-automotive-fleet-and-rental-auditor.yaml
-    - .antigravity/agents/agent-aviation-fleet-marshal.yaml
-    - .antigravity/agents/agent-cacsa-and-civil-aviation-auditor.yaml
-    - .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml
-    - .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml
-    - .antigravity/agents/agent-gaviota-tourism-monopoly-auditor.yaml
-    - .antigravity/agents/agent-hospitality-concessions-auditor.yaml
-    - .antigravity/agents/agent-hotel-jv-and-booking-escrow-marshal.yaml
-    - .antigravity/agents/agent-lloyds-broker-and-claims-garnishee-marshal.yaml
-    - .antigravity/agents/agent-registry.yaml
-    - .antigravity/skills/bfi-gaesa-hard-currency-treasury-interdiction.yaml
-    - .antigravity/skills/core-jurisprudential-pillars-and-precedent-hardening.yaml
-    - .antigravity/skills/gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement.yaml
-    - .antigravity/skills/gaviota-sovereign-tourism-veil-piercing.yaml
-    - .antigravity/skills/helms-burton-title-iii-hotel-management-interdiction.yaml
-    relational_vector_ids:
-    - 0418
-    - '0670'
-    - 0915
-    - '1204'
-    - '1492'
-    - '1788'
-    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
-  - entity: CIMEX (Inversiones y Servicios Comerciales, S.A.)
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA Holding
     category: STATE_ENTERPRISE_CUBA
-    detection_method: repo-documentation
-    traceability_tier: 2
-    mention_count: 0
-    vector_count: 0
-    vector_ids: []
-    first_year: ''
-    last_year: ''
-    eras: []
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 2
+    vector_count: 2
+    vector_ids:
+    - '1869'
+    - '1880'
+    first_year: 1996
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Special Period & Military-Conglomerate Era
     role_hints: {}
-    repository_sources:
-    - .antigravity/agents/agent-cimex-retail-and-trd-auditor.yaml
-    - .antigravity/agents/agent-colon-free-zone-and-pos-escrow-marshal.yaml
-    - .antigravity/agents/agent-core-jurisprudential-pillars-and-statutory-auditor.yaml
-    - .antigravity/agents/agent-correspondent-banking-garnishee-marshal.yaml
-    - .antigravity/agents/agent-cupet-and-refinery-monopoly-auditor.yaml
-    - .antigravity/agents/agent-energy-infrastructure-auditor.yaml
-    - .antigravity/agents/agent-mcv-comercial-and-cimex-automotive-auditor.yaml
-    - .antigravity/agents/agent-oil-tanker-and-bunkering-escrow-marshal.yaml
-    - .antigravity/agents/agent-petroleum-concessions-garnishee-marshal.yaml
-    - .antigravity/agents/agent-registry.yaml
-    - .antigravity/agents/agent-remittance-fintech-auditor.yaml
-    - .antigravity/agents/agent-sanctions-interdictor.yaml
-    - .antigravity/agents/agent-sovereign-retail-monopoly-auditor.yaml
-    - .antigravity/agents/agent-suchel-consumer-chemicals-and-detergent-auditor.yaml
-    - .antigravity/agents/agent-transnational-precedent-and-exequatur-marshal.yaml
-    relational_vector_ids:
-    - '0612'
-    - 0845
-    - '1021'
-    - '1334'
-    - '1589'
-    - '1750'
-    - 0385
-    - '0655'
-    - 0925
-    - '1210'
-    - '1485'
-    - '1765'
-    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: FinCIMEX
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 2
+    vector_count: 1
+    vector_ids:
+    - '1874'
+    first_year: 2020
+    last_year: 2020
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA Founding
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1868'
+    first_year: 1995
+    last_year: 1995
+    eras:
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA Corporate Anatomy
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1869'
+    first_year: 1996
+    last_year: 1996
+    eras:
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Confiscated Beachfront Grupo de Turismo Gaviota
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1871'
+    first_year: 1996
+    last_year: 1996
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA-owned
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1871'
+    first_year: 1996
+    last_year: 1996
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Gaviota Revenue Architecture
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1872'
+    first_year: 2018
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: CIMEX Foreign-Exchange Retail Network
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1873'
+    first_year: 2021
+    last_year: 2021
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Import Margins CIMEX
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1873'
+    first_year: 2021
+    last_year: 2021
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA-affiliated
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1873'
+    first_year: 2021
+    last_year: 2021
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: CIMEX-class
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1873'
+    first_year: 2021
+    last_year: 2021
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: BNC-CIMEX Currency Pipeline Transval
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1875'
+    first_year: 2018
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA-linked
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1875'
+    first_year: 2018
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: BNC-CIMEX
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1875'
+    first_year: 2018
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: GAESA Instrumentalities
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1877'
+    first_year: 1983
+    last_year: 1983
+    eras:
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: CIMEX Gaviota Transval
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1877'
+    first_year: 1983
+    last_year: 1983
+    eras:
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Trafficking Claims Against GAESA-Linked Chains Title
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1879'
+    first_year: 2019
+    last_year: 2019
+    eras:
+    - Sanctions Escalation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: MINFAR Gaviota
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1879'
+    first_year: 2019
+    last_year: 2019
+    eras:
+    - Sanctions Escalation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: CIA
     category: AGENCY_US_INTELLIGENCE
     detection_method: seed-exact
@@ -10773,8 +11236,8 @@ actor_node_matrix:
     category: AGENCY_REGULATORY_ENFORCEMENT
     detection_method: seed-exact
     traceability_tier: 1
-    mention_count: 9
-    vector_count: 9
+    mention_count: 12
+    vector_count: 12
     vector_ids:
     - '0225'
     - 0296
@@ -10785,12 +11248,18 @@ actor_node_matrix:
     - '1644'
     - '1853'
     - '1857'
+    - '1870'
+    - '1876'
+    - '1877'
     first_year: 1950
     last_year: 2026
     eras:
     - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
     - Modern / Agricultural-Trade / Cuba
     - Modern / Banking-Cuba / Relations
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
+    - Special Period & Military-Conglomerate Era
     role_hints:
       Presidential: 1
     repository_sources: []
@@ -11344,6 +11813,38 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: OFAC Cuba
+    category: AGENCY_REGULATORY_ENFORCEMENT
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1868'
+    first_year: 1995
+    last_year: 1995
+    eras:
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: OFAC CUBA RESTRICTED LIST
+    category: AGENCY_REGULATORY_ENFORCEMENT
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1873'
+    first_year: 2021
+    last_year: 2021
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Speyer
     category: BANK_FINANCIAL_INSTITUTION
     detection_method: seed-exact
@@ -11404,6 +11905,27 @@ actor_node_matrix:
     - Modern / International-Claims / Cuba
     - Modern / Restitution-Report / Cuba
     role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 8
+    vector_count: 4
+    vector_ids:
+    - '0315'
+    - '0372'
+    - '0464'
+    - '1861'
+    first_year: 1900
+    last_year: 1928
+    eras:
+    - Gilded Age / Banking-Cuba / Relations
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints:
+      Syndicate: 1
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
@@ -11595,6 +12117,56 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: National City Bank of New York
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 2
+    vector_count: 2
+    vector_ids:
+    - '1141'
+    - '1861'
+    first_year: 1882
+    last_year: 1900
+    eras:
+    - Gilded Age / Banking-Cuba / Relations
+    - Ten Years' War & Sugar Latifundia Consolidation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Wall Street and National City Bank
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '0006'
+    first_year: 1898
+    last_year: 1898
+    eras:
+    - Spanish-American War & Military Occupation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Mortgage Consolidations Massive
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '0273'
+    first_year: 1926
+    last_year: 1926
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: J.P. Morgan Forced
     category: BANK_FINANCIAL_INSTITUTION
     detection_method: seed-substring
@@ -11605,6 +12177,22 @@ actor_node_matrix:
     - '0322'
     first_year: 1930
     last_year: 1930
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Havana Branch Establishment
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '0421'
+    first_year: 1915
+    last_year: 1915
     eras:
     - Platt Amendment Protectorate & Wall Street Receivership Era
     role_hints: {}
@@ -11627,6 +12215,22 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: National City Bank Commercial
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '0555'
+    first_year: 1917
+    last_year: 1917
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Chase National Bank Secret Credit Bulletins
     category: BANK_FINANCIAL_INSTITUTION
     detection_method: seed-substring
@@ -11637,6 +12241,22 @@ actor_node_matrix:
     - 0559
     first_year: 1931
     last_year: 1931
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Receivership Protocols
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - 0618
+    first_year: 1911
+    last_year: 1911
     eras:
     - Platt Amendment Protectorate & Wall Street Receivership Era
     role_hints: {}
@@ -11723,6 +12343,22 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: National City Bank Havana Branch Syndicated
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - 0718
+    first_year: 1905
+    last_year: 1905
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Chase National Bank Antillean Debt Refunding
     category: BANK_FINANCIAL_INSTITUTION
     detection_method: seed-substring
@@ -11733,6 +12369,22 @@ actor_node_matrix:
     - '0722'
     first_year: 1915
     last_year: 1915
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Antillean
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '0725'
+    first_year: 1922
+    last_year: 1922
     eras:
     - Platt Amendment Protectorate & Wall Street Receivership Era
     role_hints: {}
@@ -11819,6 +12471,70 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: National City Bank Foreclosures
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1035'
+    first_year: 1920
+    last_year: 1920
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Foreclosure Dockets
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1187'
+    first_year: 1922
+    last_year: 1922
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Havana Branch Supervisory
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1460'
+    first_year: 1911
+    last_year: 1911
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Latifundia Foreclosure
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1469'
+    first_year: 1922
+    last_year: 1922
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Chase National Bank Internal Memoranda Bank
     category: BANK_FINANCIAL_INSTITUTION
     detection_method: seed-substring
@@ -11851,6 +12567,22 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: National City Bank Havana Loan Portfolios
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1743'
+    first_year: 1905
+    last_year: 1905
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Chase National Bank Debt Refunding Indentures
     category: BANK_FINANCIAL_INSTITUTION
     detection_method: seed-substring
@@ -11861,6 +12593,22 @@ actor_node_matrix:
     - '1747'
     first_year: 1915
     last_year: 1915
+    eras:
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: National City Bank Latifundia Mortgage
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1750'
+    first_year: 1922
+    last_year: 1922
     eras:
     - Platt Amendment Protectorate & Wall Street Receivership Era
     role_hints: {}
@@ -11975,6 +12723,22 @@ actor_node_matrix:
     last_year: 1963
     eras:
     - Cold War / Nationalization / Finance
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Control Chain First National City Bank
+    category: BANK_FINANCIAL_INSTITUTION
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1877'
+    first_year: 1983
+    last_year: 1983
+    eras:
+    - Sovereign-Immunity Doctrine Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -12282,6 +13046,26 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: Transval
+    category: CORPORATION_COMMERCIAL_INDUSTRIAL
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 4
+    vector_count: 3
+    vector_ids:
+    - '1869'
+    - '1876'
+    - '1880'
+    first_year: 1996
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Sanctions Escalation Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Refining Company
     category: CORPORATION_COMMERCIAL_INDUSTRIAL
     detection_method: keyword-rule
@@ -12321,24 +13105,38 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: Transval (armored transport)
+  - entity: Transval Armored Cash Logistics
     category: CORPORATION_COMMERCIAL_INDUSTRIAL
-    detection_method: repo-documentation
-    traceability_tier: 2
-    mention_count: 0
-    vector_count: 0
-    vector_ids: []
-    first_year: ''
-    last_year: ''
-    eras: []
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1875'
+    first_year: 2018
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
     role_hints: {}
-    repository_sources:
-    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix.yaml
-    - 00_Master_Knowledge_Base/Master_Actor_Node_Matrix_Dashboard.md
-    - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Dashboard.md
-    - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv
+    repository_sources: []
     relational_vector_ids: []
-    relational_vector_note: Mapped as evidentiary vectors by Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv; verified to exist in corpus. These vectors do NOT mention the entity in prose.
+    relational_vector_note: ''
+  - entity: Transval Armored Transport Monopoly
+    category: CORPORATION_COMMERCIAL_INDUSTRIAL
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1875'
+    first_year: 2018
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: BIS
     category: MULTILATERAL_ORGANIZATION
     detection_method: seed-exact
@@ -12825,6 +13623,63 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: Title III
+    category: LEGAL_POLICY_INSTRUMENT
+    detection_method: keyword-rule
+    traceability_tier: 1
+    mention_count: 12
+    vector_count: 11
+    vector_ids:
+    - 0038
+    - 0239
+    - 0499
+    - 0849
+    - 0881
+    - '1779'
+    - '1795'
+    - '1868'
+    - '1880'
+    - '1882'
+    - '1883'
+    first_year: 1898
+    last_year: 2026
+    eras:
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Spanish-American War & Military Occupation Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Helms-Burton Title III
+    category: LEGAL_POLICY_INSTRUMENT
+    detection_method: keyword-rule
+    traceability_tier: 1
+    mention_count: 10
+    vector_count: 10
+    vector_ids:
+    - 0649
+    - 0886
+    - 0941
+    - 0946
+    - '1150'
+    - '1192'
+    - '1588'
+    - '1622'
+    - '1641'
+    - '1871'
+    first_year: 1995
+    last_year: 2026
+    eras:
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints:
+      Secretary: 2
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Law
     category: LEGAL_POLICY_INSTRUMENT
     detection_method: keyword-rule
@@ -12853,54 +13708,6 @@ actor_node_matrix:
     - Spanish-American War & Military Occupation Era
     - World War II / Industrial-Military Complex / Cuba
     - World War II / Strategic Metals / Cuba
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: Helms-Burton Title III
-    category: LEGAL_POLICY_INSTRUMENT
-    detection_method: keyword-rule
-    traceability_tier: 1
-    mention_count: 9
-    vector_count: 9
-    vector_ids:
-    - 0649
-    - 0886
-    - 0941
-    - 0946
-    - '1150'
-    - '1192'
-    - '1588'
-    - '1622'
-    - '1641'
-    first_year: 1995
-    last_year: 2026
-    eras:
-    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
-    role_hints:
-      Secretary: 2
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: Title III
-    category: LEGAL_POLICY_INSTRUMENT
-    detection_method: keyword-rule
-    traceability_tier: 1
-    mention_count: 8
-    vector_count: 7
-    vector_ids:
-    - 0038
-    - 0239
-    - 0499
-    - 0849
-    - 0881
-    - '1779'
-    - '1795'
-    first_year: 1898
-    last_year: 2024
-    eras:
-    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
-    - Spanish-American War & Military Occupation Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -13166,6 +13973,29 @@ actor_node_matrix:
     last_year: 2025
     eras:
     - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Bancec
+    category: LEGAL_POLICY_INSTRUMENT
+    detection_method: seed-exact
+    traceability_tier: 1
+    mention_count: 5
+    vector_count: 5
+    vector_ids:
+    - '1870'
+    - '1876'
+    - '1877'
+    - '1878'
+    - '1880'
+    first_year: 1983
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
+    - Special Period & Military-Conglomerate Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -15003,6 +15833,38 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: Bancec Alter-Ego Doctrine Applied
+    category: LEGAL_POLICY_INSTRUMENT
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1877'
+    first_year: 1983
+    last_year: 1983
+    eras:
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Helms-Burton Title III Activation
+    category: LEGAL_POLICY_INSTRUMENT
+    detection_method: keyword-rule
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1879'
+    first_year: 2019
+    last_year: 2019
+    eras:
+    - Sanctions Escalation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Havana
     category: LOCATION_NODE
     detection_method: seed-exact
@@ -15498,18 +16360,18 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: Wall Street and National City Bank
+  - entity: ZED Mariel
     category: LOCATION_NODE
     detection_method: seed-substring
     traceability_tier: 1
-    mention_count: 1
+    mention_count: 2
     vector_count: 1
     vector_ids:
-    - '0006'
-    first_year: 1898
-    last_year: 1898
+    - '1882'
+    first_year: 2014
+    last_year: 2014
     eras:
-    - Spanish-American War & Military Occupation Era
+    - Post-Special Period / Military-Commercial Complex Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -15754,22 +16616,6 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: National City Bank Havana Branch Establishment
-    category: LOCATION_NODE
-    detection_method: seed-substring
-    traceability_tier: 1
-    mention_count: 1
-    vector_count: 1
-    vector_ids:
-    - '0421'
-    first_year: 1915
-    last_year: 1915
-    eras:
-    - Platt Amendment Protectorate & Wall Street Receivership Era
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
   - entity: United Railways of Havana Network Consolidations
     category: LOCATION_NODE
     detection_method: seed-substring
@@ -15878,22 +16724,6 @@ actor_node_matrix:
     last_year: 1901
     eras:
     - Spanish-American War & Military Occupation Era
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: National City Bank Havana Branch Syndicated
-    category: LOCATION_NODE
-    detection_method: seed-substring
-    traceability_tier: 1
-    mention_count: 1
-    vector_count: 1
-    vector_ids:
-    - 0718
-    first_year: 1905
-    last_year: 1905
-    eras:
-    - Platt Amendment Protectorate & Wall Street Receivership Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -16266,22 +17096,6 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: National City Bank Havana Branch Supervisory
-    category: LOCATION_NODE
-    detection_method: seed-substring
-    traceability_tier: 1
-    mention_count: 1
-    vector_count: 1
-    vector_ids:
-    - '1460'
-    first_year: 1911
-    last_year: 1911
-    eras:
-    - Platt Amendment Protectorate & Wall Street Receivership Era
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
   - entity: Sixth International Conference Havana Committee Transcripts
     category: LOCATION_NODE
     detection_method: seed-substring
@@ -16310,22 +17124,6 @@ actor_node_matrix:
     last_year: 1898
     eras:
     - Spanish-American War & Military Occupation Era
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: National City Bank Havana Loan Portfolios
-    category: LOCATION_NODE
-    detection_method: seed-substring
-    traceability_tier: 1
-    mention_count: 1
-    vector_count: 1
-    vector_ids:
-    - '1743'
-    first_year: 1905
-    last_year: 1905
-    eras:
-    - Platt Amendment Protectorate & Wall Street Receivership Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -16378,12 +17176,44 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: Mariel ZEDM PSA
+    category: LOCATION_NODE
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1882'
+    first_year: 2014
+    last_year: 2014
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Mariel. STRATEGY
+    category: LOCATION_NODE
+    detection_method: seed-substring
+    traceability_tier: 1
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '1882'
+    first_year: 2014
+    last_year: 2014
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: ICA
     category: OTHER_UNCLASSIFIED
     detection_method: frequency
     traceability_tier: 1
-    mention_count: 18
-    vector_count: 13
+    mention_count: 21
+    vector_count: 16
     vector_ids:
     - '1821'
     - '1824'
@@ -16398,6 +17228,9 @@ actor_node_matrix:
     - '1858'
     - '1861'
     - '1862'
+    - '1878'
+    - '1880'
+    - '1883'
     first_year: 1900
     last_year: 2026
     eras:
@@ -16413,6 +17246,35 @@ actor_node_matrix:
     - Modern / Banking-Cuba / Relations
     - Modern / Diplomatic-Policy / Cuba
     - Modern / International-Claims / Cuba
+    - Modern / Military-Commercial Restitution Era
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: WHO PROFITED
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 10
+    vector_count: 10
+    vector_ids:
+    - '1868'
+    - '1869'
+    - '1870'
+    - '1871'
+    - '1872'
+    - '1873'
+    - '1874'
+    - '1875'
+    - '1881'
+    - '1882'
+    first_year: 1995
+    last_year: 2022
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Special Period & Military-Conglomerate Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -16575,6 +17437,71 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: Wave
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 6
+    vector_count: 5
+    vector_ids:
+    - '1869'
+    - '1871'
+    - '1873'
+    - '1877'
+    - '1880'
+    first_year: 1983
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sovereign-Immunity Doctrine Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: INTERDICT
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 6
+    vector_count: 4
+    vector_ids:
+    - '1871'
+    - '1873'
+    - '1875'
+    - '1880'
+    first_year: 1996
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Stat
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 5
+    vector_count: 5
+    vector_ids:
+    - '0005'
+    - 0806
+    - '1407'
+    - '1761'
+    - '1879'
+    first_year: 1871
+    last_year: 2019
+    eras:
+    - Sanctions Escalation Era
+    - Spanish-American War & Military Occupation Era
+    - Ten Years' War & Sugar Latifundia Consolidation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: ILC Article
     category: OTHER_UNCLASSIFIED
     detection_method: frequency
@@ -16628,6 +17555,49 @@ actor_node_matrix:
     last_year: 1941
     eras:
     - Batista Regimes & Neo-Colonial Agrarian Dependency Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Cuba Restricted List
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 5
+    vector_count: 4
+    vector_ids:
+    - '0237'
+    - '0241'
+    - '1874'
+    - '1876'
+    first_year: 2017
+    last_year: 2020
+    eras:
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: Special
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 5
+    vector_count: 4
+    vector_ids:
+    - '0372'
+    - '1170'
+    - '1510'
+    - '1868'
+    first_year: 1868
+    last_year: 1995
+    eras:
+    - Cold War Covert Operations & Blockade Codification Era
+    - Platt Amendment Protectorate & Wall Street Receivership Era
+    - Special Period & Military-Conglomerate Era
+    - Ten Years' War & Sugar Latifundia Consolidation Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -16798,26 +17768,6 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
-  - entity: Stat
-    category: OTHER_UNCLASSIFIED
-    detection_method: frequency
-    traceability_tier: 1
-    mention_count: 4
-    vector_count: 4
-    vector_ids:
-    - '0005'
-    - 0806
-    - '1407'
-    - '1761'
-    first_year: 1871
-    last_year: 1901
-    eras:
-    - Spanish-American War & Military Occupation Era
-    - Ten Years' War & Sugar Latifundia Consolidation Era
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
   - entity: Article
     category: OTHER_UNCLASSIFIED
     detection_method: frequency
@@ -16830,6 +17780,26 @@ actor_node_matrix:
     first_year: 1898
     last_year: 1898
     eras:
+    - Spanish-American War & Military Occupation Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: C.F.R
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 4
+    vector_count: 3
+    vector_ids:
+    - '0037'
+    - '0226'
+    - '1874'
+    first_year: 1898
+    last_year: 2020
+    eras:
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Post-Special Period / Military-Commercial Complex Era
     - Spanish-American War & Military Occupation Era
     role_hints: {}
     repository_sources: []
@@ -17391,6 +18361,85 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: Grupo de Administración Empresarial
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 4
+    vector_count: 3
+    vector_ids:
+    - '1868'
+    - '1869'
+    - '1876'
+    first_year: 1995
+    last_year: 2018
+    eras:
+    - Sanctions Escalation Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: U.S.-person
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 4
+    vector_count: 4
+    vector_ids:
+    - '1870'
+    - '1873'
+    - '1876'
+    - '1882'
+    first_year: 2014
+    last_year: 2022
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: MONEY TRAIL
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 4
+    vector_count: 4
+    vector_ids:
+    - '1873'
+    - '1874'
+    - '1875'
+    - '1882'
+    first_year: 2014
+    last_year: 2021
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: CRL
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 4
+    vector_count: 3
+    vector_ids:
+    - '1876'
+    - '1877'
+    - '1882'
+    first_year: 1983
+    last_year: 2018
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    - Sanctions Escalation Era
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: Intervention
     category: OTHER_UNCLASSIFIED
     detection_method: frequency
@@ -17455,24 +18504,6 @@ actor_node_matrix:
     first_year: 1898
     last_year: 1898
     eras:
-    - Spanish-American War & Military Occupation Era
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: C.F.R
-    category: OTHER_UNCLASSIFIED
-    detection_method: frequency
-    traceability_tier: 1
-    mention_count: 3
-    vector_count: 2
-    vector_ids:
-    - '0037'
-    - '0226'
-    first_year: 1898
-    last_year: 2005
-    eras:
-    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
     - Spanish-American War & Military Occupation Era
     role_hints: {}
     repository_sources: []
@@ -17602,6 +18633,24 @@ actor_node_matrix:
     repository_sources: []
     relational_vector_ids: []
     relational_vector_note: ''
+  - entity: Republic of Cuba
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 2
+    vector_ids:
+    - 0218
+    - '1878'
+    first_year: 1996
+    last_year: 1996
+    eras:
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    - Sovereign-Immunity Doctrine Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
   - entity: GAO
     category: OTHER_UNCLASSIFIED
     detection_method: frequency
@@ -17726,26 +18775,6 @@ actor_node_matrix:
     eras:
     - Gilded Age / Tobacco-Monopoly / Cuba
     - Spanish-American War & Military Occupation Era
-    role_hints: {}
-    repository_sources: []
-    relational_vector_ids: []
-    relational_vector_note: ''
-  - entity: Special
-    category: OTHER_UNCLASSIFIED
-    detection_method: frequency
-    traceability_tier: 1
-    mention_count: 3
-    vector_count: 3
-    vector_ids:
-    - '0372'
-    - '1170'
-    - '1510'
-    first_year: 1868
-    last_year: 1960
-    eras:
-    - Cold War Covert Operations & Blockade Codification Era
-    - Platt Amendment Protectorate & Wall Street Receivership Era
-    - Ten Years' War & Sugar Latifundia Consolidation Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
@@ -18387,6 +19416,64 @@ actor_node_matrix:
     last_year: 1800
     eras:
     - Gilded Age / International-Banking / Cuba
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: STRATEGY
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '1868'
+    - '1870'
+    - '1874'
+    first_year: 1995
+    last_year: 2022
+    eras:
+    - Post-Special Period / Military-Commercial Complex Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: MOTIVE QUID-PRO-QUO
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '1868'
+    - '1871'
+    - '1881'
+    first_year: 1995
+    last_year: 2021
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
+    - Special Period & Military-Conglomerate Era
+    role_hints: {}
+    repository_sources: []
+    relational_vector_ids: []
+    relational_vector_note: ''
+  - entity: FRCP
+    category: OTHER_UNCLASSIFIED
+    detection_method: frequency
+    traceability_tier: 1
+    mention_count: 3
+    vector_count: 3
+    vector_ids:
+    - '1873'
+    - '1875'
+    - '1880'
+    first_year: 2018
+    last_year: 2026
+    eras:
+    - Modern / Military-Commercial Restitution Era
+    - Post-Special Period / Military-Commercial Complex Era
     role_hints: {}
     repository_sources: []
     relational_vector_ids: []
