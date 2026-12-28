@@ -23,3 +23,6 @@ Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA 
 - [x] Omega audit (1,867 vectors): found 1,804 unverifiable legacy hashes, 2 status typos (1866/1867), 2 shards missing vector_index wrapper
 - [x] Omega repair: all hashes recomputed to documented scheme (content untouched), statuses normalized, schema wrapped, manifest regenerated — re-audit CLEAN
 - [x] PHENOMENA Addendum 3 (omega audit + repair) + registry/manifest updates
+- [x] Master_Chronological_Vector_Timeline (.csv + .md): all 1,867 vectors, 1780–2026, sorted, unique IDs verified
+- [x] Master_Actor_Node_Matrix (.csv + .yaml + Dashboard): 980 entities, prose-only extraction, seed registry + role-context + keyword classification, regen prompt embedded, every node traceable to vector_ids
+- [x] Manifest entries for 5 new KB artifacts
