@@ -87,4 +87,24 @@ presented to the operator beforehand.
 
 ---
 
+## 6. RESOLUTION (2026-12-27, operator-authorized)
+
+Operator authorized **Option B** (1,867-vector direction). Executed as commit `fa254a1`:
+
+- Shards `0001–0600` and `1001–1805` (1,405 vectors): restored **byte-identical** from `5ef8c6f`.
+- Shard `0601–0800`: rebuilt from canonical `ad6cd4e` (200 rich vectors, `vector_index` wrapper intact).
+- 62 researched omega vectors (`0632–0693` @ `5ef8c6f`): **re-ID'd to `1806–1867`** in new shard
+  `vectors-1806-2000.yaml`; 182 internal cross-references remapped; per-vector `sha256_hash`
+  recomputed. Canonical duplicates of IDs `0632–0800` preserved untouched alongside.
+- Vector `0900`: pre-existing omega gap (missing `status`/`verification_agent`/
+  `verification_authority`/`hardened_date` at `5ef8c6f`) surgically patched using sibling
+  (0899/0901) convention.
+- Verification: **1,867 total / 1,867 unique / 0 duplicates / 0 missing omega fields**.
+- SHA-256 manifest regenerated for all 10 shard files.
+
+Still open: base report §10.4 (credential rotation — plaintext token in local Git remote URL)
+and §10.5 (pre-commit integrity guards).
+
+---
+
 *End of Addendum 1 — `IR-2026-1227-GRA-006852C` — Prepared Read-Only (post-hoc, evidentiary)*

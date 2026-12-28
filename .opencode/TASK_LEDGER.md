@@ -10,5 +10,6 @@ Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA 
 - [x] Surgical omega patch for vector 0900 (pre-existing gap; sibling convention)
 - [x] Verify: 1,867 total / 1,867 unique / 0 duplicates / 0 missing omega — PASS
 - [x] Regenerate content-hash manifest for 10 shard files
-- [x] Commit + push reconciliation
+- [x] Commit + push reconciliation — `fa254a1`, pushed to origin/main
+- [x] PHENOMENA addendum resolution section + registry status update + manifest hashes refreshed
 - [ ] Operator action: rotate GRA token (plaintext in .git/config remote URL)
