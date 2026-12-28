@@ -18,4 +18,5 @@ Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA 
 - [x] Authority protocol codified: global AGENTS.md, ~/.gemini/GEMINI.md, W:\Legal\AGENTS.md + GEMINI.md (user-direct confirmation; triple authorization; account separation)
 - [x] Verified platform-enforced separation: R03LV1S push:false on both GRA repos
 - [x] PHENOMENA Addendum 2 (credential rotation, sanitized) + manifest refresh — COMMITTED LOCALLY
-- [ ] **BLOCKED (by design):** push to GRA origin — no valid GRA credential; requires operator re-authorization (gh auth login device flow)
+- [x] GRA re-authorized 2026-12-27: new PAT verified via API (login=GlobalRestitutionAlliance), registered keyring-only, push:true on both GRA repos; old exposed PAT verified dead (401)
+- [ ] Push pending commits (2763458 + ledger update) to GRA origin — executing
