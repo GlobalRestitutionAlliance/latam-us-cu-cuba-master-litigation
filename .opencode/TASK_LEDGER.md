@@ -19,4 +19,7 @@ Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA 
 - [x] Verified platform-enforced separation: R03LV1S push:false on both GRA repos
 - [x] PHENOMENA Addendum 2 (credential rotation, sanitized) + manifest refresh — COMMITTED LOCALLY
 - [x] GRA re-authorized 2026-12-27: new PAT verified via API (login=GlobalRestitutionAlliance), registered keyring-only, push:true on both GRA repos; old exposed PAT verified dead (401)
-- [ ] Push pending commits (2763458 + ledger update) to GRA origin — executing
+- [x] Push pending commits (2763458 + 2ce25e3) to GRA origin — done (GRA re-auth credential)
+- [x] Omega audit (1,867 vectors): found 1,804 unverifiable legacy hashes, 2 status typos (1866/1867), 2 shards missing vector_index wrapper
+- [x] Omega repair: all hashes recomputed to documented scheme (content untouched), statuses normalized, schema wrapped, manifest regenerated — re-audit CLEAN
+- [x] PHENOMENA Addendum 3 (omega audit + repair) + registry/manifest updates

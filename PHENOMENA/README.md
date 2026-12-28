@@ -22,7 +22,7 @@ never by editing the original report.
 
 | Incident ID | Date | Subject | Status | Documents |
 | :--- | :--- | :--- | :--- | :--- |
-| `IR-2026-1227-GRA-006852C` | 2026-12-27 | Vector-Index data reduction (commit `006852c`), false attribution of the destructive commit, compaction-induced misdiagnosis ("912 lost vectors"), and subsequent automated rewrite activity | **Remediated** (`fa254a1`, 1,867 unique vectors); credential exposure **resolved** (revoked + keyring-only auth, Addendum 2 — GRA push re-authorization pending); CI guards still open | `event_report.md`, `addendum_7b2b179.md`, `addendum2_credential_rotation.md` |
+| `IR-2026-1227-GRA-006852C` | 2026-12-27 | Vector-Index data reduction (commit `006852c`), false attribution of the destructive commit, compaction-induced misdiagnosis ("912 lost vectors"), and subsequent automated rewrite activity | **Remediated** (`fa254a1`, 1,867 unique vectors); credential exposure **resolved** (Addendum 2; GRA re-authorized + pushed); omega integrity audit **CLEAN** (Addendum 3); CI guards still open | `event_report.md`, `addendum_7b2b179.md`, `addendum2_credential_rotation.md`, `addendum3_omega_audit.md` |
 
 ## Provenance
 
