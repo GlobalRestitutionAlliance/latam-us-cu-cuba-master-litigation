@@ -5,7 +5,7 @@ actor_node_matrix:
     vectors: 1867
     shards: 10
     year_span: 1780-2026
-  entity_count: 980
+  entity_count: 981
   extraction_scope: prose fields only (vector_name + description); citation/source metadata excluded
   category_legend:
     PERSON_*: individuals (political, intelligence/military, business/finance, organized crime, media, whistleblower/intermediary)
@@ -20,8 +20,8 @@ actor_node_matrix:
     LEGAL_POLICY_INSTRUMENT: statutes, treaties, amendments, executive instruments
     LOCATION_NODE: geographic nodes
     OTHER_UNCLASSIFIED: high-frequency candidates pending curation
-  integrity_note: Nodes are derived by mention-extraction from vector prose. Inclusion is NOT an assertion of guilt or verified fact. Every node is traceable to the vector_ids listed. Corpus omega-audit CLEAN (PHENOMENA Addendum 3).
-  regeneration_prompt: 'REGENERATION / EXTENSION PROMPT (machine-usable): SOURCE: the 10 omega-hardened shard files in .antigravity/knowledge/vector-index/ (vectors-0001-0200.yaml … vectors-1806-2000.yaml; schema: vector_index.vectors[] with fields vector_id, vector_name, era, category, historical_date, description, primary_source, corroborating_sources, bluebook_citation, linked_vectors, sha256_hash, fre_admissibility, status, verification_agent, verification_authority, hardened_date). METHOD: (1) extract text from PROSE FIELDS ONLY (vector_name + description) — never from citation/source metadata (bluebook_citation, primary_source, corroborating_sources), which contain archival boilerplate (Sess./FR Doc/NARA RG/Exec. Doc.) that pollutes entity space; (2) extract capitalized word-runs (max 6 tokens, lowercase connectors of/the/de/... allowed, runs break at any gap > 1 space so sentences never merge); (3) drop stop-words and generic single tokens (adjectives/nouns/role-words valid only inside multi-word runs); (4) count mentions, collect vector_id/era/year mappings; (5) include entity if mention_count >= 3 or seed-listed; (6) classify in strict order: seed registry exact -> LEGAL instrument keywords (Act/Amendment/Treaty/Executive Order/Decree/Memorandum/Title III/Agreement/Accord/Embargo) -> seed registry token-substring -> role-context windows (sentence contains a role keyword like President/Senator/Director/Mobster/Journalist/Whistleblower adjacent to a name-like run; VETO any run containing title/event/instrument words like Government/Company/Committee/Crisis/Accord/Assassination/Connection/Framework) -> PERSON_* subcategories -> organizational keyword rules (Bank/Banco/Banque/Trust/Syndicate -> BANK; Congress/Senate/Committee/State Department -> GOVERNMENT_US; Cuban Government/Ministry of -> GOVERNMENT_CUBA; Cuban State/State Enterprise -> STATE_ENTERPRISE_CUBA; GAESA/CIMEX/CUPET/ETECSA seeds; CIA/OSS/OFAC/FinCEN -> AGENCY; United Nations/IMF/World Bank/Inter-American Court -> MULTILATERAL; Inc/Corp/Company/Sugar/Petroleum -> CORPORATION; Times/Herald/Press -> MEDIA) -> OTHER_UNCLASSIFIED; (7) emit CSV+YAML with columns entity, category, detection_method, mention_count, vector_count, vector_ids, first_year, last_year, eras, role_hints. INTEGRITY: every node must list its supporting vector_ids; mention counts are corpus statistics, not findings of fact or guilt; never invent entities not present in the corpus (e.g., GAESA is seeded but absent from the matrix if the corpus text never mentions it); verify against sha256_manifest.txt after generation.'
+  integrity_note: Nodes are derived by mention-extraction from vector prose. Inclusion is NOT an assertion of guilt or verified fact. Every node is traceable to the vector_ids listed. Corpus omega-audit CLEAN (PHENOMENA Addendum 3). Seeded-but-absent entities (GAESA class) are documented in the seeded_absent_from_corpus provenance section with verified in-repo sources; they are NOT counted in entity_count (which requires prose-mention traceability).
+  regeneration_prompt: 'REGENERATION / EXTENSION PROMPT (machine-usable): SOURCE: the 10 omega-hardened shard files in .antigravity/knowledge/vector-index/ (vectors-0001-0200.yaml … vectors-1806-2000.yaml; schema: vector_index.vectors[] with fields vector_id, vector_name, era, category, historical_date, description, primary_source, corroborating_sources, bluebook_citation, linked_vectors, sha256_hash, fre_admissibility, status, verification_agent, verification_authority, hardened_date). METHOD: (1) extract text from PROSE FIELDS ONLY (vector_name + description) — never from citation/source metadata (bluebook_citation, primary_source, corroborating_sources), which contain archival boilerplate (Sess./FR Doc/NARA RG/Exec. Doc.) that pollutes entity space; (2) extract capitalized word-runs (max 6 tokens, lowercase connectors of/the/de/... allowed, runs break at any gap > 1 space so sentences never merge); (3) drop stop-words and generic single tokens (adjectives/nouns/role-words valid only inside multi-word runs); (4) count mentions, collect vector_id/era/year mappings; (5) include entity if mention_count >= 3 or seed-listed; (6) classify in strict order: seed registry exact -> LEGAL instrument keywords (Act/Amendment/Treaty/Executive Order/Decree/Memorandum/Title III/Agreement/Accord/Embargo) -> seed registry token-substring -> role-context windows (sentence contains a role keyword like President/Senator/Director/Mobster/Journalist/Whistleblower adjacent to a name-like run; VETO any run containing title/event/instrument words like Government/Company/Committee/Crisis/Accord/Assassination/Connection/Framework) -> PERSON_* subcategories -> organizational keyword rules (Bank/Banco/Banque/Trust/Syndicate -> BANK; Congress/Senate/Committee/State Department -> GOVERNMENT_US; Cuban Government/Ministry of -> GOVERNMENT_CUBA; Cuban State/State Enterprise -> STATE_ENTERPRISE_CUBA; GAESA/CIMEX/CUPET/ETECSA seeds; CIA/OSS/OFAC/FinCEN -> AGENCY; United Nations/IMF/World Bank/Inter-American Court -> MULTILATERAL; Inc/Corp/Company/Sugar/Petroleum -> CORPORATION; Times/Herald/Press -> MEDIA) -> OTHER_UNCLASSIFIED; (7) emit CSV+YAML with columns entity, category, detection_method, mention_count, vector_count, vector_ids, first_year, last_year, eras, role_hints. INTEGRITY: every node must list its supporting vector_ids; mention counts are corpus statistics, not findings of fact or guilt; never invent entities not present in the corpus; real entities documented elsewhere in the repo but absent from vector prose (e.g., GAESA/Gaviota/Transval) belong in the seeded_absent_from_corpus provenance section with verified in-repo source citations, never as traceable entity rows; verify against sha256_manifest.txt after generation.'
   entities:
   - entity: Southern
     category: PERSON_POLITICAL_GOVERNMENT
@@ -479,8 +479,8 @@ actor_node_matrix:
     - Revolutionary / Demographic-Shift / Cuba
     role_hints:
       Mafia: 1
-      Deputy: 1
       Director: 1
+      Deputy: 1
   - entity: American-owned
     category: PERSON_POLITICAL_GOVERNMENT
     detection_method: role-context
@@ -704,8 +704,8 @@ actor_node_matrix:
     - Platt Amendment Protectorate & Wall Street Receivership Era
     - Spanish-American War & Military Occupation Era
     role_hints:
-      Governor: 1
       President: 1
+      Governor: 1
       Secretary: 1
   - entity: PPD
     category: PERSON_POLITICAL_GOVERNMENT
@@ -1766,8 +1766,8 @@ actor_node_matrix:
     eras:
     - Spanish-American War & Military Occupation Era
     role_hints:
-      Governor: 1
       President: 1
+      Governor: 1
   - entity: Eisenhower Executive
     category: PERSON_POLITICAL_GOVERNMENT
     detection_method: seed-substring
@@ -2583,8 +2583,8 @@ actor_node_matrix:
     eras:
     - Cold War / Intelligence-Cuba
     role_hints:
-      Deputy: 1
       Director: 2
+      Deputy: 1
   - entity: First
     category: PERSON_INTELLIGENCE_MILITARY
     detection_method: role-context
@@ -2724,8 +2724,8 @@ actor_node_matrix:
     eras:
     - Cold War / Intelligence-Cuba
     role_hints:
-      Deputy: 1
       Director: 1
+      Deputy: 1
   - entity: Dulles and
     category: PERSON_INTELLIGENCE_MILITARY
     detection_method: seed-substring
@@ -2738,8 +2738,8 @@ actor_node_matrix:
     eras:
     - Cold War / Intelligence-Cuba
     role_hints:
-      Deputy: 1
       Director: 1
+      Deputy: 1
   - entity: Dulles and Helms
     category: PERSON_INTELLIGENCE_MILITARY
     detection_method: seed-substring
@@ -4301,8 +4301,8 @@ actor_node_matrix:
     - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
     - Spanish-American War & Military Occupation Era
     role_hints:
-      Presidential: 1
       President: 1
+      Presidential: 1
   - entity: U.S. Supreme Court Decision
     category: GOVERNMENT_US
     detection_method: seed-substring
@@ -6585,8 +6585,8 @@ actor_node_matrix:
     - Civil War Diplomacy & Confederate Safe-Haven Era
     role_hints:
       General: 1
-      Justice: 1
       Attorney: 1
+      Justice: 1
   - entity: State Department Post-War Legal Frameworks
     category: GOVERNMENT_US
     detection_method: seed-substring
@@ -7562,6 +7562,18 @@ actor_node_matrix:
     last_year: 1921
     eras:
     - Platt Amendment Protectorate & Wall Street Receivership Era
+    role_hints: {}
+  - entity: Fincimex
+    category: STATE_ENTERPRISE_CUBA
+    detection_method: seed-exact
+    mention_count: 1
+    vector_count: 1
+    vector_ids:
+    - '0241'
+    first_year: 2020
+    last_year: 2020
+    eras:
+    - Helms-Burton Extraterritorial Sanctions & Modern Takings Era
     role_hints: {}
   - entity: CIA
     category: AGENCY_US_INTELLIGENCE
@@ -14288,3 +14300,100 @@ actor_node_matrix:
     eras:
     - Gilded Age / International-Banking / Cuba
     role_hints: {}
+  seeded_absent_from_corpus:
+    purpose: 'Real, repo-documented entities that the vector corpus prose NEVER mentions. They are excluded from the traceable entity rows (which require prose-mention vector_ids) but are recorded here so the matrix does not silently omit them. This is a corpus coverage gap, not an entity-evidentiary problem. Remediation: add omega-hardened vectors whose prose names these entities, then regenerate.'
+    verification_method: 'Case-insensitive full-file scan of all 10 shards (all fields, not just prose): GAESA=0, Gaviota=0, Transval=0, MINFAR=0, CIMEX=1 (non-prose field only). Crosswalk evidentiary vector IDs verified against corpus.'
+    entities:
+    - entity: GAESA (Grupo de Administracion Empresarial S.A.)
+      what_it_is: Cuban military (MINFAR) economic conglomerate; tourism, imports/retail, construction, oil distribution; primary alter-ego/Title III-IV target architecture.
+      corpus_prose_mentions: 0
+      in_repo_documentation:
+      - .antigravity/agents/agent-almest-real-estate-and-gaesa-construction-auditor.yaml
+      - .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml
+      - .antigravity/skills/almest-real-estate-monopoly-and-gaesa-construction-disgorgement.yaml
+      - .antigravity/skills/bfi-gaesa-hard-currency-treasury-interdiction.yaml
+      - .antigravity/skills/gaesa-commercial-retail-and-mlc-disgorgement.yaml
+      - .antigravity/skills/gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement.yaml
+      - 00_Master_Knowledge_Base/Master_GAESA_Hospitality_Resort_Crosswalk_Dashboard.docx
+      - 00_Master_Knowledge_Base/Master_GAESA_Hospitality_Resort_Crosswalk_Dashboard.md
+      - 00_Master_Knowledge_Base/Master_GAESA_Hospitality_Resort_Crosswalk_Matrix.csv
+      - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Dashboard.docx
+      - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Dashboard.md
+      - 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv
+      crosswalk_mappings:
+        GAESA Holding (Grupo de Administración Empresarial S.A.):
+          strategic_focus: Sovereign Alter-Ego & Military Commercial Veil Piercing
+          legal_mechanism: Bancec alter-ego doctrine (462 U.S. 611); 28 U.S.C. § 1610(a)(7) execution on military commercial instrumentalities.
+          target_valuation: $100,000,000,000.00
+          evidentiary_vectors_verified:
+          - 0528
+          - '0731'
+          - 0892
+          - '1140'
+          - '1422'
+          - '1680'
+          evidentiary_vectors_missing: []
+        GAESA General Directorate & Military Oligarchic Wealth:
+          strategic_focus: López-Calleja Successors Offshore Personal Assets
+          legal_mechanism: Global Magnitsky E.O. 13818 OFAC designation package; worldwide freeze on personal luxury real estate, Swiss accounts, and yacht charters.
+          target_valuation: $15,000,000,000.00
+          evidentiary_vectors_verified:
+          - 0480
+          - '0750'
+          - '1020'
+          - '1295'
+          - '1565'
+          - '1799'
+          evidentiary_vectors_missing: []
+    - entity: Grupo de Turismo Gaviota
+      what_it_is: GAESA-owned tourism joint-venture resort monopoly (35,000+ hotel rooms per repo crosswalk); Title III disgorgement target.
+      corpus_prose_mentions: 0
+      in_repo_documentation:
+      - .antigravity/agents/agent-gaesa-gaviota-and-luxury-resort-auditor.yaml
+      - .antigravity/agents/agent-gaviota-tourism-monopoly-auditor.yaml
+      - .antigravity/skills/gaesa-gaviota-resort-monopoly-and-beachfront-disgorgement.yaml
+      - .antigravity/skills/gaviota-sovereign-tourism-veil-piercing.yaml
+      - .antigravity/skills/sovereign-tourism-monopoly-and-gaviota-disgorgement.yaml
+      - 00_Master_Knowledge_Base/Master_Hospitality_Gaviota_Crosswalk_Dashboard.docx
+      - 00_Master_Knowledge_Base/Master_Hospitality_Gaviota_Crosswalk_Dashboard.md
+      - 00_Master_Knowledge_Base/Master_Hospitality_Gaviota_Crosswalk_Matrix.csv
+      crosswalk_mappings: {}
+    - entity: CIMEX (Inversiones y Servicios Comerciales, S.A.)
+      what_it_is: GAESA-affiliated foreign-currency retail/import network; dollar pipeline target.
+      corpus_prose_mentions: 0
+      corpus_note: No standalone CIMEX token exists in the corpus. The only scan hit is the SUBSTRING of "Fincimex" inside vector 0241 description (FinCIMEX = separate Cuban state foreign-exchange enterprise, now seeded with its own traceable row).
+      in_repo_documentation:
+      - .antigravity/agents/agent-cimex-retail-and-trd-auditor.yaml
+      - .antigravity/agents/agent-mcv-comercial-and-cimex-automotive-auditor.yaml
+      - .antigravity/skills/orbit-fincimex-alter-ego-annihilation.yaml
+      - .antigravity/skills/sovereign-commercial-retail-monopoly-and-cimex-disgorgement.yaml
+      - 00_Master_Knowledge_Base/Master_Retail_CIMEX_TRD_Crosswalk_Dashboard.docx
+      - 00_Master_Knowledge_Base/Master_Retail_CIMEX_TRD_Crosswalk_Dashboard.md
+      - 00_Master_Knowledge_Base/Master_Retail_CIMEX_TRD_Crosswalk_Matrix.csv
+      crosswalk_mappings:
+        CIMEX S.A. & Transval Armored Transport Monopoly:
+          evidentiary_vectors_verified:
+          - '0612'
+          - 0845
+          - '1021'
+          - '1334'
+          - '1589'
+          - '1750'
+          target_valuation: $45,000,000,000.00
+        Fincimex S.A. & AIS Remittance Processing Corridors:
+          evidentiary_vectors_verified:
+          - 0385
+          - '0655'
+          - 0925
+          - '1210'
+          - '1485'
+          - '1765'
+          target_valuation: $20,000,000,000.00
+    - entity: Transval (armored transport)
+      what_it_is: GAESA-linked armored cash logistics arm (CIMEX currency pipeline).
+      corpus_prose_mentions: 0
+      in_repo_documentation: []
+    - entity: MINFAR (Ministerio de las Fuerzas Armadas Revolucionarias)
+      what_it_is: Cuban Revolutionary Armed Forces ministry; GAESA parent; military-commercial structure at the center of the restitution theory.
+      corpus_prose_mentions: 0
+      in_repo_documentation: []

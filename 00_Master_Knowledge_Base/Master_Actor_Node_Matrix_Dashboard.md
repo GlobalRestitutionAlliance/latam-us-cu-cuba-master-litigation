@@ -1,10 +1,23 @@
 # MASTER ACTOR/NODE MATRIX — US-CUBA LITIGATION NEXUS
 
-**Generated:** 2026-12-27 | **Corpus:** 1867 omega-hardened vectors (1780–2026) | **Entities extracted:** 980
+**Generated:** 2026-12-27 | **Corpus:** 1867 omega-hardened vectors (1780–2026) | **Entities extracted:** 981
 
 > **Integrity framing:** mention-derived index over vector prose fields. Every node lists the vector IDs that evidence it. Counts are corpus statistics — inclusion is not an assertion of guilt or verified fact. Expand/curate with the regeneration prompt embedded in `Master_Actor_Node_Matrix.yaml`.
 
 **Files:** `Master_Actor_Node_Matrix.csv` (flat machine-readable) · `Master_Actor_Node_Matrix.yaml` (schema + regeneration prompt) · this dashboard.
+
+
+## Seeded, Absent From Corpus (Provenance Layer)
+
+GAESA, Grupo de Turismo Gaviota, CIMEX, Transval, and MINFAR are **real, repo-documented entities**
+(180 files reference GAESA repo-wide; the GAESA crosswalk values GAESA Holding at $100B, CIMEX at $45B,
+Gaviota at $40B) that the vector corpus prose **never mentions** (verified: 0 standalone-token hits for
+GAESA/Gaviota/Transval/MINFAR; CIMEX's only scan hit is a substring of "Fincimex" in vector 0241 —
+FinCIMEX itself now carries its own traceable row). They are recorded in the
+`seeded_absent_from_corpus` section of `Master_Actor_Node_Matrix.yaml` with verified crosswalk
+evidentiary-vector mappings and in-repo documentation paths — NOT as traceable entity rows, because
+every entity row must carry prose-mention vector_ids. **This is a corpus coverage gap**; remediation
+is to add omega-hardened vectors whose prose names these entities, then regenerate.
 
 ---
 
@@ -20,6 +33,7 @@
 | PERSON_UNCLASSIFIED | 7 | 26 |
 | GOVERNMENT_US | 277 | 26 |
 | GOVERNMENT_CUBA | 1 | 3 |
+| STATE_ENTERPRISE_CUBA | 1 | 1 |
 | AGENCY_US_INTELLIGENCE | 55 | 14 |
 | AGENCY_FOREIGN_INTELLIGENCE | 8 | 2 |
 | AGENCY_REGULATORY_ENFORCEMENT | 35 | 9 |
@@ -225,6 +239,12 @@ _… 237 more in CSV/YAML._
 | Entity | Mentions | Vectors | Span | Method |
 | :--- | ---: | ---: | :--- | :--- |
 | Cuban Ministry of Finance | 3 | 3 | 1921 | keyword-rule |
+
+## STATE_ENTERPRISE_CUBA (1)
+
+| Entity | Mentions | Vectors | Span | Method |
+| :--- | ---: | ---: | :--- | :--- |
+| Fincimex | 1 | 1 | 2020 | seed-exact |
 
 ## AGENCY_US_INTELLIGENCE (55)
 

@@ -12,7 +12,7 @@ Texas,PERSON_POLITICAL_GOVERNMENT,role-context,12,5,1845,1953,0332;1291;1829;183
 Contemporary,PERSON_POLITICAL_GOVERNMENT,role-context,12,12,1855,2026,0350;0500;0550;0650;0700;0800;0850;1000;1160;1450;1500;1780,Antebellum Slave-Trade & Filibuster Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era,Presidential:1
 Formal,PERSON_POLITICAL_GOVERNMENT,role-context,10,10,1860,2000,0221;0255;0288;0775;1083;1136;1172;1452;1737;1755,Antebellum Slave-Trade & Filibuster Era;Batista Regimes & Neo-Colonial Agrarian Dependency Era;Civil War Diplomacy & Confederate Safe-Haven Era;Cold War Covert Operations & Blockade Codification Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era;Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era;Ten Years' War & Sugar Latifundia Consolidation Era,Presidential:1
 Cuban-American,PERSON_POLITICAL_GOVERNMENT,role-context,10,10,1900,1963,0305;0371;1032;1098;1147;1184;1834;1857;1858;1862,Cold War / International-Finance / Cuba;Cold War / Political-Finance / Lobbying;Gilded Age / Agricultural-Finance / Cuba;Modern / Banking-Cuba / Relations;Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era,Congressman:1
-Castro,PERSON_POLITICAL_GOVERNMENT,seed-exact,10,9,1780,1961,1812;1827;1829;1831;1837;1840;1845;1847;1862,Cold War / Cuba / Intelligence Operations;Cold War / Intelligence-Crime-Nexus / Cuba;Cold War / Intelligence-Cuba;Cold War / Political-Financial / Cuba;Cold War / Strategic-Minerals / Cuba;Colonial / Spanish-Florida-Cuba / Pre-Territorial;Gilded Age / Agricultural-Finance / Cuba;Post-War Political-Finance / Texas;Revolutionary / Demographic-Shift / Cuba,Mafia:1;Deputy:1;Director:1
+Castro,PERSON_POLITICAL_GOVERNMENT,seed-exact,10,9,1780,1961,1812;1827;1829;1831;1837;1840;1845;1847;1862,Cold War / Cuba / Intelligence Operations;Cold War / Intelligence-Crime-Nexus / Cuba;Cold War / Intelligence-Cuba;Cold War / Political-Financial / Cuba;Cold War / Strategic-Minerals / Cuba;Colonial / Spanish-Florida-Cuba / Pre-Territorial;Gilded Age / Agricultural-Finance / Cuba;Post-War Political-Finance / Texas;Revolutionary / Demographic-Shift / Cuba,Mafia:1;Director:1;Deputy:1
 American-owned,PERSON_POLITICAL_GOVERNMENT,role-context,9,9,1820,1963,0506;0565;1002;1062;1119;1173;1246;1405;1821,Antebellum Slave-Trade & Filibuster Era;Batista Regimes & Neo-Colonial Agrarian Dependency Era;Cold War / Nationalization / Finance;Ten Years' War & Sugar Latifundia Consolidation Era,President:1
 India Squadron,PERSON_POLITICAL_GOVERNMENT,role-context,9,9,1815,1865,0706;1062;1261;1291;1294;1356;1375;1382;1734,Antebellum Slave-Trade & Filibuster Era;Civil War Diplomacy & Confederate Safe-Haven Era,Secretary:1;President:1;Captain:1
 U.S.C,PERSON_POLITICAL_GOVERNMENT,role-context,8,7,1898,2001,0018;0038;0039;0040;0222;0293;0294,Cold War Covert Operations & Blockade Codification Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era;Spanish-American War & Military Occupation Era,Presidential:1
@@ -22,7 +22,7 @@ State Sponsor of Terrorism,PERSON_POLITICAL_GOVERNMENT,role-context,7,6,1982,202
 Legislative,PERSON_POLITICAL_GOVERNMENT,role-context,7,7,1820,1992,0410;0855;0893;0940;1216;1320;1375,Antebellum Slave-Trade & Filibuster Era;Civil War Diplomacy & Confederate Safe-Haven Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era;Ten Years' War & Sugar Latifundia Consolidation Era,Senator:2
 Secret,PERSON_POLITICAL_GOVERNMENT,role-context,6,6,1855,2002,0466;0551;1011;1508;1564;1595,Antebellum Slave-Trade & Filibuster Era;Batista Regimes & Neo-Colonial Agrarian Dependency Era;Cold War Covert Operations & Blockade Codification Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era;Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era,Ambassador:1
 New Orleans,PERSON_POLITICAL_GOVERNMENT,role-context,6,5,1817,1870,0953;1022;1101;1305;1397,Antebellum Slave-Trade & Filibuster Era;Civil War Diplomacy & Confederate Safe-Haven Era;Ten Years' War & Sugar Latifundia Consolidation Era,General:1;Governor:1
-Roosevelt Executive,PERSON_POLITICAL_GOVERNMENT,role-context,6,6,1902,1942,0964;0966;0967;0973;0974;1787,Batista Regimes & Neo-Colonial Agrarian Dependency Era;Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era,Governor:1;President:1;Secretary:1
+Roosevelt Executive,PERSON_POLITICAL_GOVERNMENT,role-context,6,6,1902,1942,0964;0966;0967;0973;0974;1787,Batista Regimes & Neo-Colonial Agrarian Dependency Era;Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era,President:1;Governor:1;Secretary:1
 PPD,PERSON_POLITICAL_GOVERNMENT,role-context,5,5,2016,2017,0235;0495;0997;0998;1798,Helms-Burton Extraterritorial Sanctions & Modern Takings Era,Presidential:5
 Quota,PERSON_POLITICAL_GOVERNMENT,role-context,4,2,1960,1960,0076;0144,Cold War Covert Operations & Blockade Codification Era,President:2
 President Eisenhower,PERSON_POLITICAL_GOVERNMENT,seed-substring,4,2,1960,1961,0076;0078,Cold War Covert Operations & Blockade Codification Era,President:3
@@ -102,7 +102,7 @@ Estrada Palma,PERSON_POLITICAL_GOVERNMENT,seed-exact,1,1,1905,1905,0916,Platt Am
 Machado and the,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1933,1933,0925,Platt Amendment Protectorate & Wall Street Receivership Era,
 Grau San MartÃ,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1933,1933,0925,Platt Amendment Protectorate & Wall Street Receivership Era,
 Jefferson Caffery Ambassadorial Instructions Formal,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1934,1934,0926,Batista Regimes & Neo-Colonial Agrarian Dependency Era,
-President Estrada Palma,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1902,1902,0964,Spanish-American War & Military Occupation Era,Governor:1;President:1
+President Estrada Palma,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1902,1902,0964,Spanish-American War & Military Occupation Era,President:1;Governor:1
 Eisenhower Executive,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1958,1958,0978,Batista Regimes & Neo-Colonial Agrarian Dependency Era,
 Eisenhower Executive Directive Severing,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1961,1961,0981,Cold War Covert Operations & Blockade Codification Era,
 Polk Administration Secret Despatches Executive,PERSON_POLITICAL_GOVERNMENT,seed-substring,1,1,1848,1848,1006,Antebellum Slave-Trade & Filibuster Era,
@@ -162,7 +162,7 @@ Confidential,PERSON_INTELLIGENCE_MILITARY,role-context,4,4,1826,1960,0559;0875;1
 Early,PERSON_INTELLIGENCE_MILITARY,role-context,4,4,1795,1818,0801;0851;0901;1205,Antebellum Slave-Trade & Filibuster Era,Agent:1
 Switzerland,PERSON_INTELLIGENCE_MILITARY,role-context,4,3,1930,2026,1836;1854;1855,Cold War / International-Banking / Cuba;Modern / Financial-Surveillance / Cuba;World War II / Cold War / Intelligence-Cuba,Director:1
 Dulles,PERSON_INTELLIGENCE_MILITARY,seed-exact,4,1,1942,1942,1836,World War II / Cold War / Intelligence-Cuba,Director:1
-Helms,PERSON_INTELLIGENCE_MILITARY,seed-exact,4,1,1961,1961,1837,Cold War / Intelligence-Cuba,Deputy:1;Director:2
+Helms,PERSON_INTELLIGENCE_MILITARY,seed-exact,4,1,1961,1961,1837,Cold War / Intelligence-Cuba,Director:2;Deputy:1
 First,PERSON_INTELLIGENCE_MILITARY,role-context,3,2,1899,1915,0116;0421,Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era,General:1
 Daiquirí,PERSON_INTELLIGENCE_MILITARY,role-context,3,2,1898,1905,0173;0308,Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era,General:1
 Allen Dulles CIA Post-Mortem,PERSON_INTELLIGENCE_MILITARY,seed-substring,2,1,1961,1961,0200,Cold War Covert Operations & Blockade Codification Era,
@@ -173,8 +173,8 @@ Helms- Burton Title IV,PERSON_INTELLIGENCE_MILITARY,seed-substring,1,1,2016,2016
 Allen Dulles and OSS CIA Cuba,PERSON_INTELLIGENCE_MILITARY,seed-substring,1,1,1942,1942,1836,World War II / Cold War / Intelligence-Cuba,
 Allen Dulles,PERSON_INTELLIGENCE_MILITARY,seed-exact,1,1,1942,1942,1836,World War II / Cold War / Intelligence-Cuba,Director:1
 Richard Helms and CIA Cuba Operations,PERSON_INTELLIGENCE_MILITARY,seed-substring,1,1,1961,1961,1837,Cold War / Intelligence-Cuba,
-Richard Helms,PERSON_INTELLIGENCE_MILITARY,seed-exact,1,1,1961,1961,1837,Cold War / Intelligence-Cuba,Deputy:1;Director:1
-Dulles and,PERSON_INTELLIGENCE_MILITARY,seed-substring,1,1,1961,1961,1837,Cold War / Intelligence-Cuba,Deputy:1;Director:1
+Richard Helms,PERSON_INTELLIGENCE_MILITARY,seed-exact,1,1,1961,1961,1837,Cold War / Intelligence-Cuba,Director:1;Deputy:1
+Dulles and,PERSON_INTELLIGENCE_MILITARY,seed-substring,1,1,1961,1961,1837,Cold War / Intelligence-Cuba,Director:1;Deputy:1
 Dulles and Helms,PERSON_INTELLIGENCE_MILITARY,seed-substring,1,1,1961,1961,1838,Cold War / Military-Industrial / Cuba,
 Onassis,PERSON_BUSINESS_FINANCE,seed-exact,16,4,1960,1968,1810;1811;1812;1813,Cold War / Assassination / Organized Crime;Cold War / Cuba / Intelligence Operations;Cold War / Personal/Political,Mafia:1
 Havemeyer,PERSON_BUSINESS_FINANCE,seed-exact,6,6,1887,1907,0305;0364;0408;1096;1144;1426,Platt Amendment Protectorate & Wall Street Receivership Era;Spanish-American War & Military Occupation Era;Ten Years' War & Sugar Latifundia Consolidation Era,
@@ -231,7 +231,7 @@ Senate,GOVERNMENT_US,seed-exact,7,7,1859,2026,0855;0876;1242;1819;1829;1833;1854
 Pentagon,GOVERNMENT_US,seed-exact,5,4,1960,1968,1835;1837;1838;1839,Cold War / Defense-Industrial / Cuba;Cold War / Intelligence-Cuba;Cold War / International-Finance / Cuba;Cold War / Military-Industrial / Cuba,Secretary:1;President:2;Director:1
 Foreign Claims Settlement Commission,GOVERNMENT_US,seed-substring,4,3,1898,1960,0036;0339;0635,Cold War Covert Operations & Blockade Codification Era;Spanish-American War & Military Occupation Era,
 Supreme Court,GOVERNMENT_US,seed-exact,4,4,1824,2026,0642;0703;1648;1693,Antebellum Slave-Trade & Filibuster Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era,
-Congress,GOVERNMENT_US,seed-exact,3,3,1858,1998,0042;0344;1074,Antebellum Slave-Trade & Filibuster Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era;Spanish-American War & Military Occupation Era,Presidential:1;President:1
+Congress,GOVERNMENT_US,seed-exact,3,3,1858,1998,0042;0344;1074,Antebellum Slave-Trade & Filibuster Era;Helms-Burton Extraterritorial Sanctions & Modern Takings Era;Spanish-American War & Military Occupation Era,President:1;Presidential:1
 U.S. Supreme Court Decision,GOVERNMENT_US,seed-substring,3,3,1891,1907,0266;0610;0616,Platt Amendment Protectorate & Wall Street Receivership Era;Ten Years' War & Sugar Latifundia Consolidation Era,
 State Department Working Group Succession,GOVERNMENT_US,seed-substring,3,3,1958,1958,0538;0690;1495,Batista Regimes & Neo-Colonial Agrarian Dependency Era,
 Foreign Affairs Hearings Congressional,GOVERNMENT_US,keyword-rule,3,3,1870,1965,0856;0868;0877,Cold War Covert Operations & Blockade Codification Era;Platt Amendment Protectorate & Wall Street Receivership Era;Ten Years' War & Sugar Latifundia Consolidation Era,
@@ -417,7 +417,7 @@ State Department Instructions,GOVERNMENT_US,seed-substring,1,1,1861,1861,1351,Ci
 Seward State Department Memoranda,GOVERNMENT_US,seed-substring,1,1,1862,1862,1357,Civil War Diplomacy & Confederate Safe-Haven Era,
 State Department Legal Briefs,GOVERNMENT_US,seed-substring,1,1,1861,1861,1386,Civil War Diplomacy & Confederate Safe-Haven Era,
 Supreme Court Prize,GOVERNMENT_US,seed-substring,1,1,1862,1862,1387,Civil War Diplomacy & Confederate Safe-Haven Era,
-Official Department of Justice,GOVERNMENT_US,seed-substring,1,1,1863,1863,1388,Civil War Diplomacy & Confederate Safe-Haven Era,General:1;Justice:1;Attorney:1
+Official Department of Justice,GOVERNMENT_US,seed-substring,1,1,1863,1863,1388,Civil War Diplomacy & Confederate Safe-Haven Era,General:1;Attorney:1;Justice:1
 State Department Post-War Legal Frameworks,GOVERNMENT_US,seed-substring,1,1,1865,1865,1390,Civil War Diplomacy & Confederate Safe-Haven Era,
 Confederate State Department Financial Ledgers Official,GOVERNMENT_US,seed-substring,1,1,1863,1863,1398,Civil War Diplomacy & Confederate Safe-Haven Era,
 State Department Post-War,GOVERNMENT_US,seed-substring,1,1,1865,1865,1401,Civil War Diplomacy & Confederate Safe-Haven Era,
@@ -499,6 +499,7 @@ U.S. Senate,GOVERNMENT_US,seed-substring,1,1,1948,1948,1831,Post-War Political-F
 McNamara-Defense-Pentagon-Cuba Policy Nexus,GOVERNMENT_US,seed-substring,1,1,1961,1961,1838,Cold War / Military-Industrial / Cuba,
 Pentagon and the,GOVERNMENT_US,seed-substring,1,1,1968,1968,1839,Cold War / International-Finance / Cuba,
 Cuban Ministry of Finance,GOVERNMENT_CUBA,keyword-rule,3,3,1921,1921,0676;1447;1468,Platt Amendment Protectorate & Wall Street Receivership Era,
+Fincimex,STATE_ENTERPRISE_CUBA,seed-exact,1,1,2020,2020,0241,Helms-Burton Extraterritorial Sanctions & Modern Takings Era,
 CIA,AGENCY_US_INTELLIGENCE,seed-exact,14,12,1898,1975,0015;0041;0285;0385;0386;0878;1551;1808;1827;1836;1837;1838,Cold War / Intelligence-Crime-Nexus / Cuba;Cold War / Intelligence-Cuba;Cold War / Israeli State Building / Organized Crime;Cold War / Military-Industrial / Cuba;Cold War Covert Operations & Blockade Codification Era;Spanish-American War & Military Occupation Era;World War II / Cold War / Intelligence-Cuba,Mafia:1;Director:3;Deputy:1
 OSS,AGENCY_US_INTELLIGENCE,seed-exact,4,3,1898,1942,0562;1529;1836,Batista Regimes & Neo-Colonial Agrarian Dependency Era;Spanish-American War & Military Occupation Era;World War II / Cold War / Intelligence-Cuba,Director:1
 CIA Director,AGENCY_US_INTELLIGENCE,seed-substring,3,2,1942,1961,1836;1837,Cold War / Intelligence-Cuba;World War II / Cold War / Intelligence-Cuba,Director:3;Deputy:1
