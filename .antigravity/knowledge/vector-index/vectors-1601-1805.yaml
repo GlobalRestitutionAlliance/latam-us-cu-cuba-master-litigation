@@ -1,8 +1,8 @@
 vector_index:
   file_range: 1601-1805
   total_vectors: 205
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: '1601'
     vector_name: The 2008 Southern District of New York Rulings
@@ -229,7 +229,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2017
     bluebook_citation: The 2017 National Security Presidential Memorandum 5 (NSPM-5), 2017 (reprinted in NARA Diplomatic & Executive Records Series, 2017).
-    sha256_hash: 200e0b0fafce223289a06c03dd6d63fd2c0ed73a9c1b3aac87d5b1ca56fc5637
+    sha256_hash: dc9b2e2ba6e27756ff3808fbb3c12455b5d236014e5a11ff8531859bfc0dd5fb
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -239,6 +239,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1930'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: global-tribunals-envoy & agent-hydra-warden
     verification_authority: Supplemental Rule C In Rem Maritime Arrest & UNCSI Art. 10/12 Commercial Property Execution
@@ -3367,7 +3368,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2026
     bluebook_citation: The 2026 Federal Circuit Master Arbitration Precedent, 2026 (reprinted in NARA Diplomatic & Executive Records Series, 2026).
-    sha256_hash: 5ae532023c63fc7314cc604eb86ea9180590e6adad10d2d547d1a57a78c47c06
+    sha256_hash: 6450f960f339dbba40614051001484af458cb0655936d7803b0457ea38fb6afd
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -3377,6 +3378,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1906'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: global-tribunals-envoy & agent-hydra-warden
     verification_authority: Supplemental Rule C In Rem Maritime Arrest & UNCSI Art. 10/12 Commercial Property Execution
@@ -3571,7 +3573,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1819)
     bluebook_citation: The 1819 Adams-Onís Treaty Annexation Subtext, 1819 (reprinted in NARA Diplomatic & Executive Records Series, 1819).
-    sha256_hash: 2ee39ea8a10ad7a658d7f6b6ff08e33bbc5846ebb785632ac7f68e5d113d6313
+    sha256_hash: fc09952c54ba0ea3e085d521f0e0c980bd9522f227942f340a508760d6a003c5
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3582,6 +3584,7 @@ vector_index:
     - '0012'
     - '0014'
     - '1898'
+    - '1964'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: global-tribunals-envoy & agent-hydra-warden
     verification_authority: Supplemental Rule C In Rem Maritime Arrest & UNCSI Art. 10/12 Commercial Property Execution
@@ -6199,7 +6202,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1823)
     bluebook_citation: The 1823 Adams Ripe Fruit Doctrine, 1823 (reprinted in NARA Diplomatic & Executive Records Series, 1823).
-    sha256_hash: e42753d4bdd511739bd903af89e30f63d4a1c9f04ab47e36c244b3d0e8512848
+    sha256_hash: 0909ea0b3d2cbc6e65a26f34d697c9add9fbe64aa59fbcfa48fc1d17ac287f99
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -6209,6 +6212,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1963'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: global-tribunals-envoy & agent-hydra-warden
     verification_authority: Supplemental Rule C In Rem Maritime Arrest & UNCSI Art. 10/12 Commercial Property Execution
@@ -6822,7 +6826,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2026
     bluebook_citation: The 2026 Presidential Emergency Continuation Notice, 2026 (reprinted in NARA Diplomatic & Executive Records Series, 2026).
-    sha256_hash: bc762cfc3671e89ed55544d47bba2c77534610d5bab3dd7ce513723ed06b1511
+    sha256_hash: 664e66c628c6f0da8226a96ccce6eac3aa620ea942b47a7935fb452c863daa99
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -6832,6 +6836,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1919'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: global-tribunals-envoy & agent-hydra-warden
     verification_authority: Supplemental Rule C In Rem Maritime Arrest & UNCSI Art. 10/12 Commercial Property Execution
@@ -6995,7 +7000,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1805)
     bluebook_citation: The 1805–2026 Master Index Ledger, 1805 (reprinted in NARA Diplomatic & Executive Records Series, 1805).
-    sha256_hash: e661062c97f92610f9cc805f4e255b434e0f364193258f5871632c1299edd0ce
+    sha256_hash: 55b224254ea1e2ba2f095c2b025db54039c1fa9b2de9888acc7e0fc5c3253182
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -7006,6 +7011,7 @@ vector_index:
     - '0012'
     - '0014'
     - '1904'
+    - '1966'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: global-tribunals-envoy & agent-hydra-warden
     verification_authority: Supplemental Rule C In Rem Maritime Arrest & UNCSI Art. 10/12 Commercial Property Execution

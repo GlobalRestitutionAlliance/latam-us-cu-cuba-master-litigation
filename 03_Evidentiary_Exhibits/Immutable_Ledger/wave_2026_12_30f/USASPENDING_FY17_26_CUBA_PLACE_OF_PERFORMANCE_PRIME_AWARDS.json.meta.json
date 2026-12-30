@@ -1,0 +1,13 @@
+{
+  "filename": "USASPENDING_FY17_26_CUBA_PLACE_OF_PERFORMANCE_PRIME_AWARDS.json",
+  "requested_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "final_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 53637,
+  "captured_at": "2026-12-30T07:45:39.967444+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "14c01d445357c52cf0d7a4b6bc569ce0615e8f6709440114f9c3bb9a752f9942",
+  "query_filter": "country=CUB, prime awards top 100"
+}

@@ -1,0 +1,30 @@
+{
+  "offender_iso2": "BE",
+  "label": "Habsburg Netherlands / Antwerp / Modern Belgium",
+  "planned_slug": "latam-be-cu-cuba-master-litigation",
+  "key_archives": [
+    "Stadsarchief Antwerpen",
+    "State Archives of Belgium"
+  ],
+  "generated_utc": "2026-12-30T11:11:13.963659+00:00",
+  "vector_count": 5,
+  "actor_count": 10,
+  "year_span": [
+    1452,
+    2015
+  ],
+  "strata_counts": {
+    "BANKING_DEBT_AND_FINANCE": 3,
+    "DISCOVERY_DOCTRINE": 2,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 2,
+    "TREATY_CARVE_UP": 2,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 1,
+    "RESISTANCE_AND_ANTI_COLONIAL": 1,
+    "TRANSATLANTIC_SLAVE_TRADE": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "c41b36a5931c93ed3e89d782e00fb939d63db75bd18ca57b914c1bda49081576",
+    "timeline_slice.csv": "052bfa3f1be4f08f1ae392acecce3645f52fbe13b8d73449038e088e76e0ac41",
+    "actor_matrix_slice.csv": "09e4da3f121fa6a9a600af0e94f2b66c58ac57bc7b61c76c973580c9d7a8c0e9"
+  }
+}

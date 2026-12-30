@@ -1,0 +1,18 @@
+{
+  "filename": "AVALON_1903_Guantanamo_Lease.html",
+  "requested_url": "https://avalon.law.yale.edu/20th_century/dip_cuba001.asp",
+  "captured_at": "2026-12-30T05:50:11.618419+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://avalon.law.yale.edu/20th_century/dip_cuba001.asp",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 10944,
+  "sha256": "98fcd64a2f6b6332a57f095b7dc0569b4887e5b2d86e4743e38617b8bbb302f6",
+  "response_headers": {
+    "Content-Length": "4263",
+    "Content-Type": "text/html",
+    "Date": "Wed, 30 Dec 2026 05:50:05 GMT",
+    "Server": "Microsoft-IIS/10.0"
+  }
+}

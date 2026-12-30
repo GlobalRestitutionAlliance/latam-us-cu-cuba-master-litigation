@@ -1,686 +1,415 @@
 # MASTER ACTOR/NODE MATRIX — US-CUBA LITIGATION NEXUS
 
-**Generated:** 2026-12-27 | **Corpus:** 1904 omega-hardened vectors (1780–2026) | **Entities:** 1172 (Tier 1 prose-traceable: 1172 · Tier 2 repo-documented: 0)
+**Generated:** 2026-12-30 | **Corpus:** 2354 vectors (1400–2026, 626 years) | **Entities:** 1551 (Tier 1 prose-traceable: 1551 · Tier 2 repo-documented: 0)
 
-> **Integrity framing:** Tier-1 nodes are mention-derived from vector prose and list the vector IDs that evidence them. Tier-2 nodes are real entities documented in repo evidence files (crosswalks/agents/skills) that vector prose never names — they carry `repository_sources` and verified `relational_vector_ids` instead (see `actor_matrix_repository_documented_entities.yaml`). Counts are corpus statistics — inclusion is not an assertion of guilt or verified fact. Expand/curate with the regeneration prompt embedded in `Master_Actor_Node_Matrix.yaml`.
+> **Waves 3–6 Refresh (2026-12-30):** All 1178 pre-existing entities preserved (including the 2026-12-28 **ICA = International Claims Settlement Act** resolution); **+373** curated canonical Waves 3–6 Tier-1 entities added (spanning Pre-1492 Indigenous Cuba, 1452–1493 Papal Bulls, Columbus 1492, Spanish/Portuguese/French/Dutch/British/German/Italian/Belgian/Nordic colonial networks, American colonies/pirates/merchants/ports/universities, modern EU/CA/US corporate & contractor trees, SCOTUS 2026 rulings, E.O. 14380/14389/14404/14148, and the Dec 24–30, 2026 Casablanca port strike); **14** overlapping rows updated.
 
-> **Traceability rule (amended 2026-12-27, operator directive):** Tier 1 = prose mention → `vector_ids`. Tier 2 = repo-documented, prose-absent → `repository_sources` + `relational_vector_ids`. Tier 3 = neither → **user-confirmation gate** (never silently added; surfaced to the USER for direct confirmation/verification; user-confirmed additions carry `traceability_tier=3` + attestation). The earlier strict prose-only exclusion misfired on GAESA-class entities and is superseded.
+> **Integrity framing:** Inclusion is NOT an assertion of guilt or verified fact. Counts are corpus statistics. Every node is traceable (`Tier 1`: `vector_ids`; `Tier 2`: `repository_sources` + `relational_vector_ids`; `Tier 3`: user-confirmation gate).
 
-**Files:** `Master_Actor_Node_Matrix.csv` (flat machine-readable) · `Master_Actor_Node_Matrix.yaml` (schema + regeneration prompt) · this dashboard.
+**Companion artifacts:** `Master_Actor_Node_Matrix.csv` · `Master_Actor_Node_Matrix.yaml` · `Master_Chronological_Vector_Timeline.{csv,md}` · `Master_Timeline_Matrix_Web.{json,html}`
 
 ---
 
 ## Category Summary
 
-| Category | Entities | Top mention count |
-| :--- | ---: | ---: |
-| PERSON_POLITICAL_GOVERNMENT | 153 | 58 |
-| PERSON_INTELLIGENCE_MILITARY | 24 | 44 |
-| PERSON_BUSINESS_FINANCE | 15 | 28 |
-| PERSON_CRIME_ORGANIZED | 22 | 244 |
-| PERSON_WHISTLEBLOWER_INTERMEDIARY | 2 | 14 |
-| PERSON_UNCLASSIFIED | 5 | 29 |
-| GOVERNMENT_US | 298 | 178 |
-| GOVERNMENT_CUBA | 11 | 13 |
-| STATE_ENTERPRISE_CUBA | 30 | 40 |
-| AGENCY_US_INTELLIGENCE | 57 | 69 |
-| AGENCY_FOREIGN_INTELLIGENCE | 8 | 9 |
-| AGENCY_REGULATORY_ENFORCEMENT | 43 | 42 |
-| BANK_FINANCIAL_INSTITUTION | 73 | 36 |
-| CORPORATION_INDUSTRIAL | 36 | 30 |
-| CORPORATION_COMMERCIAL_INDUSTRIAL | 25 | 16 |
-| MULTILATERAL_ORGANIZATION | 39 | 15 |
-| LEGAL_POLICY_INSTRUMENT | 142 | 26 |
-| LOCATION_NODE | 100 | 135 |
-| OTHER_UNCLASSIFIED | 89 | 21 |
+| Category | Entities |
+| :--- | ---: |
+| GOVERNMENT_US | 303 |
+| LEGAL_POLICY_INSTRUMENT | 242 |
+| PERSON_POLITICAL_GOVERNMENT | 216 |
+| LOCATION_NODE | 124 |
+| OTHER_UNCLASSIFIED | 92 |
+| BANK_FINANCIAL_INSTITUTION | 90 |
+| CORPORATION_INDUSTRIAL | 76 |
+| AGENCY_US_INTELLIGENCE | 60 |
+| PERSON_CRIME_ORGANIZED | 57 |
+| PERSON_INTELLIGENCE_MILITARY | 54 |
+| CORPORATION_COMMERCIAL_INDUSTRIAL | 51 |
+| AGENCY_REGULATORY_ENFORCEMENT | 43 |
+| MULTILATERAL_ORGANIZATION | 43 |
+| PERSON_BUSINESS_FINANCE | 41 |
+| STATE_ENTERPRISE_CUBA | 31 |
+| GOVERNMENT_CUBA | 13 |
+| AGENCY_FOREIGN_INTELLIGENCE | 8 |
+| PERSON_UNCLASSIFIED | 5 |
+| PERSON_WHISTLEBLOWER_INTERMEDIARY | 2 |
 
 ---
 
-## PERSON_POLITICAL_GOVERNMENT (153)
+## Wave 3 Curated Canonical Nodes (`wave3-canonical-curated`)
 
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Southern | 1 | 58 | 58 | 1800–1959 | role-context |
-| Fulgencio Batista | 1 | 56 | 2 | 1780–1980 | seed-substring |
-| John F. Kennedy | 1 | 38 | 3 | 1898–1968 | seed-exact |
-| Batista | 1 | 33 | 26 | 1780–1980 | seed-exact |
-| Executive | 1 | 29 | 29 | 1810–2021 | role-context |
-| Johnson | 1 | 22 | 8 | 1948–1963 | role-context |
-| U.S.C | 1 | 19 | 16 | 1898–2019 | role-context |
-| Gerardo Machado | 1 | 17 | 2 | 1924–1933 | seed-exact |
-| Fidel Castro | 1 | 17 | 3 | 1780–2014 | seed-exact |
-| William McKinley | 1 | 17 | 15 | 1891–1899 | seed-registry-canonical |
-| Dwight D. Eisenhower | 1 | 17 | 13 | 1956–1963 | seed-registry-canonical |
-| Florida Straits | 1 | 14 | 14 | 1810–2015 | role-context |
-| BCI | 1 | 14 | 4 | 1948–2026 | role-context |
-| McNamara | 1 | 14 | 5 | 1942–1968 | role-context |
-| James Monroe | 1 | 13 | 12 | 1800–1904 | seed-registry-canonical |
-| Ten Years' War | 1 | 12 | 11 | 1868–1888 | role-context |
-| Madrid | 1 | 12 | 11 | 1847–1897 | role-context |
-| Formal | 1 | 12 | 12 | 1850–2000 | role-context |
-| Texas | 1 | 12 | 5 | 1845–1953 | role-context |
-| Tomás Grau San Martín | 1 | 11 | 9 | 1930–1947 | seed-registry-canonical |
-| Castro | 1 | 10 | 9 | 1780–1961 | seed-exact |
-| Lyndon B. Johnson | 1 | 10 | 3 | 1948–1963 | seed-exact |
-| Tomás Estrada Palma | 1 | 10 | 7 | 1902–1906 | seed-registry-canonical |
-| Narciso López | 1 | 9 | 2 | 1850–1852 | seed-exact |
-| Congressional | 1 | 9 | 9 | 1887–2026 | role-context |
-| Legislative | 1 | 9 | 9 | 1820–1992 | role-context |
-| American-owned | 1 | 9 | 9 | 1820–1963 | role-context |
-| Cuba-related | 1 | 8 | 8 | 1900–2026 | role-context |
-| Thomas Jefferson | 1 | 8 | 7 | 1800–1934 | seed-registry-canonical |
-| State Sponsor of Terrorism | 1 | 7 | 6 | 1982–2026 | role-context |
-| West India Squadron | 1 | 7 | 7 | 1815–1865 | role-context |
-| James K. Polk | 1 | 6 | 5 | 1848–1918 | seed-registry-canonical |
-| PPD | 1 | 5 | 5 | 2016–2017 | role-context |
-| Secret | 1 | 5 | 5 | 1855–2002 | role-context |
-| Robert F. Kennedy | 1 | 5 | 1 | 1961–1968 | seed-exact |
-| Millard Fillmore | 1 | 5 | 5 | 1851–1852 | seed-registry-canonical |
-| President Eisenhower | 1 | 4 | 2 | 1960–1961 | seed-substring |
-| NSPM | 1 | 4 | 3 | 2017 | role-context |
-| Coast Guard | 1 | 4 | 4 | 1980–2010 | role-context |
-| Contemporary | 1 | 4 | 4 | 1855–2026 | role-context |
-
-_… 113 more in CSV/YAML._
-
-## PERSON_INTELLIGENCE_MILITARY (24)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Richard Helms | 1 | 44 | 1 | 1898–2026 | seed-exact |
-| New York | 1 | 19 | 19 | 1815–1950 | role-context |
-| U.S.-Cuba | 1 | 14 | 11 | 1800–2026 | role-context |
-| Allen Dulles | 1 | 13 | 1 | 1898–1961 | seed-exact |
-| Florida | 1 | 10 | 8 | 1813–2026 | role-context |
-| Incorporation Myth | 1 | 7 | 4 | 1898–1992 | role-context |
-| General Enoch Crowder | 1 | 5 | 4 | 1919–1921 | role-context |
-| Judicial | 1 | 5 | 5 | 1854–2019 | role-context |
-| Confidential | 1 | 4 | 4 | 1826–1960 | role-context |
-| Early | 1 | 4 | 4 | 1795–1818 | role-context |
-| Switzerland | 1 | 4 | 3 | 1930–2026 | role-context |
-| Dulles | 1 | 4 | 1 | 1942 | seed-exact |
-| Helms | 1 | 4 | 1 | 1961 | seed-exact |
-| Daiquirí | 1 | 3 | 2 | 1898–1905 | role-context |
-| Customs | 1 | 3 | 3 | 1852–1891 | role-context |
-| Allen Dulles CIA Post-Mortem | 1 | 2 | 1 | 1961 | seed-substring |
-| Dulles State Department Antillean Coup Recognition | 1 | 1 | 1 | 1953 | seed-substring |
-| Dulles Antillean Claims Commission Proposals State | 1 | 1 | 1 | 1953 | seed-substring |
-| Foster Dulles Papers Declassified | 1 | 1 | 1 | 1898 | seed-substring |
-| Helms- Burton Title IV | 1 | 1 | 1 | 2016 | seed-substring |
-| Allen Dulles and OSS CIA Cuba | 1 | 1 | 1 | 1942 | seed-substring |
-| Richard Helms and CIA Cuba Operations | 1 | 1 | 1 | 1961 | seed-substring |
-| Dulles and | 1 | 1 | 1 | 1961 | seed-substring |
-| Dulles and Helms | 1 | 1 | 1 | 1961 | seed-substring |
-
-## PERSON_BUSINESS_FINANCE (15)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Aristotle Onassis | 1 | 28 | 3 | 1932–1968 | seed-substring |
-| Onassis | 1 | 19 | 5 | 1932–1968 | seed-exact |
-| Havemeyer (sugar family) | 1 | 7 | 7 | 1887–1907 | seed-registry-canonical |
-| Havemeyer | 1 | 3 | 3 | 1887–1901 | seed-exact |
-| Havemeyer Sugar Trust Chain of Title | 1 | 2 | 2 | 1890 | seed-substring |
-| Consolidation Havemeyer | 1 | 1 | 1 | 1887 | seed-substring |
-| Havemeyer Sugar Trust | 1 | 1 | 1 | 1907 | seed-substring |
-| Howard Hughes | 1 | 1 | 1 | 1932 | seed-exact |
-| Onassis and the CIA | 1 | 1 | 1 | 1932 | seed-substring |
-| Christina Onassis | 1 | 1 | 1 | 1968 | seed-substring |
-| Onassis PLO | 1 | 1 | 1 | 1968 | seed-substring |
-| Family Opposition Aristotle Onassis | 1 | 1 | 1 | 1968 | seed-substring |
-| Onassis for | 1 | 1 | 1 | 1968 | seed-substring |
-| Onassis and Jackie | 1 | 1 | 1 | 1968 | seed-substring |
-| Leon Binedell | 1 | 1 | 1 | 1995 | seed-exact |
-
-## PERSON_CRIME_ORGANIZED (22)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Cuba | 1 | 244 | 185 | 1780–2026 | role-context |
-| U.S | 1 | 243 | 200 | 1780–2026 | role-context |
-| Antillean | 1 | 65 | 65 | 1805–2023 | role-context |
-| Meyer Lansky | 1 | 41 | 7 | 1932–2026 | seed-exact |
-| Lansky | 1 | 21 | 6 | 1948–1963 | seed-exact |
-| Matanzas | 1 | 9 | 9 | 1847–1922 | role-context |
-| Following the | 1 | 4 | 4 | 1800–1960 | role-context |
-| Santo Trafficante | 1 | 3 | 2 | 1957–1963 | seed-substring |
-| BCI Lansky | 1 | 2 | 2 | 1950–1960 | seed-substring |
-| Santo Trafficante Casino Monopolies | 1 | 1 | 1 | 1957 | seed-substring |
-| Declaration Meyer Lansky | 1 | 1 | 1 | 1960 | seed-substring |
-| Meyer Lansky and Santos Trafficante | 1 | 1 | 1 | 1963 | seed-substring |
-| Lansky Israel CIA Cuba | 1 | 1 | 1 | 1963 | seed-substring |
-| Meyer Lansky-Israel-Mossad Strategic Relationship Meyer Lansky | 1 | 1 | 1 | 1948 | seed-substring |
-| Bugsy' Siegel | 1 | 1 | 1 | 1948 | seed-substring |
-| Lansky and | 1 | 1 | 1 | 1948 | seed-substring |
-| Banque de Credit International Mossad Lansky | 1 | 1 | 1 | 1950 | seed-substring |
-| Lansky Mossad BCI | 1 | 1 | 1 | 1950 | seed-substring |
-| Lansky Mafia | 1 | 1 | 1 | 1960 | seed-substring |
-| BCI Lansky Swiss | 1 | 1 | 1 | 1960 | seed-substring |
-| Lansky-Mossad-BCI | 1 | 1 | 1 | 2026 | seed-substring |
-| Bugsy Siegel | 1 | 1 | 1 | 1948 | seed-registry-canonical |
-
-## PERSON_WHISTLEBLOWER_INTERMEDIARY (2)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Swiss | 1 | 14 | 6 | 1950–2026 | role-context |
-| Treasury | 1 | 7 | 7 | 1913–2005 | role-context |
-
-## PERSON_UNCLASSIFIED (5)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| European | 1 | 29 | 28 | 1823–2026 | role-context |
-| Spain | 1 | 15 | 11 | 1803–1880 | role-context |
-| Group | 1 | 13 | 13 | 1898–1960 | role-context |
-| Comprehensive | 1 | 5 | 5 | 1873–2022 | role-context |
-| Internal | 1 | 5 | 5 | 1898–1958 | role-context |
-
-## GOVERNMENT_US (298)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| US State Department | 1 | 178 | 173 | 1815–2026 | seed-registry-canonical |
-| US Senate | 1 | 53 | 51 | 1826–2026 | seed-registry-canonical |
-| United States Government | 1 | 38 | 1 | 1800–1996 | seed-substring |
-| Foreign Claims Settlement Commission (FCSC) | 1 | 38 | 29 | 1898–2023 | seed-registry-canonical |
-| US Congress | 1 | 31 | 29 | 1825–2022 | seed-registry-canonical |
-| Supreme Court of the United States | 1 | 29 | 26 | 1824–2026 | seed-registry-canonical |
-| United States | 1 | 28 | 26 | 1800–1996 | seed-exact |
-| Pentagon / Department of Defense | 1 | 17 | 14 | 1898–2005 | seed-registry-canonical |
-| FCSC | 1 | 15 | 14 | 1898–2023 | seed-exact |
-| State Department | 1 | 14 | 14 | 1815–2020 | seed-exact |
-| Senate Committee | 1 | 14 | 14 | 1845–1934 | seed-substring |
-| NARA | 1 | 13 | 13 | 1898–1960 | seed-exact |
-| US Treasury Department | 1 | 13 | 13 | 1806–2004 | seed-registry-canonical |
-| National Archives (NARA) | 1 | 13 | 13 | 1898–1960 | seed-registry-canonical |
-| US Department of Justice | 1 | 12 | 9 | 1854–2026 | seed-registry-canonical |
-| House Committee | 1 | 9 | 9 | 1870–1965 | keyword-rule |
-| Senate | 1 | 5 | 5 | 1859–2026 | seed-exact |
-| Pentagon | 1 | 5 | 4 | 1960–1968 | seed-exact |
-| Foreign Claims Settlement Commission | 1 | 4 | 3 | 1898–1960 | seed-substring |
-| White House | 1 | 4 | 2 | 1933–1963 | seed-exact |
-| Congress | 1 | 3 | 3 | 1858–1998 | seed-exact |
-| U.S. Supreme Court Decision | 1 | 3 | 3 | 1891–1907 | seed-substring |
-| State Department Working Group Succession | 1 | 3 | 3 | 1958 | seed-substring |
-| U.S. Treasury | 1 | 3 | 3 | 1950–1996 | keyword-rule |
-| Second Circuit Rulings | 1 | 3 | 3 | 1986–2010 | keyword-rule |
-| Foreign Affairs Hearings Congressional | 1 | 3 | 3 | 1870–1965 | keyword-rule |
-| Senate Investigation | 1 | 3 | 3 | 1878–1908 | seed-substring |
-| House Select Committee | 1 | 3 | 3 | 1856–1963 | keyword-rule |
-| DOJ | 1 | 3 | 1 | 2026 | seed-exact |
-| Foreign Relations of the United States | 1 | 2 | 2 | 1895–1898 | seed-substring |
-| Caracas Pact and U.S. State Department | 1 | 2 | 1 | 1958 | seed-substring |
-| William L. Marcy State Department Dispatches | 1 | 2 | 1 | 1858 | seed-substring |
-| Morrison U.S. Supreme Court Precedent | 1 | 2 | 1 | 1880 | seed-substring |
-| Supreme Court Insular | 1 | 2 | 1 | 1901 | seed-substring |
-| Robert Lansing State Department Memos | 1 | 2 | 1 | 1915 | seed-substring |
-| Congress Executive | 1 | 2 | 2 | 1857 | seed-substring |
-| Knox State Department Utility Franchise Directives | 1 | 2 | 2 | 1909 | seed-substring |
-| FCSC First Notice of Cuba Claims | 1 | 2 | 2 | 1962 | seed-substring |
-| FCSC Proposed Decision Dockets Individual and | 1 | 2 | 2 | 1965 | seed-substring |
-| Eleventh Circuit FCSC Evidentiary Precedents Federal | 1 | 2 | 2 | 2012 | seed-substring |
-
-_… 258 more in CSV/YAML._
-
-## GOVERNMENT_CUBA (11)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| MINFAR | 1 | 13 | 9 | 1983–2022 | seed-exact |
-| Banco Central de Cuba (BCC) | 1 | 10 | 3 | 1960–2000 | seed-registry-canonical |
-| BCC | 1 | 4 | 2 | 1960–2000 | seed-exact |
-| Cuban Ministry of Finance | 1 | 3 | 3 | 1921 | keyword-rule |
-| Banco Central de Cuba | 1 | 3 | 2 | 1960–2000 | seed-exact |
-| Cuban Government | 1 | 2 | 2 | 1996–2019 | seed-exact |
-| MINFAR Umbrella Conglomerate | 1 | 1 | 1 | 1996 | seed-substring |
-| MINFAR Command Structure | 1 | 1 | 1 | 2022 | seed-substring |
-| Banco Central de Cuba Gold Reserves | 1 | 1 | 1 | 2000 | seed-substring |
-| BCC-BIS | 1 | 1 | 1 | 2000 | seed-substring |
-| BCC MINFED | 1 | 1 | 1 | 1995 | seed-substring |
-
-## STATE_ENTERPRISE_CUBA (30)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| GAESA | 1 | 40 | 14 | 1983–2026 | seed-exact |
-| Grupo de Turismo Gaviota | 1 | 15 | 2 | 1996–2026 | seed-exact |
-| CIMEX | 1 | 12 | 5 | 1983–2026 | seed-exact |
-| Gaviota | 1 | 9 | 6 | 1996–2026 | seed-exact |
-| FinCIMEX (Fincimex) | 1 | 8 | 3 | 2020 | seed-registry-canonical |
-| GAESA MINFAR | 1 | 6 | 6 | 1995–2019 | seed-substring |
-| Fincimex | 1 | 5 | 3 | 2020 | seed-exact |
-| AUSA (Almacenes Universales S.A.) | 1 | 5 | 1 | 2000 | seed-registry-canonical |
-| FinCIMEX | 1 | 3 | 2 | 2020 | seed-exact |
-| AUSA | 1 | 3 | 1 | 2000 | seed-exact |
-| CUPET | 1 | 3 | 2 | 1995–2000 | seed-registry-canonical |
-| GAESA Holding | 1 | 2 | 2 | 1996–2026 | seed-substring |
-| Habaguanex | 1 | 2 | 1 | 1995 | seed-exact |
-| Almacenes Universales | 1 | 2 | 1 | 2000 | seed-exact |
-| Cupet | 1 | 2 | 2 | 1995–2000 | seed-exact |
-| Habaguanex S.A. | 1 | 2 | 1 | 1995 | seed-registry-canonical |
-| GAESA Founding | 1 | 1 | 1 | 1995 | seed-substring |
-| GAESA Corporate Anatomy | 1 | 1 | 1 | 1996 | seed-substring |
-| Confiscated Beachfront Grupo de Turismo Gaviota | 1 | 1 | 1 | 1996 | seed-substring |
-| Gaviota Revenue Architecture | 1 | 1 | 1 | 2018 | seed-substring |
-| CIMEX Foreign-Exchange Retail Network | 1 | 1 | 1 | 2021 | seed-substring |
-| Import Margins CIMEX | 1 | 1 | 1 | 2021 | seed-substring |
-| GAESA Instrumentalities | 1 | 1 | 1 | 1983 | seed-substring |
-| CIMEX Gaviota Transval | 1 | 1 | 1 | 1983 | seed-substring |
-| Trafficking Claims Against GAESA-Linked Chains Title | 1 | 1 | 1 | 2019 | seed-substring |
-| MINFAR Gaviota | 1 | 1 | 1 | 2019 | seed-substring |
-| MINFAR GAESA | 1 | 1 | 1 | 2000 | seed-substring |
-| Cupet-operated | 1 | 1 | 1 | 1995 | seed-substring |
-| Gaviota-class | 1 | 1 | 1 | 2019 | seed-substring |
-| ETECSA | 1 | 1 | 1 | 2004 | seed-exact |
-
-## AGENCY_US_INTELLIGENCE (57)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Central Intelligence Agency (CIA) | 1 | 69 | 50 | 1898–2001 | seed-registry-canonical |
-| CIA | 1 | 12 | 10 | 1898–1975 | seed-exact |
-| Office of Strategic Services (OSS) | 1 | 6 | 3 | 1898–1942 | seed-registry-canonical |
-| OSS | 1 | 4 | 3 | 1898–1942 | seed-exact |
-| Federal Bureau of Investigation (FBI) | 1 | 4 | 4 | 1898–1960 | seed-registry-canonical |
-| CIA Director | 1 | 3 | 2 | 1942–1961 | seed-substring |
-| Matos and Huber Anti-Communist CIA Asset | 1 | 2 | 1 | 1959 | seed-substring |
-| CIA Directive | 1 | 2 | 1 | 1960 | seed-substring |
-| Granma Expedition and CIA Interception Intelligence | 1 | 2 | 1 | 1956 | seed-substring |
-| Interviews Legitimatizing Insurgent Forces While CIA | 1 | 2 | 1 | 1957 | seed-substring |
-| Office of Strategic Services | 1 | 2 | 2 | 1898–1941 | seed-exact |
-| FBI | 1 | 2 | 2 | 1960 | seed-exact |
-| CIA Cash and Weapon Subsidies | 1 | 1 | 1 | 1957 | seed-substring |
-| Movement Declassified CIA | 1 | 1 | 1 | 1957 | seed-substring |
-| Operation Mongoose CIA Sabotage and Crop-Contamination | 1 | 1 | 1 | 1962 | seed-substring |
-| CIA Project PBSUCCESS | 1 | 1 | 1 | 1954 | seed-substring |
-| CIA Radio Swan Covert Broadcasting Facility | 1 | 1 | 1 | 1960 | seed-substring |
-| CIA Task Force W Industrial Sabotage | 1 | 1 | 1 | 1963 | seed-substring |
-| CIA Agricultural Infiltration Directives | 1 | 1 | 1 | 1960 | seed-substring |
-| Pentagon-CIA | 1 | 1 | 1 | 1962 | seed-substring |
-| CIA Task Force W Contaminated Ball-Bearing | 1 | 1 | 1 | 1963 | seed-substring |
-| CIA Operation AMTRUNK Directives Declassified | 1 | 1 | 1 | 1958 | seed-substring |
-| CIA Omega | 1 | 1 | 1 | 1963 | seed-substring |
-| CIA Operations Public | 1 | 1 | 1 | 1989 | seed-substring |
-| FBI Special Intelligence Service | 1 | 1 | 1 | 1942 | seed-substring |
-| CIA Directorate of Plans Covert Subsidies | 1 | 1 | 1 | 1952 | seed-substring |
-| CIA Project AMBLE Surveillance Directives Clandestine | 1 | 1 | 1 | 1956 | seed-substring |
-| CIA Western Hemisphere Division Operation JMARC | 1 | 1 | 1 | 1959 | seed-substring |
-| Directives Formal CIA | 1 | 1 | 1 | 1959 | seed-substring |
-| CIA Project AMBRONC Clandestine Media Subsidies | 1 | 1 | 1 | 1961 | seed-substring |
-| CIA Task Force W Operation AMWHIP | 1 | 1 | 1 | 1963 | seed-substring |
-| CIA Project AMLASH Covert Infiltration | 1 | 1 | 1 | 1966 | seed-substring |
-| CIA Directorate of Science and Technology | 1 | 1 | 1 | 2001 | seed-substring |
-| CIA CREST Declassified Archive Dossier | 1 | 1 | 1 | 1898 | seed-substring |
-| Central Intelligence Agency | 1 | 1 | 1 | 1898 | seed-exact |
-| Declassified CIA Directorate of Intelligence Special | 1 | 1 | 1 | 1960 | seed-substring |
-| Declassified CIA Operational | 1 | 1 | 1 | 1959 | seed-substring |
-| Declassified CIA Project ZRCLIFF | 1 | 1 | 1 | 1898 | seed-substring |
-| FOIA Declassified FBI New York Field | 1 | 1 | 1 | 1898 | seed-substring |
-| Declassified CIA Historical Review Program | 1 | 1 | 1 | 1961 | seed-substring |
-
-_… 17 more in CSV/YAML._
-
-## AGENCY_FOREIGN_INTELLIGENCE (8)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Mossad | 1 | 9 | 1 | 1948–2026 | seed-exact |
-| Mossad Israel | 1 | 1 | 1 | 1960 | seed-substring |
-| Maxwells and Mossad | 1 | 1 | 1 | 1948 | seed-substring |
-| Israel's Mossad | 1 | 1 | 1 | 1948 | seed-substring |
-| AND Israel's Mossad | 1 | 1 | 1 | 1950 | seed-substring |
-| Mossad Director of Logistics and Supply | 1 | 1 | 1 | 1950 | seed-substring |
-| Mossad and Permindex | 1 | 1 | 1 | 1950 | seed-substring |
-| Israeli Mossad | 1 | 1 | 1 | 2026 | seed-substring |
-
-## AGENCY_REGULATORY_ENFORCEMENT (43)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Office of Foreign Assets Control (OFAC) | 1 | 42 | 41 | 1898–2026 | seed-registry-canonical |
-| FinCEN | 1 | 13 | 3 | 1978–2026 | seed-exact |
-| OFAC | 1 | 9 | 9 | 1950–2026 | seed-exact |
-| OFAC General License Exemptions and Private | 1 | 2 | 1 | 2023 | seed-substring |
-| FinCEN Guidance | 1 | 2 | 2 | 2021 | seed-substring |
-| Interstate Commerce Commission (ICC) | 1 | 2 | 2 | 1907–1929 | seed-registry-canonical |
-| OFAC Freeze Data Cuban Assets Control | 1 | 1 | 1 | 1898 | seed-substring |
-| OFAC Panama Loophole Closure Financial | 1 | 1 | 1 | 1988 | seed-substring |
-| Billion FinCEN | 1 | 1 | 1 | 2018 | seed-substring |
-| OFAC Settlement Multi-agency | 1 | 1 | 1 | 2018 | seed-substring |
-| OFAC Regulatory Ban | 1 | 1 | 1 | 2019 | seed-substring |
-| OFAC Civil Penalty Administrative Orders | 1 | 1 | 1 | 2002 | seed-substring |
-| FinCEN Advisory FIN | 1 | 1 | 1 | 2018 | seed-substring |
-| OFAC Maritime Advisory | 1 | 1 | 1 | 2021 | seed-substring |
-| Interstate Commerce Commission Sugar Rebate Inquiries | 1 | 1 | 1 | 1907 | seed-substring |
-| Medical Travel Licensure Tightened OFAC | 1 | 1 | 1 | 2005 | seed-substring |
-| Treasury OFAC Humanitarian Travel Restrictions Tightened | 1 | 1 | 1 | 2004 | seed-substring |
-| Treasury OFAC Civil Penalty Guidelines for | 1 | 1 | 1 | 2005 | seed-substring |
-| FinCEN Advisory Warnings | 1 | 1 | 1 | 2018 | seed-substring |
-| FinCEN Inquiries | 1 | 1 | 1 | 1978 | seed-substring |
-| Treasury OFAC Specially Designated Nationals | 1 | 1 | 1 | 1982 | seed-substring |
-| Million OFAC Settlement Luxembourg-based | 1 | 1 | 1 | 2013 | seed-substring |
-| Treasury OFAC Settlement | 1 | 1 | 1 | 2017 | seed-substring |
-| FinCEN Geographic Targeting Orders | 1 | 1 | 1 | 2019 | seed-substring |
-| Treasury OFAC Maritime and Aviation Tracking | 1 | 1 | 1 | 2025 | seed-substring |
-| OFAC Civil Settlement Guidelines for Intermediaries | 1 | 1 | 1 | 2004 | seed-substring |
-| OFAC Antillean Financial Intermediary Settlement Dockets | 1 | 1 | 1 | 2004 | seed-substring |
-| Interstate Commerce Hearings Congressional | 1 | 1 | 1 | 1929 | seed-substring |
-| FOIA Declassified Department of Treasury OFAC | 1 | 1 | 1 | 1898 | seed-substring |
-| Declassified Treasury OFAC Enforcement Dossier Investigative | 1 | 1 | 1 | 1970 | seed-substring |
-| Declassified Treasury OFAC Audits Regulatory | 1 | 1 | 1 | 1984 | seed-substring |
-| Declassified Treasury OFAC Enforcement Directives Regulatory | 1 | 1 | 1 | 1993 | seed-substring |
-| Declassified FinCEN | 1 | 1 | 1 | 2001 | seed-substring |
-| Treasury OFAC Civil Enforcement Guidelines Administrative | 1 | 1 | 1 | 2009 | seed-substring |
-| OFAC Settlement Dockets Administrative | 1 | 1 | 1 | 2014 | seed-substring |
-| FinCEN Antillean Banking Advisories Regulatory | 1 | 1 | 1 | 2011 | seed-substring |
-| Financial Crimes Enforcement Network | 1 | 1 | 1 | 2011 | seed-substring |
-| OFAC Administrative Settlement Dockets Regulatory | 1 | 1 | 1 | 2023 | seed-substring |
-| OFAC Interim Final | 1 | 1 | 1 | 2008 | seed-substring |
-| OFAC Civil Penalty Enforcement Dockets Regulatory | 1 | 1 | 1 | 2022 | seed-substring |
-
-_… 3 more in CSV/YAML._
-
-## BANK_FINANCIAL_INSTITUTION (73)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| First National City Bank (Citibank) | 1 | 36 | 30 | 1800–2026 | seed-registry-canonical |
-| Chase National Bank | 1 | 25 | 3 | 1900–1974 | seed-substring |
-| Speyer | 1 | 16 | 16 | 1903–1930 | seed-exact |
-| Speyer & Co. | 1 | 16 | 16 | 1903–1930 | seed-registry-canonical |
-| National Bank of Cuba (BNC) | 1 | 10 | 4 | 1950–2018 | seed-registry-canonical |
-| First National City Bank | 1 | 9 | 9 | 1800–2026 | seed-substring |
-| J.P. Morgan & Co. | 1 | 9 | 9 | 1908–1930 | seed-registry-canonical |
-| Bankers Trust | 1 | 8 | 7 | 1800–2026 | seed-exact |
-| Bank of New York | 1 | 8 | 8 | 1800–2026 | keyword-rule |
-| Mellon National Bank | 1 | 8 | 8 | 1800–2026 | seed-registry-canonical |
-| J.P. Morgan | 1 | 7 | 7 | 1908–1925 | seed-exact |
-| Mellon National | 1 | 7 | 7 | 1800–2026 | seed-exact |
-| Chemical Bank New York Trust | 1 | 7 | 7 | 1800–2026 | keyword-rule |
-| National City Bank | 1 | 6 | 2 | 1900–1928 | seed-exact |
-| Sugar Trust | 1 | 5 | 5 | 1887–1894 | keyword-rule |
-| Banco Financiero Internacional (BFI) | 1 | 5 | 1 | 1995 | seed-registry-canonical |
-| Havin Bank (Havana International Bank) | 1 | 5 | 1 | 2000 | seed-registry-canonical |
-| RAFIN | 1 | 4 | 1 | 2000 | seed-exact |
-| RAFIN S.A. | 1 | 4 | 1 | 2000 | seed-registry-canonical |
-| Chase Manhattan | 1 | 3 | 2 | 1900–1960 | seed-exact |
-| BNC | 1 | 3 | 2 | 1960–2018 | seed-exact |
-| BFI | 1 | 3 | 1 | 1995 | seed-exact |
-| Chase National Bank Public Debt Restructuring | 1 | 2 | 1 | 1931 | seed-substring |
-| National City Bank of New York | 1 | 2 | 2 | 1882–1900 | seed-substring |
-| Banco Financiero Internacional | 1 | 2 | 1 | 1995 | seed-exact |
-| Havin Bank Ltd | 1 | 2 | 1 | 2000 | seed-substring |
-| Havana International Bank UK | 1 | 2 | 1 | 2000 | seed-substring |
-| Wall Street and National City Bank | 1 | 1 | 1 | 1898 | seed-substring |
-| National City Bank Mortgage Consolidations Massive | 1 | 1 | 1 | 1926 | seed-substring |
-| National City Bank Sugar Solvency Syndicate | 1 | 1 | 1 | 1919 | seed-substring |
-| J.P. Morgan Forced | 1 | 1 | 1 | 1930 | seed-substring |
-| National City Bank Havana Branch Establishment | 1 | 1 | 1 | 1915 | seed-substring |
-| National City Bank Agricultural Credit Foreclosures | 1 | 1 | 1 | 1911 | seed-substring |
-| Chase National Bank Emergency Loan Conditions | 1 | 1 | 1 | 1931 | seed-substring |
-| National City Bank Commercial Intelligence Bureau | 1 | 1 | 1 | 1917 | seed-substring |
-| Chase National Bank Secret Credit Bulletins | 1 | 1 | 1 | 1931 | seed-substring |
-| National City Bank Receivership Protocols Banking | 1 | 1 | 1 | 1911 | seed-substring |
-| Chase National Bank Sinking Fund Default | 1 | 1 | 1 | 1931 | seed-substring |
-| Chase National Bank Antillean Loan Portfolio | 1 | 1 | 1 | 1952 | seed-substring |
-| First National City Bank Havana Branch | 1 | 1 | 1 | 1955 | seed-substring |
-
-_… 33 more in CSV/YAML._
-
-## CORPORATION_INDUSTRIAL (36)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Moa Bay Mining Co. | 1 | 30 | 14 | 1940–2026 | seed-registry-canonical |
-| Moa Bay Mining Company | 1 | 6 | 5 | 1954–2026 | seed-substring |
-| MOA | 1 | 6 | 1 | 1954 | seed-exact |
-| Sherritt International | 1 | 5 | 1 | 1995 | seed-substring |
-| International Telephone & Telegraph (ITT) | 1 | 5 | 4 | 1900–1974 | seed-registry-canonical |
-| United Fruit Company | 1 | 5 | 4 | 1900–1955 | seed-registry-canonical |
-| Texaco | 1 | 4 | 4 | 1946–1964 | seed-exact |
-| Moa Bay | 1 | 4 | 3 | 1954–1960 | seed-exact |
-| PDVSA | 1 | 4 | 1 | 2000 | seed-exact |
-| American Tobacco Company | 1 | 4 | 3 | 1899–1900 | seed-registry-canonical |
-| ITT | 1 | 3 | 3 | 1900–1964 | seed-exact |
-| Moa Bay Mining | 1 | 3 | 2 | 1955 | seed-substring |
-| Antillana de Acero | 1 | 3 | 1 | 1995 | seed-substring |
-| United Fruit Company Land Exemption Privileges | 1 | 2 | 1 | 1955 | seed-substring |
-| Moa Bay Mining Company Royalty Exemption | 1 | 2 | 2 | 1954 | seed-substring |
-| MOA and Cuban American | 1 | 2 | 2 | 1960–1963 | seed-substring |
-| Nicaro and Moa Bay | 1 | 2 | 2 | 1940–1950 | seed-substring |
-| Sherritt | 1 | 2 | 1 | 1995 | seed-exact |
-| Moa Bay Mining Company Concession Long-term | 1 | 1 | 1 | 1955 | seed-substring |
-| United Fruit Company Banes and Preston | 1 | 1 | 1 | 1900 | seed-substring |
-| ITT Subsidiary | 1 | 1 | 1 | 1921 | seed-substring |
-| ITT Extraterritorial Injunction Litigation Cross-border | 1 | 1 | 1 | 1974 | seed-substring |
-| Tobacco Trust Merger American Tobacco Company | 1 | 1 | 1 | 1899 | seed-substring |
-| United Fruit Company Labor Relations Studies | 1 | 1 | 1 | 1947 | seed-substring |
-| United Fruit Company Land Acquisitions Corporate | 1 | 1 | 1 | 1905 | seed-substring |
-| Merger American Tobacco Company | 1 | 1 | 1 | 1899 | seed-substring |
-| British-American Tobacco Company | 1 | 1 | 1 | 1899 | seed-substring |
-| American Tobacco Companys Cuban | 1 | 1 | 1 | 1900 | seed-substring |
-| PDVSA-Cuba Crude Shuttle Fleet | 1 | 1 | 1 | 2000 | seed-substring |
-| PDVSA-Cuba | 1 | 1 | 1 | 2000 | seed-substring |
-| Antillana de Acero and Mariel | 1 | 1 | 1 | 1995 | seed-substring |
-| Sherritt International Leadership | 1 | 1 | 1 | 1995 | seed-substring |
-| Moa Nickel-Cobalt JV Exposure INTERDICT | 1 | 1 | 1 | 1995 | seed-substring |
-| Moa | 1 | 1 | 1 | 1995 | seed-exact |
-| Cuba Moa | 1 | 1 | 1 | 1995 | seed-substring |
-| Moa JV | 1 | 1 | 1 | 1995 | seed-substring |
-
-## CORPORATION_COMMERCIAL_INDUSTRIAL (25)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Cuban American Nickel Company | 1 | 16 | 13 | 1800–2026 | keyword-rule |
-| Nicaro Nickel Company | 1 | 7 | 6 | 1941–2026 | keyword-rule |
-| Freeport Sulphur Company | 1 | 6 | 6 | 1941–2026 | keyword-rule |
-| Transval (armored transport) | 1 | 6 | 4 | 1996–2026 | seed-registry-canonical |
-| Corporate | 1 | 5 | 5 | 1840–1947 | keyword-rule |
-| Cuban Sugar | 1 | 4 | 2 | 1920–1921 | keyword-rule |
-| Transval | 1 | 4 | 3 | 1996–2026 | seed-exact |
-| Trafigura | 1 | 4 | 1 | 2019 | seed-exact |
-| Cuban Nickel Company | 1 | 3 | 3 | 1960–2026 | keyword-rule |
-| Blue Diamond Resorts | 1 | 3 | 1 | 2019 | seed-substring |
-| Sunwing Travel Group | 1 | 3 | 1 | 2019 | seed-substring |
-| Accor | 1 | 3 | 1 | 2019 | seed-exact |
-| Kempinski | 1 | 3 | 1 | 2019 | seed-exact |
-| Melia Hotels International | 1 | 3 | 1 | 2019 | seed-registry-canonical |
-| Accor S.A. | 1 | 3 | 1 | 2019 | seed-registry-canonical |
-| Trafigura and Vitol | 1 | 2 | 1 | 2019 | seed-substring |
-| Transval Armored Cash Logistics | 1 | 1 | 1 | 2018 | seed-substring |
-| Transval Armored Transport Monopoly | 1 | 1 | 1 | 2018 | seed-substring |
-| Meliá Hotels International | 1 | 1 | 1 | 2019 | seed-substring |
-| Meliá Hotels International C-suite and | 1 | 1 | 1 | 2019 | seed-substring |
-| Meliá | 1 | 1 | 1 | 2019 | seed-exact |
-| Vitol Energy Trading Desks | 1 | 1 | 1 | 2019 | seed-substring |
-| Kempinski Executive Management | 1 | 1 | 1 | 2019 | seed-substring |
-| Kempinski Hotels | 1 | 1 | 1 | 2019 | seed-substring |
-| Vitol | 1 | 1 | 1 | 2019 | seed-registry-canonical |
-
-## MULTILATERAL_ORGANIZATION (39)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| World Bank | 1 | 15 | 3 | 1950–2021 | seed-exact |
-| Organization of American States (OAS) | 1 | 12 | 9 | 1948–1970 | seed-registry-canonical |
-| Bank for International Settlements (BIS) | 1 | 12 | 4 | 1800–2008 | seed-registry-canonical |
-| International Monetary Fund (IMF) | 1 | 11 | 6 | 1945–1960 | seed-registry-canonical |
-| BIS | 1 | 8 | 3 | 1800–2000 | seed-exact |
-| International Court of Justice (ICJ) | 1 | 7 | 6 | 1951–2023 | seed-registry-canonical |
-| ALBA | 1 | 6 | 1 | 2004 | seed-exact |
-| Paris Club | 1 | 6 | 1 | 1960–1995 | seed-exact |
-| International Monetary Fund | 1 | 5 | 5 | 1945–1960 | seed-exact |
-| IMF | 1 | 4 | 1 | 1960 | seed-exact |
-| Inter-American Court of Human Rights Jurisprudence | 1 | 3 | 2 | 2020–2024 | seed-substring |
-| OAS | 1 | 3 | 2 | 1948–1964 | seed-exact |
-| Inter-American Court of Human Rights | 1 | 3 | 2 | 2020–2024 | seed-registry-canonical |
-| OAS Second Meeting of Consultation of | 1 | 2 | 1 | 1962 | seed-substring |
-| International Court of Justice Precedents ICJ | 1 | 2 | 2 | 2010–2019 | seed-substring |
-| President of the World Bank | 1 | 2 | 2 | 1960–1968 | seed-substring |
-| Bank for International Settlements | 1 | 2 | 2 | 1930–2000 | seed-exact |
-| World Bank and IMF | 1 | 1 | 1 | 1959 | seed-substring |
-| OAS Sanctions Mandate | 1 | 1 | 1 | 1964 | seed-substring |
-| BIS Re-imposition of Medical and Technology | 1 | 1 | 1 | 2008 | seed-substring |
-| OAS Special Consultative Committee | 1 | 1 | 1 | 1967 | seed-substring |
-| Cuba Comprehensive World Bank | 1 | 1 | 1 | 1950 | seed-substring |
-| World Bank Confidential Consultations | 1 | 1 | 1 | 1958 | seed-substring |
-| World Bank Antillean Foreign Exchange Stabilization | 1 | 1 | 1 | 1958 | seed-substring |
-| International Court of Justice Advisory Opinions | 1 | 1 | 1 | 1951 | seed-substring |
-| ICJ | 1 | 1 | 1 | 1951 | seed-exact |
-| ICJ State Responsibility Jurisprudence International | 1 | 1 | 1 | 2000 | seed-substring |
-| ICJ State Responsibility Advisory Opinions Formal | 1 | 1 | 1 | 2015 | seed-substring |
-| ICJ Adjudications | 1 | 1 | 1 | 2023 | seed-substring |
-| World Bank Legal Department Guidelines Institutional | 1 | 1 | 1 | 2014 | seed-substring |
-| World Bank Inspection Panel Rulings Institutional | 1 | 1 | 1 | 2021 | seed-substring |
-| McNamara's World Bank | 1 | 1 | 1 | 1968 | seed-substring |
-| While the World Bank | 1 | 1 | 1 | 1968 | seed-substring |
-| Bank for International Settlements and Cuba | 1 | 1 | 1 | 1930 | seed-substring |
-| World Bank and Cuba | 1 | 1 | 1 | 1960 | seed-substring |
-| IMF and World Bank | 1 | 1 | 1 | 1960 | seed-substring |
-| Paris Club and | 1 | 1 | 1 | 1960 | seed-substring |
-| Paris Club Bilateral Offsets INTERDICT | 1 | 1 | 1 | 1995 | seed-substring |
-| United Nations | 1 | 1 | 1 | 2010 | seed-registry-canonical |
-
-## LEGAL_POLICY_INSTRUMENT (142)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Title III | 1 | 26 | 19 | 1898–2026 | keyword-rule |
-| Platt Amendment | 1 | 19 | 6 | 1898–1934 | seed-exact |
-| Trade Sanctions Reform and Export Enhancement Act (TSRA) | 1 | 13 | 7 | 2000 | seed-registry-canonical |
-| Cuba Restricted List (CRL) | 1 | 13 | 9 | 1983–2020 | seed-registry-canonical |
-| Bancec (First Natl City Bank v. Banco Para el Comercio Exterior de Cuba) | 1 | 13 | 12 | 1960–2026 | seed-registry-canonical |
-| Bancec | 1 | 12 | 12 | 1960–2026 | seed-exact |
-| Treaty of Paris (1898) | 1 | 12 | 10 | 1898 | seed-registry-canonical |
-| Cuban Democracy Act | 1 | 11 | 5 | 1990–1993 | seed-exact |
-| Law | 1 | 9 | 9 | 1898–1963 | keyword-rule |
-| Helms-Burton Title III | 1 | 9 | 9 | 1995–2026 | keyword-rule |
-| Presidential Proclamation | 1 | 8 | 6 | 1962–2003 | keyword-rule |
-| Resolution | 1 | 8 | 8 | 1941–1963 | keyword-rule |
-| CRL | 1 | 7 | 6 | 1983–2020 | seed-exact |
-| Tucker Act | 1 | 6 | 5 | 1898–2018 | keyword-rule |
-| Torricelli Act | 1 | 6 | 5 | 1990–1993 | seed-exact |
-| TSRA | 1 | 6 | 5 | 2000 | seed-exact |
-| Public Law | 1 | 6 | 5 | 1934–1990 | keyword-rule |
-| Cuba Restricted List | 1 | 6 | 5 | 2017–2020 | seed-exact |
-| Law-Decree | 1 | 6 | 5 | 1952–1957 | keyword-rule |
-| Act | 1 | 5 | 4 | 2000–2001 | keyword-rule |
-| Helms-Burton | 1 | 5 | 5 | 2011–2025 | keyword-rule |
-| Cuban Constitution | 1 | 4 | 3 | 1901–1940 | keyword-rule |
-| UN General Assembly Resolution | 1 | 4 | 3 | 1803–2024 | keyword-rule |
-| Helms-Burton Act | 1 | 4 | 4 | 1898–1996 | seed-exact |
-| Foreign Assistance Act | 1 | 4 | 3 | 1961–1965 | keyword-rule |
-| Trade Sanctions Reform and Export Enhancement | 1 | 4 | 3 | 2000 | keyword-rule |
-| Teller Amendment | 1 | 4 | 2 | 1898 | keyword-rule |
-| Roosevelt Executive Order | 1 | 4 | 4 | 1902–1942 | keyword-rule |
-| Proclamation | 1 | 4 | 4 | 1934–2026 | keyword-rule |
-| International Claims Settlement Act | 1 | 4 | 4 | 1960–2026 | keyword-rule |
-| Fifth Amendment | 1 | 3 | 3 | 1898–2026 | keyword-rule |
-| Cuban Assets Control Regulations | 1 | 3 | 2 | 1898–1963 | keyword-rule |
-| National Security Presidential Memorandum | 1 | 3 | 2 | 2017 | keyword-rule |
-| Western Railway of Havana Concession Agreements | 1 | 3 | 2 | 1902 | keyword-rule |
-| Neutrality Act | 1 | 3 | 3 | 1850–1895 | keyword-rule |
-| Treaty of Paris Article VII Claims | 1 | 3 | 3 | 1898 | keyword-rule |
-| Magoon Provisional Administration Decree | 1 | 3 | 3 | 1907 | keyword-rule |
-| Tripartite Monetary Agreement Provisions International | 1 | 3 | 3 | 1938 | keyword-rule |
-| Bogota Charter Article | 1 | 3 | 3 | 1948 | keyword-rule |
-| Inter-American Finance Ministers Accords Regional | 1 | 3 | 3 | 1956 | keyword-rule |
-
-_… 102 more in CSV/YAML._
-
-## LOCATION_NODE (100)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| Havana | 1 | 135 | 78 | 1800–2022 | seed-exact |
-| Oriente | 1 | 24 | 9 | 1895–1955 | seed-exact |
-| Wall Street | 1 | 22 | 12 | 1821–1957 | seed-exact |
-| Mariel | 1 | 16 | 5 | 1980–2019 | seed-exact |
-| Cienfuegos | 1 | 13 | 1 | 1836–1995 | seed-exact |
-| Guantánamo | 1 | 11 | 2 | 1898–1917 | seed-exact |
-| Bay of Pigs | 1 | 10 | 6 | 1910–1961 | seed-exact |
-| Pinar del Río | 1 | 10 | 5 | 1862–1958 | seed-exact |
-| Israel | 1 | 10 | 3 | 1948–1963 | seed-exact |
-| Oriente Province | 1 | 9 | 8 | 1895–1955 | seed-substring |
-| Key West | 1 | 9 | 2 | 1839–1898 | seed-exact |
-| Guantánamo Bay | 1 | 7 | 6 | 1903–1917 | seed-substring |
-| Old Havana (La Habana Vieja) | 1 | 6 | 1 | 1995 | seed-registry-canonical |
-| Old Havana | 1 | 5 | 1 | 1995 | seed-exact |
-| Havana and Cienfuegos | 1 | 4 | 4 | 1883–1929 | seed-substring |
-| Havana Commercial Company | 1 | 3 | 2 | 1899–1902 | seed-substring |
-| ZED Mariel | 1 | 3 | 2 | 2000–2014 | seed-substring |
-| Havana Harbor | 1 | 2 | 2 | 1898–1933 | seed-substring |
-| Lease of Guantánamo Bay | 1 | 2 | 1 | 1903 | seed-substring |
-| Havana Opening | 1 | 2 | 1 | 1977 | seed-substring |
-| Financial Bubble and Wall Street Bank | 1 | 2 | 1 | 1920 | seed-substring |
-| Pan-American Financial Conference and Wall Street | 1 | 2 | 1 | 1919 | seed-substring |
-| Port of Mariel | 1 | 2 | 2 | 2000–2019 | seed-substring |
-| Havana and | 1 | 2 | 2 | 1902–1961 | seed-substring |
-| Matanzas and Havana | 1 | 2 | 2 | 1857 | seed-substring |
-| Cienfuegos Official | 1 | 2 | 2 | 1872–1879 | seed-substring |
-| Havana Consular | 1 | 2 | 2 | 1852–1861 | seed-substring |
-| Havana Diplomatic | 1 | 2 | 2 | 1861 | seed-substring |
-| Refinería Camilo Cienfuegos | 1 | 2 | 1 | 1995 | seed-substring |
-| Oriente Direct U.S. Marine | 1 | 1 | 1 | 1912 | seed-substring |
-| Operational Betrayal Bay of Pigs | 1 | 1 | 1 | 1961 | seed-substring |
-| Matanzas and Oriente | 1 | 1 | 1 | 1898 | seed-substring |
-| Havana Syndrome | 1 | 1 | 1 | 2017 | seed-substring |
-| Havana Docks | 1 | 1 | 1 | 2022 | seed-substring |
-| Wall Street-backed | 1 | 1 | 1 | 1914 | seed-substring |
-| Havana Mobilization of | 1 | 1 | 1 | 1933 | seed-substring |
-| Cienfuegos Naval Base Crisis Communications Diplomatic | 1 | 1 | 1 | 1970 | seed-substring |
-| Mariel Boatlift Exclusion Directives | 1 | 1 | 1 | 1980 | seed-substring |
-| Million Loan Syndicate Wall Street | 1 | 1 | 1 | 1904 | seed-substring |
-| National Joint Receivership Coordinated Wall Street-Canadian | 1 | 1 | 1 | 1920 | seed-substring |
-
-_… 60 more in CSV/YAML._
-
-## OTHER_UNCLASSIFIED (89)
-
-| Entity | Tier | Mentions | Vectors | Span | Method |
-| :--- | :-: | ---: | ---: | :--- | :--- |
-| ICA | 1 | 21 | 16 | 1900–2026 | frequency |
-| Policy | 1 | 6 | 6 | 1791–2009 | frequency |
-| ILC Article | 1 | 5 | 3 | 1898 | frequency |
-| FSIA | 1 | 5 | 5 | 1898–2026 | frequency |
-| Military Order | 1 | 5 | 5 | 1900–1901 | frequency |
-| Regulatory | 1 | 5 | 5 | 1964–1988 | frequency |
-| London | 1 | 5 | 2 | 1964–2000 | frequency |
-| AIS | 1 | 5 | 3 | 2020–2025 | frequency |
-| Consular | 1 | 5 | 5 | 1867–1951 | frequency |
-| Top-secret | 1 | 5 | 5 | 1898–1968 | frequency |
-| CUBAN AMERICAN | 1 | 5 | 3 | 1950–1963 | frequency |
-| Estes | 1 | 5 | 1 | 1950 | frequency |
-| Louisiana Purchase | 1 | 5 | 4 | 1800–2026 | frequency |
-| Basel | 1 | 5 | 2 | 1930–2000 | frequency |
-| HSBC | 1 | 5 | 1 | 1950 | frequency |
-| U.S.-person | 1 | 5 | 5 | 1995–2022 | frequency |
-| Article | 1 | 4 | 2 | 1898 | frequency |
-| Commission for Assistance | 1 | 4 | 3 | 2004–2006 | frequency |
-| U.S. Army | 1 | 4 | 4 | 1858–1901 | frequency |
-| Foundational | 1 | 4 | 4 | 1863–1940 | frequency |
-| U.S. Department of Agriculture | 1 | 4 | 4 | 1941–1946 | frequency |
-| British and American | 1 | 4 | 2 | 1902 | frequency |
-| New Jersey | 1 | 4 | 3 | 1899–1909 | frequency |
-| Spanish West Indies | 1 | 4 | 4 | 1827–1882 | frequency |
-| Obama | 1 | 4 | 4 | 1990–2026 | frequency |
-| Occupation | 1 | 4 | 4 | 1899–1900 | frequency |
-| Field | 1 | 4 | 4 | 1843–1956 | frequency |
-| General Claims Commission | 1 | 4 | 4 | 1928–1930 | frequency |
-| Axis | 1 | 4 | 4 | 1898–1942 | frequency |
-| Cold War | 1 | 4 | 4 | 1800–2026 | frequency |
-| Moses Taylor | 1 | 4 | 3 | 1882 | frequency |
-| Gulf | 1 | 4 | 4 | 1852–1863 | frequency |
-| Freeport Sulphur | 1 | 4 | 3 | 1941–1942 | frequency |
-| Freeport | 1 | 4 | 2 | 1942–1963 | frequency |
-| Canadian | 1 | 4 | 3 | 1942–2019 | frequency |
-| Cuban Missile Crisis | 1 | 4 | 4 | 1953–1961 | frequency |
-| Cuban-American | 1 | 4 | 4 | 1900–1963 | frequency |
-| Haitian Revolution | 1 | 4 | 3 | 1780–1800 | frequency |
-| Grupo de Administración Empresarial | 1 | 4 | 3 | 1995–2018 | frequency |
-| FRCP | 1 | 4 | 4 | 2000–2026 | frequency |
-
-_… 49 more in CSV/YAML._
-
+| Entity | Category | Mentions | Vectors | Span |
+| :--- | :--- | ---: | ---: | :--- |
+| Helms-Burton Act (LIBERTAD Act) | LEGAL_POLICY_INSTRUMENT | 61 | 53 | 1584–2026 |
+| Boston, MA | LOCATION_NODE | 82 | 44 | 1629–1954 |
+| Citigroup (National City Bank lineage) | BANK_FINANCIAL_INSTITUTION | 61 | 41 | 1820–2026 |
+| JPMorgan Chase (Chase National lineage) | BANK_FINANCIAL_INSTITUTION | 52 | 36 | 1740–1962 |
+| New Orleans, LA | LOCATION_NODE | 51 | 33 | 1699–1870 |
+| Charleston, SC | LOCATION_NODE | 55 | 30 | 1663–1861 |
+| Newport, Rhode Island | LOCATION_NODE | 53 | 26 | 1584–1794 |
+| Platt Amendment (1901) | LEGAL_POLICY_INSTRUMENT | 36 | 26 | 1898–1934 |
+| Executive Order 14380 | LEGAL_POLICY_INSTRUMENT | 25 | 20 | 1584–2026 |
+| Freeport Sulphur / Moa Bay Mining | CORPORATION_INDUSTRIAL | 36 | 19 | 1909–2026 |
+| Royal Dutch Shell | CORPORATION_INDUSTRIAL | 28 | 19 | 1400–2026 |
+| Guantánamo Bay Naval Station | LOCATION_NODE | 37 | 18 | 1741–2026 |
+| Philadelphia, PA | LOCATION_NODE | 29 | 18 | 1681–1863 |
+| Port of Havana | LOCATION_NODE | 26 | 18 | 1561–2026 |
+| Asiento de Negros | LEGAL_POLICY_INSTRUMENT | 26 | 17 | 1452–1741 |
+| Donald J. Trump | PERSON_POLITICAL_GOVERNMENT | 22 | 17 | 2017–2026 |
+| Henry O. Havemeyer / Sugar Trust | PERSON_BUSINESS_FINANCE | 18 | 17 | 1820–1916 |
+| Henry Every | PERSON_CRIME_ORGANIZED | 19 | 16 | 1452–2026 |
+| John Quincy Adams | PERSON_POLITICAL_GOVERNMENT | 21 | 16 | 1815–1839 |
+| Baltimore, MD | LOCATION_NODE | 29 | 15 | 1584–1859 |
+| Taíno / Ciboney / Guanahatabey Nations | OTHER_UNCLASSIFIED | 35 | 15 | 1400–1530 |
+| Cuban Democracy Act (Torricelli Act) | LEGAL_POLICY_INSTRUMENT | 17 | 14 | 1990–1993 |
+| Executive Order 14404 | LEGAL_POLICY_INSTRUMENT | 22 | 14 | 1584–2026 |
+| Ostend Manifesto (1854) | LEGAL_POLICY_INSTRUMENT | 14 | 14 | 1843–1859 |
+| Sumner Welles | PERSON_POLITICAL_GOVERNMENT | 19 | 14 | 1898–1938 |
+| Casablanca Naval Shipyard | LOCATION_NODE | 18 | 13 | 1584–2026 |
+| Enoch H. Crowder | PERSON_POLITICAL_GOVERNMENT | 23 | 13 | 1919–1925 |
+| Providence, RI | LOCATION_NODE | 19 | 12 | 1584–1772 |
+| United Fruit Company (Chiquita lineage) | CORPORATION_INDUSTRIAL | 19 | 12 | 1606–1955 |
+| Virginia Company of London | CORPORATION_COMMERCIAL_INDUSTRIAL | 22 | 12 | 1590–1624 |
+| Cuba Cane Sugar Corporation | CORPORATION_INDUSTRIAL | 16 | 11 | 1606–1920 |
+| Henry Clay | PERSON_POLITICAL_GOVERNMENT | 13 | 10 | 1824–1899 |
+| IEEPA | LEGAL_POLICY_INSTRUMENT | 22 | 10 | 1962–2026 |
+| Nicaro Nickel Co. / Defense Plant Corp. | CORPORATION_INDUSTRIAL | 21 | 10 | 1941–2026 |
+| Queen Elizabeth I | PERSON_POLITICAL_GOVERNMENT | 12 | 10 | 1523–1588 |
+| Savannah, GA | LOCATION_NODE | 12 | 10 | 1733–1860 |
+| Sugar Act of 1764 | LEGAL_POLICY_INSTRUMENT | 14 | 10 | 1584–1937 |
+| TSRA (Pub. L. 106-387) | LEGAL_POLICY_INSTRUMENT | 12 | 10 | 1680–2000 |
+| UN General Assembly | MULTILATERAL_ORGANIZATION | 22 | 10 | 1762–2026 |
+| Virginius (steamer) | CORPORATION_COMMERCIAL_INDUSTRIAL | 14 | 10 | 1584–1874 |
+| Bristol, RI | LOCATION_NODE | 16 | 9 | 1496–1800 |
+| CUPET (Unión Cuba-Petróleo) | STATE_ENTERPRISE_CUBA | 18 | 9 | 1995–2026 |
+| Cuban-American Sugar Co. | CORPORATION_INDUSTRIAL | 11 | 9 | 1882–1934 |
+| Jones-Costigan Sugar Act | LEGAL_POLICY_INSTRUMENT | 11 | 9 | 1584–1937 |
+| NSPM-5 | LEGAL_POLICY_INSTRUMENT | 14 | 9 | 1584–2025 |
+| U.S. Southern Command (SOUTHCOM) | AGENCY_US_INTELLIGENCE | 11 | 9 | 1822–2026 |
+| UN Security Council | MULTILATERAL_ORGANIZATION | 14 | 9 | 1898–2026 |
+| Adams-Onís Treaty (1819) | LEGAL_POLICY_INSTRUMENT | 8 | 8 | 1670–1823 |
+| American Sugar Refining Company | CORPORATION_INDUSTRIAL | 13 | 8 | 1820–1903 |
+| Chevron (Texaco lineage) | CORPORATION_INDUSTRIAL | 19 | 8 | 1909–2025 |
+| Diego Velázquez de Cuéllar | PERSON_POLITICAL_GOVERNMENT | 12 | 8 | 1500–1518 |
+| ExxonMobil (Standard Oil / Esso lineage) | CORPORATION_INDUSTRIAL | 21 | 8 | 1909–2026 |
+| Lester D. Mallory | PERSON_POLITICAL_GOVERNMENT | 12 | 8 | 1952–2026 |
+| Somers Isles Company | CORPORATION_COMMERCIAL_INDUSTRIAL | 12 | 8 | 1584–1775 |
+| Treaty of Relations (1934) | LEGAL_POLICY_INSTRUMENT | 8 | 8 | 1584–2026 |
+| Treaty of Tordesillas (1494) | LEGAL_POLICY_INSTRUMENT | 9 | 8 | 1455–1648 |
+| Christopher Columbus | PERSON_POLITICAL_GOVERNMENT | 13 | 7 | 1479–1508 |
+| Edwin F. Atkins | PERSON_BUSINESS_FINANCE | 13 | 7 | 1636–1915 |
+| Elihu Root | PERSON_POLITICAL_GOVERNMENT | 10 | 7 | 1898–1903 |
+| Havana Docks Corp. v. Royal Caribbean (608 U.S. 235) | LEGAL_POLICY_INSTRUMENT | 17 | 7 | 1584–2026 |
+| Henry Morgan | PERSON_INTELLIGENCE_MILITARY | 13 | 7 | 1640–1681 |
+| Jamestown, Virginia | LOCATION_NODE | 17 | 7 | 1584–1612 |
+| McKinley Tariff Act (26 Stat. 567) | LEGAL_POLICY_INSTRUMENT | 11 | 7 | 1884–1894 |
+| Proclamation 6867 | LEGAL_POLICY_INSTRUMENT | 10 | 7 | 1996–2026 |
+| Puerto Príncipe (Camagüey) | LOCATION_NODE | 9 | 7 | 1511–1839 |
+| Ramón Grau San Martín | PERSON_POLITICAL_GOVERNMENT | 10 | 7 | 1930–1940 |
+| Roanoke Island | LOCATION_NODE | 12 | 7 | 1584–1595 |
+| Treaty of Utrecht (1713) | LEGAL_POLICY_INSTRUMENT | 9 | 7 | 1670–1717 |
+| Amelia Island | LOCATION_NODE | 12 | 6 | 1807–1817 |
+| Bartolomé de las Casas | PERSON_POLITICAL_GOVERNMENT | 12 | 6 | 1511–1550 |
+| Bethlehem Steel | CORPORATION_INDUSTRIAL | 8 | 6 | 1878–1912 |
+| Board of Trade (1696) | GOVERNMENT_US | 8 | 6 | 1681–1700 |
+| Council of the Indies (Consejo de Indias) | GOVERNMENT_US | 9 | 6 | 1493–1680 |
+| Electric Bond & Share / American & Foreign Power | CORPORATION_INDUSTRIAL | 12 | 6 | 1900–1952 |
+| International Ocean Telegraph / Western Union | CORPORATION_INDUSTRIAL | 14 | 6 | 1866–2020 |
+| James DeWolf | PERSON_BUSINESS_FINANCE | 13 | 6 | 1584–1794 |
+| Lloyd's of London | BANK_FINANCIAL_INSTITUTION | 15 | 6 | 1452–2025 |
+| Proclamation 3447 | LEGAL_POLICY_INSTRUMENT | 8 | 6 | 1962–1963 |
+| Pánfilo de Narváez | PERSON_INTELLIGENCE_MILITARY | 10 | 6 | 1511–1527 |
+| Salem, MA | LOCATION_NODE | 15 | 6 | 1630–1812 |
+| Siege of Havana (1762) | LOCATION_NODE | 6 | 6 | 1584–2026 |
+| Sir Walter Raleigh | PERSON_POLITICAL_GOVERNMENT | 10 | 6 | 1578–1595 |
+| Swift & Co. | CORPORATION_INDUSTRIAL | 9 | 6 | 1898–2026 |
+| Teller Amendment (1898) | LEGAL_POLICY_INSTRUMENT | 9 | 6 | 1898–2026 |
+| American Tobacco Co. | CORPORATION_INDUSTRIAL | 11 | 5 | 1891–2026 |
+| Behn Brothers / ITT Corp. | CORPORATION_INDUSTRIAL | 9 | 5 | 1900–1952 |
+| Carnival Corp. & plc | CORPORATION_COMMERCIAL_INDUSTRIAL | 10 | 5 | 2017–2026 |
+| El Cobre / Santiago del Prado Mine | LOCATION_NODE | 13 | 5 | 1530–1911 |
+| Hernán Cortés | PERSON_INTELLIGENCE_MILITARY | 10 | 5 | 1511–1523 |
+| Isle of Pines (Isla de la Juventud) | LOCATION_NODE | 8 | 5 | 1859–1904 |
+| James Madison | PERSON_POLITICAL_GOVERNMENT | 6 | 5 | 1803–1811 |
+| John Slidell | PERSON_POLITICAL_GOVERNMENT | 7 | 5 | 1854–1859 |
+| Massachusetts Bay Charter (1629) | LEGAL_POLICY_INSTRUMENT | 8 | 5 | 1624–1645 |
+| Nicolás Maduro | PERSON_POLITICAL_GOVERNMENT | 7 | 5 | 1762–2026 |
+| Royal African Company (RAC) | CORPORATION_COMMERCIAL_INDUSTRIAL | 7 | 5 | 1660–1722 |
+| Royal Bank of Canada | BANK_FINANCIAL_INSTITUTION | 7 | 5 | 1912–1920 |
+| Sir Thomas Smythe | PERSON_BUSINESS_FINANCE | 7 | 5 | 1584–1615 |
+| Sullivan & Cromwell | CORPORATION_COMMERCIAL_INDUSTRIAL | 16 | 5 | 1899–2026 |
+| Trading With the Enemy Act (TWEA) | LEGAL_POLICY_INSTRUMENT | 8 | 5 | 1962–2026 |
+| Treaty of Madrid (1670) | LEGAL_POLICY_INSTRUMENT | 6 | 5 | 1604–1680 |
+| UNGA Resolution 1514 (1960) | LEGAL_POLICY_INSTRUMENT | 11 | 5 | 1511–1960 |
+| Yale University | CORPORATION_COMMERCIAL_INDUSTRIAL | 7 | 5 | 1636–1934 |
+| ARSIWA Article 14 | LEGAL_POLICY_INSTRUMENT | 4 | 4 | 1762–2026 |
+| Alfred Jaretzki | PERSON_BUSINESS_FINANCE | 6 | 4 | 1899–1915 |
+| Antwerp Bourse | BANK_FINANCIAL_INSTITUTION | 6 | 4 | 1493–1543 |
+| Baring Brothers / Rothschild / Schröder / Kleinwort | BANK_FINANCIAL_INSTITUTION | 23 | 4 | 1452–1890 |
+| Capitulations of Santa Fe (1492) | LEGAL_POLICY_INSTRUMENT | 5 | 4 | 1492–1904 |
+| Casa de Contratación (Seville/Cádiz) | GOVERNMENT_US | 6 | 4 | 1493–1717 |
+| Charles J. Helm | PERSON_POLITICAL_GOVERNMENT | 7 | 4 | 1861–1862 |
+| Christopher Newport | PERSON_INTELLIGENCE_MILITARY | 7 | 4 | 1584–1607 |
+| David Porter | PERSON_INTELLIGENCE_MILITARY | 6 | 4 | 1815–1825 |
+| Earl of Warwick (Robert Rich) | PERSON_BUSINESS_FINANCE | 9 | 4 | 1615–1642 |
+| East Florida Patriot War | LEGAL_POLICY_INSTRUMENT | 4 | 4 | 1670–1819 |
+| Exxon Mobil Corp. v. Corporación CIMEX (609 U.S. 108) | LEGAL_POLICY_INSTRUMENT | 9 | 4 | 1584–2026 |
+| Frederick Philipse | PERSON_BUSINESS_FINANCE | 8 | 4 | 1690–1698 |
+| Inter Caetera (1493) | LEGAL_POLICY_INSTRUMENT | 6 | 4 | 1452–2023 |
+| John A. Quitman | PERSON_POLITICAL_GOVERNMENT | 6 | 4 | 1849–1854 |
+| John Watts | PERSON_BUSINESS_FINANCE | 7 | 4 | 1590–1606 |
+| Marco Rubio | PERSON_POLITICAL_GOVERNMENT | 5 | 4 | 2017–2026 |
+| Nathaniel Gordon | PERSON_CRIME_ORGANIZED | 6 | 4 | 1808–1862 |
+| Navigation Acts | LEGAL_POLICY_INSTRUMENT | 5 | 4 | 1651–1733 |
+| Nicholas P. Trist | PERSON_POLITICAL_GOVERNMENT | 8 | 4 | 1833–1846 |
+| Operation Northwoods | LEGAL_POLICY_INSTRUMENT | 6 | 4 | 1898–2026 |
+| Pierre Soulé | PERSON_POLITICAL_GOVERNMENT | 6 | 4 | 1852–1854 |
+| Piet Hein | PERSON_INTELLIGENCE_MILITARY | 6 | 4 | 1568–1628 |
+| Samuel Bellamy | PERSON_CRIME_ORGANIZED | 6 | 4 | 1713–1716 |
+| Sir Francis Drake | PERSON_INTELLIGENCE_MILITARY | 8 | 4 | 1562–1585 |
+| Sir John Hawkins | PERSON_BUSINESS_FINANCE | 7 | 4 | 1523–1585 |
+| UN OHCHR | MULTILATERAL_ORGANIZATION | 6 | 4 | 1762–2026 |
+| USS Hershel 'Woody' Williams (ESB-4) | GOVERNMENT_US | 8 | 4 | 1822–2026 |
+| United States v. Motor Tanker Skipper (1:26-cv-00697) | LEGAL_POLICY_INSTRUMENT | 9 | 4 | 1584–2026 |
+| War Powers Resolution of 1973 | LEGAL_POLICY_INSTRUMENT | 8 | 4 | 1762–2026 |
+| ADM / Cargill / Bunge / Tyson | CORPORATION_INDUSTRIAL | 4 | 3 | 1963–2000 |
+| Aaron Lopez | PERSON_BUSINESS_FINANCE | 5 | 3 | 1644–1730 |
+| Banco Hispano Colonial | BANK_FINANCIAL_INSTITUTION | 5 | 3 | 1452–1856 |
+| Bank of England (1694) | BANK_FINANCIAL_INSTITUTION | 5 | 3 | 1672–1964 |
+| Bernardo de Gálvez | PERSON_INTELLIGENCE_MILITARY | 5 | 3 | 1776–1779 |
+| Company of Royal Adventurers | CORPORATION_COMMERCIAL_INDUSTRIAL | 4 | 3 | 1660–1672 |
+| Donroe Doctrine | LEGAL_POLICY_INSTRUMENT | 3 | 3 | 1823–2026 |
+| Dum Diversas (1452) | LEGAL_POLICY_INSTRUMENT | 4 | 3 | 1452–2023 |
+| Edward Teach (Blackbeard) | PERSON_CRIME_ORGANIZED | 9 | 3 | 1713–1718 |
+| Executive Order 14389 | LEGAL_POLICY_INSTRUMENT | 5 | 3 | 1584–2026 |
+| Guantánamo Bay Lease Agreement (1903) | LEGAL_POLICY_INSTRUMENT | 3 | 3 | 1741–1934 |
+| Harvard University / Harvard Law School | CORPORATION_COMMERCIAL_INDUSTRIAL | 10 | 3 | 1636–1882 |
+| Henry Jennings | PERSON_CRIME_ORGANIZED | 5 | 3 | 1615–1715 |
+| Joan Güell / Eusebi Güell | PERSON_BUSINESS_FINANCE | 6 | 3 | 1778–1850 |
+| John Quelch | PERSON_CRIME_ORGANIZED | 5 | 3 | 1700–1704 |
+| Juragua Iron Co. | CORPORATION_INDUSTRIAL | 5 | 3 | 1584–1882 |
+| Lawrence Washington | PERSON_INTELLIGENCE_MILITARY | 5 | 3 | 1584–1751 |
+| Learning Resources, Inc. v. Trump (607 U.S. 229) | LEGAL_POLICY_INSTRUMENT | 4 | 3 | 1584–2026 |
+| Lyons-Seward Treaty (1862) | LEGAL_POLICY_INSTRUMENT | 4 | 3 | 1794–1862 |
+| Molasses Act of 1733 | LEGAL_POLICY_INSTRUMENT | 3 | 3 | 1717–1761 |
+| Operation Absolute Resolve | LEGAL_POLICY_INSTRUMENT | 4 | 3 | 2025–2026 |
+| Pan American Airways | CORPORATION_COMMERCIAL_INDUSTRIAL | 6 | 3 | 1764–1927 |
+| Pernod Ricard (Cuba Ron JV) | CORPORATION_INDUSTRIAL | 5 | 3 | 1993–2021 |
+| RTX Corp. / Pratt & Whitney | CORPORATION_INDUSTRIAL | 12 | 3 | 2026–2026 |
+| Real Junta de Fomento | GOVERNMENT_CUBA | 4 | 3 | 1793–1847 |
+| Robert Livingston | PERSON_BUSINESS_FINANCE | 6 | 3 | 1692–1698 |
+| Robert Morris | PERSON_BUSINESS_FINANCE | 7 | 3 | 1681–1775 |
+| Romanus Pontifex (1455) | LEGAL_POLICY_INSTRUMENT | 4 | 3 | 1452–2023 |
+| Scottish Darien / Company of Scotland | CORPORATION_COMMERCIAL_INDUSTRIAL | 6 | 3 | 1680–1698 |
+| Sebastián de Ocampo | PERSON_INTELLIGENCE_MILITARY | 5 | 3 | 1494–1508 |
+| South Sea Company | CORPORATION_COMMERCIAL_INDUSTRIAL | 5 | 3 | 1672–1713 |
+| Stede Bonnet | PERSON_CRIME_ORGANIZED | 7 | 3 | 1702–1718 |
+| Stephen Girard | PERSON_BUSINESS_FINANCE | 4 | 3 | 1681–1797 |
+| Thomas Tew | PERSON_CRIME_ORGANIZED | 5 | 3 | 1644–1692 |
+| Treaty of London (1604) | LEGAL_POLICY_INSTRUMENT | 3 | 3 | 1595–1670 |
+| United Railways of Havana | CORPORATION_INDUSTRIAL | 5 | 3 | 1899–1908 |
+| United States v. The Amistad (40 U.S. 518) | LEGAL_POLICY_INSTRUMENT | 5 | 3 | 1817–1839 |
+| Vatican 2023 Doctrine of Discovery Statement | LEGAL_POLICY_INSTRUMENT | 7 | 3 | 1452–2023 |
+| Willing & Morris | CORPORATION_COMMERCIAL_INDUSTRIAL | 5 | 3 | 1681–1775 |
+| Woodes Rogers | PERSON_POLITICAL_GOVERNMENT | 6 | 3 | 1713–1717 |
+| 31 C.F.R. Part 516 | LEGAL_POLICY_INSTRUMENT | 2 | 2 | 2026–2026 |
+| AB InBev (Bucanero) | CORPORATION_INDUSTRIAL | 5 | 2 | 1500–1994 |
+| AGI Seville (Archivo General de Indias) | LOCATION_NODE | 2 | 2 | 1492–1898 |
+| Anglo-Spanish Slave Trade Treaties (1817/1835) | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1817–1847 |
+| Anne Bonny | PERSON_CRIME_ORGANIZED | 6 | 2 | 1702–1718 |
+| António Guterres | PERSON_POLITICAL_GOVERNMENT | 4 | 2 | 2026–2026 |
+| Banco Español de la Isla de Cuba | BANK_FINANCIAL_INSTITUTION | 4 | 2 | 1856–1920 |
+| Benjamin Fletcher | PERSON_POLITICAL_GOVERNMENT | 6 | 2 | 1692–1692 |
+| Benjamin Hornigold | PERSON_CRIME_ORGANIZED | 4 | 2 | 1713–1716 |
+| Black Warrior Affair (1854) | LEGAL_POLICY_INSTRUMENT | 4 | 2 | 1847–1854 |
+| Boeing Co. | CORPORATION_INDUSTRIAL | 5 | 2 | 2026–2026 |
+| Brett Kavanaugh | PERSON_POLITICAL_GOVERNMENT | 3 | 2 | 2026–2026 |
+| Bruno Rodríguez Parrilla | PERSON_POLITICAL_GOVERNMENT | 3 | 2 | 2026–2026 |
+| CARICOM Ten-Point Plan (2014) | LEGAL_POLICY_INSTRUMENT | 6 | 2 | 1784–2014 |
+| Calixto García | PERSON_INTELLIGENCE_MILITARY | 4 | 2 | 1898–1898 |
+| Charles E. Magoon | PERSON_POLITICAL_GOVERNMENT | 5 | 2 | 1899–1906 |
+| Chevron Corp. | CORPORATION_INDUSTRIAL | 6 | 2 | 1909–2025 |
+| Daimler / Mercedes-Benz (MCV Comercial) | CORPORATION_INDUSTRIAL | 7 | 2 | 1519–1994 |
+| Dutch West India Company (WIC) | CORPORATION_COMMERCIAL_INDUSTRIAL | 4 | 2 | 1621–1626 |
+| EU–Cuba PDCA (2016) | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1996–2015 |
+| Edward Low | PERSON_CRIME_ORGANIZED | 4 | 2 | 1721–1723 |
+| Ernesto Soberón Guzmán | PERSON_POLITICAL_GOVERNMENT | 3 | 2 | 2026–2026 |
+| Executive Order 14148 | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1584–2025 |
+| Federal Reserve Act § 25 (1913) | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1913–1914 |
+| Foraker Amendment (1899) | LEGAL_POLICY_INSTRUMENT | 4 | 2 | 1899–1900 |
+| Francis Spriggs | PERSON_CRIME_ORGANIZED | 6 | 2 | 1721–1721 |
+| François Le Clerc (Jambe de Bois) | PERSON_CRIME_ORGANIZED | 6 | 2 | 1553–1555 |
+| Fugger & Welser Banking Houses (Augsburg) | BANK_FINANCIAL_INSTITUTION | 6 | 2 | 1519–1994 |
+| George Law | PERSON_BUSINESS_FINANCE | 4 | 2 | 1847–1847 |
+| George Lowther | PERSON_CRIME_ORGANIZED | 5 | 2 | 1721–1721 |
+| Gianotto Berardi / Francesco Pinelli | BANK_FINANCIAL_INSTITUTION | 8 | 2 | 1492–1492 |
+| Gregor MacGregor | PERSON_CRIME_ORGANIZED | 4 | 2 | 1817–1817 |
+| Grillo & Lomellino (Genoa) | BANK_FINANCIAL_INSTITUTION | 10 | 2 | 1528–1662 |
+| Guamá | PERSON_POLITICAL_GOVERNMENT | 5 | 2 | 1400–1522 |
+| Hatuey | PERSON_POLITICAL_GOVERNMENT | 5 | 2 | 1511–1511 |
+| Hawley-Smoot Tariff Act (46 Stat. 590) | LEGAL_POLICY_INSTRUMENT | 5 | 2 | 1890–1930 |
+| Hay-Quesada Treaty | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1584–1904 |
+| Henry B. Plant / Plant System | PERSON_BUSINESS_FINANCE | 6 | 2 | 1898–1898 |
+| Henry Laurens | PERSON_POLITICAL_GOVERNMENT | 3 | 2 | 1700–1730 |
+| Hershey Corp. / Central Hershey | CORPORATION_INDUSTRIAL | 6 | 2 | 1882–1916 |
+| Holland America Line | CORPORATION_COMMERCIAL_INDUSTRIAL | 5 | 2 | 2026–2026 |
+| International Group of P&I Clubs | BANK_FINANCIAL_INSTITUTION | 4 | 2 | 1962–2025 |
+| John Hancock | PERSON_POLITICAL_GOVERNMENT | 3 | 2 | 1700–1730 |
+| John R. Brooke | PERSON_INTELLIGENCE_MILITARY | 5 | 2 | 1899–1899 |
+| John W. Foster | PERSON_POLITICAL_GOVERNMENT | 5 | 2 | 1881–1884 |
+| José Martí | PERSON_POLITICAL_GOVERNMENT | 5 | 2 | 1868–1892 |
+| Lockheed Martin Corp. | CORPORATION_INDUSTRIAL | 5 | 2 | 2026–2026 |
+| MINREX (Cuban Ministry of Foreign Affairs) | GOVERNMENT_CUBA | 5 | 2 | 2026–2026 |
+| MS Volendam | CORPORATION_COMMERCIAL_INDUSTRIAL | 6 | 2 | 2026–2026 |
+| Mail-Steamship Act of 1847 (9 Stat. 187) | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1847–1847 |
+| Miguel Díaz-Canel | PERSON_POLITICAL_GOVERNMENT | 4 | 2 | 2021–2026 |
+| Mike Waltz | PERSON_POLITICAL_GOVERNMENT | 4 | 2 | 2026–2026 |
+| Morúa Amendment (1910) | LEGAL_POLICY_INSTRUMENT | 2 | 2 | 1762–1912 |
+| Neutrality Act of 1818 (3 Stat. 447) | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1818–1850 |
+| New Laws of the Indies (1542) | LEGAL_POLICY_INSTRUMENT | 5 | 2 | 1511–1542 |
+| Orville H. Platt | PERSON_POLITICAL_GOVERNMENT | 4 | 2 | 1901–1901 |
+| Partido Independiente de Color (PIC) | OTHER_UNCLASSIFIED | 3 | 2 | 1912–1912 |
+| Paulsgrave Williams | PERSON_CRIME_ORGANIZED | 4 | 2 | 1716–1716 |
+| Pedro Menéndez de Avilés | PERSON_INTELLIGENCE_MILITARY | 4 | 2 | 1561–1565 |
+| Pete Hegseth | PERSON_POLITICAL_GOVERNMENT | 4 | 2 | 2026–2026 |
+| Piracy Act of 1698 | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1695–1700 |
+| Punta Alegre Sugar Co. | CORPORATION_INDUSTRIAL | 5 | 2 | 1915–1934 |
+| Real Astillero de La Habana (Havana Shipyard) | LOCATION_NODE | 5 | 2 | 1511–1713 |
+| Real Compañía de Comercio de La Habana | CORPORATION_COMMERCIAL_INDUSTRIAL | 5 | 2 | 1728–1740 |
+| Recopilación de Leyes de los Reinos de las Indias (1680) | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1524–1680 |
+| Richard Worley | PERSON_CRIME_ORGANIZED | 4 | 2 | 1718–1718 |
+| Robert Maynard | PERSON_INTELLIGENCE_MILITARY | 4 | 2 | 1717–1718 |
+| Simeon Potter | PERSON_BUSINESS_FINANCE | 5 | 2 | 1730–1744 |
+| Treaty of Cateau-Cambrésis (1559) | LEGAL_POLICY_INSTRUMENT | 3 | 2 | 1559–1598 |
+| UN Doc. S/2026/1040 | LEGAL_POLICY_INSTRUMENT | 5 | 2 | 2026–2026 |
+| UNGA Resolution 3314 | LEGAL_POLICY_INSTRUMENT | 2 | 2 | 1762–2026 |
+| Vertientes-Camagüey Sugar Co. | CORPORATION_INDUSTRIAL | 4 | 2 | 1926–1934 |
+| Wanderer (slave yacht) | CORPORATION_COMMERCIAL_INDUSTRIAL | 4 | 2 | 1858–1858 |
+| Warren Brothers Co. | CORPORATION_INDUSTRIAL | 2 | 2 | 1925–1933 |
+| White Lion (privateer) | CORPORATION_COMMERCIAL_INDUSTRIAL | 5 | 2 | 1584–1619 |
+| William Kidd | PERSON_CRIME_ORGANIZED | 4 | 2 | 1695–1698 |
+| William Van Horne | PERSON_BUSINESS_FINANCE | 4 | 2 | 1899–1900 |
+| Adam Baldridge | PERSON_CRIME_ORGANIZED | 3 | 1 | 1690–1690 |
+| Amsterdam Wisselbank (1609) | BANK_FINANCIAL_INSTITUTION | 2 | 1 | 1609–1609 |
+| Antonio López y López (Marquess of Comillas) | PERSON_BUSINESS_FINANCE | 5 | 1 | 1850–1850 |
+| Antonio Maceo | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1868–1868 |
+| Antony Blinken | PERSON_POLITICAL_GOVERNMENT | 1 | 1 | 2025–2025 |
+| Armour & Co. | CORPORATION_INDUSTRIAL | 3 | 1 | 1898–1898 |
+| BAE Systems plc | CORPORATION_INDUSTRIAL | 3 | 1 | 2026–2026 |
+| BNY Mellon | BANK_FINANCIAL_INSTITUTION | 1 | 1 | 1962–1962 |
+| Bank of America | BANK_FINANCIAL_INSTITUTION | 1 | 1 | 1962–1962 |
+| Bartholomew Roberts | PERSON_CRIME_ORGANIZED | 3 | 1 | 1719–1719 |
+| Bartholomew Sharp | PERSON_CRIME_ORGANIZED | 3 | 1 | 1680–1680 |
+| Bouygues (Almest JV) | CORPORATION_INDUSTRIAL | 3 | 1 | 1993–1993 |
+| Brown University (Nicholas Brown & Co.) | CORPORATION_COMMERCIAL_INDUSTRIAL | 2 | 1 | 1764–1764 |
+| CIA JMWAVE / Double-Check Corp. | AGENCY_US_INTELLIGENCE | 5 | 1 | 1960–1960 |
+| Carl J. Nichols | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| Carolina Charter (1663) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1663–1663 |
+| Chadbourne Plan (1931) | LEGAL_POLICY_INSTRUMENT | 5 | 1 | 1931–1931 |
+| Charles Vane | PERSON_CRIME_ORGANIZED | 3 | 1 | 1717–1717 |
+| Christopher Myngs | PERSON_INTELLIGENCE_MILITARY | 3 | 1 | 1662–1662 |
+| Chuck Schumer | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| Cilia Flores | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| Clarence Thomas | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| Collins Aerospace | CORPORATION_INDUSTRIAL | 2 | 1 | 2026–2026 |
+| Compagnie Royale de Guinée | CORPORATION_COMMERCIAL_INDUSTRIAL | 3 | 1 | 1701–1701 |
+| Continental Association (1774) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1774–1774 |
+| Damen Shipyards (Caribbean Drydock) | CORPORATION_INDUSTRIAL | 3 | 1 | 1994–1994 |
+| Danish West India Co. / St. Thomas | CORPORATION_COMMERCIAL_INDUSTRIAL | 5 | 1 | 1671–1671 |
+| Declaration of War Against Spain (30 Stat. 364) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1898–1898 |
+| Edward Lansdale | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1961–1961 |
+| Edward Mansvelt | PERSON_CRIME_ORGANIZED | 4 | 1 | 1665–1665 |
+| Edward Vernon | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1741–1741 |
+| El Requerimiento (1513) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1513–1513 |
+| Evaristo Estenoz | PERSON_POLITICAL_GOVERNMENT | 3 | 1 | 1912–1912 |
+| First Charter of Virginia (1606) | LEGAL_POLICY_INSTRUMENT | 1 | 1 | 1606–1606 |
+| Francis L. Donovan | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 2026–2026 |
+| Francisco de Saavedra y Sangronis | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 1778–1778 |
+| Frank Steinhart | PERSON_BUSINESS_FINANCE | 3 | 1 | 1899–1899 |
+| François l'Olonnais | PERSON_CRIME_ORGANIZED | 3 | 1 | 1660–1660 |
+| Fraser, Trenholm & Co. | BANK_FINANCIAL_INSTITUTION | 3 | 1 | 1861–1861 |
+| General Dynamics NASSCO | CORPORATION_INDUSTRIAL | 6 | 1 | 2026–2026 |
+| George Mathews | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1811–1811 |
+| George Peabody | PERSON_BUSINESS_FINANCE | 1 | 1 | 1740–1740 |
+| Giovanni Battista Antonelli | PERSON_INTELLIGENCE_MILITARY | 3 | 1 | 1558–1558 |
+| Gooch's Marines / American Regiment | GOVERNMENT_US | 1 | 1 | 1741–1741 |
+| Gregory Meeks | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| Hakeem Jeffries | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| Henry M. Teller | PERSON_POLITICAL_GOVERNMENT | 1 | 1 | 1898–1898 |
+| Hernando de Soto | PERSON_INTELLIGENCE_MILITARY | 4 | 1 | 1527–1527 |
+| Hugh Nelson | PERSON_POLITICAL_GOVERNMENT | 3 | 1 | 1823–1823 |
+| International Criminal Court (ICC) | MULTILATERAL_ORGANIZATION | 2 | 1 | 1762–1762 |
+| Israel Putnam | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1762–1762 |
+| Jacques de Sores | PERSON_CRIME_ORGANIZED | 3 | 1 | 1555–1555 |
+| James Wilkinson | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1805–1805 |
+| Jean Fleury | PERSON_CRIME_ORGANIZED | 5 | 1 | 1523–1523 |
+| Jean Lafitte | PERSON_CRIME_ORGANIZED | 3 | 1 | 1807–1807 |
+| Jesús Monteagudo | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1912–1912 |
+| Joe Biden | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2025–2025 |
+| John G. Roberts | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| John Pym | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 1630–1630 |
+| John Rackham (Calico Jack) | PERSON_CRIME_ORGANIZED | 6 | 1 | 1718–1718 |
+| John Smith | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 1607–1607 |
+| John Y. Mason | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 1854–1854 |
+| Joseph B. Foraker | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 1899–1899 |
+| Juan Ginés de Sepúlveda | PERSON_POLITICAL_GOVERNMENT | 4 | 1 | 1550–1550 |
+| Juan de Miralles | PERSON_BUSINESS_FINANCE | 2 | 1 | 1778–1778 |
+| Julián Zulueta | PERSON_BUSINESS_FINANCE | 3 | 1 | 1835–1835 |
+| Laurens de Graaf | PERSON_CRIME_ORGANIZED | 3 | 1 | 1683–1683 |
+| Law-Decree 2074 (1955) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1955–1955 |
+| Laws of Burgos (1512) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1512–1512 |
+| Luis Aury | PERSON_CRIME_ORGANIZED | 3 | 1 | 1817–1817 |
+| Lyman Lemnitzer | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1961–1961 |
+| Manuel Rionda | PERSON_BUSINESS_FINANCE | 6 | 1 | 1915–1915 |
+| Mary Read | PERSON_CRIME_ORGANIZED | 3 | 1 | 1718–1718 |
+| Massachusetts Body of Liberties (1641) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1641–1641 |
+| Matanzas Bay | LOCATION_NODE | 3 | 1 | 1621–1621 |
+| McGivney & Rokeby | CORPORATION_COMMERCIAL_INDUSTRIAL | 3 | 1 | 1899–1899 |
+| Mike Pompeo | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2021–2021 |
+| Máximo Gómez | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1868–1868 |
+| Nipe Bay Co. | CORPORATION_INDUSTRIAL | 4 | 1 | 1907–1907 |
+| Norfolk, VA | LOCATION_NODE | 3 | 1 | 1700–1700 |
+| Northrop Grumman Corp. | CORPORATION_INDUSTRIAL | 3 | 1 | 2026–2026 |
+| Oliver Pollock | PERSON_BUSINESS_FINANCE | 3 | 1 | 1776–1776 |
+| Olivier Levasseur | PERSON_CRIME_ORGANIZED | 3 | 1 | 1716–1716 |
+| Peace of Westphalia / Münster (1648) | LEGAL_POLICY_INSTRUMENT | 4 | 1 | 1648–1648 |
+| Pearcy v. Stranahan (205 U.S. 257) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1904–1904 |
+| Pedro Blanco | PERSON_CRIME_ORGANIZED | 3 | 1 | 1822–1822 |
+| Pedro Ivonnet | PERSON_POLITICAL_GOVERNMENT | 3 | 1 | 1912–1912 |
+| Pennsylvania Charter (1681) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1681–1681 |
+| Peter Faneuil | PERSON_BUSINESS_FINANCE | 4 | 1 | 1700–1700 |
+| Phineas Lyman | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1762–1762 |
+| Piracy Act of 1721 | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1721–1721 |
+| Piracy Act of 1819 (3 Stat. 510) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1819–1819 |
+| Piracy Act of 1820 (3 Stat. 600) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1819–1819 |
+| Plymouth Company | CORPORATION_COMMERCIAL_INDUSTRIAL | 1 | 1 | 1606–1606 |
+| Providence Island Company | CORPORATION_COMMERCIAL_INDUSTRIAL | 2 | 1 | 1630–1630 |
+| Redfield Proctor | PERSON_POLITICAL_GOVERNMENT | 3 | 1 | 1898–1898 |
+| Roche Brasiliano | PERSON_CRIME_ORGANIZED | 3 | 1 | 1654–1654 |
+| Rome Statute Article 8bis | LEGAL_POLICY_INSTRUMENT | 1 | 1 | 1762–1762 |
+| Romulus M. Saunders | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 1848–1848 |
+| Roy R. Rubottom Jr. | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 1960–1960 |
+| Second Charter of Virginia (1609) | LEGAL_POLICY_INSTRUMENT | 1 | 1 | 1609–1609 |
+| Simón Bolívar | PERSON_POLITICAL_GOVERNMENT | 3 | 1 | 1826–1826 |
+| Slave Importation Ban of 1807 (2 Stat. 426) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1800–1800 |
+| Slave Trade Act of 1794 (1 Stat. 347) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1794–1794 |
+| Slave Trade Act of 1800 (2 Stat. 70) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1800–1800 |
+| SlaveVoyages Database | OTHER_UNCLASSIFIED | 2 | 1 | 1513–1513 |
+| Sublimis Deus (1537) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1537–1537 |
+| Swedish West India Co. / St. Barthélemy | CORPORATION_COMMERCIAL_INDUSTRIAL | 6 | 1 | 1784–1784 |
+| Taubira Law (France, 2001) | LEGAL_POLICY_INSTRUMENT | 3 | 1 | 2001–2001 |
+| The Cuba Company | CORPORATION_INDUSTRIAL | 5 | 1 | 1900–1900 |
+| Third Charter of Virginia (1612) | LEGAL_POLICY_INSTRUMENT | 1 | 1 | 1609–1609 |
+| Treaty of Alcáçovas (1479) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1479–1479 |
+| Treaty of Ryswick (1697) | LEGAL_POLICY_INSTRUMENT | 3 | 1 | 1659–1659 |
+| Treaty of Vervins (1598) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1598–1598 |
+| U.S. Sugar Equalization Board | AGENCY_US_INTELLIGENCE | 2 | 1 | 1918–1918 |
+| UCL Legacies of British Slavery | OTHER_UNCLASSIFIED | 2 | 1 | 1833–1833 |
+| Unilever (Suchel) | CORPORATION_INDUSTRIAL | 3 | 1 | 1994–1994 |
+| Valeriano Weyler | PERSON_INTELLIGENCE_MILITARY | 2 | 1 | 1868–1868 |
+| Vassily Nebenzia | PERSON_POLITICAL_GOVERNMENT | 2 | 1 | 2026–2026 |
+| Volstead Act (41 Stat. 305) | LEGAL_POLICY_INSTRUMENT | 4 | 1 | 1919–1919 |
+| West India Squadron Act (3 Stat. 720) | LEGAL_POLICY_INSTRUMENT | 2 | 1 | 1822–1822 |
+| William Fly | PERSON_CRIME_ORGANIZED | 3 | 1 | 1726–1726 |
+| William Rhett | PERSON_INTELLIGENCE_MILITARY | 3 | 1 | 1718–1718 |
+| Woodward, Inc. (Woodward HRT) | CORPORATION_INDUSTRIAL | 4 | 1 | 2026–2026 |

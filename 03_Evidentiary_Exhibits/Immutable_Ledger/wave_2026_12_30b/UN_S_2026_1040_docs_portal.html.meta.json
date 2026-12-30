@@ -1,0 +1,12 @@
+{
+  "filename": "UN_S_2026_1040_docs_portal.html",
+  "requested_url": "https://docs.un.org/en/S/2026/1040",
+  "final_url": "https://docs.un.org/en/S/2026/1040",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 4181,
+  "captured_at": "2026-12-30T06:06:23.646138+00:00",
+  "custodian": "GRA Phase-F Wave 3B Extra (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "14b5ba13257c30e45973b839ee9b65ebee097aeef26d32da6b8f0e1acc0e4909"
+}

@@ -1,0 +1,17 @@
+{
+  "filename": "HISTORY_STATE_GOV_1961_Bay_of_Pigs.html",
+  "requested_url": "https://history.state.gov/milestones/1961-1968/bay-of-pigs",
+  "captured_at": "2026-12-30T05:50:16.802950+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://history.state.gov/milestones/1961-1968/bay-of-pigs",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 32856,
+  "sha256": "fbdedc153693163d8dd20cd6b696dd2ae934f5219ef5c7b05daa005884deb4ec",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:11 GMT",
+    "Content-Type": "text/html;charset=utf-8",
+    "last-modified": "Mon, 14 Dec 2026 22:30:00 GMT"
+  }
+}

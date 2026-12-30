@@ -1,0 +1,38 @@
+{
+  "offender_iso2": "DE",
+  "label": "German / HRE Banking Houses, Brandenburg & Modern Germany",
+  "planned_slug": "latam-de-cu-cuba-master-litigation",
+  "key_archives": [
+    "Fugger-Archiv (Dillingen)",
+    "GStA PK (Berlin)",
+    "Bundesarchiv"
+  ],
+  "generated_utc": "2026-12-30T11:11:12.217695+00:00",
+  "vector_count": 16,
+  "actor_count": 40,
+  "year_span": [
+    1452,
+    2019
+  ],
+  "strata_counts": {
+    "BANKING_DEBT_AND_FINANCE": 7,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 6,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 5,
+    "BULLION_AND_MINING_EXTRACTION": 5,
+    "TREATY_CARVE_UP": 4,
+    "DISCOVERY_DOCTRINE": 3,
+    "TRANSATLANTIC_SLAVE_TRADE": 3,
+    "MILITARY_BASE_AND_OCCUPATION": 3,
+    "PLANTATION_AND_CASH_CROP": 2,
+    "INFORMATION_AND_PRETEXT": 2,
+    "INSURANCE_AND_MARITIME_RISK": 1,
+    "ENCOMIENDA_AND_FORCED_LABOR": 1,
+    "CORSAIR_PRIVATEER_PIRACY": 1,
+    "RESISTANCE_AND_ANTI_COLONIAL": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "3bb97b7b85375b17605400e0b99c80237bdb758867367dfd6ac2ee331caf72df",
+    "timeline_slice.csv": "644d2c316f6d3779eedccf0c05e458a63ae039ee51a104794d84120c9265b931",
+    "actor_matrix_slice.csv": "82d3b3fa98327407216cb8c8d52a3896156e9232a2b535cc213dac39d23101c7"
+  }
+}

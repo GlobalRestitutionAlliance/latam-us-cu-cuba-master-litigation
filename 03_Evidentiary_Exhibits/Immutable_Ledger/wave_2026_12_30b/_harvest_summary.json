@@ -1,0 +1,579 @@
+[
+  {
+    "filename": "FR_2017_NSPM5_search.json",
+    "requested_url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22National+Security+Presidential+Memorandum%22+Cuba&conditions[publication_date][year]=2017&per_page=3",
+    "captured_at": "2026-12-30T06:05:30.267077+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22National+Security+Presidential+Memorandum%22+Cuba&conditions%5Bpublication_date%5D%5Byear%5D=2017&per_page=3",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 7008,
+    "sha256": "2cb1069d522449240807b86a5484542065ccd536f3addd0623dd8f349d6e7d09",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:24 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "2226"
+    }
+  },
+  {
+    "filename": "FR_2017_NSPM5_2017-24447.json",
+    "requested_url": "https://www.federalregister.gov/api/v1/documents/2017-24447.json",
+    "captured_at": "2026-12-30T06:05:30.459504+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.federalregister.gov/api/v1/documents/2017-24447.json",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 3376,
+    "sha256": "bc7493c425377ce15fecbe4a3771a52eb77ca7be4adf9d5b4f972e85305a6df3",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:24 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "1349"
+    }
+  },
+  {
+    "filename": "FR_2021_SSOT_search.json",
+    "requested_url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22State+Sponsor+of+Terrorism%22+Cuba&conditions[publication_date][year]=2021&per_page=3",
+    "captured_at": "2026-12-30T06:05:30.768116+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22State+Sponsor+of+Terrorism%22+Cuba&conditions%5Bpublication_date%5D%5Byear%5D=2021&per_page=3",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 4668,
+    "sha256": "819c92acc0eceb71720328d09ab1cada4316c4fbcd8dd95f78e59d3a9deeb441",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:25 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "1846"
+    }
+  },
+  {
+    "filename": "FR_2021_SSOT_2021-01416.json",
+    "requested_url": "https://www.federalregister.gov/api/v1/documents/2021-01416.json",
+    "captured_at": "2026-12-30T06:05:30.896290+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.federalregister.gov/api/v1/documents/2021-01416.json",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 2508,
+    "sha256": "8d71ead096bf9cf2a8501b5c7bdeafb639534ec678649513d010a895c3a6f3ba",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:25 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "999"
+    }
+  },
+  {
+    "filename": "FR_1996_PROC6867_search.json",
+    "requested_url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=6867+Cuba&conditions[publication_date][year]=1996&per_page=3",
+    "captured_at": "2026-12-30T06:05:31.255617+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=6867+Cuba&conditions%5Bpublication_date%5D%5Byear%5D=1996&per_page=3",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 4054,
+    "sha256": "d44380a15ea54203c8269d3ded5065ed655281dbd487cb5ed4e588f006fc445b",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:25 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "1491"
+    }
+  },
+  {
+    "filename": "FR_1996_PROC6867_96-5741.json",
+    "requested_url": "https://www.federalregister.gov/api/v1/documents/96-5741.json",
+    "captured_at": "2026-12-30T06:05:31.381088+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.federalregister.gov/api/v1/documents/96-5741.json",
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 3697,
+    "sha256": "3ff576c06a2408fd7306df08919046f0f20554230cb074967a24ec8cbe41ec3d",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:25 GMT",
+      "Content-Type": "application/json; charset=utf-8",
+      "Content-Length": "1574"
+    }
+  },
+  {
+    "filename": "SCOTUS_2026-02-20_Learning_Resources_v_Trump_607US229.pdf",
+    "requested_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r12_8nj9.pdf",
+    "captured_at": "2026-12-30T06:05:32.077534+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.supremecourt.gov/opinions/25pdf/607us2r12_8nj9.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 856735,
+    "sha256": "fcad6c603f29cd32c510a5c9b15b4bfa74881bd4bae661f28e60669c2c0248b7",
+    "response_headers": {
+      "Content-Type": "application/pdf",
+      "Last-Modified": "Thu, 18 Jun 2026 15:48:24 GMT",
+      "ETag": "\"05454e539ffdc1:0\"",
+      "Content-Length": "856735",
+      "Date": "Wed, 30 Dec 2026 06:05:26 GMT"
+    }
+  },
+  {
+    "filename": "SCOTUS_2026-05-21_Havana_Docks_v_Royal_Caribbean_608US235.pdf",
+    "requested_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r33_fcgj.pdf",
+    "captured_at": "2026-12-30T06:05:32.558350+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r33_fcgj.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 284387,
+    "sha256": "005feccf961df0cdb347483ccdc1ae74c8cb9e6e39953a4aab176e4a5a7084f2",
+    "response_headers": {
+      "Content-Type": "application/pdf",
+      "Last-Modified": "Fri, 21 Aug 2026 18:10:48 GMT",
+      "ETag": "\"04463649831dd1:0\"",
+      "Content-Length": "284387",
+      "Date": "Wed, 30 Dec 2026 06:05:26 GMT"
+    }
+  },
+  {
+    "filename": "UN_S_2026_1040_Cuba_Letter.pdf",
+    "requested_url": "https://documents.un.org/api/symbol/access?j=S/2026/1040&t=pdf&l=E",
+    "captured_at": "2026-12-30T06:05:32.938585+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 400,
+    "bytes": 107,
+    "error": "HTTP 400 (107 B)"
+  },
+  {
+    "filename": "UN_S_PV_10314_Emergency_Meeting.pdf",
+    "requested_url": "https://documents.un.org/api/symbol/access?j=S/PV.10314&t=pdf&l=E",
+    "captured_at": "2026-12-30T06:05:33.253272+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 400,
+    "bytes": 107,
+    "error": "HTTP 400 (107 B)"
+  },
+  {
+    "filename": "UN_GA_Res_47_19_1992_Embargo.pdf",
+    "requested_url": "https://documents.un.org/api/symbol/access?j=A/RES/47/19&t=pdf&l=E",
+    "captured_at": "2026-12-30T06:05:33.579274+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 400,
+    "bytes": 107,
+    "error": "HTTP 400 (107 B)"
+  },
+  {
+    "filename": "UN_GA_Res_3314_1974_Aggression.pdf",
+    "requested_url": "https://documents.un.org/api/symbol/access?j=A/RES/3314(XXIX)&t=pdf&l=E",
+    "captured_at": "2026-12-30T06:05:33.924951+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 400,
+    "bytes": 107,
+    "error": "HTTP 400 (107 B)"
+  },
+  {
+    "filename": "UN_GA_Res_1514_1960_Decolonization.pdf",
+    "requested_url": "https://documents.un.org/api/symbol/access?j=A/RES/1514(XV)&t=pdf&l=E",
+    "captured_at": "2026-12-30T06:05:34.270435+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 400,
+    "bytes": 107,
+    "error": "HTTP 400 (107 B)"
+  },
+  {
+    "filename": "UN_GA_Res_2625_1970_Friendly_Relations.pdf",
+    "requested_url": "https://documents.un.org/api/symbol/access?j=A/RES/2625(XXV)&t=pdf&l=E",
+    "captured_at": "2026-12-30T06:05:34.580516+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 400,
+    "bytes": 107,
+    "error": "HTTP 400 (107 B)"
+  },
+  {
+    "filename": "AVALON_1763_Treaty_of_Paris.html",
+    "requested_url": "https://avalon.law.yale.edu/18th_century/paris763.asp",
+    "captured_at": "2026-12-30T06:05:35.129151+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://avalon.law.yale.edu/18th_century/paris763.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 48571,
+    "sha256": "c62e94c1891afc60dd4fc81825167bd1dfe998126ba134ef45f3b5a26bd4faf6",
+    "response_headers": {
+      "Content-Length": "19936",
+      "Content-Type": "text/html",
+      "Date": "Wed, 30 Dec 2026 06:05:29 GMT",
+      "Server": "Microsoft-IIS/10.0"
+    }
+  },
+  {
+    "filename": "AVALON_1795_Pinckney_Treaty.html",
+    "requested_url": "https://avalon.law.yale.edu/18th_century/sp1795.asp",
+    "captured_at": "2026-12-30T06:05:35.455782+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://avalon.law.yale.edu/18th_century/sp1795.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 32837,
+    "sha256": "2eda1bb90df0be8fd15c581f330b9670cef556222cf313a4a5007dd2d47c1659",
+    "response_headers": {
+      "Content-Length": "14116",
+      "Content-Type": "text/html",
+      "Date": "Wed, 30 Dec 2026 06:05:29 GMT",
+      "Server": "Microsoft-IIS/10.0"
+    }
+  },
+  {
+    "filename": "AVALON_1819_Adams_Onis_Treaty.html",
+    "requested_url": "https://avalon.law.yale.edu/19th_century/sp1819.asp",
+    "captured_at": "2026-12-30T06:05:35.777987+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://avalon.law.yale.edu/19th_century/sp1819.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 26513,
+    "sha256": "dbab197ce824a018bab5c2c53090840299c67411d3524d1e5bb62725c28bff3e",
+    "response_headers": {
+      "Content-Length": "10959",
+      "Content-Type": "text/html",
+      "Date": "Wed, 30 Dec 2026 06:05:29 GMT",
+      "Server": "Microsoft-IIS/10.0"
+    }
+  },
+  {
+    "filename": "NARA_Milestone_Platt_Amendment_1903.html",
+    "requested_url": "https://www.archives.gov/milestone-documents/platt-amendment",
+    "captured_at": "2026-12-30T06:05:36.173405+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.archives.gov/milestone-documents/platt-amendment",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 42717,
+    "sha256": "9506e2f78fa4f6b46823a80efaf9237fdeda29b3fb28f609153784ffceb55a56",
+    "response_headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "11239",
+      "Date": "Tue, 29 Dec 2026 09:07:30 GMT",
+      "ETag": "\"1798455418-0\"",
+      "Last-Modified": "Mon, 28 Dec 2026 10:56:58 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1966_PLAW_89_732_Cuban_Adjustment_Act.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg1161.pdf",
+    "captured_at": "2026-12-30T06:05:36.701242+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-80/pdf/STATUTE-80-Pg1161.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 280227,
+    "sha256": "7f923c4661695fb4a81bdf3ed70be9cc5896103d098939df5f2a751289f30c95",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:30 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "280227",
+      "Server": "cloudflare",
+      "Last-Modified": "Tue, 18 Nov 2025 16:46:01 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1973_PLAW_93_148_War_Powers_Resolution.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg555.pdf",
+    "captured_at": "2026-12-30T06:05:37.637064+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg555.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1107028,
+    "sha256": "b946b26ff69f77d90b4a6a5cd32108b429b20b847cbb5e96cfc4379fc99e2e1a",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:31 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "1107028",
+      "Server": "cloudflare",
+      "Last-Modified": "Mon, 17 Nov 2025 14:49:42 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_2000_PLAW_106_387_TSRA_Title_IX.htm",
+    "requested_url": "https://www.govinfo.gov/content/pkg/PLAW-106publ387/html/PLAW-106publ387.htm",
+    "captured_at": "2026-12-30T06:05:38.056395+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/PLAW-106publ387/html/PLAW-106publ387.htm",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 331040,
+    "sha256": "5145e9e1a80042c43e71aeaa857b6a4ef01690cabfdd93f3604d1cb56c9abf03",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:32 GMT",
+      "Content-Type": "text/html",
+      "Server": "cloudflare",
+      "Last-Modified": "Sun, 04 Jan 2026 08:10:30 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1962_Proc_3447_27FR1085_ref.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg1443.pdf",
+    "captured_at": "2026-12-30T06:05:38.663242+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg1443.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 452108,
+    "sha256": "3cb8f6d47d80595ee47f970c5556a00474e4815df6c1278f2ce6a598b4b52c4e",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:32 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "452108",
+      "Server": "cloudflare",
+      "Last-Modified": "Tue, 13 Jan 2026 18:33:25 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1934_Treaty_of_Relations_48Stat1682.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1682.pdf",
+    "captured_at": "2026-12-30T06:05:39.521681+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1682.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 878328,
+    "sha256": "33887c5e29a645d4a65a59b3826e8257394f4a6d16d2e01becc69c9df0d60cb6",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:33 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "878328",
+      "Server": "cloudflare",
+      "Last-Modified": "Wed, 29 Apr 2026 17:52:32 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1934_Jones_Costigan_48Stat670.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg670.pdf",
+    "captured_at": "2026-12-30T06:05:42.007436+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg670.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 2269612,
+    "sha256": "84cac5205c9d941714d8b6df367c43bc6ddac14162e3a02d0eb474f3a7685c95",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:35 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "2269612",
+      "Server": "cloudflare",
+      "Last-Modified": "Wed, 29 Apr 2026 17:52:52 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1903_Reciprocity_33Stat2136.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-33/pdf/STATUTE-33-Pg2136.pdf",
+    "captured_at": "2026-12-30T06:05:43.385738+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-33/pdf/STATUTE-33-Pg2136.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1908030,
+    "sha256": "b81e9e33515207f8652dd3bbe8c5b7405f9bf5dc740e87421e43a06d96c95ce6",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:36 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "1908030",
+      "Server": "cloudflare",
+      "Last-Modified": "Wed, 31 Dec 2025 14:37:00 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1901_Platt_Amendment_31Stat895.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-31/pdf/STATUTE-31-Pg895.pdf",
+    "captured_at": "2026-12-30T06:05:45.607894+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-31/pdf/STATUTE-31-Pg895.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 3508625,
+    "sha256": "814701fd0d99bef93e985f0f0e4f0c380dbf72d6f74bfb49718f7397b9751387",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:38 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "3508625",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 10 Apr 2026 09:29:22 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1899_Foraker_Amendment_30Stat1064.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg1064.pdf",
+    "captured_at": "2026-12-30T06:05:47.317320+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg1064.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 2623330,
+    "sha256": "02fd404d8460af04126dd277e5eb59e1ff221a771e599b8dbab20add5bdec83c",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:40 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "2623330",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 10 Apr 2026 08:34:32 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1898_Teller_Amendment_30Stat738.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg738.pdf",
+    "captured_at": "2026-12-30T06:05:49.710327+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg738.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 441251,
+    "sha256": "34599cd16cba3ee1bab427bbbded62b7cf94a0f7ddc1fe2ce2401945443148cb",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:43 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "441251",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 10 Apr 2026 08:36:35 GMT"
+    }
+  },
+  {
+    "filename": "GOVINFO_1811_Secret_Act_3Stat471.pdf",
+    "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg471.pdf",
+    "captured_at": "2026-12-30T06:05:50.347815+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg471.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 415335,
+    "sha256": "8b51b739c7fe2693cd66d6e7015849be0c24e789d9205ffa8b05882560df3ae3",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:44 GMT",
+      "Content-Type": "application/pdf",
+      "Content-Length": "415335",
+      "Server": "cloudflare",
+      "Last-Modified": "Thu, 09 Apr 2026 20:17:15 GMT"
+    }
+  },
+  {
+    "filename": "FOUNDERS_1809-04-27_Jefferson_to_Madison.html",
+    "requested_url": "https://founders.archives.gov/documents/Jefferson/03-01-02-0140",
+    "captured_at": "2026-12-30T06:05:50.896399+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 202,
+    "bytes": 0,
+    "error": "HTTP 202 (0 B)"
+  },
+  {
+    "filename": "FOUNDERS_1823-10-24_Jefferson_to_Monroe.html",
+    "requested_url": "https://founders.archives.gov/documents/Jefferson/98-01-02-3832",
+    "captured_at": "2026-12-30T06:05:51.163704+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 202,
+    "bytes": 0,
+    "error": "HTTP 202 (0 B)"
+  },
+  {
+    "filename": "NSARCHIVE_1962_Operation_Northwoods_Briefing.html",
+    "requested_url": "https://nsarchive2.gwu.edu/news/20010430/",
+    "captured_at": "2026-12-30T06:05:51.545401+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://nsarchive2.gwu.edu/news/20010430/",
+    "http_status": 200,
+    "content_type": "text/html; charset=latin-1",
+    "bytes": 8644,
+    "sha256": "199886d6d7d8e7d201060a54c1c03e9b2dd687a752105735dafcfeca75e61d08",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:45 GMT",
+      "Server": "Apache/2.4.6 (CentOS) OpenSSL/1.0.2k-fips PHP/7.4.16",
+      "Last-Modified": "Mon, 30 Oct 2023 22:25:08 GMT",
+      "ETag": "\"21c4-608f682c10d01\"",
+      "Content-Length": "8644",
+      "Content-Type": "text/html; charset=latin-1"
+    }
+  },
+  {
+    "filename": "JUSTIA_1907_Pearcy_v_Stranahan_205US257.html",
+    "requested_url": "https://supreme.justia.com/cases/federal/us/205/257/",
+    "captured_at": "2026-12-30T06:05:51.884468+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "http_status": 403,
+    "bytes": 5438,
+    "error": "HTTP 403 (5438 B)"
+  },
+  {
+    "filename": "UN_ILC_ARSIWA_2001.pdf",
+    "requested_url": "https://legal.un.org/ilc/texts/instruments/english/draft_articles/9_6_2001.pdf",
+    "captured_at": "2026-12-30T06:05:52.687832+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "CAPTURE_SOFT_BLOCKED_OR_INVALID",
+    "http_status": 200,
+    "bytes": 65595,
+    "content_type": "text/html; charset=utf-8",
+    "error": "Soft-fail: expected PDF, got text/html; charset=utf-8 (65595 B)"
+  },
+  {
+    "filename": "ICJ_1986_Nicaragua_v_US_case_page.html",
+    "requested_url": "https://www.icj-cij.org/case/70",
+    "captured_at": "2026-12-30T06:05:53.164180+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.icj-cij.org/case/70",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 127996,
+    "sha256": "beb2fcc9f60e85d806a72d57d92abbc931490c46ee2d69801801dfe068bc6c2c",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:47 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "cloudflare",
+      "last-modified": "Tue, 22 Dec 2026 11:34:45 GMT"
+    }
+  },
+  {
+    "filename": "SCR_2026-12_Emergency_Cuba_Meeting.html",
+    "requested_url": "https://www.securitycouncilreport.org/whatsinblue/",
+    "captured_at": "2026-12-30T06:05:53.531469+00:00",
+    "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+    "final_url": "https://www.securitycouncilreport.org/whatsinblue/",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 59716,
+    "sha256": "b64066193878eec19ed536ee411bfc027e06d64aab94cb0b357e8a0fb0da9615",
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 06:05:47 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Server": "cloudflare"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "filename": "JUSTIA_1907_Pearcy_v_Stranahan_205US257.html",
+  "requested_url": "https://supreme.justia.com/cases/federal/us/205/257/",
+  "captured_at": "2026-12-30T06:05:51.884468+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "http_status": 403,
+  "bytes": 5438,
+  "error": "HTTP 403 (5438 B)"
+}

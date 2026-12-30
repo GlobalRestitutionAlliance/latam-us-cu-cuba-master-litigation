@@ -1,0 +1,18 @@
+{
+  "filename": "PAPAL_1493_Inter_Caetera.html",
+  "requested_url": "https://www.papalencyclicals.net/alex06/alex06inter.htm",
+  "final_url": "https://www.papalencyclicals.net/alex06/alex06inter.htm",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 123515,
+  "captured_at": "2026-12-30T07:36:22.489053+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "sha256": "d64d185ee8ed7efc07865e9237981d75e21725efb8ef274469a1308150a60ac5",
+  "keyword_hits": [
+    "inter caetera",
+    "alexander",
+    "ferdinand",
+    "isabella"
+  ],
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

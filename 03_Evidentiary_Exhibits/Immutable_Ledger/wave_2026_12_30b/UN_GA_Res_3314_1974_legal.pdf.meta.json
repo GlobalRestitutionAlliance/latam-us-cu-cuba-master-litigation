@@ -1,0 +1,12 @@
+{
+  "filename": "UN_GA_Res_3314_1974_legal.pdf",
+  "requested_url": "https://legal.un.org/avl/pdf/ha/da/da_e.pdf",
+  "final_url": "https://legal.un.org/avl/pdf/ha/da/da_e.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 40469,
+  "captured_at": "2026-12-30T06:06:24.316638+00:00",
+  "custodian": "GRA Phase-F Wave 3B Extra (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "1ee16f86caa186677dba64e495b3657ab1578028d947956b5db1960fa6f513d8"
+}

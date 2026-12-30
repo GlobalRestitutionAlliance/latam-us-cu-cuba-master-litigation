@@ -29,7 +29,7 @@ REPORTERS_DATABASE = {
 class RecapDocketHarvester:
     def __init__(self, api_token=None, cache_dir=None):
         self.api_token = api_token or os.environ.get("COURTLISTENER_API_TOKEN")
-        self.cache_dir = cache_dir or os.path.join("W:\\Legal\\US_CUBA", "00_Master_Knowledge_Base", "recap_cache")
+        self.cache_dir = cache_dir or os.path.join(str(Path(__file__).resolve().parents[2]), "00_Master_Knowledge_Base", "recap_cache")
         os.makedirs(self.cache_dir, exist_ok=True)
 
     def parse_citations(self, text):

@@ -1,8 +1,8 @@
 vector_index:
   file_range: 0401-0600
   total_vectors: 200
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: '0401'
     vector_name: The 1841 John Tyler Executive Warnings on British Intrigues
@@ -2312,7 +2312,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1924, American Republics Volume
     bluebook_citation: The 1924 J.P. Morgan & Co. Refunding Loan Agreements, 1924 (reprinted in NARA Diplomatic & Executive Records Series, 1924).
-    sha256_hash: 73efe4b49f754638a6cf77de0e9def8c4c0a7efccd150558d23ef042ec082466
+    sha256_hash: 56230c8579eac761fb1cc3d9422b7953d2a4c354362ba913d9c6219f1a4025fd
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2322,6 +2322,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1944'
+    - '1971'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -6036,7 +6038,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1966
     bluebook_citation: The 1966 CIA Project AMLASH Covert Infiltration Records, 1966 (reprinted in NARA Diplomatic & Executive Records Series, 1966).
-    sha256_hash: bf1d5b0ed2d18a18228f2a30ebc258073e0961eed90df8f9879b72a47a35c4da
+    sha256_hash: fc6230c29f104b794cc1d7c222d887f28f85b0d85e0674c229f65e9913453d11
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -6046,6 +6048,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1934'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules

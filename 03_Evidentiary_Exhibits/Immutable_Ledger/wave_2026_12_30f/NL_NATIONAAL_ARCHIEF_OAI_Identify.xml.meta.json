@@ -1,0 +1,12 @@
+{
+  "filename": "NL_NATIONAAL_ARCHIEF_OAI_Identify.xml",
+  "requested_url": "https://service.archief.nl/gaf/oai/!open_oai.OAIHandler?verb=Identify",
+  "final_url": "https://service.archief.nl/gaf/oai/!open_oai.OAIHandler?verb=Identify",
+  "http_status": 200,
+  "content_type": "application/xml",
+  "bytes": 636,
+  "captured_at": "2026-12-30T07:45:47.941965+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "678af4310e0c3338073f84d0d35c6ba5fac994a28b5ee7ae2b49ecaa87a682f0"
+}

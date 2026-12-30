@@ -1,0 +1,17 @@
+{
+  "filename": "UN_Press_2026-12-29_SC_10314.html",
+  "requested_url": "https://press.un.org/en/2026/sc16266.doc.htm",
+  "captured_at": "2026-12-30T05:50:14.980526+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://press.un.org/en/2026/sc16266.doc.htm",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 3038,
+  "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+  "response_headers": {
+    "Content-Length": "3038",
+    "content-type": "text/html; charset=utf-8",
+    "Date": "Wed, 30 Dec 2026 05:50:09 GMT"
+  }
+}

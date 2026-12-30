@@ -1,0 +1,12 @@
+{
+  "filename": "VATICAN_2023_Doctrine_of_Discovery_Statement.html",
+  "requested_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/0238/00515.html",
+  "final_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/0238/00515.html",
+  "http_status": 404,
+  "content_type": "text/html",
+  "bytes": 0,
+  "captured_at": "2026-12-30T07:36:23.776381+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "error": "HTTP 404"
+}

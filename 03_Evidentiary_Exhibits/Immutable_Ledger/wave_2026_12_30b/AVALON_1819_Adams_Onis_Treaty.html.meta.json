@@ -1,0 +1,18 @@
+{
+  "filename": "AVALON_1819_Adams_Onis_Treaty.html",
+  "requested_url": "https://avalon.law.yale.edu/19th_century/sp1819.asp",
+  "captured_at": "2026-12-30T06:05:35.777987+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://avalon.law.yale.edu/19th_century/sp1819.asp",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 26513,
+  "sha256": "dbab197ce824a018bab5c2c53090840299c67411d3524d1e5bb62725c28bff3e",
+  "response_headers": {
+    "Content-Length": "10959",
+    "Content-Type": "text/html",
+    "Date": "Wed, 30 Dec 2026 06:05:29 GMT",
+    "Server": "Microsoft-IIS/10.0"
+  }
+}

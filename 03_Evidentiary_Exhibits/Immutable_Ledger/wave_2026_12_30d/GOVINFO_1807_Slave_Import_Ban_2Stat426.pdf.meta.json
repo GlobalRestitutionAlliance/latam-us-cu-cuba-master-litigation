@@ -1,0 +1,12 @@
+{
+  "filename": "GOVINFO_1807_Slave_Import_Ban_2Stat426.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg426.pdf",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-2/pdf/STATUTE-2-Pg426.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 1215023,
+  "captured_at": "2026-12-30T07:27:45.631904+00:00",
+  "custodian": "GRA Phase-F Wave 5 (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "59a5cb591d710853753bb9e3bc48b9307b2fae3b4ab8b8fbdbe2ac7964060cb8"
+}

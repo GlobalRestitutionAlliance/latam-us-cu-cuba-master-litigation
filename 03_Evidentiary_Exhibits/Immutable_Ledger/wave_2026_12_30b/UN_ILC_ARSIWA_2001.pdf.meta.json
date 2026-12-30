@@ -1,0 +1,11 @@
+{
+  "filename": "UN_ILC_ARSIWA_2001.pdf",
+  "requested_url": "https://legal.un.org/ilc/texts/instruments/english/draft_articles/9_6_2001.pdf",
+  "captured_at": "2026-12-30T06:05:52.687832+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "CAPTURE_SOFT_BLOCKED_OR_INVALID",
+  "http_status": 200,
+  "bytes": 65595,
+  "content_type": "text/html; charset=utf-8",
+  "error": "Soft-fail: expected PDF, got text/html; charset=utf-8 (65595 B)"
+}

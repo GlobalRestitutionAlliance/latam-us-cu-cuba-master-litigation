@@ -1,0 +1,17 @@
+{
+  "filename": "FRUS_1958_60_Cuban_Oil_Context_index.html",
+  "requested_url": "https://history.state.gov/historicaldocuments/frus1958-60v06",
+  "captured_at": "2026-12-30T05:50:13.517901+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://history.state.gov/historicaldocuments/frus1958-60v06",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 40356,
+  "sha256": "5aa142236cab0d64b8c87309776eb6b3d10b5d9c735429f342447e17b27a3c31",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:07 GMT",
+    "Content-Type": "text/html;charset=utf-8",
+    "last-modified": "Wed, 16 Dec 2026 14:21:30 GMT"
+  }
+}

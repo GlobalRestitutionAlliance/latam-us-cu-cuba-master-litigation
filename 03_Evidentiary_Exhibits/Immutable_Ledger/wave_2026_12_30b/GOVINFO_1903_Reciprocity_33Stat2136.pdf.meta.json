@@ -1,0 +1,19 @@
+{
+  "filename": "GOVINFO_1903_Reciprocity_33Stat2136.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-33/pdf/STATUTE-33-Pg2136.pdf",
+  "captured_at": "2026-12-30T06:05:43.385738+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-33/pdf/STATUTE-33-Pg2136.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 1908030,
+  "sha256": "b81e9e33515207f8652dd3bbe8c5b7405f9bf5dc740e87421e43a06d96c95ce6",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:36 GMT",
+    "Content-Type": "application/pdf",
+    "Content-Length": "1908030",
+    "Server": "cloudflare",
+    "Last-Modified": "Wed, 31 Dec 2025 14:37:00 GMT"
+  }
+}

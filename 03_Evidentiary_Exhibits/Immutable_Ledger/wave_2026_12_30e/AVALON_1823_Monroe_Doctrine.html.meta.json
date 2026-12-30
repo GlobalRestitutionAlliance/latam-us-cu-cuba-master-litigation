@@ -1,0 +1,17 @@
+{
+  "filename": "AVALON_1823_Monroe_Doctrine.html",
+  "requested_url": "https://avalon.law.yale.edu/19th_century/monroe.asp",
+  "final_url": "https://avalon.law.yale.edu/19th_century/monroe.asp",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 10513,
+  "captured_at": "2026-12-30T07:36:25.347206+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "sha256": "98c19828c4c1522620066e9737072c47646b1d93f001cd3363794f4d47478f70",
+  "keyword_hits": [
+    "monroe",
+    "european powers",
+    "hemisphere"
+  ],
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

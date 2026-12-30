@@ -1,0 +1,10 @@
+{
+  "filename": "UN_GA_Res_2625_1970_Friendly_Relations.pdf",
+  "requested_url": "https://documents.un.org/api/symbol/access?j=A/RES/2625(XXV)&t=pdf&l=E",
+  "captured_at": "2026-12-30T06:05:34.580516+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "http_status": 400,
+  "bytes": 107,
+  "error": "HTTP 400 (107 B)"
+}

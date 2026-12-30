@@ -1,0 +1,12 @@
+{
+  "filename": "UN_ILC_ARSIWA_2001_html.html",
+  "requested_url": "https://legal.un.org/ilc/texts/instruments/english/draft_articles/9_6_2001.pdf",
+  "final_url": "https://www.un.org/en/page-not-found",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 65595,
+  "captured_at": "2026-12-30T06:06:24.839626+00:00",
+  "custodian": "GRA Phase-F Wave 3B Extra (2026-12-30)",
+  "evidentiary_status": "CAPTURE_NON_PDF_CHECK_NEEDED",
+  "sha256": "b7fc65f7b2d2f8afb01242c1d548f9bd8ea4bafea24a0f4f6f3c3e9fbf4e6774"
+}

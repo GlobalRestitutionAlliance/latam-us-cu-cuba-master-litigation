@@ -1,0 +1,36 @@
+{
+  "offender_iso2": "PT",
+  "label": "Kingdom of Portugal / Portuguese Empire",
+  "planned_slug": "latam-pt-cu-cuba-master-litigation",
+  "key_archives": [
+    "Torre do Tombo (Lisbon)",
+    "AHU (Lisbon)"
+  ],
+  "generated_utc": "2026-12-30T11:11:10.432275+00:00",
+  "vector_count": 30,
+  "actor_count": 45,
+  "year_span": [
+    1450,
+    2023
+  ],
+  "strata_counts": {
+    "TRANSATLANTIC_SLAVE_TRADE": 17,
+    "DISCOVERY_DOCTRINE": 11,
+    "BANKING_DEBT_AND_FINANCE": 6,
+    "TREATY_CARVE_UP": 6,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 6,
+    "PLANTATION_AND_CASH_CROP": 5,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 5,
+    "RESISTANCE_AND_ANTI_COLONIAL": 5,
+    "ENCOMIENDA_AND_FORCED_LABOR": 4,
+    "BULLION_AND_MINING_EXTRACTION": 3,
+    "CONQUEST_AND_DISPOSSESSION": 2,
+    "CORSAIR_PRIVATEER_PIRACY": 2,
+    "INSURANCE_AND_MARITIME_RISK": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "af01a67a83ed0fc53f7469ed9a229068a0e13e5221f9ee234907b6d2cb0b7f34",
+    "timeline_slice.csv": "dbc25d41d8ece8010c2045d6471d8c491db747ccac13ca2626aff17de8dfad11",
+    "actor_matrix_slice.csv": "ae1be5973eaa53b33ca23fbe2e4838cb7099c255ccd7eeff322504248922245c"
+  }
+}

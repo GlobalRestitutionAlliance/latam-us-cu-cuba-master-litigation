@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2026-25230_OFAC_Notice_Dec11_2026.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2026-25230.json",
+  "captured_at": "2026-12-30T05:50:07.140558+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2026-25230.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 3742,
+  "sha256": "1a7081c27e3d000048fe44173f0771fcc05c87db5eafcdaa2542effd8f982b28",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:01 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1450"
+  }
+}

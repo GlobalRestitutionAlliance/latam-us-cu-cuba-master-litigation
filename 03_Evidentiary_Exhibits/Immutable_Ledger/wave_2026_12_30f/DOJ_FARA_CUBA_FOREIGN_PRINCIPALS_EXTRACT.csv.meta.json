@@ -1,0 +1,14 @@
+{
+  "filename": "DOJ_FARA_CUBA_FOREIGN_PRINCIPALS_EXTRACT.csv",
+  "requested_url": "https://efile.fara.gov/bulk/zip/FARA_All_ForeignPrincipals.csv.zip",
+  "final_url": "https://efile.fara.gov/bulk/zip/FARA_All_ForeignPrincipals.csv.zip",
+  "http_status": 200,
+  "content_type": "text/csv",
+  "bytes": 22418,
+  "captured_at": "2026-12-30T07:45:41.550710+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "6cec3256c1bc754116daec5345b6ceafe17becc5bd0187a0f9e3aa1f99762033",
+  "upstream_zip_sha256": "ae2a8c0ff8eaf34fac7dc9a902916d6c73597321220119d5e512b972ac320691",
+  "cuba_matching_rows": 185
+}

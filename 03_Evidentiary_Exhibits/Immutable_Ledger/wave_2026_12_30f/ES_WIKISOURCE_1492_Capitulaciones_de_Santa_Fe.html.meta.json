@@ -1,0 +1,12 @@
+{
+  "filename": "ES_WIKISOURCE_1492_Capitulaciones_de_Santa_Fe.html",
+  "requested_url": "https://es.wikisource.org/wiki/Capitulaciones_de_Santa_Fe",
+  "final_url": "https://es.wikisource.org/wiki/Capitulaciones_de_Santa_Fe",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 59832,
+  "captured_at": "2026-12-30T07:45:34.048010+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "2a7ca3ce776bca5d7f89e0519207641c7c88396fa931691fcaf51eab21ef1420"
+}

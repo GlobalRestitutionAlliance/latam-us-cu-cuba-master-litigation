@@ -1,0 +1,12 @@
+{
+  "filename": "ES_WIKIPEDIA_1492_Bariay_Columbus_Cuba.html",
+  "requested_url": "https://es.wikipedia.org/wiki/Bariay",
+  "final_url": "https://es.wikipedia.org/wiki/Bariay",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 97329,
+  "captured_at": "2026-12-30T07:45:36.698715+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "6663be9a3f2a7425d5284dee8305eed95e3c1d3f20b82aabea6d9fc109aad5f8"
+}

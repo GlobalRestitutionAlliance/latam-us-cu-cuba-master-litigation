@@ -1,0 +1,17 @@
+{
+  "filename": "WIKIPEDIA_1561_Spanish_Treasure_Fleet.html",
+  "requested_url": "https://en.wikipedia.org/wiki/Spanish_treasure_fleet",
+  "final_url": "https://en.wikipedia.org/wiki/Spanish_treasure_fleet",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 403620,
+  "captured_at": "2026-12-30T07:36:29.478821+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "sha256": "22a55adb0372aa125b83d26ee438804c90956421b74265f4526d42e0269d1f62",
+  "keyword_hits": [
+    "havana",
+    "fleet",
+    "flota"
+  ],
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

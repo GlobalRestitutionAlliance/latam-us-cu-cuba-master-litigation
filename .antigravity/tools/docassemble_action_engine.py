@@ -49,7 +49,7 @@ Lead Strategic Counsel, Global Restitution Alliance
 
 class DocassembleEngine:
     def __init__(self, output_dir=None):
-        self.output_dir = output_dir or os.path.join("W:\\Legal\\US_CUBA", "01_Pleadings_and_Complaints")
+        self.output_dir = output_dir or os.path.join(str(Path(__file__).resolve().parents[2]), "01_Pleadings_and_Complaints")
         os.makedirs(self.output_dir, exist_ok=True)
 
     def assemble_complaint(self, interview_data):

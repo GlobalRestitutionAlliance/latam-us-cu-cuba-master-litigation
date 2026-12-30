@@ -1,0 +1,12 @@
+{
+  "filename": "ES_WIKIPEDIA_1835_Julian_de_Zulueta.html",
+  "requested_url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_de_Zulueta_y_Amondo",
+  "final_url": "https://es.wikipedia.org/wiki/Juli%C3%A1n_de_Zulueta_y_Amondo",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 111377,
+  "captured_at": "2026-12-30T07:45:37.991448+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "113dec80cd4a76addc5645bee3e34e08986c952f928e58fa6129d1c81eed6b30"
+}

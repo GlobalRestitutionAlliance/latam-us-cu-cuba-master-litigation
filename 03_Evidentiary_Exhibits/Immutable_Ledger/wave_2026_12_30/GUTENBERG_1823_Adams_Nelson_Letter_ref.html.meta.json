@@ -1,0 +1,17 @@
+{
+  "filename": "GUTENBERG_1823_Adams_Nelson_Letter_ref.html",
+  "requested_url": "https://history.state.gov/milestones/1801-1829/monroe",
+  "captured_at": "2026-12-30T05:50:15.927535+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://history.state.gov/milestones/1801-1829/monroe",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 31395,
+  "sha256": "931abef2d1ed3026fd21760f3a315e4aede7aaa345048163a190449819f2b32a",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:10 GMT",
+    "Content-Type": "text/html;charset=utf-8",
+    "last-modified": "Mon, 14 Dec 2026 22:30:00 GMT"
+  }
+}

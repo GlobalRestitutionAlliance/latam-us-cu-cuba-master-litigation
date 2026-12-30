@@ -1,0 +1,17 @@
+{
+  "filename": "HISTORY_STATE_GOV_1898_Spanish_American_War.html",
+  "requested_url": "https://history.state.gov/milestones/1866-1898/spanish-american-war",
+  "captured_at": "2026-12-30T05:50:16.230881+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://history.state.gov/milestones/1866-1898/spanish-american-war",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 33167,
+  "sha256": "8b7848af390060f973e285e6da753400d787b7c646712b51274c1cb15d078aa6",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:10 GMT",
+    "Content-Type": "text/html;charset=utf-8",
+    "last-modified": "Mon, 14 Dec 2026 22:30:00 GMT"
+  }
+}

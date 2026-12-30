@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2026-23899_State_Sanctions_Nov24b_2026.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2026-23899.json",
+  "captured_at": "2026-12-30T05:50:05.537463+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2026-23899.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 3518,
+  "sha256": "b99bcc1f03285a861d0250f6b7451d0082c9ad2179b9a8eb955f6d6fbb0a5bac",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:49:59 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1429"
+  }
+}

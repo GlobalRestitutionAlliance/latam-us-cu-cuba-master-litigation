@@ -1,0 +1,38 @@
+{
+  "offender_iso2": "VA",
+  "label": "Holy See / Papal States",
+  "planned_slug": "latam-va-cu-cuba-master-litigation",
+  "key_archives": [
+    "Vatican Apostolic Archive",
+    "Holy See Press Office"
+  ],
+  "generated_utc": "2026-12-30T11:11:11.335119+00:00",
+  "vector_count": 25,
+  "actor_count": 43,
+  "year_span": [
+    1452,
+    2025
+  ],
+  "strata_counts": {
+    "DISCOVERY_DOCTRINE": 16,
+    "CONQUEST_AND_DISPOSSESSION": 7,
+    "ENCOMIENDA_AND_FORCED_LABOR": 7,
+    "TREATY_CARVE_UP": 5,
+    "PLANTATION_AND_CASH_CROP": 5,
+    "MILITARY_BASE_AND_OCCUPATION": 5,
+    "TRANSATLANTIC_SLAVE_TRADE": 4,
+    "TARIFF_AND_EMBARGO_COERCION": 4,
+    "RESISTANCE_AND_ANTI_COLONIAL": 3,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 2,
+    "BANKING_DEBT_AND_FINANCE": 1,
+    "INSURANCE_AND_MARITIME_RISK": 1,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 1,
+    "BULLION_AND_MINING_EXTRACTION": 1,
+    "INFORMATION_AND_PRETEXT": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "8657a110e4174f2c00fca81f528c67a3be07fd436deeb630ee5b6b1673cc4d95",
+    "timeline_slice.csv": "4b498a18ec91d636091d495b0333856a81b36a33d15cce5eb5da024df111dfe0",
+    "actor_matrix_slice.csv": "58edbe9d582485db8d2d3fc66b2b06945858e2201028d4bdff7df5cfccc66e03"
+  }
+}

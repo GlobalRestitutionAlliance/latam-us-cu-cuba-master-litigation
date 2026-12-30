@@ -1,0 +1,40 @@
+{
+  "offender_iso2": "GB",
+  "label": "Kingdom of England / Great Britain / United Kingdom",
+  "planned_slug": "latam-gb-cu-cuba-master-litigation",
+  "key_archives": [
+    "TNA (Kew)",
+    "UK Parliament Archives",
+    "UCL LBS DB"
+  ],
+  "generated_utc": "2026-12-30T11:11:07.715749+00:00",
+  "vector_count": 242,
+  "actor_count": 350,
+  "year_span": [
+    1347,
+    2026
+  ],
+  "strata_counts": {
+    "PLANTATION_AND_CASH_CROP": 101,
+    "TRANSATLANTIC_SLAVE_TRADE": 89,
+    "CORSAIR_PRIVATEER_PIRACY": 66,
+    "BANKING_DEBT_AND_FINANCE": 64,
+    "MILITARY_BASE_AND_OCCUPATION": 59,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 58,
+    "BULLION_AND_MINING_EXTRACTION": 41,
+    "TREATY_CARVE_UP": 40,
+    "INFORMATION_AND_PRETEXT": 40,
+    "DISCOVERY_DOCTRINE": 36,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 31,
+    "TARIFF_AND_EMBARGO_COERCION": 19,
+    "CONQUEST_AND_DISPOSSESSION": 16,
+    "RESISTANCE_AND_ANTI_COLONIAL": 13,
+    "INSURANCE_AND_MARITIME_RISK": 12,
+    "ENCOMIENDA_AND_FORCED_LABOR": 5
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "2e4c535fdbbd199f6102d1364d3858922d83585e0f3e1110243b1f20a9d76969",
+    "timeline_slice.csv": "0c2631a874b1b35fa36af7ddce26b673ac45049a719e90eba15dd307d7b688f7",
+    "actor_matrix_slice.csv": "2b795fd67b6afb2247cb32ffc7ec20ee8b9798f00d32d5b7faf6f7e0bcb96a1d"
+  }
+}

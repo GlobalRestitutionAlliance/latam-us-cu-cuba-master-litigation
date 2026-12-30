@@ -1,0 +1,12 @@
+{
+  "filename": "GOVINFO_1822_West_India_Squadron_3Stat720.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg720.pdf",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg720.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 406998,
+  "captured_at": "2026-12-30T07:27:48.554414+00:00",
+  "custodian": "GRA Phase-F Wave 5 (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "b90e8f1fdae9511b9509b133170575add102c287606845f0a56893bf5ffea86c"
+}

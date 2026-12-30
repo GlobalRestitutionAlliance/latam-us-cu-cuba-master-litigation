@@ -1,0 +1,11 @@
+{
+  "filename": "SPAIN_PARES_AGI_Portal_Metadata.html",
+  "requested_url": "https://pares.mcu.es/ParesBusquedas20/catalogo/search",
+  "final_url": "https://pares.mcu.es/ParesBusquedas20/catalogo/search",
+  "http_status": 403,
+  "bytes": 0,
+  "captured_at": "2026-12-30T07:45:49.052042+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "error": "HTTP 403"
+}

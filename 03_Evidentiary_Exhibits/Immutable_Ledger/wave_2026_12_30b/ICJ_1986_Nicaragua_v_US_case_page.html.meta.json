@@ -1,0 +1,18 @@
+{
+  "filename": "ICJ_1986_Nicaragua_v_US_case_page.html",
+  "requested_url": "https://www.icj-cij.org/case/70",
+  "captured_at": "2026-12-30T06:05:53.164180+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.icj-cij.org/case/70",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 127996,
+  "sha256": "beb2fcc9f60e85d806a72d57d92abbc931490c46ee2d69801801dfe068bc6c2c",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:47 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Server": "cloudflare",
+    "last-modified": "Tue, 22 Dec 2026 11:34:45 GMT"
+  }
+}

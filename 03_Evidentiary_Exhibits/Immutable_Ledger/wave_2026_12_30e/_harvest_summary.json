@@ -1,0 +1,553 @@
+[
+  {
+    "filename": "PAPAL_1452_Dum_Diversas.html",
+    "requested_url": "https://www.papalencyclicals.net/nichol05/dum_diversas.htm",
+    "final_url": "https://www.papalencyclicals.net/nichol05/dum_diversas.htm",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:20.816840+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "PAPAL_1455_Romanus_Pontifex.html",
+    "requested_url": "https://www.papalencyclicals.net/nichol05/romanus_pontifex.htm",
+    "final_url": "https://www.papalencyclicals.net/nichol05/romanus_pontifex.htm",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:22.020196+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "PAPAL_1493_Inter_Caetera.html",
+    "requested_url": "https://www.papalencyclicals.net/alex06/alex06inter.htm",
+    "final_url": "https://www.papalencyclicals.net/alex06/alex06inter.htm",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 123515,
+    "captured_at": "2026-12-30T07:36:22.489053+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "d64d185ee8ed7efc07865e9237981d75e21725efb8ef274469a1308150a60ac5",
+    "keyword_hits": [
+      "inter caetera",
+      "alexander",
+      "ferdinand",
+      "isabella"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "AVALON_1493_Inter_Caetera.html",
+    "requested_url": "https://avalon.law.yale.edu/15th_century/mod001.asp",
+    "final_url": "https://avalon.law.yale.edu/15th_century/mod001.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 30511,
+    "captured_at": "2026-12-30T07:36:22.657419+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "e1b9309865a347ae95e1f484f56acb57d8706a12b266fca8b659f6cbb211a96e",
+    "keyword_hits": [
+      "ferdinand"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "AVALON_1492_Capitulations_Santa_Fe.html",
+    "requested_url": "https://avalon.law.yale.edu/15th_century/santafe.asp",
+    "final_url": "https://avalon.law.yale.edu/15th_century/santafe.asp",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:23.167261+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "AVALON_1492_Columbus_Letter_1493.html",
+    "requested_url": "https://avalon.law.yale.edu/15th_century/columbus.asp",
+    "final_url": "https://avalon.law.yale.edu/15th_century/columbus.asp",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:23.219267+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "AVALON_1494_Treaty_of_Tordesillas.html",
+    "requested_url": "https://avalon.law.yale.edu/15th_century/mod002.asp",
+    "final_url": "https://avalon.law.yale.edu/15th_century/mod002.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 13178,
+    "captured_at": "2026-12-30T07:36:23.404858+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "3ed4256749a815a52fb241eabd60e9cd647d7fa51410927dcb119b8451950178",
+    "keyword_hits": [
+      "leagues",
+      "castile",
+      "portugal"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "AVALON_1648_Peace_of_Westphalia.html",
+    "requested_url": "https://avalon.law.yale.edu/17th_century/westphal.asp",
+    "final_url": "https://avalon.law.yale.edu/17th_century/westphal.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 100222,
+    "captured_at": "2026-12-30T07:36:23.604354+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "cdfb9518ea58f69fde311bc7f0c43fc53ced591fcf588ee823ec6508c17aa188",
+    "keyword_hits": [
+      "westphalia",
+      "munster",
+      "spain",
+      "empire"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "AVALON_1713_Treaty_of_Utrecht_Asiento.html",
+    "requested_url": "https://avalon.law.yale.edu/18th_century/utrecht.asp",
+    "final_url": "https://avalon.law.yale.edu/18th_century/utrecht.asp",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:23.717546+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "VATICAN_2023_Doctrine_of_Discovery_Statement.html",
+    "requested_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/0238/00515.html",
+    "final_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/0238/00515.html",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:23.776381+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "AVALON_1795_Pinckney_Treaty.html",
+    "requested_url": "https://avalon.law.yale.edu/18th_century/sp1795.asp",
+    "final_url": "https://avalon.law.yale.edu/18th_century/sp1795.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 32837,
+    "captured_at": "2026-12-30T07:36:25.162459+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "2eda1bb90df0be8fd15c581f330b9670cef556222cf313a4a5007dd2d47c1659",
+    "keyword_hits": [
+      "spain",
+      "navigation"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "AVALON_1823_Monroe_Doctrine.html",
+    "requested_url": "https://avalon.law.yale.edu/19th_century/monroe.asp",
+    "final_url": "https://avalon.law.yale.edu/19th_century/monroe.asp",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 10513,
+    "captured_at": "2026-12-30T07:36:25.347206+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "98c19828c4c1522620066e9737072c47646b1d93f001cd3363794f4d47478f70",
+    "keyword_hits": [
+      "monroe",
+      "european powers",
+      "hemisphere"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "GUTENBERG_1552_Las_Casas_Brief_Account.txt",
+    "requested_url": "https://www.gutenberg.org/cache/epub/20321/pg20321.txt",
+    "final_url": "https://www.gutenberg.org/cache/epub/20321/pg20321.txt",
+    "http_status": 200,
+    "content_type": "text/plain",
+    "bytes": 207255,
+    "captured_at": "2026-12-30T07:36:25.402538+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "db8621bc6765a9b97892b3a8e8774415bf642ec719219500aebbff534397095a",
+    "keyword_hits": [
+      "casas",
+      "cuba",
+      "indians",
+      "hispaniola"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKISOURCE_1513_Requerimiento.html",
+    "requested_url": "https://en.wikisource.org/wiki/El_Requerimiento",
+    "final_url": "https://en.wikisource.org/wiki/El_Requerimiento",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:25.762217+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKISOURCE_1512_Laws_of_Burgos.html",
+    "requested_url": "https://en.wikisource.org/wiki/Laws_of_Burgos",
+    "final_url": "https://en.wikisource.org/wiki/Laws_of_Burgos",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:25.960093+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKISOURCE_1542_New_Laws_of_the_Indies.html",
+    "requested_url": "https://en.wikisource.org/wiki/New_Laws_of_the_Indies",
+    "final_url": "https://en.wikisource.org/wiki/New_Laws_of_the_Indies",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:26.181927+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKISOURCE_1670_Treaty_of_Madrid.html",
+    "requested_url": "https://en.wikisource.org/wiki/Treaty_of_Madrid_(1670)",
+    "final_url": "https://en.wikisource.org/wiki/Treaty_of_Madrid_(1670)",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:26.414445+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKISOURCE_1479_Treaty_of_Alcacovas.html",
+    "requested_url": "https://en.wikisource.org/wiki/Treaty_of_Alc%C3%A1%C3%A7ovas",
+    "final_url": "https://en.wikisource.org/wiki/Treaty_of_Alc%C3%A1%C3%A7ovas",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 154561,
+    "captured_at": "2026-12-30T07:36:26.619396+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "13cdf021881a6a176e21c69fbf1281bddeff7c9fa6f3d50dc6bf1f938e6dc7f4",
+    "keyword_hits": [
+      "alca",
+      "castile",
+      "portugal"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKISOURCE_1494_Treaty_of_Tordesillas.html",
+    "requested_url": "https://en.wikisource.org/wiki/Treaty_of_Tordesillas",
+    "final_url": "https://en.wikisource.org/wiki/Treaty_of_Tordesillas",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 54855,
+    "captured_at": "2026-12-30T07:36:26.872646+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "3c8b3898d9703558ea4b28c2078e454fddcad798e4b3a52bbf8102f9f559b3af",
+    "keyword_hits": [
+      "tordesillas"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKISOURCE_1555_Jacques_de_Sores.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Jacques_de_Sores",
+    "final_url": "https://en.wikipedia.org/wiki/Jacques_de_Sores",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 170703,
+    "captured_at": "2026-12-30T07:36:26.976702+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "65c8c68f81efdcab22d26417f55a51c9488b6942ee646d1016aad6daeb041e43",
+    "keyword_hits": [
+      "havana",
+      "1555",
+      "corsair"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1492_Columbus_Cuba_Bariay.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Bariay",
+    "final_url": "https://en.wikipedia.org/wiki/Bariay",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:27.253864+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKIPEDIA_1511_Hatuey_Cuba.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Hatuey",
+    "final_url": "https://en.wikipedia.org/wiki/Hatuey",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 151636,
+    "captured_at": "2026-12-30T07:36:27.599827+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "f278ad397f7394edba5d18baa07803aea468fd5c19f2f7ffa8b3e0557b547e20",
+    "keyword_hits": [
+      "cuba",
+      "vel",
+      "1512"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1530_El_Cobre_Mine.html",
+    "requested_url": "https://en.wikipedia.org/wiki/El_Cobre,_Cuba",
+    "final_url": "https://en.wikipedia.org/wiki/El_Cobre,_Cuba",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 158064,
+    "captured_at": "2026-12-30T07:36:27.783287+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "b2bd43d4b214d1e0d560f2fe1adcf01589a98d1bc8f8bf909f16f3ceda260005",
+    "keyword_hits": [
+      "copper",
+      "cuba",
+      "mine"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1662_Asiento_Grillo_Lomellino.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Asiento_de_Negros",
+    "final_url": "https://en.wikipedia.org/wiki/Asiento_de_Negros",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 547264,
+    "captured_at": "2026-12-30T07:36:27.984102+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "96055625a457e3b0b4449c4cf70fc123ae5668f614a1c2183539b19fe57e11cc",
+    "keyword_hits": [
+      "asiento",
+      "spain",
+      "slave"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1713_Real_Astillero_Havana.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Havana_Shipyard",
+    "final_url": "https://en.wikipedia.org/wiki/Havana_Shipyard",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:28.083162+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKIPEDIA_1817_Anglo_Spanish_Slave_Treaty.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Anglo-Spanish_treaty_for_the_abolition_of_the_slave_trade",
+    "final_url": "https://en.wikipedia.org/wiki/Anglo-Spanish_treaty_for_the_abolition_of_the_slave_trade",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:28.398115+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKIPEDIA_CARICOM_10_Point_Plan.html",
+    "requested_url": "https://en.wikipedia.org/wiki/CARICOM_Reparations_Commission",
+    "final_url": "https://en.wikipedia.org/wiki/CARICOM_Reparations_Commission",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 457420,
+    "captured_at": "2026-12-30T07:36:28.819445+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "3e45f8e91a06a4651c3ca499d1eb24630d5afba3973aa1ab3c192b54cbec10d2",
+    "keyword_hits": [
+      "caricom",
+      "reparations",
+      "ten"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1503_Casa_de_Contratacion.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Casa_de_Contrataci%C3%B3n",
+    "final_url": "https://en.wikipedia.org/wiki/Casa_de_Contrataci%C3%B3n",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 325386,
+    "captured_at": "2026-12-30T07:36:29.184623+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "37bcebeeb1197474acf125224eb8654e98a9eb9312917112779f99dd6fff88e7",
+    "keyword_hits": [
+      "seville",
+      "indies",
+      "1503"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1524_Council_of_the_Indies.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Council_of_the_Indies",
+    "final_url": "https://en.wikipedia.org/wiki/Council_of_the_Indies",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 260553,
+    "captured_at": "2026-12-30T07:36:29.339012+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "d45375d45eec0be9f0dccc90a477e8e62149fe5fb6d0e7d59748cdfdace9f965",
+    "keyword_hits": [
+      "indies",
+      "1524",
+      "charles"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1561_Spanish_Treasure_Fleet.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Spanish_treasure_fleet",
+    "final_url": "https://en.wikipedia.org/wiki/Spanish_treasure_fleet",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 403620,
+    "captured_at": "2026-12-30T07:36:29.478821+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "22a55adb0372aa125b83d26ee438804c90956421b74265f4526d42e0269d1f62",
+    "keyword_hits": [
+      "havana",
+      "fleet",
+      "flota"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1558_Fugger_Welser_Americas.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Welser",
+    "final_url": "https://en.wikipedia.org/wiki/Welser",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 174837,
+    "captured_at": "2026-12-30T07:36:29.659034+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "e3d20a4f51eb816271b9e99698a319cab8c552ad5e3eb3c351404f9040071946",
+    "keyword_hits": [
+      "charles",
+      "venezuela",
+      "banker"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1523_Jean_Fleury.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Jean_Fleury",
+    "final_url": "https://en.wikipedia.org/wiki/Jean_Fleury",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 167792,
+    "captured_at": "2026-12-30T07:36:29.805791+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "b128555c8bba7097ff4b325dbfd42582b563e58c493d443eb1421c6a973990bc",
+    "keyword_hits": [
+      "fleury",
+      "corsair",
+      "cort"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1553_Francois_Le_Clerc.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Le_Clerc",
+    "final_url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Le_Clerc",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 197701,
+    "captured_at": "2026-12-30T07:36:29.859790+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "fbd3068856781044e04b02867bdc08abd058724b474730ca747e54446f4bb640",
+    "keyword_hits": [
+      "havana",
+      "santiago",
+      "1554"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1522_Guama_Cuba.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Guam%C3%A1",
+    "final_url": "https://en.wikipedia.org/wiki/Guam%C3%A1",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 79274,
+    "captured_at": "2026-12-30T07:36:30.011637+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "85b8677a177245a02c45b9b3331328fd6bd9982f1720d05f2344b28e57001c29",
+    "keyword_hits": [
+      "cuba",
+      "rebel"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1508_Sebastian_de_Ocampo.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_de_Ocampo",
+    "final_url": "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_de_Ocampo",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 156249,
+    "captured_at": "2026-12-30T07:36:30.090030+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "sha256": "986f5b92503e8fc07953b94b2e7926f7629a3f706d413f825e436eb1a7cf1010",
+    "keyword_hits": [
+      "cuba",
+      "1508",
+      "circumnavig"
+    ],
+    "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+  },
+  {
+    "filename": "WIKIPEDIA_1855_Antonio_Lopez_Comillas.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez,_1st_Marquess_of_Comillas",
+    "final_url": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez,_1st_Marquess_of_Comillas",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:30.348972+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  },
+  {
+    "filename": "WIKIPEDIA_1835_Julian_Zulueta.html",
+    "requested_url": "https://en.wikipedia.org/wiki/Juli%C3%A1n_Zulueta",
+    "final_url": "https://en.wikipedia.org/wiki/Juli%C3%A1n_Zulueta",
+    "http_status": 404,
+    "content_type": "text/html",
+    "bytes": 0,
+    "captured_at": "2026-12-30T07:36:30.543652+00:00",
+    "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+    "evidentiary_status": "CAPTURE_FAILED",
+    "error": "HTTP 404"
+  }
+]

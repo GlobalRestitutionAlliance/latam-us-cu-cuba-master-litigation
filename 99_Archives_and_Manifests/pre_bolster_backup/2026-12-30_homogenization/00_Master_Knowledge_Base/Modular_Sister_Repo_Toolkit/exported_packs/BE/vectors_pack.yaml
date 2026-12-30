@@ -1,0 +1,123 @@
+sister_repo_pack:
+  offender_iso2: BE
+  planned_repo_slug: latam-be-cu-cuba-master-litigation
+  source_corpus: W:\Legal\LATIN_AMERICA\US_CU_CUBA
+  generated_utc: '2026-12-30T07:48:28.932196+00:00'
+  total_vectors_in_slice: 5
+  year_span:
+  - 1452
+  - 2015
+  vectors:
+  - vector_id: '2354'
+    vector_name: Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`)
+    historical_date: 1452/2026-12-30
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Modular Toolkit Anchor
+    oppressor_nations:
+    - BE
+    - DE
+    - DK
+    - ES
+    - FR
+    - GB
+    - IT
+    - MULTI
+    - NL
+    - PT
+    - RU
+    - SE
+    - US
+    - VA
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, VA, DE, IT, BE, DK, SE, US, RU, MULTI] [STRATA: DISCOVERY_DOCTRINE, TREATY_CARVE_UP, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026-12-30): Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`). ACTORS: GRA Modular Toolkit (`slice_sister_repo.py` + `MODULAR_COLONIAL_STRATA_SCHEMA.yaml` + exported packs for `ES`, `GB`, `FR`, `NL`, `PT`, `VA`, `DE`, `IT`, `US`!). MONEY TRAIL: Single standardized routing node enabling ANY future `<region>-<oppressing_nation>-<victim>-master-litigation` repo to extract its exact timeline, actor matrix, stratum tags & counsel-review draft pack in 1 command!. MOTIVE & QUID-PRO-QUO: Replicating Cuba''s 574-year (`1452–2026`, `2,354`-vector) depth across ALL global decolonization & colonial-subjugation sister campaigns without starting from scratch!. WHO PROFITED / OUTCOME: Feeds `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` + `04_International_Tribunals/Modular_Multi_Power_Drafts/07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Local toolkit `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` (SCAFFOLD / modular builder)
+    bluebook_citation: GRA Cuba Baseline Standard (2026) & Modular Colonial Strata Schema v1.0
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2328'
+    - '2334'
+    source_sha256: ab0286cfeb1c3d0f29a9820a88fb56d4d6ae18cfd69dfd65b6302f747be50b0b
+  - vector_id: '2335'
+    vector_name: Antwerp & Bruges Spice/Sugar/Silver Clearinghouse (1500–1585) — Habsburg-Flemish Node Feeding Cuba
+    historical_date: 1500/1585
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: European Port Cities & Finance
+    oppressor_nations:
+    - BE
+    - DE
+    - ES
+    - NL
+    - PT
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    description: '[OPPRESSOR_NATIONS: BE, NL, ES, DE, PT] [STRATA: BANKING_DEBT_AND_FINANCE, ASIENTO_AND_MONOPOLY_CHARTER] EVENT / STRATUM (1500/1585): Antwerp & Bruges Spice/Sugar/Silver Clearinghouse (1500–1585) — Habsburg-Flemish Node Feeding Cuba. ACTORS: Antwerp Bourse (est. 1531!), Fuggers/Welsers (2270!), Portuguese pepper factors, Spanish wool/silver fleets. MONEY TRAIL: Re-exported colonial sugar, hides & Havana-routed bullion into northern European debt/armaments markets before shifting to Amsterdam (1585/2294)!. MOTIVE & QUID-PRO-QUO: Habsburg Netherlands operated as Spain''s financial treasury vault & munitions supplier. WHO PROFITED / OUTCOME: Explains why Belgium/Flanders (`BE`) sits directly inside early Cuba colonial money trails (modern successor: AB InBev, 2328)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Stadsarchief Antwerpen / Plantin-Moretus records (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Antwerp Bourse Ledgers (1531–1585, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2328'
+    source_sha256: f529a3974fce82d587c611d5e13b8258317bf5590c8e31712d3d6e963d807ff4
+  - vector_id: '2334'
+    vector_name: UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent
+    historical_date: 1960/2025
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: International Law Frameworks
+    oppressor_nations:
+    - MULTI
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: MULTI] [STRATA: DISCOVERY_DOCTRINE, TRANSATLANTIC_SLAVE_TRADE, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (1960/2025): UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent. ACTORS: UN General Assembly, OHCHR, Permanent Forum on People of African Descent, former colonial powers. MONEY TRAIL: Declaratory frameworks characterizing colonialism & transatlantic slave trade as crimes against humanity / violations of self-determination. MOTIVE & QUID-PRO-QUO: Multilateral soft-law/customary-law anchor referenced across UN, ICJ advisory & IACHR research tracks. WHO PROFITED / OUTCOME: Direct international-law backbone for modular multi-power sister-repo drafts. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: UNGA Res. 1514 (XV) (Dec. 14, 1960); Durban Declaration (2001) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: G.A. Res. 1514 (XV) (Dec. 14, 1960); UN Durban Declaration (Sept. 8, 2001)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2354'
+    source_sha256: 40f2c711fdd4b4a8449a5239d70d274ea1000d90f2e2db2a7b37f56ab63ad0b5
+  - vector_id: '2328'
+    vector_name: Modern Dutch / Anglo-Dutch / Belgian Crosswalk Anchor — Damen (Drydock), Unilever (Suchel) & AB InBev (Bucanero)
+    historical_date: 1994/2026
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Modern EU Corporate Linkages
+    oppressor_nations:
+    - BE
+    - GB
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: NL, GB, BE] [STRATA: SUBSIDIARY_AND_SUBCONTRACTOR, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1994/2026): Modern Dutch / Anglo-Dutch / Belgian Crosswalk Anchor — Damen (Drydock), Unilever (Suchel) & AB InBev (Bucanero). ACTORS: Damen Shipyards (NL), Unilever (GB/NL lineage), AB InBev (BE), Caribbean Drydock, Suchel, Cervecería Bucanero. MONEY TRAIL: Drydocking, consumer-goods & brewing JV footprints (cross-ref existing repo crosswalks — zero invented contract sums!). MOTIVE & QUID-PRO-QUO: Low-Countries & British corporate ties extending 1609–1713 Dutch/English Caribbean commercial presence into 21st c.. WHO PROFITED / OUTCOME: Directly anchors **future `latam-nl-cu-cuba` & `latam-gb-cu-cuba` sister-repos** modern-era strata!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Repo crosswalks `Master_Caribbean_Drydock_Damen_*`, `Master_Suchel_Unilever_*`, `Master_Brewing_Bucanero_ABInBev_*`
+    bluebook_citation: Repo crosswalk matrices (pending primary registry filings)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2354'
+    - '2335'
+    source_sha256: fda401ba75fffd730a4ce388c9d789b6d09690a61502d39b24d0a5fe47f50a0c
+  - vector_id: '2330'
+    vector_name: Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016)
+    historical_date: 2015-12-12/2016-12-12
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Sovereign Debt & EU Diplomacy
+    oppressor_nations:
+    - BE
+    - DE
+    - ES
+    - FR
+    - GB
+    - IT
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, FR, DE, NL, GB, IT, BE] [STRATA: BANKING_DEBT_AND_FINANCE, TREATY_CARVE_UP] EVENT / STRATUM (2015-12-12/2016-12-12): Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016). ACTORS: Paris Club 14-creditor group (France, Spain, Italy, UK, Germany, Netherlands, Belgium, Japan, etc.), EU External Action Service. MONEY TRAIL: Forgave ~$8.5B of ~$11.1B defaulted sovereign debt (legacy vector `1903`!) in exchange for structured repayment & equity-swap access. MOTIVE & QUID-PRO-QUO: European creditor coordination managing post-Cold War sovereign exposure while opposing U.S. extraterritorial Title III. WHO PROFITED / OUTCOME: Direct modern European sovereign-creditor continuum node linking Paris Club back to 1837/1876/1920s lending!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Paris Club Press Release (Dec. 2015) & EU PDCA (OJ L 337I, Dec. 13, 2016) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: EU-Cuba PDCA, Dec. 12, 2016, O.J. (L 337I) 3 (2016)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 2be4ddc786d7a7a3a107c1d65edddeb145d2ece569a092bc05ac3390093a512f

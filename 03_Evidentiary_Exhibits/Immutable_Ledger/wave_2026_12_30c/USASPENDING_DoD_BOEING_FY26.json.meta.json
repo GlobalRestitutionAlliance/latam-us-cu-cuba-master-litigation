@@ -1,0 +1,11 @@
+{
+  "filename": "USASPENDING_DoD_BOEING_FY26.json",
+  "requested_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "http_status": 200,
+  "bytes": 2592,
+  "captured_at": "2026-12-30T06:37:53.021192+00:00",
+  "custodian": "GRA Phase-F Wave 4 (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "query_recipient": "BOEING",
+  "sha256": "824e9d93196976b733eb130c56e00d56ce214b10977d5e45c3c5ecb4bfd995b7"
+}

@@ -1,0 +1,12 @@
+{
+  "filename": "ES_WIKISOURCE_1513_Requerimiento.html",
+  "requested_url": "https://es.wikisource.org/wiki/Requerimiento",
+  "final_url": "https://es.wikisource.org/wiki/Requerimiento",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 56084,
+  "captured_at": "2026-12-30T07:45:35.161454+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "64e08812cef5f852bb63a6a2f7cc80676a0648dfb85d6845e710626ac29d2df7"
+}

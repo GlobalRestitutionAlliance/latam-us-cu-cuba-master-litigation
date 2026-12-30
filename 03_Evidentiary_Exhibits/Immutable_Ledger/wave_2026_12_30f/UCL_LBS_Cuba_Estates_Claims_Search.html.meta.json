@@ -1,0 +1,12 @@
+{
+  "filename": "UCL_LBS_Cuba_Estates_Claims_Search.html",
+  "requested_url": "https://www.ucl.ac.uk/lbs/search/",
+  "final_url": "https://www.ucl.ac.uk/lbs/search/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 33624,
+  "captured_at": "2026-12-30T07:45:47.230744+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "fa8b3862da8d35d0c404c4720f396df3a91657146fa83809c363654676e47f1f"
+}

@@ -1,0 +1,20 @@
+{
+  "filename": "NSARCHIVE_1962_Operation_Northwoods_Briefing.html",
+  "requested_url": "https://nsarchive2.gwu.edu/news/20010430/",
+  "captured_at": "2026-12-30T06:05:51.545401+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://nsarchive2.gwu.edu/news/20010430/",
+  "http_status": 200,
+  "content_type": "text/html; charset=latin-1",
+  "bytes": 8644,
+  "sha256": "199886d6d7d8e7d201060a54c1c03e9b2dd687a752105735dafcfeca75e61d08",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:45 GMT",
+    "Server": "Apache/2.4.6 (CentOS) OpenSSL/1.0.2k-fips PHP/7.4.16",
+    "Last-Modified": "Mon, 30 Oct 2023 22:25:08 GMT",
+    "ETag": "\"21c4-608f682c10d01\"",
+    "Content-Length": "8644",
+    "Content-Type": "text/html; charset=latin-1"
+  }
+}

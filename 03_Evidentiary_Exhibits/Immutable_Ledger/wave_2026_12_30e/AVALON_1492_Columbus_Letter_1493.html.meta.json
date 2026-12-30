@@ -1,0 +1,12 @@
+{
+  "filename": "AVALON_1492_Columbus_Letter_1493.html",
+  "requested_url": "https://avalon.law.yale.edu/15th_century/columbus.asp",
+  "final_url": "https://avalon.law.yale.edu/15th_century/columbus.asp",
+  "http_status": 404,
+  "content_type": "text/html",
+  "bytes": 0,
+  "captured_at": "2026-12-30T07:36:23.219267+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "error": "HTTP 404"
+}

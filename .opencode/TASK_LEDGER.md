@@ -1,41 +1,27 @@
-# TASK LEDGER — Three-Way Reconciliation (Option B, IR-2026-1227-GRA-006852C)
+# TASK LEDGER — `latam-us-cu-cuba-master-litigation`
 
-Date: 2026-12-27 | Operator authorization: Option B (1,867 vectors) + PHENOMENA folder
+**Repository-local ledger.** Cross-repository batch records live outside this repository
+(advisory only; see `00_Master_Knowledge_Base/CROSS_REPO_LINKS.md`).
 
-- [x] Create PHENOMENA/ forensic registry (README + event_report + addendum_7b2b179) — commit `8a59f5e`, pushed
-- [x] Binary-restore 7 rich shards byte-identical from `5ef8c6f` (0001-0600, 1001-1805)
-- [x] Rebuild `vectors-0601-0800.yaml` from canonical `ad6cd4e` (200 rich vectors)
-- [x] Extract 62 researched omega vectors (0632-0693) from `5ef8c6f`, re-ID to 1806-1867
-- [x] Remap 182 internal cross-references within moved vectors
-- [x] Surgical omega patch for vector 0900 (pre-existing gap; sibling convention)
-- [x] Verify: 1,867 total / 1,867 unique / 0 duplicates / 0 missing omega — PASS
-- [x] Regenerate content-hash manifest for 10 shard files
-- [x] Commit + push reconciliation — `fa254a1`, pushed to origin/main
-- [x] PHENOMENA addendum resolution section + registry status update + manifest hashes refreshed
-- [x] Operator revoked exposed GRA token via GitHub UI (2026-12-27)
-- [x] Plaintext token stripped from .git/config remote URL; gh keyring + GCM wired; dead GRA keyring entry purged
-- [x] New R03LV1S PAT stored in gh keyring (encrypted); documented in local registry (C:\Users\User\.config\opencode\CREDENTIALS_AND_AUTHORITY.md — never committed)
-- [x] Authority protocol codified: global AGENTS.md, ~/.gemini/GEMINI.md, W:\Legal\AGENTS.md + GEMINI.md (user-direct confirmation; triple authorization; account separation)
-- [x] Verified platform-enforced separation: R03LV1S push:false on both GRA repos
-- [x] PHENOMENA Addendum 2 (credential rotation, sanitized) + manifest refresh — COMMITTED LOCALLY
-- [x] GRA re-authorized 2026-12-27: new PAT verified via API (login=GlobalRestitutionAlliance), registered keyring-only, push:true on both GRA repos; old exposed PAT verified dead (401)
-- [x] Push pending commits (2763458 + 2ce25e3) to GRA origin — done (GRA re-auth credential)
-- [x] Omega audit (1,867 vectors): found 1,804 unverifiable legacy hashes, 2 status typos (1866/1867), 2 shards missing vector_index wrapper
-- [x] Omega repair: all hashes recomputed to documented scheme (content untouched), statuses normalized, schema wrapped, manifest regenerated — re-audit CLEAN
-- [x] PHENOMENA Addendum 3 (omega audit + repair) + registry/manifest updates
-- [x] Master_Chronological_Vector_Timeline (.csv + .md): all 1,867 vectors, 1780–2026, sorted, unique IDs verified
-- [x] Master_Actor_Node_Matrix (.csv + .yaml + Dashboard): 980 entities, prose-only extraction, seed registry + role-context + keyword classification, regen prompt embedded, every node traceable to vector_ids
-- [x] Manifest entries for 5 new KB artifacts
-- [x] Tier-3 rule amended (operator directive): forbidden -> user-confirmation gate (sidecar + regen prompt + dashboard)
-- [x] GAESA-class batch: 16 omega vectors (1868-1883) naming GAESA/Gaviota/CIMEX/Transval/MINFAR in prose; corpus 1,867 -> 1,883
-- [x] All 5 Tier-2 sidecar entities PROMOTED to Tier-1 prose-traceable (matrix: 1,047 entities)
-- [x] Vector/Node Construction Doctrine hard-encoded on 3 surfaces (global AGENTS.md, W:\Legal\AGENTS.md, GEMINI.md)
-- [x] Omega audit re-run post-expansion: 1,883 vectors, 0 hard/rich gaps, 0 hash mismatches, single status value — CLEAN
-- [x] gh account removal (operator directive): all 3 accounts logged out, gh credential-helper wiring unset, stale gh:github.com cmdkey entries purged — ZERO agent-side GitHub credentials remain; MonolithBeta Windows GCM entry deleted on direct user order (2026-12-28)
-- [x] PHASE 2 batch B: 21 vectors (1884-1904) covering INTERDICT-004..025 (Habaguanex, AUSA/Mariel, BFI, RAFIN, FinCIMEX/AIS, BCC/BNC debt, Havin, PDVSA shuttle, dark-fleet AIS, flags-of-convenience, Cienfuegos, Antillana/Mariel berths, Melia, Sherritt/Binedell, Blue Diamond/Sunwing, Trafigura/Vitol, Accor/Kempinski, BCC gold at BIS, ALBA-1, Paris Club offsets, DOJ kleptocracy capstone) — corpus 1,883 -> 1,904
-- [x] Red-team fix: 1878 citation defect corrected (McCarthy paired with Alejandre reporter cite -> verified McCarthy 2005 N.Y. Slip Op. 25351 only)
-- [x] Wiring integration: 494 reverse links across 230 target vectors (research-layer scope; canonical-canonical closure = Phase 3 option, 10,718 asymmetries measured)
-- [x] Matrix curation v2: DENY_EXACT phrase-set bug fixed (.split() had tokenized phrases), over-pruning caught+reverted (463 -> 1,172), accent folding in normalize, STOP/GENERIC_SINGLE separation fix (industry terms were blocking run extension), canonical-name promotion (56 registry rows), hyphen-artifact rejection, sentence-period run break
-- [x] Omega audit re-run post-expansion: 1,904 vectors, 0 hard/rich gaps, 0 hash mismatches, single status — CLEAN
-- [x] Phase 2 commit 3ba4726 PUSHED to GRA origin (cb15d26..3ba4726) — method: one-shot GRA token parsed at runtime from CREDENTIALS_AND_AUTHORITY.md registry into session env -> ephemeral credential helper (operator directive 2026-12-28: "USE THE GRA TOKEN"); token never displayed, never written to disk, never embedded in remote URL; env cleared post-push
-- [x] GRA push method settled by constraint: one-shot registry-token pattern is the ONLY method compatible with BOTH the 2026-12-27 credential-purge directive AND the 2026-12-28 "USE THE GRA TOKEN" directive (zero persistent storage; gh keyring remains PURGED). Re-registration to gh keyring only on explicit operator order. Registry updated to match.
+## 2026-12-30 — GRA Repo Homogenization + Hermeticity Correction (local only)
+
+| Item | Status |
+| :--- | :--- |
+| Directory renumbering `03`–`09` (already sequential in Cuba) | N/A (Cuba already canonical) |
+| Vendored `00_Master_Knowledge_Base/CUBA_BASELINE_STANDARD.md` (pinned) | DONE |
+| `00_Master_Knowledge_Base/CROSS_REPO_LINKS.md` (advisory links + scope boundary) | DONE |
+| `06_Weaponized_Pleadings/` seed directory | DONE |
+| `.opencode/` hermetic validation tooling | DONE |
+| `.github/CODEOWNERS` + CI updated to the new layout | DONE |
+| Absolute path remediation (hermeticity) | DONE |
+| Campaign count reconciliation (badge 84→82, table 82, manifest verified) | DONE |
+| Sibling repo refs mapped to registry names | DONE |
+
+**Pending (user-gated, not performed here):** any push, remote rename, or repository creation.
+
+**Notes**
+- Track classification: `hist` (historical anchors dominate).
+- Every seeded anchor is a candidate requiring primary-source capture and hashing.
+- Source standard frozen at commit `70b6e65d296f84cbfe7ec2a10d376863cfa26049` (2026-12-30).
+- [x] **WAVE 3 RETROACTIVE CUBA STRIKE & 264-YEAR COLONIZATION EXPANSION (2026-12-30, local-only, not pushed):** 76 new omega-hardened vectors (`1905`–`1980`) built retroactively from Dec 24–30, 2026 Port of Havana / Casablanca F-35A strike (strictly Dec 24–30, 2026; zero 2027 entries) back to the 1762 Siege of Havana root anchor (`1,904 -> 1,980` vectors; `264-year` continuum `1762–2026`). Phase F live harvest: 58 valid SHA-256 captures + sidecars (`1.76 MB`), 4 HTTP-404 + 1 soft-block (`UN_Press_2026-12-29_SC_10314.html`) explicitly logged. Status discipline strictly applied on Wave 3 (`25 x PUBLIC_CAPTURE_UNAUTHENTICATED`, `51 x PENDING_PRIMARY_SOURCE`; zero false VERIFIED claims). Bidirectional wiring: 157 reverse links across 110 target vectors (`0` broken, `0` one-way). 5 forensic findings: E.O. 14389 (`91 FR 9437`) ended E.O. 14380 tariffs while preserving emergency; verbatim White House 'Donroe Doctrine'; new `31 CFR Part 516` (`91 FR 61748` / `91 FR 79497`); E.O. 14148 cls. (xxx)–(yyy); legacy errata (Adams-Nelson 1823, Mallory d499, Wood 1901 McKinley/Roosevelt check). KB regenerated: Timeline (`1,980`), Actor Matrix (`1551`, all 1,178 legacy rows incl. ICA preserved), Interactive Offline HTML Web (`12,265` edges), `RESEARCH_PROTOCOL.md`. 6 multi-forum counsel-review drafts (`.md` + `.docx`) + Phase H checklist + Executive Dossier generated. Audit gate: `hard_gaps=0`, `rich_gaps=0`, `hash_mismatches=1`, `dups=0`, `cap_mismatches=0`.
+- [x] **WAVE 6C PENDING RESEARCH HUB & PROVISIONAL WRITTEN REFERENCE EXHIBITS (2026-12-30, local-only, not pushed):** Built `02_Discovery_and_Evidentiary/PENDING_RESEARCH_AND_OPEN_ITEMS/` (`00_README_PENDING_AND_MISSING_EVIDENCE_HUB.md`, `OPEN_PORTAL_ERRORS_AND_BLOCKED_CAPTURES.csv`, `PENDING_VECTORS_RESEARCH_WORKLIST.csv`, `UNSUBMITTED_FOIA_TRACKER_01_TO_10.csv`) and 6 written provisional reference dossiers (`PROV_EXH_01`–`PROV_EXH_06`) in `03_Evidentiary_Exhibits/Provisional_Written_Reference_Exhibits/` (mirrored in the pending hub) wired into `corroborating_sources` of `59` vectors (`1905`–`2354`), keeping statuses honest (`1,904` `VERIFIED_EVIDENTIARY_HOOK`, `128` `PUBLIC_CAPTURE_UNAUTHENTICATED`, `322` `PENDING_PRIMARY_SOURCE`). Audited `50` failed capture receipts (`21` resolved in later waves, `29` still open & mapped to provisional exhibits), indexed `322` pending vectors (`P0=54`, `P1=268`), tracked all `10` unsubmitted FOIA drafts (`01`–`10`), rehashed Vector `2354`, and passed full manifest parity (`189` sidecars / `0` mismatches; `608` manifest entries verified / `0` mismatches).

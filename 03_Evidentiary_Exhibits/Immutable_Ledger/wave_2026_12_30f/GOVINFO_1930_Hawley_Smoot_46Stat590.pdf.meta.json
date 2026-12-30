@@ -1,0 +1,12 @@
+{
+  "filename": "GOVINFO_1930_Hawley_Smoot_46Stat590.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-46/pdf/STATUTE-46-Pg590.pdf",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-46/pdf/STATUTE-46-Pg590.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 41025076,
+  "captured_at": "2026-12-30T07:45:31.523452+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "944cb98b9eacf46babd89bad1c91072fc030157eca71ed3331749d1601fe9118"
+}

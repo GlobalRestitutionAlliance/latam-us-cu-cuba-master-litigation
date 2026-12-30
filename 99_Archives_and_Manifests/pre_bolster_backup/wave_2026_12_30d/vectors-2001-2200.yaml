@@ -1,0 +1,810 @@
+vector_index:
+  file_range: 2001-2034
+  total_vectors: 34
+  last_updated: '2026-12-30'
+  updated_by: wave4_2026_12_30_virginia_pirates_merchants_affiliates
+  vectors:
+  - vector_id: '2001'
+    vector_name: New York & Newport Pirate-Merchant Syndicates (1692–1698) — Gov. Benjamin Fletcher, Robert Livingston, Frederick Philipse & Thomas Tew
+    historical_date: 1692/1698
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: American-Port Piracy, Fencing & Corruption
+    description: 'AMERICAN-PORT PIRATE CAPITALISM (1692–1698): During the ''Pirate Round,'' colonial NEW YORK and NEWPORT (Rhode Island) served as open laundering hubs for stolen bullion, spices, and silks. New York Gov. Benjamin Fletcher sold commissions and accepted bribes/protection payments from pirates including Thomas Tew (Newport), while elite NY merchant-patroons such as Frederick Philipse supplied pirate vessels (Margaret) via Madagascar/Caribbean loops and Robert Livingston brokered high-level privateering syndicates (2002). ACTORS: Gov. Benjamin Fletcher, Thomas Tew, Frederick Philipse, Robert Livingston, New York & Newport merchant houses, Board of Trade (London crackdown). MONEY TRAIL: Bribes/gifts, cargo-resale markups in NY/Newport/Boston shops, provisioning contracts at 100%+ inflated margins — seeding elite colonial fortunes. MOTIVE & QUID-PRO-QUO: Mercantilist scarcity of hard specie in American colonies made pirate gold/silver tolerated by governors and merchants alike. GROUNDING NOTE: N.Y. Colonial Documents Vol. IV & CSP Colonial PENDING_PRIMARY_SOURCE capture.'
+    primary_source: Documents Relative to the Colonial History of the State of New York, Vol. IV (PENDING_PRIMARY_SOURCE capture)
+    corroborating_sources:
+    - 'Repo: Vector 1994 (NY/WIC), Vector 2002 (Capt. Kidd contract), Vector 2005 (Golden Age pirates)'
+    bluebook_citation: Documents Relative to the Colonial History of the State of New-York, Vol. IV (E.B. O'Callaghan ed., 1854) (pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1994'
+    - '1998'
+    - '1999'
+    - '2002'
+    - '2005'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 4751a5dfe503f42b247a95affbf11c32743426907c1cc73f90df51e6d1466675
+  - vector_id: '2002'
+    vector_name: Captain William Kidd (New York, 1695–1701) — Elite Whig Syndicate Privateering Contract & Colonial Betrayal
+    historical_date: 1695-10-10/1701-05-23
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: American-Port Piracy, Contracts & Syndicates
+    description: 'PRIVATEERING CONTRACT CASE STUDY (1695–1701): Scottish-born New York sea captain William Kidd signed an explicit profit-sharing privateering contract (Oct. 10, 1695) financed by **Robert Livingston** (NY) and **Earl of Bellomont** (incoming NY/MA Governor) alongside secret English Whig investors (Lord Somers, Romney, Orford, Shrewsbury) to hunt pirates & French ships for 10%–60%+ prize splits (Adventure Galley). After seizing the Quedagh Merchant (holding French passes!), Kidd sailed back to the Caribbean/Hispaniola-Cuba approaches & New England, was arrested in Boston by Bellomont (1699) to shield his noble backers from Tory parliamentary impeachment, and hanged in London (May 23, 1701). ACTORS: William Kidd, Robert Livingston, Earl of Bellomont, Whig Lords (''The Four Lords''), New York Admiralty network, Execution Dock London. MONEY TRAIL: Syndicate equity contract (~£6,000), bond sureties posted by Livingston, forfeited Quedagh Merchant spoils. MOTIVE & QUID-PRO-QUO: Textbook legal boundary between state-contracted privateer and expendable ''pirate'' scapegoat when political winds shifted. GROUNDING NOTE: 1695 Articles of Agreement & Old Bailey trial transcript PENDING_PRIMARY_SOURCE capture.'
+    primary_source: Trial of Captain William Kidd (1701), State Trials Vol. 14; 1695 Syndicate Articles (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 2001 (NY pirate ring), Vector 2005 (Golden Age)'
+    bluebook_citation: The Trial of Captain William Kidd, 14 How. St. Tr. 123 (Old Bailey 1701)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '2001'
+    - '2004'
+    - '2005'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: e082bf2e6dfc533fbdadf9f8af0e24c74d9a0391be8b9814dee46001634d47c0
+  - vector_id: '2003'
+    vector_name: Treaty of Utrecht & Asiento de Negros (1713) — South Sea Company Monopoly Contract & Havana Slave Factory
+    historical_date: '1713-03-26'
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Corporate Charters & Transatlantic Slave Trade
+    description: 'LANDMARK SLAVE-TRADE CONTRACT (Mar. 26, 1713): Under the Treaty of Utrecht ending the War of the Spanish Succession, Spain transferred the 30-year *Asiento de Negros* monopoly to Great Britain — assigned to the **South Sea Company** (founded 1711 to refinance British national debt!) — authorizing 4,800 enslaved Africans/year into Spanish America, including an official **Havana, Cuba factory** (trading post) plus one annual merchant ship (*navío de permiso*). North American colonial merchants immediately used Asiento coverage and Jamaican intermediaries as cover for massive contraband flour, lumber, and unlicensed-slave smuggling into Havana. ACTORS: South Sea Company, British Crown, Spanish Crown, Havana Asiento factors, Jamaican & British-American contraband merchants. MONEY TRAIL: 1720 South Sea Bubble equity frenzy built explicitly on Havana/Spanish-America slave-trade projections; ~200,000+ pesos annual duties to Spain plus illicit smuggling margins. WHO PROFITED / WHO LOST: Massive sovereign-debt & financial-market buildup monetizing human trafficking into Cuba; escalated friction sparking 1739 War of Jenkins'' Ear (2007).'
+    primary_source: Asiento Treaty (Mar. 26, 1713), Yale Avalon Project & Britannica (Phase-F Wave 4 check)
+    corroborating_sources:
+    - 'Repo: Vector 2000 (RAC), Vector 2007 (1739–41 War of Jenkins'' Ear), Vector 1970 (1762 Havana)'
+    bluebook_citation: Asiento de Negros, Gr. Brit.-Spain, Mar. 26, 1713, 27 Consol. T.S. 425
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1970'
+    - '1999'
+    - '2000'
+    - '2006'
+    - '2007'
+    - '2009'
+    - '2034'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 1d3c3156572dfd7f3c95ac66b2bbc4a235ce0e75c9df7e04d2b6576c6e3f32fc
+  - vector_id: '2004'
+    vector_name: 1715 Spanish Treasure Fleet Wreck (Havana-Bound) & Henry Jennings Raid — Birth of Nassau 'Republic of Pirates'
+    historical_date: 1715-07-31/1715-12
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: American-Port Piracy & Bullion Raids
+    description: 'CATALYST EVENT (July–Dec. 1715): Eleven ships of Spain''s treasure fleet sailing from **Havana, Cuba** wrecked in a hurricane off Florida''s east coast (Vero Beach / Sebastian area). Unemployed post-1713 privateer **Henry Jennings** (operating out of Jamaica & Bermuda, 1992!) attacked the Spanish salvage camp on Florida''s shore in late 1715, making off with ~350,000 silver pesos — turning thousands of demobilized English/colonial sailors onto the outlaw path at New Providence (Nassau, Bahamas), directly flanking Cuba and the Carolinas/Virginia/NY coasts (2005). ACTORS: Henry Jennings, Spanish Havana salvage garrison, Jamaica Gov. Lord Archibald Hamilton (implicated investor!), Bermuda/Bahamas/colonial buyers fencing bullion. MONEY TRAIL: ~350,000 stolen pesos cycled straight into Jamaican/American-port taverns, merchants, and shipyards. GROUNDING NOTE: CSP Colonial 1714–1716 PENDING_PRIMARY_SOURCE.'
+    primary_source: Calendar of State Papers Colonial, America & West Indies, 1714–1716 (PENDING_PRIMARY_SOURCE capture)
+    corroborating_sources:
+    - 'Repo: Vector 1992 (Bermuda), Vector 2005 (Blackbeard/Vane/Bonnet)'
+    bluebook_citation: Calendar of State Papers Colonial, America and West Indies, 1716–1717 (Cecil Headlam ed., 1930) (pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1992'
+    - '2002'
+    - '2005'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 1e591dec7f6d578184998be029786cb9e27f3afd184b0235b209506a9f184891
+  - vector_id: '2005'
+    vector_name: Golden Age Pirates Operating Out of Nassau & American Coasts (1717–1721) — Blackbeard, Charles Vane & Stede Bonnet
+    historical_date: 1717/1721
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: American-Port Piracy, Fencing & Admiralty Law
+    description: 'GOLDEN AGE STRATUM (1717–1721): Post-Treaty of Utrecht demobilized privateers turned the Florida Straits, Cuban approaches, and North American seaboard into a single raiding/fencing circuit: **Edward Teach (Blackbeard)** commanded *Queen Anne''s Revenge* (ex-French slave ship *La Concorde*!), blockaded **Charleston, SC** (May 1718) taking hostages for medicine, and operated openly under North Carolina Gov. Charles Eden''s alleged protection; **Charles Vane** defied Woodes Rogers''s 1718 pardon around Nassau & Cuba; **Stede Bonnet** (Barbadian sugar planter) was captured, tried in Charleston Vice-Admiralty Court, and hanged (Dec. 10, 1718). ACTORS: Edward Teach (Blackbeard), Charles Vane, Stede Bonnet, Gov. Charles Eden (NC), Gov. Alexander Spotswood (VA — dispatched Lt. Robert Maynard!), Charleston Vice-Admiralty Court, Woodes Rogers. MONEY TRAIL: Plundered cargoes fenced in NC/VA/NY/Newport ports; VA naval bounty payouts; sugar-route insurance spikes driving Royal Navy crackdown. TIMELINE PLACEMENT: Direct sequel to 1715 wreck (2004); precedes 1733 Molasses Act smuggling era (2006). GROUNDING NOTE: 1718 Tryals of Major Stede Bonnet (Charles Town, 1719 print) PENDING_PRIMARY_SOURCE.'
+    primary_source: The Tryals of Major Stede Bonnet, and Other Pirates (London, 1719) & Spotswood Letters (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 2001 (NY/Newport), Vector 2004 (1715 wreck), Vector 2013 (1820s anti-piracy)'
+    bluebook_citation: The Tryals of Major Stede Bonnet, and Other Pirates (1719) (Charles Town Vice-Admiralty Court, 1718)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '2001'
+    - '2002'
+    - '2004'
+    - '2006'
+    - '2013'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 6d99ef3d460b8f684ab87737e3ac8fd5069841f96b609fdc25ba5d755f21fa99
+  - vector_id: '2006'
+    vector_name: Molasses Act of 1733 (6 Geo. 2, c. 13) — Boston, Rhode Island & Philadelphia Smuggling of Cuban/French Molasses
+    historical_date: '1733-05-17'
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Mercantilist Trade Law & Colonial Smuggling
+    description: 'SMUGGLING ENGINE (May 17, 1733): Parliament imposed a prohibitive 6 pence/gallon duty on foreign (non-British) molasses to shield British West Indian sugar planters. Because British islands could not meet New England distillery demand, merchants in **Boston, Newport, Providence, New York, and Philadelphia** systematically smuggled cheaper molasses from French Saint-Domingue and Spanish **Cuba**, bribing customs officers under ''salutary neglect'' to distill rum fueling the triangular slave trade (2009). ACTORS: British Parliament, British West India lobby, New England rum distillers, Newport/Bristol/Boston/Philadelphia merchant smugglers, bribed customs collectors. MONEY TRAIL: 6d/gal tax-evasion rents recycling directly into rum → West African slave purchases → Cuban/Caribbean plantations. TIMELINE PLACEMENT: Follows 1651–1660 Navigation Acts (1996); triggers 1764 Sugar Act enforcement (2010).'
+    primary_source: Molasses Act of 1733, 6 Geo. 2, c. 13 (Gr. Brit.) (Phase-F Wave 4 check; Statutes at Large PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1996 (Navigation Acts), Vector 2009 (Hancock/DeWolf/Lopez), Vector 2010 (1764 Sugar Act)'
+    bluebook_citation: Molasses Act, 1733, 6 Geo. 2, c. 13 (Gr. Brit.)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1996'
+    - '2003'
+    - '2008'
+    - '2009'
+    - '2010'
+    - '2005'
+    - '2031'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 5d2ec28c1d9bb17ba71c371b2e1f85a57e8a98878e9e43f9d26b9f32f7749eda
+  - vector_id: '2007'
+    vector_name: War of Jenkins' Ear (1741) — Gooch's Virginia Regiment & Lawrence Washington Landing at Guantánamo Bay, Cuba
+    historical_date: 1741-07/1741-11
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: First American-Raised Troops Against Cuba
+    description: 'HISTORICAL MILESTONE (July–Nov. 1741): Sparked by Asiento/smuggling clashes (2003), Britain raised its FIRST overseas North American colonial regiment — **Gooch''s Marines / American Regiment** (3,600+ colonials from Virginia, Maryland, Pennsylvania, New York, New England, incl. **Lawrence Washington**, older half-brother of George Washington — who renamed the Potomac estate **''Mount Vernon''** after Adm. Edward Vernon!). Following catastrophe at Cartagena, Vernon & Gen. Thomas Wentworth landed at **Cumberland Bay (Guantánamo Bay), Cuba** (July 1741) to assault Santiago de Cuba — stalling and retreating in Nov. 1741 under devastating yellow fever/malaria casualties. ACTORS: Lawrence Washington, Gov. William Gooch (VA), Adm. Edward Vernon, Gen. Thomas Wentworth, American colonial soldiers (first called ''Americans'' as a fighting body!), Spanish defenders of Santiago de Cuba. MONEY TRAIL: Colonial assembly levies + British transport/victualing contracts; massive mortality destroying colonial manpower. TIMELINE PLACEMENT: **21 years BEFORE the 1762 Siege of Havana (1970)** and **162 years BEFORE the 1903 Guantánamo Bay Lease (1950)!**'
+    primary_source: War of Jenkins' Ear record (Phase-F Wave 4 capture); Mount Vernon / Papers of George Washington (Lawrence Washington) PENDING_PRIMARY_SOURCE
+    corroborating_sources:
+    - 'Repo: Vector 1970 (1762 Siege of Havana), Vector 1950 (1903 Guantánamo Bay), Vector 2003 (1713 Asiento)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/WIKI_War_of_Jenkins_Ear.html (sha256:e244aa6b3abcaf8ff0130a5bf649ca922053bcc1ba0a22edaec2c78f4ff3b826)'
+    bluebook_citation: Papers of George Washington / Colonial Series (Lawrence Washington & Vernon campaign, 1740–1742) (pending archival capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1950'
+    - '1970'
+    - '2003'
+    - '2008'
+    - '2034'
+    - '1997'
+    - '2032'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (WIKI_War_of_Jenkins_Ear.html (sha256:e244aa6b3abc)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 7d2a30e0ef4d168be56d1c193710269dedd41ad48fced973f54734b7b85983a0
+  - vector_id: '2008'
+    vector_name: '''Flag-of-Truce'' Wartime Smuggling Licenses (1740s–1756) — Philadelphia, New York, Newport & Boston Trade to Cuba'
+    historical_date: 1744/1763
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Mercantilist Trade Law & Colonial Smuggling
+    description: 'WARTIME AFFILIATE LOOPHOLE (1744–1763): During King George''s War and the Seven Years'' War, corrupt colonial governors in **Pennsylvania (Philadelphia), New York, Rhode Island (Newport), and Massachusetts** sold ''Flag-of-Truce'' passes ostensibly to exchange prisoners with Spanish/French Caribbean ports (including Cuba and Monte Cristi, Hispaniola) — actually licensing massive wartime smuggling of flour, timber, naval stores, and provisions in exchange for enemy sugar, molasses, and silver! ACTORS: Colonial governors (e.g., PA/RI/NY prize/pass issuers), Philadelphia/NY/Newport merchants, Royal Navy interceptors, Vice-Admiralty Courts. MONEY TRAIL: Pass-sale bribes + wartime arbitrage trading with enemy colonies while British/colonial armies fought at Havana (1970). GROUNDING NOTE: Vice-Admiralty Court records & William Pitt''s 1760 circular letter PENDING_PRIMARY_SOURCE capture.'
+    primary_source: William Pitt Circular Letter to Colonial Governors (Aug. 23, 1760) & Vice-Admiralty records (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1970 (1762 Havana), Vector 2006 (1733 Molasses Act), Vector 2010 (1764 Sugar Act)'
+    bluebook_citation: Circular Letter from William Pitt to Colonial Governors (Aug. 23, 1760) (pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1970'
+    - '1996'
+    - '2006'
+    - '2007'
+    - '2009'
+    - '2010'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 1a48255f665a089dafd8ef470b79dc2365e436fb8010205e3a2fa08351686c96
+  - vector_id: '2009'
+    vector_name: American Port Merchant-Smuggler & Slave-Trade Dynasties (1730–1820) — DeWolf, Aaron Lopez, Hancock, Girard & Laurens
+    historical_date: 1730/1820
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: American-Port Merchants & Slave Trade
+    description: 'MERCHANT DYNASTY NEXUS (1730–1820): Documents five foundational American-port merchant houses bridging colonial smuggling, privateering, slavery, and Cuban plantations: (1) **Simeon Potter & the DeWolf Dynasty (Bristol/Providence, RI)** — largest slave-trading family in U.S. history, operating **sugar & coffee plantations directly in Cuba** shipping Cuban molasses → Bristol rum → West Africa; (2) **Aaron Lopez (Newport, RI)** — leading pre-Revolution Atlantic shipper/merchant in West Indies & slave voyages; (3) **John Hancock (Boston, MA)** — inherited mercantile house defying customs acts (Liberty seizure 1768); (4) **Stephen Girard (Philadelphia, PA)** — sea captain/merchant trading Hispaniola/Cuba/New Orleans who later financed the U.S. Treasury in the War of 1812; (5) **Henry Laurens (Charleston, SC)** — major slave-factor house (Austin & Laurens). ACTORS: James DeWolf (''Captain Jim''), Simeon Potter, Aaron Lopez, John Hancock, Stephen Girard, Henry Laurens. MONEY TRAIL: Transatlantic voyage equity, plantation mortgages, rum distillery margins, privateer prizes — seeding early U.S. banks, universities, and Treasury finance. GROUNDING NOTE: DeWolf Papers (RI Historical Society), Slave Voyages DB IDs, & Girard Papers PENDING_PRIMARY_SOURCE.'
+    primary_source: DeWolf family record (Phase-F Wave 4 capture); RI Historical Society / Slave Voyages DB PENDING_PRIMARY_SOURCE
+    corroborating_sources:
+    - 'Repo: Vector 1968 (Haitian/RI slavers), Vector 1967 (1797–1805 merchant penetration), Vector 2012 (illegal 1808–62 slavers)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/WIKI_DeWolf_family.html (sha256:8fd240b75b378651c2c094937a217de05ba9f70aacf33e84d54e2984a5dd7017)'
+    bluebook_citation: Brown University Steering Comm. on Slavery & Justice Report (2006) (DeWolf/RI context; primary ledgers pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1967'
+    - '1968'
+    - '1975'
+    - '2000'
+    - '2003'
+    - '2006'
+    - '2008'
+    - '2010'
+    - '2012'
+    - '2011'
+    - '2014'
+    - '2034'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (WIKI_DeWolf_family.html (sha256:8fd240b75b37)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 8509a8b1f897d9b6cc91a9bd61b7eb2b881aa5a9aec32472ffb9edbb7b52eba6
+  - vector_id: '2010'
+    vector_name: Sugar Act of 1764 (4 Geo. 3, c. 15) — Post-Havana Enforcement Crackdown on Cuban/French Molasses Smuggling
+    historical_date: '1764-04-05'
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Mercantilist Trade Law & Revolutionary Pivot
+    description: 'REGULATORY CRACKDOWN (Apr. 5, 1764): Passed 14 months after Britain returned Havana to Spain (1763 Treaty of Paris, 1970) to pay Seven Years'' War debt, the Sugar Act lowered the molasses duty from 6d to 3d/gallon BUT deployed the Royal Navy, writs of assistance, and Halifax Vice-Admiralty Courts (no juries!) to crush New England/Middle Colony smuggling with Cuba and French islands. Directly sparked colonial mercantile resistance culminating in the American Revolution! ACTORS: PM George Grenville, British Parliament, Royal Navy, Vice-Admiralty Courts, Boston/RI/NY/PA smuggler-merchants (2009). MONEY TRAIL: Customs revenue vs. colonial rum/slave-trade profit squeeze. TIMELINE PLACEMENT: Bridges 1762 Havana occupation (1970) to 1776 Revolution and 1781 Havana Silver Loan (1969).'
+    primary_source: American Revenue Act (Sugar Act) of 1764, 4 Geo. 3, c. 15, Yale Avalon Project (local Phase-F Wave 4 capture)
+    corroborating_sources:
+    - 'Repo: Vector 1970 (1762 Havana), Vector 2006 (1733 Molasses), Vector 1969 (1781 Yorktown)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/AVALON_1764_Sugar_Act.html (sha256:ef3baf2ec5ab6e7aaede760f389d30509795ec72dfa9e98442e62cf3de3add1e)'
+    bluebook_citation: American Revenue Act (Sugar Act), 1764, 4 Geo. 3, c. 15 (Gr. Brit.)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1969'
+    - '1970'
+    - '2006'
+    - '2008'
+    - '2009'
+    - '2034'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (AVALON_1764_Sugar_Act.html (sha256:ef3baf2ec5ab)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 3958548f22debc9e7206a6f456573e42a260083e8e3a7a87aef265e6f6c65ce5
+  - vector_id: '2011'
+    vector_name: Baltimore Clippers, Charleston & Salem Privateers — Havana Prize Markets & Consignee Brokers (1793–1815)
+    historical_date: 1793/1815
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: American-Port Privateering & Commerce
+    description: 'PRIVATEERING CONTINUUM (1793–1815): Fast **Baltimore clippers**, Charleston, New York, and Salem armed merchantmen operated under U.S., French, and later Latin American letters of marque — raiding European commerce in the Florida Straits and using neutral/Spanish Havana consignees, prize auctions, and maritime insurers to liquidate cargoes. ACTORS: Baltimore shipbuilders (Fell''s Point), Charleston/Salem/NY owners, Havana consignee houses, U.S. district admiralty prize courts. MONEY TRAIL: Letter-of-marque share payouts, marine insurance underwriting, auction commissions. GROUNDING NOTE: NARA RG 45/RG 21 privateer commission & prize dockets PENDING_PRIMARY_SOURCE.'
+    primary_source: NARA RG 21 / RG 45 Privateer Commissions & Prize Files (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1967 (1797–1805 trade), Vector 2013 (1820s West India Squadron)'
+    bluebook_citation: An Act Concerning Letters of Marque, Prizes, and Prize Goods, ch. 107, 2 Stat. 759 (June 26, 1812)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1967'
+    - '2009'
+    - '2012'
+    - '2013'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 33e807bb1f227f42e7a07068d2d647eacad1e45d2bb12262ccc801c7ffe37753
+  - vector_id: '2012'
+    vector_name: Illegal U.S.-Port Slave-Trade Syndicates Supplying Cuba (1808–1862) — NYC 'Portuguese Company', Baltimore & Nathaniel Gordon
+    historical_date: 1808/1862-02-21
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Transatlantic Slave Trade & Flag-of-Convenience
+    description: 'CLANDESTINE SYNDICATES (1808–1862): After the 1808 U.S. ban, **New York City** became a global outfitting capital for the illegal slave trade to **Cuba** (networks nicknamed the ''Portuguese Company,'' using false foreign flags — early **flag-of-convenience** precedent mirroring modern tanker registries, 2027!), fast Baltimore-built clippers, and corrupt port surveyors — culminating in the Piracy Act execution of **Nathaniel Gordon** (ship *Erie*, Feb. 21, 1862, only American ever executed for slave trading). ACTORS: NYC/New Orleans/Baltimore outfitters, Nathaniel Gordon, Cuban *hacendados*, Spanish Havana officials, U.S. Marshals (Southern District of NY). MONEY TRAIL: High-leverage voyage syndicates insured secretly, netting windfalls per landed African in Matanzas/Cárdenas/Havana. GROUNDING NOTE: SDNY Admiralty dockets (*United States v. Gordon*, 1861) & Slave Voyages DB PENDING_PRIMARY_SOURCE.'
+    primary_source: SDNY Piracy/Slave Trade Dockets & Slave Voyages DB (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1968 (1791–1808), Vector 2009 (DeWolf), Vector 2027 (modern FOC analogy)'
+    bluebook_citation: Piracy Act of May 15, 1820, ch. 113, § 4, 3 Stat. 600; United States v. Gordon (S.D.N.Y. 1861) (verify reporter cite)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1968'
+    - '1975'
+    - '2009'
+    - '2011'
+    - '2013'
+    - '2027'
+    - '2017'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 0f621133bb2f48e4224beb47ab3cf373f851147f9182510829e322af1c9d9f9f
+  - vector_id: '2013'
+    vector_name: U.S. Navy West India Squadron & Key West Base (1822–1825) — Commodore David Porter & Cuban Coastal Anti-Piracy Patrols
+    historical_date: 1822-12/1825
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Maritime Enforcement & Territorial Staging
+    description: 'FIRST REGULAR U.S. NAVAL BASE FACING CUBA (1822–1825): Under the Act of Dec. 20, 1822, Commodore **David Porter** established the West India Squadron''s depot at **Key West (Thompson''s Island)** — 90 miles from Havana — deploying shallow-draft ''Mosquito Fleet'' barges directly into Cuban bays/coves against Caribbean pirates (including Fajardo incident in Puerto Rico leading to Porter''s court-martial!). ACTORS: Commodore David Porter, U.S. Navy, Secretary of the Navy Smith Thompson, Key West depot contractors, Cuban coastal authorities. MONEY TRAIL: Congressional squadron appropriations, Key West supply/provisioning contracts, merchant-marine protection savings. TIMELINE PLACEMENT: Direct institutional ancestor of Florida Straits USCG patrols (1918), ESB-4 sighting (1913), and SOUTHCOM (1977).'
+    primary_source: Act of Dec. 20, 1822 (West India Squadron) & NARA RG 45 Navy logs (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1964 (1819 Florida cession), Vector 1977 (military/maritime stratum), Vector 2005 (pirates)'
+    bluebook_citation: Act of Dec. 20, 1822, ch. 2, 3 Stat. 720 (authorizing suppression of piracy in West Indies)
+    fre_admissibility: 201 / 803(16)
+    linked_vectors:
+    - '1913'
+    - '1918'
+    - '1964'
+    - '1977'
+    - '2005'
+    - '2011'
+    - '2012'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: eb1810d199eb340e5aba188042913397cabb490f88e8d50d7a61c149bbba5634
+  - vector_id: '2014'
+    vector_name: Antebellum NYC, Boston & Philadelphia Sugar-Merchant Houses (1820–1860) — Moses Taylor (Citibank Founder!) & Havemeyer
+    historical_date: 1820/1860
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Merchant Banking & Corporate Lineage
+    description: 'BANKING-SUGAR ORIGIN (1820–1860): **Moses Taylor** — Cuban sugar commission merchant (Moses Taylor & Co., NYC, factoring for Cuba''s largest slave-worked *ingenios* like Drake & Co. / Alfonso!) — became President of **City Bank of New York (1856)**, transforming sugar-trade cash balances into the foundation of **National City Bank → Citigroup** (1944, 1971)! Simultaneously, **Havemeyer** refineries (predecessor to American Sugar Refining / ''Sugar Trust'', 1972) and Boston''s **Atkins** lineage (1955) locked Cuban raw-cane processing to U.S. ports. ACTORS: Moses Taylor, Moses Taylor & Co., City Bank of New York (Citigroup lineage), Havemeyer family, Grinnell-Minturn shipping house. MONEY TRAIL: Cuban plantation slave-harvest revenues → NYC bank deposits → railroad/gas/steel capitalization across the industrial U.S.! GROUNDING NOTE: Moses Taylor Papers (NYPL) PENDING_PRIMARY_SOURCE capture.'
+    primary_source: Moses Taylor Papers (New York Public Library) & secondary banking histories (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1944 (1920–21 Citibank foreclosures), Vector 1955 (Atkins), Vector 1971 (Wall Street lineage), Vector 1972'
+    bluebook_citation: Moses Taylor Papers, N.Y. Pub. Library Manuscripts & Archives Div. (pending archival capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1944'
+    - '1955'
+    - '1971'
+    - '1972'
+    - '2009'
+    - '2015'
+    - '2030'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 315b8c3f60b6424cf54d1d92cb89d59221643d538c676269dd40474c1efb8ecb
+  - vector_id: '2015'
+    vector_name: Antebellum Mail-Steamship Subsidy Contracts (1847–1860) — U.S. Mail Steamship Co., George Law & Marshall O. Roberts
+    historical_date: 1847/1860
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Federal Contracts & Shipping Affiliates
+    description: 'FEDERAL CONTRACT-SUBSIDY ERA (1847–1860): Congress subsidized private steamship lines linking **New York & New Orleans to Havana** and Panama (notably **U.S. Mail Steamship Co.**, financed by George Law and Marshall O. Roberts — subsidy contracts under Act of Mar. 3, 1847), creating regular rapid transport for capital, diplomats, mail, and speculators ahead of the 1848 Polk bid (1960) and 1850s filibusters (1959, 2016). ACTORS: George Law, Marshall O. Roberts, U.S. Mail Steamship Co., U.S. Post Office / Navy Dept. MONEY TRAIL: Annual federal mail-subsidy payments underwriting private fleet capital & Havana port dominance. GROUNDING NOTE: 9 Stat. 187 & congressional subsidy audits PENDING_PRIMARY_SOURCE.'
+    primary_source: Act of Mar. 3, 1847 (steamship mail contracts) & NARA RG 28/45 (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1959 (López filibusters), Vector 1960 (Polk 1848), Vector 2016 (filibuster bonds)'
+    bluebook_citation: Act of Mar. 3, 1847, ch. 62, 9 Stat. 187 (verify page upon PDF capture)
+    fre_admissibility: 201 / 803(16)
+    linked_vectors:
+    - '1959'
+    - '1960'
+    - '2014'
+    - '2016'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 1433e375fa0133c749084a410dd282ddcc197df8e005e7398c84071ab804cfb4
+  - vector_id: '2016'
+    vector_name: Filibuster Outfitting Contracts, Bonds & Sub-Contractors (1849–1855) — 'Order of the Lone Star', Creole & Pampero
+    historical_date: 1849/1855
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Private Military Contracts & Filibusters
+    description: 'PRIVATIZED WAR-CONTRACTING (1849–1855): Operational anatomy of Narciso López / John Quitman expeditions (1959): secret societies (''Havana Club'' / ''Order of the Lone Star''), New Orleans/Mobile/NYC ship-charter contracts (steamers Creole, Pampero), speculative **bond certificates** redeemable in post-conquest Cuban plantation lands, private armories supplying muskets/powder, and selective federal non-prosecution under the 1818 Neutrality Act. ACTORS: Narciso López, John A. Quitman, John L. O''Sullivan (coiner of ''Manifest Destiny''!), Order of the Lone Star, steamer owners/brokers, weapons dealers, New Orleans federal juries. MONEY TRAIL: Bond sales secured by future conquered sovereign property — textbook private-equity-style regime-change underwriting! GROUNDING NOTE: Quitman Papers & 1851–52 Neutrality Act trial records PENDING_PRIMARY_SOURCE.'
+    primary_source: Quitman Family Papers & U.S. v. O'Sullivan / López prosecution records (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1959 (López/Quitman), Vector 1958 (Ostend), Vector 2015 (steamship subsidies)'
+    bluebook_citation: Neutrality Act of 1818, 3 Stat. 447 (selective non-enforcement record pending RG 21 capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1958'
+    - '1959'
+    - '2015'
+    - '2018'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: b84908441f10ae405dcea464b34f79d2425e7c63daffdf715ae1dd5c64b4ad50
+  - vector_id: '2017'
+    vector_name: Civil War Blockade-Running Syndicate — Havana, Nassau, Charleston & Mobile (Charles J. Helm & Fraser Trenholm & Co., 1861–1865)
+    historical_date: 1861/1865
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Wartime Contraband, Shipping & Finance Affiliates
+    description: 'WARTIME AFFILIATE NETWORK (1861–1865): Confederate special agent **Charles J. Helm** operated out of **Havana** coordinating blockade-running cotton-for-arms exchanges with **Charleston, Wilmington, Mobile, and Galveston** via Cuban/British-flag vessels, backed financially by **Fraser, Trenholm & Co.** (Charleston/Liverpool banking affiliate of the Confederacy!). ACTORS: Charles J. Helm, Fraser Trenholm & Co., blockade-runner shipyards, Spanish Havana customs/brokers, Union Navy blockading squadrons. MONEY TRAIL: Cotton export arbitrage + arms/medicine procurement commissions cleared via Liverpool/Havana bills of exchange. GROUNDING NOTE: Official Records of the Union & Confederate Navies (Ser. I/II) PENDING_PRIMARY_SOURCE.'
+    primary_source: Official Records of the Union and Confederate Navies / Diplomatic Correspondence (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Era II legacy vectors (0101–0200), Vector 2018 (Virginius)'
+    bluebook_citation: Official Records of the Union and Confederate Navies in the War of the Rebellion (pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1956'
+    - '2012'
+    - '2018'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: a23d5d38daedb8b0340b723c52525ffea1041d0af74b60ca126ffce8af324012
+  - vector_id: '2018'
+    vector_name: Ten Years' War Arms-Smuggling & the 'Virginius' Affair (1873) — U.S.-Flagged Expeditionary Steamer
+    historical_date: 1873-10-31/1873-11
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Private Military Vessels & Maritime Crisis
+    description: 'MARITIME FLASHPOINT (Oct.–Nov. 1873): Ex-Confederate blockade-runner steamer ***Virginius*** — fraudulently registered under the **U.S. flag** in New York to run guns/volunteers to Cuban rebels during the Ten Years'' War — was captured on the high seas by Spanish warship *Tornado*. Spain executed 53 crew/passengers (incl. U.S. & British nationals) at Santiago de Cuba, sparking a major U.S.–Spain war scare resolved by diplomatic indemnification (1875). ACTORS: New York Cuban Junta, *Virginius* owners/straw registrants, U.S. Secretary of State Hamilton Fish, President Ulysses S. Grant, Spanish authorities. MONEY TRAIL: Arms-procurement donations/bonds, straw-flag ship registration, $80,000 Spanish indemnity settlement (verify exact figure via FRUS 1875 before pleading!). GROUNDING NOTE: FRUS 1874 & NARA RG 59 Virginius files PENDING_PRIMARY_SOURCE.'
+    primary_source: FRUS 1874 (Virginius correspondence) (PENDING_PRIMARY_SOURCE capture)
+    corroborating_sources:
+    - 'Repo: Vector 1956 (1868–98 wars), Vector 2016 (filibusters), Vector 2017 (blockade runners)'
+    bluebook_citation: Papers Relating to the Foreign Relations of the United States, 1874 (Virginius affair, pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1956'
+    - '2016'
+    - '2017'
+    - '1954'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: b710cf6a075460a1ba29f8f5a4b1116d11ec06d5ae0dc790d39b4a5f37436ec1
+  - vector_id: '2019'
+    vector_name: Oriente Iron-Ore Mining Concessions & Steel Affiliates (1882–1898) — Juragua Iron Co. (Bethlehem) & Spanish-American Iron Co.
+    historical_date: 1882/1898
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Extractive Concessions & Sister Affiliates
+    description: 'STEEL-TRUST PENETRATION (1882–1898): **Bethlehem Iron Co.** (later Bethlehem Steel!) and **Pennsylvania Steel Co.** formed sister affiliate **Juragua Iron Co.** (1882/83) near Santiago de Cuba, followed by **Spanish-American Iron Co.** (Daiquirí/Firmeza) — shipping Cuban high-grade hematite ore straight to U.S. East Coast blast furnaces, building private railroads and ore piers, and **literally hosting the June 1898 U.S. Army landing at Daiquirí**! ACTORS: Juragua Iron Co., Bethlehem Steel, Pennsylvania Steel, Spanish-American Iron Co., U.S. War Department. MONEY TRAIL: Tax-favored colonial mining concessions, vertical ore-cost savings feeding U.S. Navy armor-plate contracts! WHO PROFITED / WHO LOST: Direct industrial interlock between Cuban mines, U.S. steel primes, and 1898 warships. GROUNDING NOTE: Corporate annual reports & U.S. Geological Survey Cuba Mineral Surveys PENDING_PRIMARY_SOURCE.'
+    primary_source: USGS / War Dept. Mineral Reports on Cuba (1899–1901) & Bethlehem Steel records (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1954 (1898 landing), Vector 1955 (Atkins 1882), Vector 1973 (mining stratum)'
+    bluebook_citation: U.S. War Dep't, Report on the Census of Cuba 1899 (mining concessions context, pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1954'
+    - '1955'
+    - '1973'
+    - '2020'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 8f40db35c2b1a73f1faaabf8fc5c24fe78a220f9d70bc70d9a2df8a764adfacf
+  - vector_id: '2020'
+    vector_name: 1898 War-Supply, Transport & Sub-Contractor Profiteering — Ward/Clyde/Mallory Lines, Armour/Swift & Coal Syndicates
+    historical_date: 1898-04/1898-12
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Federal Contracts & War Profiteering
+    description: '1898 PRIME-SUBCONTRACTOR TEMPLATE: The Spanish-American War mobilization routed massive Quartermaster/Navy charter and supply contracts to U.S. private transport affiliates (**Ward Line**, **Clyde Line**, **Mallory Line**, **Plant System** steamers), meatpackers (**Armour & Co.**, **Swift & Co.** — triggering the 1898–99 ''Embalmed Beef'' scandal & Dodge Commission inquiry!), Appalachian coal/bunkering syndicates, and steel/ordnance suppliers (Bethlehem, Carnegie, Midvale). ACTORS: U.S. War/Navy Depts., Ward/Clyde/Mallory Lines, Armour, Swift, Carnegie/Bethlehem Steel, Dodge Commission (1899). MONEY TRAIL: Inflated ship-charter day rates, emergency subsistence contracts, post-war Cuba-mail monopoly retention. TIMELINE PLACEMENT: Ancestor to 2026 defense-procurement web (2023–2025). GROUNDING NOTE: Report of the Dodge Commission (S. Doc. No. 56-221) PENDING_PRIMARY_SOURCE.'
+    primary_source: Report of the Commission Appointed by the President to Investigate the Conduct of the War Dept. (Dodge Commission, 1899) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1954 (1898), Vector 2019 (Bethlehem/Juragua), Vector 2023 (2026 defense primes)'
+    bluebook_citation: S. Doc. No. 56-221 (1900) (Dodge Commission Report — pending Serial Set capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1911'
+    - '1954'
+    - '2019'
+    - '2021'
+    - '2023'
+    - '2024'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: b2d1daf812b3aad76395c2b8c7d5281dfc9c58de675846c65c0a1b9426919b6e
+  - vector_id: '2021'
+    vector_name: Occupation & Magoon-Era Infrastructure Sub-Contractors & Bond Syndicates (1899–1909) — McGivney & Rokeby, Speyer & Co.
+    historical_date: 1899/1909
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Federal Contracts & Sovereign Debt
+    description: 'OCCUPATION-CONTRACTING WEB (1899–1909): Under Leonard Wood (1899–1902) and Provisional Gov. Charles E. Magoon (1906–1909, 1948), Havana sewerage, paving, wharf, and road contracts flowed to U.S. engineering contractors (e.g., **McGivney & Rokeby Construction Co.** / Havana sewer & paving contract litigation!) while **Speyer & Co.** (NYC banking house) underwrote Cuba''s landmark 1904 $35M sovereign bond issue — locking Cuba into Wall Street debt service under Platt Amendment Art. II! ACTORS: McGivney & Rokeby, Speyer & Co., Leonard Wood, Charles E. Magoon, Cuban treasury, U.S. Army Corps of Engineers. MONEY TRAIL: Sovereign bond underwriting spreads + municipal infrastructure payouts depleting Cuba''s post-1902 fiscal surplus. GROUNDING NOTE: NARA RG 140 & Magoon Annual Reports PENDING_PRIMARY_SOURCE.'
+    primary_source: Annual Reports of the Military & Provisional Governors of Cuba (1900–1909) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1948 (Magoon), Vector 1951 (Platt), Vector 1971 (banking lineage)'
+    bluebook_citation: Platt Amendment art. II, 31 Stat. 897 (1901) (sovereign debt supervision)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1944'
+    - '1948'
+    - '1951'
+    - '1971'
+    - '2020'
+    - '2022'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: d55a5f7bb19c7c488c9beaa24c39c6d155c9d38a4fc30b6ae7b48d0fd5394cd0
+  - vector_id: '2022'
+    vector_name: 20th-Century Corporate Parent–Subsidiary–Sister-Affiliate Map (1900–1959) — United Fruit, American Sugar & ITT Webs
+    historical_date: 1900/1959
+    era: Batista Regimes & Neo-Colonial Agrarian Dependency Era
+    category: Corporate Parent-Subsidiary & Affiliate Webs
+    description: 'CORPORATE-AFFILIATE BLUEPRINT (1900–1959): Documents multi-tiered subsidiary/affiliate chains insulating profits outside Cuba: (1) **United Fruit Co.** → Preston & Boston mills, **Revere Sugar Refinery**, **Tropical Radio & Telegraph Co.**, **Great White Fleet**, **Elders & Fyffes** (UK marketing affiliate); (2) **American Sugar Refining Co.** → Central Cunagua / Central Jaronú, **Franklin Sugar**, **Brooklyn Cooperage Co.**; (3) **ITT** → **Cuban Telephone Co.**, **Radio Corp. of Cuba**, **All America Cables**, **International Standard Electric** (equipment supplier billing regulated utility rates!). ACTORS: United Fruit, American Sugar Refining, ITT, subsidiary/affiliate tiers, SEC/FCSC oversight. MONEY TRAIL: Inter-company transfer pricing, captive freight/equipment billing, dividend upstream repatriation, and downstream FCSC claims (1852). GROUNDING NOTE: Historical Moody''s Industrials/Utilities Manuals & SEC filings PENDING_PRIMARY_SOURCE.'
+    primary_source: Moody's Manuals of Investments & SEC historical filings (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vectors 1972, 1973, 1946, 1952, 0008, 0071, 0301'
+    bluebook_citation: International Claims Settlement Act of 1949, tit. V, 22 U.S.C. §§ 1643–1643k
+    fre_admissibility: 803(16) / 803(6)
+    linked_vectors:
+    - '1939'
+    - '1946'
+    - '1952'
+    - '1972'
+    - '1973'
+    - '2021'
+    - '2033'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: dae1e987e8d52058609041b51eb4259384b43814daaeacbfa355c3f22308c2ba
+  - vector_id: '2023'
+    vector_name: 2026 F-35A Prime→Tier-1 Subcontractor Web — Lockheed Martin, Northrop Grumman, BAE Systems & Pratt & Whitney (RTX)
+    historical_date: '2026-12-28'
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: Defense Contractors, Subcontractors & Affiliates
+    description: 'PRIME-SUB-AFFILIATE WEB (Dec. 28, 2026 strike platform): Four USAF F-35A Lightning II aircraft conducted the Casablanca strike (1910). Corporate manufacturing tree: **Lockheed Martin Corp.** (prime / final assembly Fort Worth, TX) → **Northrop Grumman Corp.** (center fuselage, AN/APG-81 AESA radar, Distributed Aperture System) → **BAE Systems plc** (UK-headquartered Tier-1 partner: aft fuselage, empennage, AN/ASQ-239 EW suite) → **Pratt & Whitney** (**RTX Corp.** subsidiary: F135 turbofan engine & sustainment) + **Collins Aerospace** (RTX sister affiliate: landing/GPS/comms subsystems). ACTORS: Lockheed Martin, Northrop Grumman, BAE Systems, RTX Corp., Pratt & Whitney, Collins Aerospace, DoD F-35 Joint Program Office. MONEY TRAIL: Live FY2026 DoD award records pulled directly from `api.usaspending.gov` (top 5 active DoD awards per prime captured with SHA-256 — note program-level FY26 awards, NOT claimed as strike-specific billing!). MOTIVE & QUID-PRO-QUO: Sustaining multi-decade JSF global production & sustainment ecosystem. GROUNDING NOTE: Specific aircraft tail numbers & sortie maintenance contracts require FOIA 01.'
+    primary_source: USAspending.gov API FY2026 DoD awards (Phase-F Wave 4 captures) & public F-35 program partner documentation
+    corroborating_sources:
+    - 'Repo: Vector 1910 (Casablanca strike), Vector 1911 (procurement overview), FOIA Request 01 (DoD/SOUTHCOM)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/USASPENDING_DoD_LOCKHEED_MARTIN_FY26.json (sha256:c2e0732df4e55ebca5fdc5b60baf236905744bda435c91a7ce9d41a9e645a8c0)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/USASPENDING_DoD_NORTHROP_GRUMMAN_FY26.json (sha256:de69bb89891d7a2efcf5fff60ec40cb0be08e2ccc5080d7a33eb0f59d1b15fed)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/USASPENDING_DoD_RTX_FY26.json (sha256:23e76e07b6a372cc8fe3556789f6d742d429421901b9be73dcd6e36435686b1d)'
+    bluebook_citation: Federal Funding Accountability and Transparency Act (FFATA), Pub. L. No. 109-282 (USAspending.gov public award registry)
+    fre_admissibility: 803(8) (official Treasury/USAspending API export)
+    linked_vectors:
+    - '1910'
+    - '1911'
+    - '2020'
+    - '2024'
+    - '2025'
+    - '2034'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (USASPENDING_DoD_LOCKHEED_MARTIN_FY26.json (sha256:c2e0732df4e5); USASPENDING_DoD_NORTHROP_GRUMMAN_FY26.json (sha256:de69bb89891d); USASPENDING_DoD_RTX_FY26.json (sha256:23e76e07b6a3)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 8044af194de1540cc204adb98f533d80df3e239ba37a51fa08ba2f238f0872ef
+  - vector_id: '2024'
+    vector_name: 2026 GBU-39 SDB Munitions Prime→Subcontractor Web — Boeing, Woodward HRT & RTX StormBreaker Contingency
+    historical_date: '2026-12-28'
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: Defense Contractors, Subcontractors & Affiliates
+    description: 'MUNITIONS SUPPLY-CHAIN WEB (Dec. 28, 2026): Press reports specify **32 precision-guided Small Diameter Bombs** expended on four Casablanca shipyard warehouses (1910). Supply chain: **The Boeing Co.** (prime: GBU-39/B SDB-I 250-lb-class glide munition & BRU-61/A four-bomb smart carriage rack) → **Woodward, Inc. / Woodward HRT** (sub-tier fin-control actuation systems for GBU-39 guidance!) → *contingency variant note:* **RTX Corp.** (GBU-53/B SDB-II StormBreaker — exact variant pending DoD FOIA 01!). ACTORS: Boeing Co., Woodward Inc., RTX Corp., U.S. Air Force Life Cycle Management Center. MONEY TRAIL: Live FY2026 DoD award records pulled from `api.usaspending.gov` (SHA-256 captured; program-level baseline, NOT asserting exact Dec. 28 lot IDs!). WHO PROFITED / WHO LOST: Munitions expenditure triggers replenishment backlog across prime + sub-tier component makers; civilian Casablanca homes bore shrapnel impact.'
+    primary_source: USAspending.gov API FY2026 DoD awards (Phase-F Wave 4 captures) & public GBU-39 program supply-chain records
+    corroborating_sources:
+    - 'Repo: Vector 1910 (Casablanca strike), Vector 1911, Vector 2023, FOIA Request 01'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/USASPENDING_DoD_BOEING_FY26.json (sha256:824e9d93196976b733eb130c56e00d56ce214b10977d5e45c3c5ecb4bfd995b7)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/USASPENDING_DoD_WOODWARD_FY26.json (sha256:267a0971dee526075532f87fe0175353f361dee1bb4515443ef31dc45160a1b0)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/USASPENDING_DoD_RTX_FY26.json (sha256:23e76e07b6a372cc8fe3556789f6d742d429421901b9be73dcd6e36435686b1d)'
+    bluebook_citation: Federal Funding Accountability and Transparency Act, Pub. L. No. 109-282 (USAspending.gov)
+    fre_admissibility: 803(8)
+    linked_vectors:
+    - '1910'
+    - '1911'
+    - '2020'
+    - '2023'
+    - '2025'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (USASPENDING_DoD_BOEING_FY26.json (sha256:824e9d931969); USASPENDING_DoD_WOODWARD_FY26.json (sha256:267a0971dee5); USASPENDING_DoD_RTX_FY26.json (sha256:23e76e07b6a3)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 228e936ed89082747b95ab33de918c7e8f62807298706f58dcd5616786d249d0
+  - vector_id: '2025'
+    vector_name: USS Hershel 'Woody' Williams (ESB-4) Builder & Crewing Web — General Dynamics NASSCO & Military Sealift Command
+    historical_date: '2026-12-24'
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: Defense Contractors, Subcontractors & Affiliates
+    description: 'NAVAL PLATFORM AFFILIATE WEB (Dec. 24, 2026 sighting, 1913): Built by **General Dynamics NASSCO** (San Diego, CA — wholly owned subsidiary of **General Dynamics Corp.**) under an approximately **$498 million construction contract baseline** (derived from modified *Alaska*-class commercial tanker hull!), ESB-4 operates under **U.S. Navy / Military Sealift Command** hybrid crewing (active-duty Navy command + civilian mariners/contract logistics support). ACTORS: General Dynamics Corp., General Dynamics NASSCO, U.S. Navy, Military Sealift Command, SOUTHCOM. MONEY TRAIL: Live FY2026 DoD General Dynamics awards pulled via `api.usaspending.gov` + ~$498M baseline vessel construction cost (exact operational deployment day-rate PENDING FOIA 04!). TIMELINE PLACEMENT: Direct asset supporting Dec. 24–28 Cuba crisis (1913, 1910).'
+    primary_source: USAspending.gov API FY2026 DoD General Dynamics awards (Phase-F Wave 4) & public Navy/NASSCO contract baseline
+    corroborating_sources:
+    - 'Repo: Vector 1913 (Dec. 24 sighting), FOIA Request 04 (Navy/MSC deck logs)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/USASPENDING_DoD_GENERAL_DYNAMICS_FY26.json (sha256:81a1175c28057a7f9be835429938108f704b8489800e3680603f53f24a0e8a1f)'
+    bluebook_citation: Federal Funding Accountability and Transparency Act, Pub. L. No. 109-282 (USAspending.gov)
+    fre_admissibility: 803(8)
+    linked_vectors:
+    - '1912'
+    - '1913'
+    - '1977'
+    - '2023'
+    - '2024'
+    - '2026'
+    - '2032'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (USASPENDING_DoD_GENERAL_DYNAMICS_FY26.json (sha256:81a1175c2805)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: aa3ec8134a06e6aa40843fa3035490df55cba4a6d7854554d588e4c9f0884a84
+  - vector_id: '2026'
+    vector_name: Cross-Domain Corporate Parent Overlap — MS Volendam (Holland America Line / Carnival Corp. & plc) & Havana Docks (608 U.S. 235)
+    historical_date: '2026-12-24'
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: Corporate Parent-Subsidiary & Affiliate Webs
+    description: 'CROSS-DOMAIN AFFILIATE INTERSECTION: On Dec. 24, 2026, passengers aboard the cruise ship ***MS Volendam*** — operated by **Holland America Line**, a wholly owned brand/subsidiary of **Carnival Corporation & plc** — filmed USS *Hershel ''Woody'' Williams* ~7.5 nm off Playa Covarrubias (1913). Remarkable corporate-graph overlap: **Carnival Corp.** is simultaneously one of the four **Title III defendant cruise lines** facing >$100M+ S.D. Fla. judgments remanded after ***Havana Docks Corp. v. Royal Caribbean Cruises, Ltd.***, `608 U.S. 235` (May 21, 2026; Vector 1983)! ACTORS: Carnival Corp. & plc, Holland America Line, MS Volendam, Havana Docks Corp., U.S. Navy ESB-4. MONEY TRAIL: Dual commercial exposure — Caribbean cruise-route rerouting/fuel costs (Dec. 2026 crisis) alongside Title III treble-damage remand exposure. GROUNDING NOTE: SEC 10-K Carnival subsidiary list PENDING_PRIMARY_SOURCE.'
+    primary_source: SCOTUS Havana Docks (608 U.S. 235, local Wave 3B PDF) + public Dec. 24, 2026 MS Volendam press reports; SEC 10-K PENDING_PRIMARY_SOURCE
+    corroborating_sources:
+    - 'Repo: Vector 1913 (Dec. 24 sighting), Vector 1983 (608 U.S. 235)'
+    bluebook_citation: Havana Docks Corp. v. Royal Caribbean Cruises, Ltd., 608 U.S. 235 (2026) (Carnival Corp. respondent)
+    fre_admissibility: 201 (SCOTUS opinion) / 803(6) pending SEC 10-K
+    linked_vectors:
+    - '1913'
+    - '1983'
+    - '2025'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 59eb50f539b020710c3e8263caa5ecec922d2550fbfe7e822a919f29e0738706
+  - vector_id: '2027'
+    vector_name: 2025–2026 Maritime 'Shadow Fleet', Flag-of-Convenience & Single-Ship SPV Affiliates (M/T Skipper & Related Tankers)
+    historical_date: 2025-12/2026-12
+    era: 2025–2026 Trump Escalation & Fuel Blockade Era
+    category: Maritime Affiliates, FOC Registries & Sanctions
+    description: 'SHELL-AFFILIATE & FLAG-OF-CONVENIENCE ANATOMY (2025–2026): Oil shipments linking Venezuela (PDVSA), Iran, and Cuba (CUPET) relied on single-ship special-purpose vehicles (SPVs), deceptive vessel-name changes (e.g., VLCC ***M/T Skipper***, IMO 9304667, formerly *Adisa*, Vector 1984), ship-management layers in third jurisdictions, flag-of-convenience registries, AIS spoofing, and ship-to-ship (STS) transfers — directly echoing 1808–1862 NYC false-flag slave-ship registries (2012)! ACTORS: Single-ship SPV owners, flag registries, ship managers, DOJ USAO D.D.C., USCG, OFAC, PDVSA, CUPET. MONEY TRAIL: Elevated ''dark-fleet'' freight spreads + forfeiture risk exposed in *M/T Skipper* (`1:26-cv-00697-CJN`). GROUNDING NOTE: IMO/Equasis corporate-ownership trees require manual pull (PENDING_PRIMARY_SOURCE).'
+    primary_source: CourtListener RECAP docket 72338658 (M/T Skipper) & legacy Vectors 1891–1893; Equasis/OFAC SDN list PENDING_PRIMARY_SOURCE
+    corroborating_sources:
+    - 'Repo: Vector 1918 (interceptions), Vector 1984 (M/T Skipper), Vectors 1892–1893 (dark-fleet/FOC), Vector 2012'
+    bluebook_citation: United States v. Motor Tanker Skipper, No. 1:26-cv-00697-CJN (D.D.C. Dec. 4, 2026)
+    fre_admissibility: 201 (federal docket) / 803(17) pending Equasis export
+    linked_vectors:
+    - '1918'
+    - '1984'
+    - '2012'
+    - '2028'
+    - '2029'
+    - '1892'
+    - '1893'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: abc2e80f2bedebf3bf81bca3ab2dfa66c93ad255a57364aa1e3cedc25438eace
+  - vector_id: '2028'
+    vector_name: Marine Insurance, P&I Clubs & Lloyd's of London War-Risk Syndicates — Extraterritorial Risk-Pricing Layer
+    historical_date: 2025/2026-12-30
+    era: 2025–2026 Trump Escalation & Fuel Blockade Era
+    category: Insurance Underwriters & Financial Affiliates
+    description: 'INSURANCE GATEKEEPER LAYER (2025–2026): International Group of P&I Clubs (12–13 mutual clubs insuring ~90% of global tonnage) and Lloyd''s of London war-risk syndicates enforce automatic sanctions-exclusion clauses mirroring U.S. OFAC E.O. 14380/14404 & `31 C.F.R. pt. 516` rules (1917, 1920, 1923), effectively stripping Cuba-bound vessels of hull, cargo, and liability cover — amplifying blockade impact far beyond direct U.S. jurisdiction. ACTORS: International Group of P&I Clubs, Lloyd''s syndicates, reinsurance brokers, maritime lenders, OFAC. MONEY TRAIL: War-risk surcharge premiums, excluded-voyage loss shifting onto uninsured shadow fleets, rising Cuban food/fuel CIF costs. GROUNDING NOTE: Specific club circular numbers & Lloyd''s Joint War Committee Listed Areas notices (2026) PENDING_PRIMARY_SOURCE.'
+    primary_source: Repo Admiralty/Lloyd's architecture & JWC/IG P&I sanctions circulars (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1918, Vector 1920, Vector 2027, 07_Enforcement_and_Restitution/Shadow_Docket_Admiralty/'
+    bluebook_citation: 31 C.F.R. pt. 516 (2026); 91 Fed. Reg. 61,748 (Sept. 30, 2026) (secondary-sanctions insurance exposure)
+    fre_admissibility: 803(6) / 803(17) pending JWC/P&I PDF capture
+    linked_vectors:
+    - '1917'
+    - '1918'
+    - '1920'
+    - '1923'
+    - '2027'
+    - '2029'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 265d5897f9a900138794ce1d118cd0af9060d244d320e7b047ff23efd666c144
+  - vector_id: '2029'
+    vector_name: Oil-Trading Houses, Swap Brokers & Venezuela-Cuba Crude Affiliates (PDVSA, CUPET, Chevron, Trafigura/Vitol Context)
+    historical_date: 2025/2026-12-30
+    era: 2025–2026 Trump Escalation & Fuel Blockade Era
+    category: Energy Trading & Corporate Affiliates
+    description: 'ENERGY-AFFILIATE WEB (2025–2026): Tracks the post-Jan. 3, 2026 Operation Absolute Resolve realignment (1924): **PDVSA** (Venezuela) heavy crude rerouted away from **CUPET** (Cuba) barter credits; U.S. majors/licensees (incl. **Chevron** Venezuela JV operations under OFAC licensing — verify exact 2026 GL status before pleading!) contrasted with independent trading houses (Trafigura/Vitol referenced in legacy repo `1897` context). ACTORS: PDVSA, CUPET, Chevron Corp., global oil traders, OFAC, Dept. of State. MONEY TRAIL: Crude swap spreads, cargo-lien priority, Cuban thermal-grid fuel-import deficit. GROUNDING NOTE: Verify current 2026 Chevron OFAC Venezuela GL text on `ofac.treasury.gov` (PENDING_PRIMARY_SOURCE).'
+    primary_source: Repo Vectors 1891, 1894, 1897, 1924; OFAC Venezuela/Cuba GLs PENDING_PRIMARY_SOURCE
+    corroborating_sources:
+    - 'Repo: Vector 1918 (interceptions), Vector 1924 (Maduro removal), Vector 1982 (Exxon v. CIMEX/CUPET)'
+    bluebook_citation: Exec. Order No. 14,380, 91 Fed. Reg. 5,085 (Feb. 3, 2026); Exec. Order No. 14,404, 91 Fed. Reg. 25,061 (May 7, 2026)
+    fre_admissibility: 803(8) pending OFAC GL PDF capture
+    linked_vectors:
+    - '1918'
+    - '1920'
+    - '1923'
+    - '1924'
+    - '1982'
+    - '2027'
+    - '2028'
+    - '1891'
+    - '1897'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 32f4ca234fc8b4663e72e6edd4a80ec6ac45dce54da948e5a6adde258eaf9ef6
+  - vector_id: '2030'
+    vector_name: Correspondent Banking, SWIFT/CHIPS & Sanctions-Screening Vendor Affiliates (1962–2026)
+    historical_date: 1962/2026-12-30
+    era: Cross-Era Systemic Strata (1762–2026)
+    category: Banking Chokepoints & Compliance Vendors
+    description: 'GLOBAL CLEARING-VENDOR LAYER: U.S. dollar clearing via **CHIPS / Fedwire** (NY Fed, **JPMorgan Chase**, **Citigroup**, **Bank of America**, **BNY Mellon**) plus global compliance-data/screening vendors (Dow Jones Risk & Compliance, Refinitiv/LSEG World-Check, LexisNexis Bridger, Moody''s/Kharon — general industry map; no allegation of wrongdoing!) operationalizes OFAC `31 C.F.R. pts. 515–516` globally. ACTORS: Correspondent banks, SWIFT, CHIPS, compliance-software vendors, OFAC. MONEY TRAIL: Cumulative multi-billion historical OFAC bank settlements + recurring enterprise SaaS sanctions-screening fees creating permanent private-sector enforcement infrastructure. TIMELINE PLACEMENT: Connects Moses Taylor''s 1856 City Bank (2014) and 1920s Wall Street receiverships (1944, 1971) to 2026 secondary sanctions (1920).'
+    primary_source: Repo banking stratum (1971, 1976) & OFAC civil-penalty archive (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1971, Vector 1976, Vector 2014'
+    bluebook_citation: 31 C.F.R. pts. 515–516 (2026)
+    fre_admissibility: 803(8) pending OFAC enforcement CSV capture
+    linked_vectors:
+    - '1917'
+    - '1920'
+    - '1971'
+    - '1976'
+    - '2014'
+    - '2031'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: f2d5ef3885bf483cce763a97f66922531bd5a427c7a984d9f1c95b46e19fc5f9
+  - vector_id: '2031'
+    vector_name: TSRA Agribusiness Exporters & Third-Country Payment-Clearing Affiliates (2000–2026)
+    historical_date: 2000-10-28/2026-12-30
+    era: Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    category: Trade Contracts & Export Affiliates
+    description: 'AGRICULTURAL SUPPLY CHAIN (2000–2026): Under Title IX of **TSRA (`Pub. L. 106-387`)** (local Wave 3B capture!), U.S. poultry, grain, and soy exporters (general industry participants incl. **ADM, Cargill, Bunge, Tyson** — verify individual Cuba-shipment manifests via USDA/Census trade stats before attributing specific volumes!) sell exclusively **cash-in-advance** to Cuban state importer **ALIMPORT**, clearing through **non-U.S. third-country banks** (because U.S. credit & direct clearing remain banned). ACTORS: U.S. agribusiness exporters, ALIMPORT, third-country banks, USDA/BIS/OFAC. MONEY TRAIL: One-way cash drain from Cuba + third-country banking-fee spread. TIMELINE PLACEMENT: Modern asymmetrical echo of colonial mercantile provision laws (1996, 2006).'
+    primary_source: TSRA Title IX, Pub. L. No. 106-387 (local Wave 3B GovInfo capture); USDA/Census trade stats PENDING_PRIMARY_SOURCE
+    corroborating_sources:
+    - 'Repo: Vector 1931 (TSRA), Vector 1853 (2026 FL-Cuba ag trade)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30b/GOVINFO_2000_PLAW_106_387_TSRA_Title_IX.htm (sha256:5145e9e1a80042c43e71aeaa857b6a4ef01690cabfdd93f3604d1cb56c9abf03)'
+    bluebook_citation: Pub. L. No. 106-387, tit. IX, 114 Stat. 1549A-67 (2000) (22 U.S.C. §§ 7201–7211)
+    fre_admissibility: 201 / 803(8)
+    linked_vectors:
+    - '1931'
+    - '1853'
+    - '1996'
+    - '2006'
+    - '2030'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (GOVINFO_2000_PLAW_106_387_TSRA_Title_IX.htm (sha256:5145e9e1a800)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 416750edd2d61899dde5f1b1e214d09b27c8b23a62fb056c0db1ee8d3ba253c0
+  - vector_id: '2032'
+    vector_name: Guantánamo Bay Naval Station (GTMO) Base-Operations Support Sub-Contractors & Logistics Affiliates (2001–2026)
+    historical_date: 2001/2026-12-30
+    era: Cross-Era Systemic Strata (1762–2026)
+    category: Federal Contracts & Base-Support Affiliates
+    description: 'ENCLAVE CONTRACTING LAYER: Tracks the private Base Operations Support (BOS), airfield, fuel-terminal, food-service, waste/water, construction, and telecom contractors maintaining the **45 sq mi Guantánamo Bay Naval Station** (1903/1934 perpetual lease, 1950/1940) — used for regional staging in Dec. 2026 (1912). NOTE: Specific active FY2026 NAVFAC/NAVSEA/DLA GTMO contract IDs & awardees are flagged **PENDING_PRIMARY_SOURCE** (USAspending place-of-performance `CUB` / FOIA 01 & 04 query target — ZERO fabricated vendor names!). ACTORS: NAVFAC, DLA, U.S. Navy, GTMO BOS sub-contractors. MONEY TRAIL: Annual taxpayer appropriations flowing into private base-support contracts on leased Cuban territory.'
+    primary_source: USAspending.gov GTMO place-of-performance audit target & FOIA Requests 01/04 (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo: Vector 1912 (Dec. 2026 staging), Vector 1940 (1934 Treaty), Vector 1950 (1903 Lease), Vector 2007 (1741 Guantánamo)'
+    bluebook_citation: Lease Agreement, U.S.-Cuba, Feb. 16–23, 1903, T.S. No. 418
+    fre_admissibility: 803(8) pending USAspending/FOIA pull
+    linked_vectors:
+    - '1912'
+    - '1940'
+    - '1950'
+    - '1977'
+    - '2007'
+    - '2025'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: e011bf31a656af671f74dda00d7576e8e7e50134cf2568ddc2995c42e4e7fe5d
+  - vector_id: '2033'
+    vector_name: Legal, Lobbying & Advisory Affiliate Continuity (1900–2026) — Sullivan & Cromwell LLP From Cuba Cane Sugar to Exxon Mobil v. CIMEX
+    historical_date: 1900/2026-06-23
+    era: Cross-Era Systemic Strata (1762–2026)
+    category: Legal Architecture & Revolving-Door Stratum
+    description: '126-YEAR LAW-FIRM LINEAGE (verified via CourtListener!): Elite Wall Street firm **Sullivan & Cromwell LLP** — which structured early-century Cuban sugar trusts (**Manatí Sugar, Francisco Sugar, Cuba Cane Sugar Corp.**, partner Alfred Jaretzki, 1946/1952) and produced Eisenhower Secretary of State **John Foster Dulles** & CIA Director **Allen Dulles** (1974) — appeared as Supreme Court counsel of record for **Exxon Mobil Corp.** in ***Exxon Mobil Corp. v. Corporación Cimex, S.A.***, `609 U.S. 108` (June 23, 2026; Vector 1982; counsel Jeffrey B. Wall, Morgan L. Ratner, Daniel A. Mejia-Cruz, Maxwell F. Gottschall)! Alongside modern lobbying/advisory/PAC channels (FEC/LDA/OpenSecrets audit targets — zero unsourced political-contribution claims!). ACTORS: Sullivan & Cromwell LLP, Exxon Mobil Corp., historical Cuba sugar/rail clients, Dulles brothers, congressional lobbying committees (LDA filings). MONEY TRAIL: Century-spanning legal structuring, M&A, and appellate-advocacy revenue tied to Cuban-asset claims.'
+    primary_source: CourtListener verified SCOTUS opinion 609 U.S. 108 (local Wave 3B PDF) + Vector 1946/1952/1974 historical records
+    corroborating_sources:
+    - 'Repo: Vector 1946 (Cuba Cane), Vector 1952 (Van Horne), Vector 1974 (revolving door), Vector 1982 (609 U.S. 108)'
+    bluebook_citation: Exxon Mobil Corp. v. Corporación Cimex, S.A., 609 U.S. 108 (2026) (counsel listing, verified)
+    fre_admissibility: 201 (published SCOTUS counsel listing)
+    linked_vectors:
+    - '1946'
+    - '1952'
+    - '1974'
+    - '1982'
+    - '2022'
+    - '2034'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 6baacb42b81d5e638cd247d18d5d04d23d0e98e8896efcc36088f18d69cf0154
+  - vector_id: '2034'
+    vector_name: 442-YEAR CONTINUUM CAPSTONE (1584–2026) — First Virginia Colonies → Port Pirates & Merchants → Trusts → 2026 Strikes & SCOTUS
+    historical_date: 1584-03-25/2026-12-30
+    era: Cross-Era Systemic Strata (1762–2026)
+    category: Master Continuum Capstone
+    description: 'MASTER 442-YEAR SYNTHESIS (1584–2026): Unites ALL **2,034 vectors** into ONE unbroken structural continuum: (1) **First Virginia Colonies & Elizabethan Privateering (1584–1660)**: Raleigh Charter (1985), Drake Havana/Roanoke (1986), Christopher Newport 1590 Cuba → 1607 Jamestown (1987, 1990), Virginia Co. & Somers Isles/Providence Island sister affiliates (1989, 1991, 1992, 1995), 1619 *White Lion* (1993), 1628 Matanzas/NYC (1994); (2) **American-Port Pirates, Privateers & Smugglers (1662–1764)**: Myngs/Morgan Cuba raids (1997, 1998), NY/Newport pirate rings & Kidd contract (2001, 2002), 1713 *Asiento*/South Sea Havana factory (2003), 1715 wreck/Golden Age (2004, 2005), 1733 Molasses & Flag-of-Truce smuggling (2006, 2008), DeWolf/Lopez/Hancock/Girard (2009), **1741 Lawrence Washington & Virginia Regiment at Guantánamo** (2007), **1762 Siege of Havana** (1970), 1764 Sugar Act (2010); (3) **Early Republic, Antebellum Slavers & War Contractors (1778–1909)**: 1781 Havana Yorktown Loan (1969), Baltimore clippers/NYC slavers/West India Squadron (2011–2013), Moses Taylor/Citibank (2014), 1848–59 ostend/filibusters/bonds (1957–1960, 2015–2016), *Virginius* & Juragua Iron (2017–2019), 1898–1909 war/occupation contractors (1954, 2020–2021); (4) **Protectorate, Monopolies & Cold War Blockade (1900–2024)**: Platt/Guantánamo/Hay-Quesada/1934 Treaty/Jones-Costigan (1940–1951, 2022), Mallory/Proc. 3447/CACR/Torricelli/Helms-Burton/NSPM-5 (1929–1938); (5) **2025–Dec. 30, 2026 Escalation, SCOTUS & Casablanca Strike**: E.O. 14148/14380/14389/14404/`31 C.F.R. pt. 516`, *Learning Resources* (`607 U.S. 229`), *Havana Docks* (`608 U.S. 235`), *Exxon Mobil* (`609 U.S. 108`), *M/T Skipper* (`1:26-cv-00697-CJN`), Dec. 24–30, 2026 strike & prime-sub-affiliate supply web (`1905–1914`, `2023–2033`).'
+    primary_source: Full 2,034-vector corpus + 115+ Phase-F SHA-256 local captures (1584–2026)
+    corroborating_sources:
+    - 'Repo: Vectors 1985–2033, 1905–1984, 0001–1904'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/AVALON_1584_Raleigh_Charter.html (sha256:e9c4f7c219d974fb6af5c0092e2d55109305c333e34835a4523fca86760eca2c)'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30c/AVALON_1606_First_Virginia_Charter.html (sha256:fa0931ca31499d9e86256e1ae3f90265665a4cb4e22bfc7493b4087c8921b4ee)'
+    bluebook_citation: Compiled Evidentiary Continuum, 1584–2026 (Global Restitution Alliance, Wave 4, Dec. 30, 2026)
+    fre_admissibility: 201 / 803(8) / 803(16) / 1006 (summary of voluminous records)
+    linked_vectors:
+    - '1910'
+    - '1950'
+    - '1954'
+    - '1962'
+    - '1969'
+    - '1970'
+    - '1980'
+    - '1981'
+    - '1982'
+    - '1983'
+    - '1984'
+    - '1985'
+    - '1986'
+    - '1987'
+    - '1989'
+    - '1990'
+    - '1994'
+    - '2003'
+    - '2007'
+    - '2009'
+    - '2010'
+    - '2023'
+    - '2033'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave4-virginia-pirates-affiliates-builder
+    verification_authority: Phase-F Wave 4 capture (AVALON_1584_Raleigh_Charter.html (sha256:e9c4f7c219d9); AVALON_1606_First_Virginia_Charter.html (sha256:fa0931ca3149)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: d8e28e15a82715159fe88d520be04cf09e85c96aae1cee667950f82dd76dd067

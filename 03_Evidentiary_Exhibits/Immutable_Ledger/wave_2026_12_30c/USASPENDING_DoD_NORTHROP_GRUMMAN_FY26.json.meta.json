@@ -1,0 +1,11 @@
+{
+  "filename": "USASPENDING_DoD_NORTHROP_GRUMMAN_FY26.json",
+  "requested_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "http_status": 200,
+  "bytes": 3404,
+  "captured_at": "2026-12-30T06:38:02.503714+00:00",
+  "custodian": "GRA Phase-F Wave 4 (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "query_recipient": "NORTHROP GRUMMAN",
+  "sha256": "de69bb89891d7a2efcf5fff60ec40cb0be08e2ccc5080d7a33eb0f59d1b15fed"
+}

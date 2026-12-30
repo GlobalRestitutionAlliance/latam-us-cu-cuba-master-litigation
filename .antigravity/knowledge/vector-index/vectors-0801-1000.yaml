@@ -1,8 +1,8 @@
 vector_index:
   file_range: 0801-1000
   total_vectors: 200
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: 0801
     vector_name: The 1795 Treaty of San Lorenzo Arbitral Provisions
@@ -24,7 +24,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1795)
     bluebook_citation: The 1795 Treaty of San Lorenzo Arbitral Provisions, 1795 (reprinted in NARA Diplomatic & Executive Records Series, 1795).
-    sha256_hash: 986e3422127a9a1753ac0db076b959604446c840c8a476bcdc751ac967003064
+    sha256_hash: d12767e7e6bce9d39a91bdc6978a4d0f5cd8dc25e21cae1559d59f235789fe4c
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -32,6 +32,7 @@ vector_index:
     - 2
     - 4
     - 5
+    - '1967'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens
@@ -2562,7 +2563,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1990
     bluebook_citation: The 1990 Senate Foreign Relations Committee Hearings, 1990 (reprinted in NARA Diplomatic & Executive Records Series, 1990).
-    sha256_hash: 551315fb38962adf5f93d3cb74c0dce1e2b48439a21a6b9d76e3500454762fdd
+    sha256_hash: 7f0c28c01fe77f92c4bb74d6b656f077c75206b1717108880e5bf6755ec3d55a
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2571,6 +2572,7 @@ vector_index:
     - '0004'
     - '0005'
     - '1890'
+    - '1933'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens
@@ -2851,7 +2853,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1856)
     bluebook_citation: The 1856 Senate Select Committee Reports on the Ostend Manifesto, 1856 (reprinted in NARA Diplomatic & Executive Records Series, 1856).
-    sha256_hash: d3c564adc2a9bcba5a4d1d9233a5d76e5165f9f6de15bb5523e43efb8972319d
+    sha256_hash: 3a04618119873f2c8963eb90da86a6af276425f59fecb910a7aa75a5603dfb4e
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2859,6 +2861,7 @@ vector_index:
     - 2
     - 4
     - 5
+    - '1958'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens
@@ -4490,7 +4493,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1992
     bluebook_citation: The 1992 Bernard W. Aronson Assistant Secretary Dispatches, 1992 (reprinted in NARA Diplomatic & Executive Records Series, 1992).
-    sha256_hash: 70e632c95c9a3de3dc924f5c9bbe8c52183efcd76dfa74dd755b6018809a8ed7
+    sha256_hash: 0e7066452419b2138464df049efcd3e0b4c38c86fb936274a4158949f51fdd41
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4499,6 +4502,7 @@ vector_index:
     - '0004'
     - '0005'
     - '1892'
+    - '1933'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens
@@ -6351,7 +6355,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2017
     bluebook_citation: The 2017 Trump National Security Presidential Memorandum 5 (NSPM-5), 2017 (reprinted in NARA Diplomatic & Executive Records Series, 2017).
-    sha256_hash: ce66ca1bada1e5f55dce387d4d174a12a1bbf9195f5221b4f32c5ca3de1d4517
+    sha256_hash: e7a2adb7fa848ecbc0fb99a2001d121b207be0dcc4082378a7e01218f514c639
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -6359,6 +6363,7 @@ vector_index:
     - 2
     - 4
     - 5
+    - '1930'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens
@@ -6415,7 +6420,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2026
     bluebook_citation: The 2026 Presidential Notice on Continuation of the Emergency in Proclamation 6867, 2026 (reprinted in NARA Diplomatic & Executive Records Series, 2026).
-    sha256_hash: b3064b45d70f496de9ca718d7ab93c0f8055110a99929c569b34f4e72026383c
+    sha256_hash: e55db67582cc51cf6881c042acb8e37d42fc89e794ae40958b4a805261032c44
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -6423,6 +6428,8 @@ vector_index:
     - 2
     - 4
     - 5
+    - '1922'
+    - '1926'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens

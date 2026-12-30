@@ -1,0 +1,19 @@
+{
+  "filename": "GOVINFO_1899_Foraker_Amendment_30Stat1064.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg1064.pdf",
+  "captured_at": "2026-12-30T06:05:47.317320+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg1064.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 2623330,
+  "sha256": "02fd404d8460af04126dd277e5eb59e1ff221a771e599b8dbab20add5bdec83c",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:40 GMT",
+    "Content-Type": "application/pdf",
+    "Content-Length": "2623330",
+    "Server": "cloudflare",
+    "Last-Modified": "Fri, 10 Apr 2026 08:34:32 GMT"
+  }
+}

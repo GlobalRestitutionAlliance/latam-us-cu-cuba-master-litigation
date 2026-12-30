@@ -2,7 +2,7 @@
 [![Integrity Verification](https://github.com/GlobalRestitutionAlliance/latam-us-cu-cuba-master-litigation/actions/workflows/integrity-verification.yml/badge.svg)](https://github.com/GlobalRestitutionAlliance/latam-us-cu-cuba-master-litigation/actions/workflows/integrity-verification.yml)
 [![Decentralized Mirror Sync](https://github.com/GlobalRestitutionAlliance/latam-us-cu-cuba-master-litigation/actions/workflows/mirror-sync.yml/badge.svg)](https://github.com/GlobalRestitutionAlliance/latam-us-cu-cuba-master-litigation/actions/workflows/mirror-sync.yml)
 [![Latest Release](https://img.shields.io/badge/Release-v1.0.5-blue.svg)](https://github.com/GlobalRestitutionAlliance/latam-us-cu-cuba-master-litigation/releases/tag/v1.0.5)
-[![Litigation Status](https://img.shields.io/badge/Campaigns_Active-84_Phases-success.svg)](Master_Armory_Manifest.md)
+[![Litigation Status](https://img.shields.io/badge/Campaigns_Active-82_Phases-success.svg)](Master_Armory_Manifest.md)
 [![Autonomous Agents](https://img.shields.io/badge/Autonomous_Agents-174_Deployed-blue.svg)](.antigravity/agents/agent-registry.yaml)
 [![Certified Skills](https://img.shields.io/badge/Certified_Skills-261_Active-purple.svg)](.antigravity/skills/skill-registry.yaml)
 [![Integrated Tools](https://img.shields.io/badge/Integrated_Tools-7_Open--Source-brightgreen.svg)](.antigravity/tools/tool-registry.yaml)
@@ -69,11 +69,11 @@ To address document access barriers, court paywalls (such as PACER), and procedu
 ## Multi-Jurisdiction & Sovereign Restitution Modularity
 
 The modular architecture in `.antigravity/tools/` is designed to be adapted for other historical restitution and restorative justice legal initiatives addressing sovereign fiduciary breaches, treaties, and international claims:
-- **`us-nicaragua-master-litigation`**: Focus on international judgment enforcement (*Nicaragua v. United States*, 1986 ICJ Reports 14) and bilateral treaty claims.
-- **`us-honduras-master-litigation`**: Agricultural concession agreements and historical commercial arbitration claims.
-- **`us-hawaii-master-litigation`**: Crown and government lands fiduciary claims, Joint Resolution 55 analysis, and native trust obligations.
-- **`us-panama-master-litigation`**: Canal treaty obligations, historical infrastructure rights, and bilateral claims.
-- **`us-philippines-master-litigation`**: Post-1898 territorial transitions, public property succession, and treaty restitution.
+- **`latam-us-ni-nicaragua-master-litigation`**: Focus on international judgment enforcement (*Nicaragua v. United States*, 1986 ICJ Reports 14) and bilateral treaty claims.
+- **`latam-us-hn-honduras-master-litigation`**: Agricultural concession agreements and historical commercial arbitration claims.
+- **`moana-polynesia-us-hi-hawaii-master-litigation`**: Crown and government lands fiduciary claims, Joint Resolution 55 analysis, and native trust obligations.
+- **`latam-us-pa-panama-master-litigation`**: Canal treaty obligations, historical infrastructure rights, and bilateral claims.
+- **`asia-us-ph-philippines-master-litigation`**: Post-1898 territorial transitions, public property succession, and treaty restitution.
 
 See [`.antigravity/tools/cross_nation_toolkit_manifest.yaml`](.antigravity/tools/cross_nation_toolkit_manifest.yaml) for replication protocols.
 
@@ -125,11 +125,11 @@ W:\Legal\US_CUBA\
 ├── 01_Pleadings_and_Complaints\       [Federal Complaints, Class Certification, Interventions]
 ├── 02_Discovery_and_Evidentiary\      [Subpoena Schedules, Corporate Lineage Matrices, Rule 45 Packages]
 ├── 03_Evidentiary_Exhibits\          [Primary Source Documents & Certified Archival Records]
-├── 03_Motions_and_Briefs\             [Rule 12 Opposition Briefs, Injunctions, Evidentiary Motions]
-├── 04_International_Tribunals\        [International Submissions: PCA, ICJ, and IACHR Petitions]
-├── 05_Strategic_Doctrines_and_Red_Team [Legal Defense Analysis, Anti-Spoliation Protocols, Risk Audits]
-├── 06_Trial_and_Appellate_Prep\       [Jury Instructions, Appellate Preservation Records, Trial Outlines]
-├── 07_Enforcement_and_Restitution\    [Admiralty In Rem Liens, QSF Protocols, Execution Writs]
+├── 04_Motions_and_Briefs\             [Rule 12 Opposition Briefs, Injunctions, Evidentiary Motions]
+├── 05_International_Tribunals\        [International Submissions: PCA, ICJ, and IACHR Petitions]
+├── 07_Strategic_Doctrines_and_Red_Team [Legal Defense Analysis, Anti-Spoliation Protocols, Risk Audits]
+├── 08_Trial_and_Appellate_Prep\       [Jury Instructions, Appellate Preservation Records, Trial Outlines]
+├── 09_Enforcement_and_Restitution\    [Admiralty In Rem Liens, QSF Protocols, Execution Writs]
 ├── VERIFICATION_KEYS\                 [Master SHA-256 Manifest & Public GPG Verification Ring]
 ├── Master_Armory_Manifest.md          [Complete Indexed Portfolio of All 81 Litigation Campaigns]
 └── Expansion_and_Audit_Log.md         [Chronological Record of Deployments & Audits]

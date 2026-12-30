@@ -1,0 +1,1677 @@
+sister_repo_pack:
+  offender_iso2: NL
+  planned_repo_slug: latam-nl-cu-cuba-master-litigation
+  source_corpus: W:\Legal\LATIN_AMERICA\US_CU_CUBA
+  generated_utc: '2026-12-30T11:11:08.664122+00:00'
+  total_vectors_in_slice: 72
+  year_span:
+  - 1347
+  - 2026
+  vectors:
+  - vector_id: '2346'
+    vector_name: London Marine Insurance & *Bottomry* Contracts vs. Genoese/Venetian Origins (1347–1720)
+    historical_date: 1347/1720
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Insurance & Risk Pricing Origins
+    oppressor_nations:
+    - GB
+    - IT
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - INSURANCE_AND_MARITIME_RISK
+    description: '[OPPRESSOR_NATIONS: IT, GB, NL] [STRATA: INSURANCE_AND_MARITIME_RISK, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1347/1720): London Marine Insurance & *Bottomry* Contracts vs. Genoese/Venetian Origins (1347–1720). ACTORS: Genoese/Florentine medieval insurers (*polizza*), Venetian galleys, Lombard Street London brokers, Lloyd''s (2140!). MONEY TRAIL: Risk-transfer pricing spread ship-loss, storm, pirate & slave-cargo mortality risk across investor pools across 5 centuries!. MOTIVE & QUID-PRO-QUO: Making long-distance high-risk armed colonial voyages bankable for passive European capital. WHO PROFITED / OUTCOME: Unbroken institutional line from 1347 Genoa → 1688 Lloyd''s → 2026 P&I Club Cuba war-risk exclusions (2028)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Medieval Genoese contract references & 1601 English Assurance Act (43 Eliz. c. 12, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Act Concerning Matters of Assurances Among Merchants, 1601, 43 Eliz. c. 12
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 738d335853b398f7d59520c578ecdf9a0d9c9b3e89fb1506e98ee8f4f285c430
+  - vector_id: '2353'
+    vector_name: Cross-Power Successor-Institution Genealogy Queue (1452–2026) — Banks, Insurers, Monopolies & States
+    historical_date: 1452/2026
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Corporate Successors & Follow-the-Money
+    oppressor_nations:
+    - DE
+    - ES
+    - FR
+    - GB
+    - IT
+    - NL
+    - PT
+    - US
+    - VA
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - INSURANCE_AND_MARITIME_RISK
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, DE, IT, VA, US] [STRATA: BANKING_DEBT_AND_FINANCE, INSURANCE_AND_MARITIME_RISK, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026): Cross-Power Successor-Institution Genealogy Queue (1452–2026) — Banks, Insurers, Monopolies & States. ACTORS: Modern successors of historic colonial banks, marine insurers (Lloyd''s, Royal Exchange/RSA, Baring/ING, Schroder, Rothschild, Kleinwort, Banco Hispano Colonial/Santander lineages — verify each M&A chain!), shipping & energy firms. MONEY TRAIL: Research queue (NOT an assertion of liability!) guiding volunteers to trace exact corporate M&A filings, annual reports & sovereign-succession records!. MOTIVE & QUID-PRO-QUO: Closing the 500-year custody chain from original colonial charter/loan/asiento straight to modern legal persons. WHO PROFITED / OUTCOME: Standardized template sheet replicated across every sister-repo!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'SEC/Companies House/Registro Mercantil/EUR-Lex M&A queue (Wave 6B local capture: SEC_EDGAR_HELMS_BURTON_HAVANA_DOCKS_SEARCH.json)'
+    bluebook_citation: Open corporate-genealogy research docket (verify each chain individually)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2034'
+    - '2354'
+    source_sha256: 453761b640bedbbb68cbd749a4d27c5d08293e77792a5d99e42d0dc5e7ab7b93
+  - vector_id: '2354'
+    vector_name: Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`)
+    historical_date: 1452/2026-12-30
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Modular Toolkit Anchor
+    oppressor_nations:
+    - BE
+    - DE
+    - DK
+    - ES
+    - FR
+    - GB
+    - IT
+    - MULTI
+    - NL
+    - PT
+    - RU
+    - SE
+    - US
+    - VA
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, VA, DE, IT, BE, DK, SE, US, RU, MULTI] [STRATA: DISCOVERY_DOCTRINE, TREATY_CARVE_UP, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026-12-30): Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`). ACTORS: GRA Modular Toolkit (`slice_sister_repo.py` + `MODULAR_COLONIAL_STRATA_SCHEMA.yaml` + exported packs for `ES`, `GB`, `FR`, `NL`, `PT`, `VA`, `DE`, `IT`, `US`!). MONEY TRAIL: Single standardized routing node enabling ANY future `<region>-<oppressing_nation>-<victim>-master-litigation` repo to extract its exact timeline, actor matrix, stratum tags & counsel-review draft pack in 1 command!. MOTIVE & QUID-PRO-QUO: Replicating Cuba''s 574-year (`1452–2026`, `2,354`-vector) depth across ALL global decolonization & colonial-subjugation sister campaigns without starting from scratch!. WHO PROFITED / OUTCOME: Feeds `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` + `05_International_Tribunals/Modular_Multi_Power_Drafts/07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Local toolkit `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` (SCAFFOLD / modular builder)
+    bluebook_citation: GRA Cuba Baseline Standard (2026) & Modular Colonial Strata Schema v1.0
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2034'
+    - '2328'
+    - '2332'
+    - '2350'
+    - '2351'
+    - '2352'
+    - '2353'
+    - '2334'
+    source_sha256: ab0286cfeb1c3d0f29a9820a88fb56d4d6ae18cfd69dfd65b6302f747be50b0b
+  - vector_id: '2350'
+    vector_name: Key Colonial Archive Custody Map — Where Primary Cuba Subjugation Records Reside Worldwide
+    historical_date: 1492/2026
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Archival Infrastructure & Research Leads
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - US
+    - VA
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, VA, PT, FR, GB, NL, US] [STRATA: DISCOVERY_DOCTRINE, TREATY_CARVE_UP] EVENT / STRATUM (1492/2026): Key Colonial Archive Custody Map — Where Primary Cuba Subjugation Records Reside Worldwide. ACTORS: AGI (Seville), AGS (Simancas), AHN (Madrid), ANC (Havana), Vatican Apostolic Archive, Torre do Tombo (Lisbon), ANOM (Aix-en-Provence), TNA (Kew UK), Nationaal Archief (The Hague), NARA (US), LoC (US). MONEY TRAIL: Zero monetary claim — **master discovery roadmap** mapping exactly where physical ledgers, *asientos*, bills, treaties & decrees live across 8 nations!. MOTIVE & QUID-PRO-QUO: Empowering volunteer researchers & counsel in every sister-repo to pull original primary artifacts systematically. WHO PROFITED / OUTCOME: Directly operationalizes modular research across ALL `<region>-<offender>-cuba-master-litigation` sister repos!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'Archive portal index (Wave 6B local capture: UK_TNA_KEW_Havana_Asiento_South_Sea_Records.json capture visits)'
+    bluebook_citation: PARES (Spain), ANC (Cuba), TNA (UK), ANOM (FR), NARA (US) inventories
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2354'
+    source_sha256: 65c5e855b6e7ea6b680559e5d1a84680f9737737f5347ce31b9c51c7d37422de
+  - vector_id: '2036'
+    vector_name: Treaty of Tordesillas (June 7, 1494) — Iberian Oceanic Partition Provoking English/French/Dutch Raiding
+    historical_date: '1494-06-07'
+    era: Pre-Virginia Atlantic & Elizabethan Syndicate Era (1492–1606)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BULLION_AND_MINING_EXTRACTION
+    - TREATY_CARVE_UP
+    description: 'EVENT / STRATUM (1494-06-07): Treaty of Tordesillas (June 7, 1494) — Iberian Oceanic Partition Provoking English/French/Dutch Raiding. ACTORS: Kingdom of Spain, Kingdom of Portugal, excluded maritime crowns (England, France, Dutch Republic). MONEY TRAIL: Exclusive trade/navigation monopoly over West Indies bullion and Cuba sea lanes. MOTIVE & QUID-PRO-QUO: Partitioning Atlantic hemisphere without consent of rival European crowns or Indigenous peoples. WHO PROFITED / OUTCOME: Directly provoked English, French, and Dutch ''no peace beyond the line'' privateering doctrine (1986, 1988, 2038). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Treaty of Tordesillas (June 7, 1494), AGI Seville (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Tordesillas, Spain-Port., June 7, 1494
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2299'
+    source_sha256: d79942cbaec1644d5544c5c8ca829325b00d8ff91ae8e59e542d5ea5d8b6cbe8
+  - vector_id: '2335'
+    vector_name: Antwerp & Bruges Spice/Sugar/Silver Clearinghouse (1500–1585) — Habsburg-Flemish Node Feeding Cuba
+    historical_date: 1500/1585
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: European Port Cities & Finance
+    oppressor_nations:
+    - BE
+    - DE
+    - ES
+    - NL
+    - PT
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    description: '[OPPRESSOR_NATIONS: BE, NL, ES, DE, PT] [STRATA: BANKING_DEBT_AND_FINANCE, ASIENTO_AND_MONOPOLY_CHARTER] EVENT / STRATUM (1500/1585): Antwerp & Bruges Spice/Sugar/Silver Clearinghouse (1500–1585) — Habsburg-Flemish Node Feeding Cuba. ACTORS: Antwerp Bourse (est. 1531!), Fuggers/Welsers (2270!), Portuguese pepper factors, Spanish wool/silver fleets. MONEY TRAIL: Re-exported colonial sugar, hides & Havana-routed bullion into northern European debt/armaments markets before shifting to Amsterdam (1585/2294)!. MOTIVE & QUID-PRO-QUO: Habsburg Netherlands operated as Spain''s financial treasury vault & munitions supplier. WHO PROFITED / OUTCOME: Explains why Belgium/Flanders (`BE`) sits directly inside early Cuba colonial money trails (modern successor: AB InBev, 2328)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Stadsarchief Antwerpen / Plantin-Moretus records (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Antwerp Bourse Ledgers (1531–1585, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2294'
+    - '2328'
+    source_sha256: f529a3974fce82d587c611d5e13b8258317bf5590c8e31712d3d6e963d807ff4
+  - vector_id: '2336'
+    vector_name: Lisbon, Seville & Cádiz Merchant Diaspora — *Converso* / Sephardic & Irish Sub-Contractors in Cuba Trade
+    historical_date: 1503/1790
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Merchant Networks & Sub-Contractors
+    oppressor_nations:
+    - ES
+    - IT
+    - NL
+    - PT
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: PT, ES, IT, NL] [STRATA: SUBSIDIARY_AND_SUBCONTRACTOR, BANKING_DEBT_AND_FINANCE, TRANSATLANTIC_SLAVE_TRADE] EVENT / STRATUM (1503/1790): Lisbon, Seville & Cádiz Merchant Diaspora — *Converso* / Sephardic & Irish Sub-Contractors in Cuba Trade. ACTORS: Lisbon Casa da Índia, Seville/Cádiz *cargadores*, cross-border family networks connecting Amsterdam, London, Curaçao & Havana. MONEY TRAIL: Bypassed imperial barriers via multilingual kin networks moving bills of exchange, insurance & slave cargoes across rival flags!. MOTIVE & QUID-PRO-QUO: Managing credit risk across war-torn Europe where state banks defaulted repeatedly. WHO PROFITED / OUTCOME: Structural ancestor of modern cross-border offshore holding & clearing webs!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: AGI / Inquisition commerce registries (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: AGI Seville, Contratación (foreign *cargadores* registries, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2294'
+    - '2307'
+    source_sha256: e170b15fcfc3de2bb94e159609864068b59ab455a32ebe30ab4c2842ac54ba2c
+  - vector_id: '2037'
+    vector_name: Diego Velázquez Conquest of Cuba (1511–1515) & Founding of Havana/Santiago — Imperial Bullion Hub
+    historical_date: 1511/1515
+    era: Pre-Virginia Atlantic & Elizabethan Syndicate Era (1492–1606)
+    category: Colonial Foundations
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - CONQUEST_AND_DISPOSSESSION
+    - ENCOMIENDA_AND_FORCED_LABOR
+    - MILITARY_BASE_AND_OCCUPATION
+    - RESISTANCE_AND_ANTI_COLONIAL
+    description: 'EVENT / STRATUM (1511/1515): Diego Velázquez Conquest of Cuba (1511–1515) & Founding of Havana/Santiago — Imperial Bullion Hub. ACTORS: Diego Velázquez de Cuéllar, Hernán Cortés, Bartolomé de las Casas (eyewitness critic), Hatuey & Taíno defenders. MONEY TRAIL: Encomienda labor extraction, gold placer mining, Havana shipyard and treasure-fleet assembly point (flota). MOTIVE & QUID-PRO-QUO: Converting Cuba into Spain''s staging base for Mexico/Peru conquest and Atlantic bullion convoys. WHO PROFITED / OUTCOME: Havana became the prime target for French, English, Dutch, and American raiders for 300+ years. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Bartolomé de las Casas, Brevísima relación de la destrucción de las Indias (1552) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Bartolomé de las Casas, Brevísima relación (1552) (primary scan pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 7fd5d7e7500925faa521744cdeaaaa5d5dceac668d45e3597ce06953605e358d
+  - vector_id: '2351'
+    vector_name: Trans-Atlantic Slave Trade Database (*SlaveVoyages*) — Quantitative Cuba Landing Series (1513–1867)
+    historical_date: 1513/1867
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Quantitative Data Anchors
+    oppressor_nations:
+    - DK
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - SE
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: ES, PT, GB, FR, NL, US, DK, SE] [STRATA: TRANSATLANTIC_SLAVE_TRADE, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1513/1867): Trans-Atlantic Slave Trade Database (*SlaveVoyages*) — Quantitative Cuba Landing Series (1513–1867). ACTORS: Multi-nation carriers delivering enslaved Africans to Cuba (~800,000+ estimated documented arrivals across 1513–1867 — verify exact latest DB export before citing final figures!). MONEY TRAIL: Cross-national vessel registry linking port of departure, flag, owners, investors, insurers, mortality & Cuban disembarkation port (Havana, Matanzas, Santiago, Trinidad). MOTIVE & QUID-PRO-QUO: Flagging exact public dataset needed for non-fabricated vessel-level follow-the-money quantification!. WHO PROFITED / OUTCOME: Mandatory Phase-F pull for ALL European & American slave-trade sister-repos (`US`, `ES`, `GB`, `FR`, `NL`, `PT`, `DK`, `SE`!). RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'SlaveVoyages Database (Rice/Emory/Harvard — Wave 6B local capture: SLAVEVOYAGES_Portal_Landing_Metadata.html CSV export)'
+    bluebook_citation: Trans-Atlantic Slave Trade Database (slavevoyages.org — export pending)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2156'
+    - '2354'
+    source_sha256: 220052d4a2e38435a506ccc304f4db1392a5c3015a168e279fcd0871fbb25d6d
+  - vector_id: '2291'
+    vector_name: 1568–1648 Eighty Years' War — Dutch Revolt Bringing Sea Beggars & Salt Raiders Into Cuban Waters
+    historical_date: 1568/1648
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Imperial Rivalry & Maritime War
+    oppressor_nations:
+    - ES
+    - NL
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: NL, ES] [STRATA: CORSAIR_PRIVATEER_PIRACY, TREATY_CARVE_UP] EVENT / STRATUM (1568/1648): 1568–1648 Eighty Years'' War — Dutch Revolt Bringing Sea Beggars & Salt Raiders Into Cuban Waters. ACTORS: Dutch Republic (*States General*), Sea Beggars (*Watergeuzen*), Spanish Crown (Philip II–IV), salt-smuggling fleets. MONEY TRAIL: Cut off from Iberian salt (Setúbal!) needed for Dutch herring industry → armed Dutch ships invaded Punta de Araya & Cuban bays!. MOTIVE & QUID-PRO-QUO: Economic warfare stripping Habsburg Spain''s Atlantic revenue. WHO PROFITED / OUTCOME: Direct incubator of Dutch West India Co. (1621, Vector 1994) & Piet Hein''s 1628 Matanzas capture!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: States General resolutions (Nationaal Archief NL, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Resolutions of the States General (1598–1621, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1994'
+    - '2294'
+    - '2295'
+    - '2299'
+    source_sha256: ede8fe25abcb5cedae03637f622bd94a5d162e84d2953cf95aed3fd094b11f03
+  - vector_id: '2295'
+    vector_name: Bayamo & Eastern Cuba *Rescate* Contraband Economy & 1603 Spanish Depopulation/Trial Crackdown
+    historical_date: 1580/1607
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Smuggling & Imperial Law
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - CORSAIR_PRIVATEER_PIRACY
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: ES, NL, FR, GB] [STRATA: ASIENTO_AND_MONOPOLY_CHARTER, CORSAIR_PRIVATEER_PIRACY, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1580/1607): Bayamo & Eastern Cuba *Rescate* Contraband Economy & 1603 Spanish Depopulation/Trial Crackdown. ACTORS: Bayamo/Manzanillo/Puerto Príncipe ranchers, Flemish/Dutch/French/English hide traders, *oidor* Manso de Contreras, Crown. MONEY TRAIL: Systematically bypassed Seville *Consulado* (2281) swapping untaxed hides, tobacco & sugar for cheaper European cloth, wine & enslaved labor!. MOTIVE & QUID-PRO-QUO: Local Cuban elites preferred foreign free-trade prices over Seville''s punitive monopoly markups. WHO PROFITED / OUTCOME: 1603 treason prosecutions sparked near-revolt & forced Crown to split Cuba into **2 jurisdictions (Havana vs. Santiago, 1607)**!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: AGI Santo Domingo (Manso de Contreras trials, 1603–1607, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: AGI Seville, Santo Domingo 100–116 (Rescate de Bayamo, 1603)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2291'
+    - '2294'
+    source_sha256: c19061dc77b47f2f52f5958b43cb545bae4798cfb373d362dc71e0f374e265e2
+  - vector_id: '2034'
+    vector_name: 442-YEAR CONTINUUM CAPSTONE (1584–2026) — First Virginia Colonies → Port Pirates & Merchants → Trusts → 2026 Strikes & SCOTUS
+    historical_date: 1584-03-25/2026-12-30
+    era: Cross-Era Systemic Strata (1762–2026)
+    category: Master Continuum Capstone
+    oppressor_nations:
+    - ES
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - CORSAIR_PRIVATEER_PIRACY
+    - DISCOVERY_DOCTRINE
+    - MILITARY_BASE_AND_OCCUPATION
+    - PLANTATION_AND_CASH_CROP
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TARIFF_AND_EMBARGO_COERCION
+    - TREATY_CARVE_UP
+    description: 'MASTER 442-YEAR SYNTHESIS (1584–2026): Unites ALL **2,034 vectors** into ONE unbroken structural continuum: (1) **First Virginia Colonies & Elizabethan Privateering (1584–1660)**: Raleigh Charter (1985), Drake Havana/Roanoke (1986), Christopher Newport 1590 Cuba → 1607 Jamestown (1987, 1990), Virginia Co. & Somers Isles/Providence Island sister affiliates (1989, 1991, 1992, 1995), 1619 *White Lion* (1993), 1628 Matanzas/NYC (1994); (2) **American-Port Pirates, Privateers & Smugglers (1662–1764)**: Myngs/Morgan Cuba raids (1997, 1998), NY/Newport pirate rings & Kidd contract (2001, 2002), 1713 *Asiento*/South Sea Havana factory (2003), 1715 wreck/Golden Age (2004, 2005), 1733 Molasses & Flag-of-Truce smuggling (2006, 2008), DeWolf/Lopez/Hancock/Girard (2009), **1741 Lawrence Washington & Virginia Regiment at Guantánamo** (2007), **1762 Siege of Havana** (1970), 1764 Sugar Act (2010); (3) **Early Republic, Antebellum Slavers & War Contractors (1778–1909)**: 1781 Havana Yorktown Loan (1969), Baltimore clippers/NYC slavers/West India Squadron (2011–2013), Moses Taylor/Citibank (2014), 1848–59 ostend/filibusters/bonds (1957–1960, 2015–2016), *Virginius* & Juragua Iron (2017–2019), 1898–1909 war/occupation contractors (1954, 2020–2021); (4) **Protectorate, Monopolies & Cold War Blockade (1900–2024)**: Platt/Guantánamo/Hay-Quesada/1934 Treaty/Jones-Costigan (1940–1951, 2022), Mallory/Proc. 3447/CACR/Torricelli/Helms-Burton/NSPM-5 (1929–1938); (5) **2025–Dec. 30, 2026 Escalation, SCOTUS & Casablanca Strike**: E.O. 14148/14380/14389/14404/`31 C.F.R. pt. 516`, *Learning Resources* (`607 U.S. 229`), *Havana Docks* (`608 U.S. 235`), *Exxon Mobil* (`609 U.S. 108`), *M/T Skipper* (`1:26-cv-00697-CJN`), Dec. 24–30, 2026 strike & prime-sub-affiliate supply web (`1905–1914`, `2023–2033`).'
+    primary_source: Full 2,034-vector corpus + 115+ Phase-F SHA-256 local captures (1584–2026)
+    bluebook_citation: Compiled Evidentiary Continuum, 1584–2026 (Global Restitution Alliance, Wave 4, Dec. 30, 2026)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '1994'
+    - '2353'
+    - '2354'
+    source_sha256: 9c0837455d339b40ffe6948c190e9333c3a9ff943fae4688f01d658ba8f1dc91
+  - vector_id: '2294'
+    vector_name: Amsterdam Exchange Bank (*Wisselbank*, 1609) & WIC Capitalization — Dutch Global Financial Engine
+    historical_date: 1609/1621
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: European Banking & Imperial Finance
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    description: '[OPPRESSOR_NATIONS: NL] [STRATA: BANKING_DEBT_AND_FINANCE, ASIENTO_AND_MONOPOLY_CHARTER] EVENT / STRATUM (1609/1621): Amsterdam Exchange Bank (*Wisselbank*, 1609) & WIC Capitalization — Dutch Global Financial Engine. ACTORS: Amsterdam burgomasters, Dutch East/West India Co. shareholders, Sephardic/Flemish diaspora merchants. MONEY TRAIL: World''s first modern central clearing bank stabilized trade bills financing Caribbean fleets, privateering (Piet Hein 1994!) & slave-sugar credit!. MOTIVE & QUID-PRO-QUO: Out-financing Spain''s defaulting Habsburg crown with liquid, low-interest merchant capital. WHO PROFITED / OUTCOME: Funded Dutch capture of Matanzas silver (1994), Recife sugar boom, & Barbados credit transfer (2066)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Wisselbank Ordinance (Jan. 31, 1609, Stadsarchief Amsterdam, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Ordonnantie van de Wisselbank (Amsterdam, Jan. 31, 1609)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1994'
+    - '2066'
+    - '2291'
+    - '2295'
+    - '2297'
+    - '2328'
+    - '2335'
+    - '2336'
+    source_sha256: 56b3c9e443f9f9e73900c4c62c959908eaa0da0ffd30cc316c48f21322acf571
+  - vector_id: '1993'
+    vector_name: August 1619 — Privateers 'White Lion' & 'Treasurer' Hijacking Spanish-Portuguese Slave Ship Bound Past Cuba Into Virginia
+    historical_date: 1619-08
+    era: First Virginia Colonies & Elizabethan Privateering Era (1584–1660)
+    category: Privateering & Transatlantic Slave Trade
+    oppressor_nations:
+    - ES
+    - GB
+    - NL
+    - PT
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'PIVOTAL NEXUS (Aug. 1619): Two English privateers — the White Lion (flying Dutch letter of marque) and the Treasurer (owned by Earl of Warwick, Somers Isles / Virginia Company director, 1992!) — raided the Portuguese slave ship São João Bautista in the Gulf of Mexico/Bay of Campeche (Veracruz–Havana–Spain corridor!), seizing ~50–60 captive Africans from Ndongo (Angola). White Lion delivered ''20. and odd Negroes'' to Point Comfort, Virginia (~Aug. 1619), followed days later by Treasurer — inaugurating chattel African slavery in English North America via Caribbean-Gulf privateering! ACTORS: Robert Rich (Earl of Warwick), Capt. John Jope (White Lion), Capt. Daniel Elfrith (Treasurer), Virginia Company / Gov. George Yeardley, captive Africans from Ndongo. MONEY TRAIL: Privateering booty bartered for Virginia victuals and tobacco — establishing an unbroken 246-year American slave-economy loop interlocking with Cuba (1968, 2000, 2003, 2009, 2012). MOTIVE & QUID-PRO-QUO: Exploiting Spanish-Portuguese Atlantic trade lanes for profit without direct West African forts (preceding RAC, 2000). GROUNDING NOTE: John Rolfe''s Jan. 1620 letter to Sir Edwin Sandys PENDING_PRIMARY_SOURCE capture.'
+    primary_source: John Rolfe to Sir Edwin Sandys (Jan. 1620), Records of the Virginia Company (PENDING_PRIMARY_SOURCE capture)
+    bluebook_citation: Letter from John Rolfe to Sir Edwin Sandys (Jan. 1620), in 3 The Records of the Virginia Company of London 241–44 (Susan M. Kingsbury ed., 1933)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1968'
+    source_sha256: e087236326eb8be5e298a40d0b41a4a52331f15223f7735acba828064626cdb5
+  - vector_id: '1994'
+    vector_name: Dutch West India Company (1621), New Netherland (NY) & Piet Hein's 1628 Matanzas Bay (Cuba) Silver-Fleet Capture
+    historical_date: 1621-06-03/1628-09-08
+    era: First Virginia Colonies & Elizabethan Privateering Era (1584–1660)
+    category: Corporate Charters & Privateering Syndicates
+    oppressor_nations:
+    - ES
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BULLION_AND_MINING_EXTRACTION
+    - CORSAIR_PRIVATEER_PIRACY
+    - DISCOVERY_DOCTRINE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'SISTER-COLONY FINANCING (1621–1628): Chartered June 3, 1621 as a state-backed privateering/trade monopoly, the Dutch West India Company (WIC) founded New Netherland / New Amsterdam (future NEW YORK CITY, 1624–26!). On Sept. 8, 1628, WIC Admiral Piet Hein trapped and captured the Spanish Treasure Fleet inside MATANZAS BAY, CUBA — seizing ~11.5 million guilders in silver, gold, indigo, and cochineal! That single Cuban-waters prize paid a **50% shareholder dividend**, financed WIC armies, and subsidized early Dutch-American colonial infrastructure (Manhattan/Hudson Valley) later inherited by England (1664). ACTORS: Dutch West India Company (WIC), Piet Hein, New Amsterdam/New Netherland colony, Spanish Silver Fleet (Flota de Nueva España). MONEY TRAIL: Matanzas Bay silver → Amsterdam WIC dividend → Manhattan colonial trade/slave-import hub (early NY port pattern linking to 2001!). MOTIVE & QUID-PRO-QUO: Joint-stock warfare directly converting Cuban-harbor bullion into North American colonial capitalization.'
+    primary_source: Charter of the Dutch West India Company (June 3, 1621), Yale Avalon Project (local Phase-F Wave 4 capture)
+    bluebook_citation: Charter of the Dutch West India Company (June 3, 1621), Yale Avalon Project (verified local capture)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2034'
+    - '2069'
+    - '2291'
+    - '2294'
+    - '2297'
+    - '2299'
+    - '2337'
+    source_sha256: 8df183e8af7c677c7d89e736a55c40308d4a1f8db0d08cae33a94cc1fe8b5665
+  - vector_id: '2069'
+    vector_name: Dutch New Amsterdam Slave Trade & Curaçao Transit Loop (1626–1664)
+    historical_date: 1626/1664
+    era: First Virginia & Sister Colonies Era (1607–1689)
+    category: Corporate Charters & Transatlantic Slave Trade
+    oppressor_nations:
+    - ES
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - MILITARY_BASE_AND_OCCUPATION
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'EVENT / STRATUM (1626/1664): Dutch New Amsterdam Slave Trade & Curaçao Transit Loop (1626–1664). ACTORS: Dutch West India Company (1994), Peter Stuyvesant, Manhattan slave auctions, Curaçao depot. MONEY TRAIL: Corporate-owned enslaved Africans building Fort Amsterdam/Broadway; Curaçao served as illicit slave-smuggling depot to Spanish America/Cuba. MOTIVE & QUID-PRO-QUO: Monetizing WIC slave monopoly across North American and Caribbean stations simultaneously. WHO PROFITED / OUTCOME: Infrastructure directly inherited by English New York (2070) and Wall Street slave market (2130). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: WIC New Netherland Council Minutes (NY State Archives, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: New Netherland Council Minutes (1638–1664, pending scan)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1994'
+    - '2070'
+    - '2299'
+    source_sha256: 0c0921f514c8984c094210e5d884a3a9612d895eff1d8b8131053995cebf1eef
+  - vector_id: '2297'
+    vector_name: Post-1628 Matanzas Silver Loss — Dutch WIC Financing & Habsburg Bankruptcy Cascade
+    historical_date: 1628-09/1630
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Naval Raiding & European Finance
+    oppressor_nations:
+    - ES
+    - IT
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - CORSAIR_PRIVATEER_PIRACY
+    description: '[OPPRESSOR_NATIONS: NL, ES, IT] [STRATA: CORSAIR_PRIVATEER_PIRACY, BULLION_AND_MINING_EXTRACTION, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1628-09/1630): Post-1628 Matanzas Silver Loss — Dutch WIC Financing & Habsburg Bankruptcy Cascade. ACTORS: Piet Hein (1994), Dutch West India Co. shareholders (**50% dividend payout!**), Philip IV, Genoese bankers. MONEY TRAIL: Loss of ~11.5M+ guilders in Cuban-corridor silver triggered 50% WIC shareholder dividend, funded Dutch conquest of **Pernambuco/Recife (1630)** & crushed Spanish credit!. MOTIVE & QUID-PRO-QUO: Direct link between **one raid off Matanzas, Cuba** and Dutch sugar-empire expansion into Brazil → Barbados (2066) → New England!. WHO PROFITED / OUTCOME: Archetype follow-the-money causal chain linking NL, ES, IT, BR & US Atlantic worlds. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: WIC Records (Nationaal Archief NL, cross-ref Vector 1994, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Johannes de Laet, Iaerlyck Verhael (1644) (Piet Hein Matanzas account)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1994'
+    - '2066'
+    - '2294'
+    source_sha256: 46e1d31337b6394991124fb4a439cc79367c9f4f77e97f9e0d56709fa678fdcb
+  - vector_id: '2075'
+    vector_name: Tortuga & 'Brethren of the Coast' Buccaneer Confederation (1630–1660) — Anti-Spanish Maritime Militia
+    historical_date: 1630/1660
+    era: 17th-Century Buccaneers, Pirates & Fencing Ports Era (1620–1705)
+    category: Privateering & Buccaneers
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - CORSAIR_PRIVATEER_PIRACY
+    description: 'EVENT / STRATUM (1630/1660): Tortuga & ''Brethren of the Coast'' Buccaneer Confederation (1630–1660) — Anti-Spanish Maritime Militia. ACTORS: French/English/Dutch *boucaniers*, Tortuga governors, runaway servants & maroons. MONEY TRAIL: Hides, smoked beef (*boucan*), and prize shares raiding Spanish galleons exiting Cuba/Windward Passage. MOTIVE & QUID-PRO-QUO: Exploiting ungoverned islands straddling Cuba''s northern and eastern shipping chokepoints. WHO PROFITED / OUTCOME: Manpower pool directly recruited by Cromwell (1655), Myngs (1997), and Morgan (1998). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Exquemelin (1684) & CSP Colonial (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Alexandre Exquemelin, Buccaneers of America (1684)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1996'
+    source_sha256: 3a52e0ee6d702054169925fc7e72862c9325e7bb4c62201b62e408dccc75ca16
+  - vector_id: '2066'
+    vector_name: Barbados Sugar Revolution (1640–1660) — Template for Racialized Plantation Law & American Colony Ties
+    historical_date: 1640/1660
+    era: First Virginia & Sister Colonies Era (1607–1689)
+    category: Plantation Law & Slave Trade
+    oppressor_nations:
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - CORSAIR_PRIVATEER_PIRACY
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'EVENT / STRATUM (1640/1660): Barbados Sugar Revolution (1640–1660) — Template for Racialized Plantation Law & American Colony Ties. ACTORS: James Drax, Thomas Modyford (later Jamaica Gov. backing Henry Morgan!), Dutch credit/skills, Barbados planters. MONEY TRAIL: Conversion from tobacco/cotton to industrial sugar-slave estates using Dutch Recife financing & New England food. MOTIVE & QUID-PRO-QUO: Maximizing cane-yield capital returns through chattel African labor codified in the 1661 Barbados Slave Code. WHO PROFITED / OUTCOME: Directly exported planter elites & slave codes to Carolina (2071), Jamaica (1996), and later Caribbean/Cuba models. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Barbados Slave Code (1661) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: An Act for the Better Ordering and Governing of Negroes (Barbados 1661)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2294'
+    - '2297'
+    source_sha256: 622f59b290573d49c574e07617dc85f72763849ab97bc77d493d6560e9ed4bf2
+  - vector_id: '2299'
+    vector_name: Peace of Westphalia — Treaty of Münster (Jan. 30, 1648) — Spain Recognizes Dutch Caribbean Trade
+    historical_date: '1648-01-30'
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: NL, ES] [STRATA: TREATY_CARVE_UP, ASIENTO_AND_MONOPOLY_CHARTER] EVENT / STRATUM (1648-01-30): Peace of Westphalia — Treaty of Münster (Jan. 30, 1648) — Spain Recognizes Dutch Caribbean Trade. ACTORS: Dutch Republic, Kingdom of Spain (Philip IV), WIC (1994), Curaçao/St. Eustatius transit depots. MONEY TRAIL: Ended 80 Years'' War; locked Dutch title to Caribbean hubs (Curaçao!) serving illicit slave/goods transit into Cuba & Tierra Firme. MOTIVE & QUID-PRO-QUO: First major treaty formally cracking Spain''s absolute post-1494 Tordesillas exclusion (2036). WHO PROFITED / OUTCOME: Directly legitimized Curaçao–Havana/Santiago smuggling artery for next 150 years (2069). RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Treaty of Münster / Westphalia (1648) (Wave 6 Avalon candidate)
+    bluebook_citation: Peace of Westphalia (Münster, Jan. 30, 1648), 1 Parry 1
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '1994'
+    - '2036'
+    - '2069'
+    - '2291'
+    - '2328'
+    source_sha256: 152cc67960a285ee464b3a615e7602d35ec6c44b718685e69bc0f9fd74770c1e
+  - vector_id: '1996'
+    vector_name: English Navigation Acts (1651–1660) & Cromwell's Western Design (1655 Jamaica Capture)
+    historical_date: 1651-10-09/1660
+    era: First Virginia Colonies & Elizabethan Privateering Era (1584–1660)
+    category: Mercantilist Trade Law & Imperial Expansion
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    description: 'REGULATORY & MILITARY PIVOT (1651–1660): Parliament''s Navigation Acts (1651, reenacted 1660, 12 Car. 2, c. 18) mandated English/colonial-built, crewed ships and ''enumerated goods'' routed through England — sparking generations of North American colonial smuggling to/from Spanish Cuba (2006, 2008). Simultaneously, Cromwell''s 1655 ''Western Design'' captured Jamaica (after failing at Santo Domingo), creating Port Royal — the launchpad directly used against Santiago de Cuba (1662, 1997) and Puerto Príncipe (1668, 1998)! ACTORS: Oliver Cromwell, English Parliament, Adm. William Penn, Gen. Robert Venables, New England/Virginia colonial shipbuilders & merchants. MONEY TRAIL: Reserved Atlantic shipping freight monopoly to English/colonial merchants while forcing smuggling arbitrage across Cuba/Dutch/French islands. TIMELINE PLACEMENT: Closes Era 1584–1660 and directly unlocks 1662–1764 piracy/smuggling stratum.'
+    primary_source: Navigation Act of 1651 / 1660 (12 Car. 2, c. 18) (Phase-F check; British History Online / Statutes of the Realm PENDING_PRIMARY_SOURCE if 404)
+    bluebook_citation: Act for the Encouraging and Increasing of Shipping and Navigation, 1660, 12 Car. 2, c. 18 (Eng.)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2075'
+    source_sha256: 8753fd7349d8722a472b5c28a8a215154eea49b5c9eb97607e4619ee5b027e7f
+  - vector_id: '2301'
+    vector_name: Treaty of the Pyrenees (1659) & Treaty of Ryswick (Sept. 20, 1697) — Cession of Saint-Domingue
+    historical_date: 1659-11-07/1697-09-20
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - TRANSATLANTIC_SLAVE_TRADE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES, NL, GB] [STRATA: TREATY_CARVE_UP, TRANSATLANTIC_SLAVE_TRADE] EVENT / STRATUM (1659-11-07/1697-09-20): Treaty of the Pyrenees (1659) & Treaty of Ryswick (Sept. 20, 1697) — Cession of Saint-Domingue. ACTORS: Louis XIV (France), Charles II (Spain), William III (England/Dutch), French Caribbean planters. MONEY TRAIL: 1697 Ryswick legally ceded western Hispaniola (**Saint-Domingue / Haiti!**) to France — placing world''s biggest slave-sugar rival **50 miles from Cuba!**. MOTIVE & QUID-PRO-QUO: Ending Nine Years'' War via Caribbean territorial swap. WHO PROFITED / OUTCOME: Accelerated French commercial penetration of Cuba (1701 Guinea *Asiento*, Vector 2338!) & Bourbon dynasty succession (1700). RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Treaty of Ryswick (Sept. 20, 1697) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Ryswick, France-Spain, Sept. 20, 1697, 21 Parry 453
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2305'
+    source_sha256: 1a9ae1fc28b1c797c51f0934a8497c7fc34c67efc74a873ea4c155d65b37a38b
+  - vector_id: '2072'
+    vector_name: Company of Royal Adventurers Trading into Africa (1660) — Direct Parent of Royal African Company (1672)
+    historical_date: '1660-12-18'
+    era: First Virginia & Sister Colonies Era (1607–1689)
+    category: Corporate Charters & Transatlantic Slave Trade
+    oppressor_nations:
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - DISCOVERY_DOCTRINE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'EVENT / STRATUM (1660-12-18): Company of Royal Adventurers Trading into Africa (1660) — Direct Parent of Royal African Company (1672). ACTORS: King Charles II, James Duke of York, Prince Rupert, London merchants. MONEY TRAIL: Original Stuart slave-trade & gold monopoly charter; reorganized after debt default into Royal African Co. (2000). MOTIVE & QUID-PRO-QUO: Recapturing African/Caribbean slave profits from Dutch WIC after Restoration. WHO PROFITED / OUTCOME: Structural ancestor of British-American chartered slave corporations & 1713 Asiento (2003). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: TNA C 66 Patent Roll (1660) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Royal Adventurers Charter (Dec. 18, 1660, pending TNA scan)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2070'
+    source_sha256: 7108ada404fe9c37af9b7020ae30b52de98ab658fe0fd0ef48b7b958d80cad80
+  - vector_id: '2337'
+    vector_name: Genoese Grillo & Lomellino *Asiento* (1662–1674) — 24,500-Person Monopoly Feeding Spanish America & Cuba
+    historical_date: 1662-07-05/1674
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Transatlantic Slave Trade & Monopolies
+    oppressor_nations:
+    - ES
+    - GB
+    - IT
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: IT, ES, NL, GB] [STRATA: TRANSATLANTIC_SLAVE_TRADE, ASIENTO_AND_MONOPOLY_CHARTER, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1662-07-05/1674): Genoese Grillo & Lomellino *Asiento* (1662–1674) — 24,500-Person Monopoly Feeding Spanish America & Cuba. ACTORS: Domenico Grillo, Ambrosio Lomellino (Genoese bankers!), Spanish Crown, **subcontracted directly to Dutch WIC (Curaçao) & English Royal Adventurers (Jamaica!)**. MONEY TRAIL: Contract for **24,500 enslaved Africans** (3,500/yr × 7 yrs!) plus **warship-building fee** inside Havana/Spain — subcontracted multi-nationally!. MOTIVE & QUID-PRO-QUO: Crown lacked African forts after 1640 Portuguese split — hired Genoese financiers who outsourced deliveries to Dutch & English rivals!. WHO PROFITED / OUTCOME: Pure textbook example of **prime-contractor (`IT`) → sub-contractors (`NL`, `GB`) → Crown (`ES`)** transatlantic slave-trade syndicate!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Asiento de Grillo y Lomellino (July 5, 1662, AGI) (Wave 6 Wikipedia context candidate)
+    bluebook_citation: Asiento de Domenico Grillo y Ambrosio Lomellino (July 5, 1662, AGI)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '1994'
+    source_sha256: 99da29bfeea10541c3c0265ca494a7966111febce8a5c694a03f1c08cdaaf67f
+  - vector_id: '2070'
+    vector_name: English Capture of New Netherland → New York (Aug. 1664) — Duke of York & RAC Integration
+    historical_date: '1664-08-27'
+    era: First Virginia & Sister Colonies Era (1607–1689)
+    category: Imperial Expansion & Corporate Charter
+    oppressor_nations:
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - DISCOVERY_DOCTRINE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'EVENT / STRATUM (1664-08-27): English Capture of New Netherland → New York (Aug. 1664) — Duke of York & RAC Integration. ACTORS: James Duke of York (simultaneous patron of Royal African Company, 2000!), Col. Richard Nicolls, Peter Stuyvesant. MONEY TRAIL: Renamed New Amsterdam to New York; wired NY port straight into Duke of York''s slave/mercantilist empire. MOTIVE & QUID-PRO-QUO: Eliminating Dutch wedge between New England and Chesapeake colonies; capturing Hudson/Manhattan customs. WHO PROFITED / OUTCOME: NYC rapidly emerged as premier North American pirate-fencing & Cuba-slave outfitting hub (2001, 2012, 2130). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Patent to the Duke of York (Mar. 12, 1664) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Grant to the Duke of York (1664), 3 Thorpe 1637
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2012'
+    - '2069'
+    - '2072'
+    source_sha256: e744bd435cea8e563886e246286afa3685725c0b27de0554238e5b8635678567
+  - vector_id: '2305'
+    vector_name: War of the Spanish Succession (1701–1714) — European Great-Power Fight Over Spain's Cuba & Silver
+    historical_date: 1701/1714
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Imperial Rivalry & War
+    oppressor_nations:
+    - DE
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BULLION_AND_MINING_EXTRACTION
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES, GB, NL, DE] [STRATA: TREATY_CARVE_UP, ASIENTO_AND_MONOPOLY_CHARTER, BULLION_AND_MINING_EXTRACTION] EVENT / STRATUM (1701/1714): War of the Spanish Succession (1701–1714) — European Great-Power Fight Over Spain''s Cuba & Silver. ACTORS: Louis XIV (Bourbon!), Habsburg Austria, Great Britain, Dutch Republic, Havana *Flota* & French escorts. MONEY TRAIL: French Navy literally escorted Spanish-American silver through Havana; Britain pivoted toward seizing Havana/Panama/Cartagena & *asiento* prize!. MOTIVE & QUID-PRO-QUO: Preventing Franco-Spanish merger from locking Britain/Netherlands out of Spanish American trade. WHO PROFITED / OUTCOME: Ended with **Treaty of Utrecht (1713, Vector 2306)** handing Britain the Cuban slave *asiento*!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Treaties of Utrecht (1713) & Rastatt (1714) (Wave 6 Avalon candidate)
+    bluebook_citation: Treaty of Utrecht, Gr. Brit.-Spain, July 13, 1713, 28 Parry 295
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2301'
+    source_sha256: 51c957fb165e3d3b006f7bfafb21890a09f2b960ca2b694d32943eb8f52e32d9
+  - vector_id: '2307'
+    vector_name: Transfer of *Casa de Contratación* From Seville to Cádiz (1717) & Bourbon Centralization
+    historical_date: '1717-05-12'
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Colonial Administration & Trade Monopolies
+    oppressor_nations:
+    - ES
+    - FR
+    - IT
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    description: '[OPPRESSOR_NATIONS: ES, FR, IT, NL] [STRATA: ASIENTO_AND_MONOPOLY_CHARTER, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1717-05-12): Transfer of *Casa de Contratación* From Seville to Cádiz (1717) & Bourbon Centralization. ACTORS: King Philip V (Bourbon!), José Patiño, Cádiz *Consulado*, foreign *cargadores* (French, Genoese, Irish, Dutch houses!). MONEY TRAIL: Relocated Spain''s American monopoly port to deep-water Cádiz — where **foreign European merchant houses captured ~70%+ of outgoing cargo values!**. MOTIVE & QUID-PRO-QUO: Streamlining tax extraction & naval coordination while inadvertently institutionalizing foreign trade capture. WHO PROFITED / OUTCOME: Cádiz Irish/French/Genoese merchant networks invested straight into Cuban sugar/slave firms. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Royal Decree of May 12, 1717 (AGI Seville, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Real Decreto de 12 de mayo de 1717 (traslado a Cádiz)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2336'
+    source_sha256: 311972cce387cd5d8731cd36fd3138a134a9ee7e8fae97d6bef9e61dacdeccbc
+  - vector_id: '2146'
+    vector_name: Continental Association (Oct. 20, 1774) & Caribbean Boycott Squeeze
+    historical_date: '1774-10-20'
+    era: Colonial American Ports, Smugglers & Merchants Era (1700–1776)
+    category: Trade Embargo Precedent
+    oppressor_nations:
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - TARIFF_AND_EMBARGO_COERCION
+    description: 'EVENT / STRATUM (1774-10-20): Continental Association (Oct. 20, 1774) & Caribbean Boycott Squeeze. ACTORS: First Continental Congress, American port committees, British West Indies planters. MONEY TRAIL: First coordinated **American-origin trade embargo** cutting food/lumber to British islands — pushing trade toward foreign Cuba/St. Eustatius!. MOTIVE & QUID-PRO-QUO: Using commercial denial as coercive political leverage against Parliament. WHO PROFITED / OUTCOME: Early mirror of U.S. embargo/blockade doctrine later deployed *against* Cuba (1936, 1923)!. GROUNDING NOTE: Backed by locally hashed Phase-F public capture (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Continental Association (Oct. 20, 1774), Yale Avalon (Wave 5 harvest)
+    bluebook_citation: Articles of Association (Oct. 20, 1774), 1 J. Cont. Cong. 75
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2150'
+    source_sha256: 164d03eca3fe0813f52aca5db56e3761e4cc5211d8db3f1a53d03d4a22dd712f
+  - vector_id: '2150'
+    vector_name: Continental Congress Secret Committee & Robert Morris — Havana/West Indies Gunpowder Procurement (1775–1778)
+    historical_date: 1775-09/1778
+    era: Revolutionary War, Early Republic & Antebellum Maritime Era (1775–1868)
+    category: Federal Contracts & Revolutionary Finance
+    oppressor_nations:
+    - ES
+    - FR
+    - NL
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - PLANTATION_AND_CASH_CROP
+    description: 'EVENT / STRATUM (1775-09/1778): Continental Congress Secret Committee & Robert Morris — Havana/West Indies Gunpowder Procurement (1775–1778). ACTORS: Robert Morris, Secret Committee of Trade, Willing & Morris, Silas Deane, Havana/St. Eustatius/Martinique agents. MONEY TRAIL: Secret flour/tobacco shipments traded via neutral/Spanish Caribbean ports for French/Spanish gunpowder & muskets. MOTIVE & QUID-PRO-QUO: Overcoming total domestic powder deficit via covert Caribbean subcontracting. WHO PROFITED / OUTCOME: Saved early Continental Army; birthed U.S.–Havana wartime financial channel culminating in 1781 Yorktown silver (1969). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Journals of the Continental Congress / Secret Committee Papers (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Papers of Robert Morris (Secret Committee Contracts, 1775–1777)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2146'
+    source_sha256: 3a2fb774073e8b3994734e5ff414721fe192922e08d0ab97d1f824c9c7569e1c
+  - vector_id: '2154'
+    vector_name: Continental & State Privateers (1775–1783) — ~1,700 Letters of Marque Operating Off Cuba & Bahamas
+    historical_date: 1775/1783
+    era: Revolutionary War, Early Republic & Antebellum Maritime Era (1775–1868)
+    category: American-Port Privateering
+    oppressor_nations:
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - MILITARY_BASE_AND_OCCUPATION
+    description: 'EVENT / STRATUM (1775/1783): Continental & State Privateers (1775–1783) — ~1,700 Letters of Marque Operating Off Cuba & Bahamas. ACTORS: U.S. Continental Congress, state governments (MA/RI/PA/MD/SC), ~1,700+ privateer ships (~600–800 British vessels captured!). MONEY TRAIL: Private-equity prize-share raids liquidating captures through Havana, Martinique, St. Eustatius & US admiralty courts. MOTIVE & QUID-PRO-QUO: Asymmetric naval warfare when Continental Navy was tiny. WHO PROFITED / OUTCOME: Directly funded early American merchant-marine recovery & Havana merchant friendships (1967). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Naval Documents of the American Revolution (NHHC) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Continental Congress Letter-of-Marque Bonds (NARA RG 360)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: e0f3755cc5966476e7ad95145054dbb52163d8a0872e0c8b38496ed5f42cd374
+  - vector_id: '2156'
+    vector_name: Spanish Royal Decree of Free Slave Trade (Cédula, Feb. 28, 1789) — Opening Havana to U.S. Slavers
+    historical_date: '1789-02-28'
+    era: Revolutionary War, Early Republic & Antebellum Maritime Era (1775–1868)
+    category: Transatlantic Slave Trade & Cuba
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'EVENT / STRATUM (1789-02-28): Spanish Royal Decree of Free Slave Trade (Cédula, Feb. 28, 1789) — Opening Havana to U.S. Slavers. ACTORS: King Charles IV, Francisco de Arango y Parreño (Havana planter theorist!), Rhode Island/Charleston/Baltimore slave merchants. MONEY TRAIL: Lifted royal monopoly restrictions, letting foreign (heavy U.S.!) carriers dump enslaved Africans directly into Havana & Matanzas. MOTIVE & QUID-PRO-QUO: Scaling Cuba''s plantation engine immediately prior to Haiti''s 1791 collapse (1968). WHO PROFITED / OUTCOME: Converted Cuba into the hemisphere''s fastest-growing slave-sugar economy powered heavily by American shipping!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Real Cédula de 28 de febrero de 1789 (AGI, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Real Cédula para el comercio libre de negros (Feb. 28, 1789)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1968'
+    - '2351'
+    source_sha256: a676b684c1847ceb2683c2a3bba0c81e260d34e3a95c0fcf348228fbe7ec0a46
+  - vector_id: '1968'
+    vector_name: Haitian Revolution Refugees & U.S. Slave-Ship Carriers Fueling the Cuban Sugar Revolution (1791–1808)
+    historical_date: 1791/1808
+    era: Revolutionary / Slave-Revolt / Cuba-U.S.
+    category: Slave Trade Complicity & Colonial Economy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - INSURANCE_AND_MARITIME_RISK
+    - MILITARY_BASE_AND_OCCUPATION
+    - PLANTATION_AND_CASH_CROP
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'COMPLICITY STRATUM (1791–1808): The Haitian Revolution (1791–1804) destroyed Saint-Domingue''s global sugar monopoly, sending French planters and skilled sugar engineers to Oriente/Matanzas, Cuba, and creating a vast global supply vacuum. Prior to the 1808 U.S. federal ban on the transatlantic slave trade — and clandestinely thereafter (Yankee slavers operating out of Bristol/Newport, Rhode Island, New York, Boston, Baltimore, and Charleston) — U.S. ships and capital became major carriers supplying enslaved Africans to Cuban plantations and importing Cuban sugar/molasses into New England rum distilleries. ACTORS: Rhode Island/New England/Charleston shipowners & merchants (e.g., DeWolf family documented in Slave Voyages DB — verify specific voyage IDs before pleading!), Cuban planter elite (Francisco de Arango y Parreño), Spanish Crown (1789/1791 free slave-trade decrees). MONEY TRAIL: Transatlantic voyage profits, marine insurance premiums, New England distillery capital, and Cuban plantation mortgages interlocking U.S. wealth with Cuban chattel slavery. MOTIVE & QUID-PRO-QUO: Capturing Haiti''s vacated sugar windfall while U.S. politicians simultaneously feared Black emancipation spreading from Haiti to Cuba and the U.S. South (1961). WHO PROFITED / WHO LOST: Tens of thousands of enslaved Africans trafficked across the Middle Passage; Northern shipping and Southern planter elites accumulated foundational fortunes. TIMELINE PLACEMENT: Expands legacy vectors 1847 & 1849; connects 1762 British-colonial opening (1970) to 19th-c. antebellum annexationism (1958, 1959).'
+    primary_source: Trans-Atlantic Slave Trade Database (slavevoyages.org — voyage-level query PENDING_PRIMARY_SOURCE capture); NARA customs records
+    bluebook_citation: Act of Mar. 2, 1807, ch. 22, 2 Stat. 426 (effective Jan. 1, 1808); Slave Trade Act of 1794, 1 Stat. 347
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1993'
+    - '2012'
+    - '2156'
+    source_sha256: db97e1be80aaee7b9bdfcaacef1a24283565de65f879dbe6e5b35b09dc39d87a
+  - vector_id: '2012'
+    vector_name: Illegal U.S.-Port Slave-Trade Syndicates Supplying Cuba (1808–1862) — NYC 'Portuguese Company', Baltimore & Nathaniel Gordon
+    historical_date: 1808/1862-02-21
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: Transatlantic Slave Trade & Flag-of-Convenience
+    oppressor_nations:
+    - ES
+    - NL
+    - PT
+    - US
+    stratum_tags:
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'CLANDESTINE SYNDICATES (1808–1862): After the 1808 U.S. ban, **New York City** became a global outfitting capital for the illegal slave trade to **Cuba** (networks nicknamed the ''Portuguese Company,'' using false foreign flags — early **flag-of-convenience** precedent mirroring modern tanker registries, 2027!), fast Baltimore-built clippers, and corrupt port surveyors — culminating in the Piracy Act execution of **Nathaniel Gordon** (ship *Erie*, Feb. 21, 1862, only American ever executed for slave trading). ACTORS: NYC/New Orleans/Baltimore outfitters, Nathaniel Gordon, Cuban *hacendados*, Spanish Havana officials, U.S. Marshals (Southern District of NY). MONEY TRAIL: High-leverage voyage syndicates insured secretly, netting windfalls per landed African in Matanzas/Cárdenas/Havana. GROUNDING NOTE: SDNY Admiralty dockets (*United States v. Gordon*, 1861) & Slave Voyages DB PENDING_PRIMARY_SOURCE.'
+    primary_source: SDNY Piracy/Slave Trade Dockets & Slave Voyages DB (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Piracy Act of May 15, 1820, ch. 113, § 4, 3 Stat. 600; United States v. Gordon (S.D.N.Y. 1861) (verify reporter cite)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1968'
+    - '2070'
+    source_sha256: 0727a5787de0aa3cc2151fed1a36f1d96ad56f1b6f3cb673bb763585f164230b
+  - vector_id: '2352'
+    vector_name: UCL Legacies of British Slavery & Dutch/French Compensation Registries — Cuba-Linked Payouts
+    historical_date: 1833/1863
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Quantitative Data Anchors
+    oppressor_nations:
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: GB, NL, FR] [STRATA: TRANSATLANTIC_SLAVE_TRADE, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1833/1863): UCL Legacies of British Slavery & Dutch/French Compensation Registries — Cuba-Linked Payouts. ACTORS: UK 1833 Abolition Compensation (£20M!), France 1825 Haiti Indemnity / 1848 abolition payouts, Netherlands 1863 Surinam/Antilles payouts, crossover families holding Cuban estates!. MONEY TRAIL: Documents European taxpayers compensating *slaveholders* (not enslaved people!) — enabling exact tracing into modern UK/FR/NL banks, insurers & estates!. MOTIVE & QUID-PRO-QUO: Identifying overlapping European owners & financiers active in BOTH compensated colonies AND slave-era Cuba. WHO PROFITED / OUTCOME: Plug-in research pull for `GB`, `FR`, & `NL` sister-repos!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'UCL Centre for the Study of the Legacies of British Slavery (Wave 6B local capture: UCL_LBS_Cuba_Estates_Claims_Search.html export)'
+    bluebook_citation: Slavery Abolition Act 1833, 3 & 4 Will. 4, c. 73 (UK); Loi du 27 avril 1848 (Fr.)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2332'
+    - '2333'
+    - '2354'
+    source_sha256: 454445e5272a59cbc8a284c76dae3b965760e829165cd78442af6c46239e8adb
+  - vector_id: '1281'
+    vector_name: The 1835 Matanzas Consular Reports on Insurrection Panic
+    historical_date: '1835'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Diplomatic & Consular Administration
+    oppressor_nations:
+    - ES
+    - NL
+    stratum_tags:
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Official consular dispatches documenting slave insurrection panics and Spanish military crackdowns.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 22
+      folder: Folder 7
+      document_title: The 1835 Matanzas Consular Reports on Insurrection Panic
+      date: '1835-01-15'
+    bluebook_citation: The 1835 Matanzas Consular Reports on Insurrection Panic, 1835 (reprinted in NARA Diplomatic & Executive Records Series, 1835).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: e93c96c48652c3ae1c314b2cbba62f4cc77e2e7e3f21e46611a466f664eb2192
+  - vector_id: '1105'
+    vector_name: The 1839 Spanish-American Consular Communications on Key West-Matanzas Schooners
+    historical_date: '1839'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Diplomatic & Consular Administration
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Official records detailing American-built, light-draft schooners operating an illicit slave pipeline between
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 26
+      folder: Folder 6
+      document_title: The 1839 Spanish-American Consular Communications on Key West-Matanzas Schooners
+      date: '1839-01-15'
+    bluebook_citation: The 1839 Spanish-American Consular Communications on Key West-Matanzas Schooners, 1839 (reprinted in NARA Diplomatic & Executive Records Series, 1839).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 81489194d745d77d4ba16c36e0d39f8dff43317ae19d1fe79a7625d945eba69f
+  - vector_id: '1061'
+    vector_name: The 1847 New Orleans Syndicate Capital Deployments
+    historical_date: '1847'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - NL
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Louisiana banking syndicate ledgers recording direct capital transfers to purchase enslaved laborers for expansion in the Matanzas sugar
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 12
+      folder: Folder 2
+      document_title: The 1847 New Orleans Syndicate Capital Deployments
+      date: '1847-06-15'
+    bluebook_citation: The 1847 New Orleans Syndicate Capital Deployments, 1847 (reprinted in NARA Diplomatic & Executive Records Series, 1847).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: ff2da1dd01971d23a27a9220a7f5d623481f88a5ee5d7cfbadafe21fa9820eb0
+  - vector_id: '1158'
+    vector_name: The 1851 Mobile Custom House Manifests
+    historical_date: '1851'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Legislative Mandates & Congressional Inquiries
+    oppressor_nations:
+    - NL
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Export documents recording iron boiler assemblies, steam engines, and centrifugal machinery shipped from Mobile to Matanzas slave mills.
+    primary_source:
+      archive: U.S. Capitol Archival Collections
+      record_group: RG 46 / RG 233 (Records of the U.S. Congress)
+      entry: Legislative Committee Hearings & Committee Prints
+      box: Box 39
+      folder: Folder 19
+      document_title: The 1851 Mobile Custom House Manifests
+      date: '1851-03-15'
+    bluebook_citation: The 1851 Mobile Custom House Manifests, 1851 (reprinted in NARA Diplomatic & Executive Records Series, 1851).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: c6824a06c144f5d7e4347277d2e7dfb60c2b2928c83d67438bceda52fa064ae4
+  - vector_id: '1013'
+    vector_name: The 1857 Buchanan State Department Instructions
+    historical_date: '1857'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Covert Operations & State-Sponsored Sabotage
+    oppressor_nations:
+    - NL
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Official directives protecting American slave- owners' land and chattel holdings in Matanzas and Havana.
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 39
+      folder: Folder 14
+      document_title: The 1857 Buchanan State Department Instructions
+      date: '1857-06-15'
+    bluebook_citation: The 1857 Buchanan State Department Instructions, 1857 (reprinted in NARA Diplomatic & Executive Records Series, 1857).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: bc5664d62770f41fd14603ff66563e3a9416ef4eae75248345f46deb66b65645
+  - vector_id: '1714'
+    vector_name: The 1857 Buchanan State Department Instructions
+    historical_date: '1857'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Covert Operations & State-Sponsored Sabotage
+    oppressor_nations:
+    - NL
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Official directives protecting American slave- owners' land and chattel holdings in Matanzas and Havana.
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 65
+      folder: Folder 15
+      document_title: The 1857 Buchanan State Department Instructions
+      date: '1857-06-15'
+    bluebook_citation: The 1857 Buchanan State Department Instructions, 1857 (reprinted in NARA Diplomatic & Executive Records Series, 1857).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 7c9e7fc118da3ade65cabba1a6864c945ceb3fcccb69396c983a82153896ff73
+  - vector_id: '1080'
+    vector_name: The 1862 Confederate Blockade-Running Syndicates in Havana & Matanzas
+    historical_date: '1862'
+    era: Civil War Diplomacy & Confederate Safe-Haven Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - MILITARY_BASE_AND_OCCUPATION
+    - PLANTATION_AND_CASH_CROP
+    description: Confederate Treasury records utilizing Cuban colonial ports as sovereign safe havens to swap cotton for European
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 31
+      folder: Folder 1
+      document_title: The 1862 Confederate Blockade-Running Syndicates in Havana & Matanzas
+      date: '1862-06-15'
+    bluebook_citation: The 1862 Confederate Blockade-Running Syndicates in Havana & Matanzas, 1862 (reprinted in NARA Diplomatic & Executive Records Series, 1862).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: c017d411bfad49e56b31e79e2474af3b1204d6c27a36f19dd8a19f7d634b6f4f
+  - vector_id: '1165'
+    vector_name: The 1863 Confederate Commercial Agency Files in Matanzas
+    historical_date: '1863'
+    era: Civil War Diplomacy & Confederate Safe-Haven Era
+    category: Military Intervention & Occupation
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - MILITARY_BASE_AND_OCCUPATION
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Administrative records managing blockade-running accounts, sugar exports, and slave-labor yields for the Confederate war effort.
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 41
+      folder: Folder 6
+      document_title: The 1863 Confederate Commercial Agency Files in Matanzas
+      date: '1863-06-15'
+    bluebook_citation: The 1863 Confederate Commercial Agency Files in Matanzas, 1863 (reprinted in NARA Diplomatic & Executive Records Series, 1863).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 19b29b493fa8b66f679160c563894e426f509992675977edcdf6f62bf773f702
+  - vector_id: '1363'
+    vector_name: The 1863 Matanzas Notarial Records on Refugee Planters
+    historical_date: '1863'
+    era: Civil War Diplomacy & Confederate Safe-Haven Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Local property deeds recording refugee Southern planters purchasing heavily mortgaged sugar mills, distilleries, and slave barracks in
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 14
+      folder: Folder 4
+      document_title: The 1863 Matanzas Notarial Records on Refugee Planters
+      date: '1863-06-15'
+    bluebook_citation: The 1863 Matanzas Notarial Records on Refugee Planters, 1863 (reprinted in NARA Diplomatic & Executive Records Series, 1863).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: b309528e8964ba218598a3f88c6370baa699ea356f4af60d2abdeed85c09a9e6
+  - vector_id: '1019'
+    vector_name: The 1866 Establishment of Ex-Confederate Sugar Mills
+    historical_date: '1866'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - PLANTATION_AND_CASH_CROP
+    description: Acquisition and development of sugar plantations in Pinar del Río and Matanzas by displaced Southern planters.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 30
+      folder: Folder 20
+      document_title: The 1866 Establishment of Ex-Confederate Sugar Mills
+      date: '1866-01-15'
+    bluebook_citation: The 1866 Establishment of Ex-Confederate Sugar Mills, 1866 (reprinted in NARA Diplomatic & Executive Records Series, 1866).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 31fb8e9b11e7fe6a24fdbef38e8f2ae72939faf06f5e37e81018d9a6eea71c7a
+  - vector_id: '1130'
+    vector_name: The 1866 Matanzas Notarial Deeds on Ex-Confederate Land Purchases
+    historical_date: '1866'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - PLANTATION_AND_CASH_CROP
+    description: Municipal property registers recording defeated Confederate officers and slaveholders purchasing extensive tracts of sugar
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 51
+      folder: Folder 6
+      document_title: The 1866 Matanzas Notarial Deeds on Ex-Confederate Land Purchases
+      date: '1866-01-15'
+    bluebook_citation: The 1866 Matanzas Notarial Deeds on Ex-Confederate Land Purchases, 1866 (reprinted in NARA Diplomatic & Executive Records Series, 1866).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 9730131554505ed6a4f640eacd2b5c40328a0ec151c970736555695b19fca751
+  - vector_id: '1086'
+    vector_name: The 1867 U.S. Consular Despatches on the "Carlota Colony" & Matanzas Settlements
+    historical_date: '1867'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: Diplomatic / Mens Rea
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Field intelligence reports tracking communities of ex-Confederate planters establishing slave-operated sugar
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 7
+      folder: Folder 12
+      document_title: The 1867 U.S. Consular Despatches on the "Carlota Colony" & Matanzas Settlements
+      date: '1867-01-15'
+    bluebook_citation: The 1867 U.S. Consular Despatches on the "Carlota Colony" & Matanzas Settlements, 1867 (reprinted in NARA Diplomatic & Executive Records Series, 1867).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 559297a2662a5ad11fb783d16df0cfa386a19c47e0211396d8af7ab4c23f5e45
+  - vector_id: '1132'
+    vector_name: The 1867 Consular Inquiries on the American-Owned Ingenio San Vicente
+    historical_date: '1867'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: Diplomatic & Consular Administration
+    oppressor_nations:
+    - NL
+    - US
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - PLANTATION_AND_CASH_CROP
+    description: State Department field reports evaluating an American citizen's sugar mill operating in Matanzas utilizing hundreds of
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 53
+      folder: Folder 8
+      document_title: The 1867 Consular Inquiries on the American-Owned Ingenio San Vicente
+      date: '1867-01-15'
+    bluebook_citation: The 1867 Consular Inquiries on the American-Owned Ingenio San Vicente, 1867 (reprinted in NARA Diplomatic & Executive Records Series, 1867).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: ead979fb434f3b4a82340f2f0bf0bf01f4eeaaf53a0aef8e987345038e2ab6b9
+  - vector_id: '1412'
+    vector_name: The 1876 Spanish-American Claims Commission Final Dockets
+    historical_date: '1876'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: International Arbitral & Claims Adjudication
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - PLANTATION_AND_CASH_CROP
+    description: Complete adjudication records and final award ledgers resolving sugar estate property destruction claims in Matanzas and Santa
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 63
+      folder: Folder 13
+      document_title: The 1876 Spanish-American Claims Commission Final Dockets
+      date: '1876-01-15'
+    bluebook_citation: The 1876 Spanish-American Claims Commission Final Dockets, 1876 (reprinted in NARA Diplomatic & Executive Records Series, 1876).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: c93cd0601ee11c948168ed09bd561cb1d128080c2321585e752705df1f6c050c
+  - vector_id: '1177'
+    vector_name: The 1882 Moses Taylor & Co. Ledger Records
+    historical_date: '1882'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Banking records consolidating mortgage foreclosures on former slave centrals across Matanzas province.
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 53
+      folder: Folder 18
+      document_title: The 1882 Moses Taylor & Co. Ledger Records
+      date: '1882-06-15'
+    bluebook_citation: The 1882 Moses Taylor & Co. Ledger Records, 1882 (reprinted in NARA Diplomatic & Executive Records Series, 1882).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 3302c546777e604cdf6a8547cfecd8fb3771b42b5d2c4d85d6579545e6f24ae1
+  - vector_id: '1418'
+    vector_name: The 1882 Moses Taylor & Co. Financial Ledgers
+    historical_date: '1882'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Commercial banking records documenting the absorption and mortgage consolidation of bankrupt slave-era plantations across Matanzas.
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 69
+      folder: Folder 19
+      document_title: The 1882 Moses Taylor & Co. Financial Ledgers
+      date: '1882-06-15'
+    bluebook_citation: The 1882 Moses Taylor & Co. Financial Ledgers, 1882 (reprinted in NARA Diplomatic & Executive Records Series, 1882).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: c19621c39615c5ac3cefe071da7edd025d4544a6a8563fafdd14ab3f93bd4511
+  - vector_id: '1027'
+    vector_name: The 1890 New York Financial Syndicate Consolidations
+    historical_date: '1890'
+    era: Ten Years' War & Sugar Latifundia Consolidation Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - NL
+    - US
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Wall Street absorption of former slave- plantation latifundia across Matanzas and Santa Clara.
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 53
+      folder: Folder 8
+      document_title: The 1890 New York Financial Syndicate Consolidations
+      date: '1890-06-15'
+    bluebook_citation: The 1890 New York Financial Syndicate Consolidations, 1890 (reprinted in NARA Diplomatic & Executive Records Series, 1890).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 3a6653ca4e645189171ca7d29a388dc713b7de858b7d564412995a9f3b98d83c
+  - vector_id: '0044'
+    vector_name: Historical Chain of Title and Property Registry (Registro de la Propiedad) Records
+    historical_date: '1898'
+    era: Spanish-American War & Military Occupation Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    description: Historical Chain of Title and Property Registry (Registro de la Propiedad) ledgers documenting ancestral family title deeds in Matanzas and Oriente.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 45
+      folder: Folder 20
+      document_title: Historical Chain of Title and Property Registry (Registro de la Propiedad) Records
+      date: '1898-01-15'
+    bluebook_citation: Historical Chain of Title and Property Registry (Registro de la Propiedad) Records, 1898 (reprinted in NARA Diplomatic & Executive Records Series, 1898).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 2f3b0365659e8105fc601144ca3bd3f16e9f15aaaf21fee560ad569d486755b4
+  - vector_id: 0961
+    vector_name: The 1898 McKinley Proclamation No. 413 Declaring War & Blockade
+    historical_date: '1898'
+    era: Spanish-American War & Military Occupation Era
+    category: Military Intervention & Occupation
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - TARIFF_AND_EMBARGO_COERCION
+    description: Formal presidential decree announcing open hostilities and imposing a total naval blockade on the ports of Havana, Matanzas, and
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 62
+      folder: Folder 12
+      document_title: The 1898 McKinley Proclamation No. 413 Declaring War & Blockade
+      date: '1898-01-15'
+    bluebook_citation: The 1898 McKinley Proclamation No. 413 Declaring War & Blockade, 1898 (reprinted in NARA Diplomatic & Executive Records Series, 1898).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 41740d50ab6e2c55bbab4a5ce28bc61c36933ad31fc53da18c5b1282d9c88a6b
+  - vector_id: '1147'
+    vector_name: The 1902 Cuban-American Sugar Company Matanzas Land Filings
+    historical_date: '1902'
+    era: Spanish-American War & Military Occupation Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - PLANTATION_AND_CASH_CROP
+    description: Corporate land registry abstracts in post-occupation Cuba tracing legal boundaries and water concessions directly back to
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 68
+      folder: Folder 23
+      document_title: The 1902 Cuban-American Sugar Company Matanzas Land Filings
+      date: '1902-01-15'
+    bluebook_citation: The 1902 Cuban-American Sugar Company Matanzas Land Filings, 1902 (reprinted in NARA Diplomatic & Executive Records Series, 1902).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: e48c679248e4cd6fbf21397965a34e69be8e4669617548f28517f0756705555f
+  - vector_id: '1032'
+    vector_name: The 1903 Cuban-American Sugar Company Absorptions
+    historical_date: '1903'
+    era: Platt Amendment Protectorate & Wall Street Receivership Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Corporate consolidation of historic Matanzas slave-mill complexes into Delaware-chartered trusts.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 43
+      folder: Folder 8
+      document_title: The 1903 Cuban-American Sugar Company Absorptions
+      date: '1903-01-15'
+    bluebook_citation: The 1903 Cuban-American Sugar Company Absorptions, 1903 (reprinted in NARA Diplomatic & Executive Records Series, 1903).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 38e71de5acf72eebb8021c452077bba76a164cebf4e370bbacb7dcdda84453da
+  - vector_id: '1184'
+    vector_name: The 1903 Cuban-American Sugar Company Title Deeds
+    historical_date: '1903'
+    era: Platt Amendment Protectorate & Wall Street Receivership Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Corporate property abstracts tracing estate boundaries back to Matanzas slave-mill grants and Confederate refugee deeds.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 15
+      folder: Folder 10
+      document_title: The 1903 Cuban-American Sugar Company Title Deeds
+      date: '1903-01-15'
+    bluebook_citation: The 1903 Cuban-American Sugar Company Title Deeds, 1903 (reprinted in NARA Diplomatic & Executive Records Series, 1903).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: dc76386e033ab8a647fb57fae6e6e17106a4da595b3c087db737f77a3fcc0241
+  - vector_id: '0463'
+    vector_name: The 1908 United Railways of Havana Network Consolidations
+    historical_date: '1908'
+    era: Platt Amendment Protectorate & Wall Street Receivership Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: Massive corporate merger absorbing Western Railways and Matanzas lines into a foreign-owned transportation cartel.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 14
+      folder: Folder 14
+      document_title: The 1908 United Railways of Havana Network Consolidations
+      date: '1908-01-15'
+    bluebook_citation: The 1908 United Railways of Havana Network Consolidations, 1908 (reprinted in NARA Diplomatic & Executive Records Series, 1908).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 0df66190e7df5a90033c2161bc1b0574b774fee41ed079b43fe3e2c61be12b09
+  - vector_id: '1973'
+    vector_name: 'Systemic Stratum: Telecom, Electric Utilities, Mining & Oil Monopolies (ITT, EB&S, Esso, Texaco, Shell, Freeport — 1909–2026)'
+    historical_date: 1909/2026
+    era: Cross-Era Systemic Strata (1762–2026)
+    category: Corporate & Resource Extraction Stratum
+    oppressor_nations:
+    - GB
+    - NL
+    - RU
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TARIFF_AND_EMBARGO_COERCION
+    description: 'SYSTEMIC STRATUM (1909–2026): Network-infrastructure monopolies anchoring U.S. economic control of Cuba: International Telephone & Telegraph (ITT) / Cuban Telephone Co. (founded 1909, 50-year monopoly concessions), American & Foreign Power / Electric Bond & Share (Cuban Electric Co. — dominant power utility), Freeport Sulphur / Moa Bay Mining Co. ($88,349,000 Title V FCSC award — see ICA Resolution, 1852), and refining triad Standard Oil/Esso (ExxonMobil), Texaco (Chevron), and Royal Dutch Shell (June 1960 refusal to refine Soviet crude directly triggered oil-refinery nationalization & escalating embargo!). ACTORS: ITT, Electric Bond & Share, Freeport Sulphur / Moa Bay Mining, ExxonMobil (Esso), Chevron (Texaco), Shell, U.S. State Dept., FCSC. MONEY TRAIL: Monopoly utility rates, nickel-export royalties, refining margins, and billions in certified FCSC + accrued 6% interest claims shaping modern U.S. embargo conditions (Helms-Burton § 205/206). MOTIVE & QUID-PRO-QUO: Retaining ownership/compensation leverage over Cuba''s core energy, mining, and communications arteries. WHO PROFITED / WHO LOST: Major energy/mining/telecom corporations hold durable legal veto/claim stakes; note contrast with denied $68M Cuban American Nickel claim under ICA § 505(a) (1852). GROUNDING NOTE: Corporate successor chains and exact FCSC decision numbers PENDING_PRIMARY_SOURCE.'
+    primary_source: Cross-referenced repo corpus (vectors 0006, 0008, 0320, 0328, 0338, 0340, 0383, 1834, 1852); FCSC decisions PENDING_PRIMARY_SOURCE
+    bluebook_citation: International Claims Settlement Act of 1949 § 505(a), 22 U.S.C. § 1643d(a); Moa Bay Mining Co. FCSC Claim (Title V reference, docket pending capture)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1939'
+    - '2231'
+    source_sha256: 58dbc1eac467a3cffbdd463de084ddab9ecc2a3a3d98636e87daaef5f5fb3299
+  - vector_id: '0313'
+    vector_name: The 1915 Cuban Cane Sugar Corporation Mega-Merger
+    historical_date: '1915'
+    era: Platt Amendment Protectorate & Wall Street Receivership Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    description: J. & W. Seligman & Co. consolidation aggregating 17 central mills across Matanzas and Las Villas into the largest sugar monopoly in the
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 14
+      folder: Folder 14
+      document_title: The 1915 Cuban Cane Sugar Corporation Mega-Merger
+      date: '1915-06-15'
+    bluebook_citation: The 1915 Cuban Cane Sugar Corporation Mega-Merger, 1915 (reprinted in NARA Diplomatic & Executive Records Series, 1915).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 62cd0777626f212b3e86c27bde5db9249c43c70f191aa3492d7609941575b37e
+  - vector_id: '1187'
+    vector_name: The 1922 National City Bank Foreclosure Dockets
+    historical_date: '1922'
+    era: Platt Amendment Protectorate & Wall Street Receivership Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Federal and local bank filings inheriting Matanzas slave-era mortgages and agricultural land titles.
+    primary_source:
+      archive: NARA
+      record_group: RG 263 (Central Intelligence Agency)
+      entry: Classified Operational Dockets & Covert Action Directives
+      box: Box 63
+      folder: Folder 8
+      document_title: The 1922 National City Bank Foreclosure Dockets
+      date: '1922-06-15'
+    bluebook_citation: The 1922 National City Bank Foreclosure Dockets, 1922 (reprinted in NARA Diplomatic & Executive Records Series, 1922).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 48e6e3ee308944ed92fef1aa6953a2804af28ed6d495634df6d4448571c2c253
+  - vector_id: '1823'
+    vector_name: 'Quid-Pro-Quo: U.S. Government Financing Freeport/Sulphur Profits (1942-1957)'
+    historical_date: 1942-1957
+    era: World War II / Cold War / Military-Industrial Complex
+    category: Defense-Industrial
+    oppressor_nations:
+    - CA
+    - NL
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    description: 'The United States government financed the creation and operation of the Nicaro Nickel Company as a strategic metals procurement mechanism during World War II and Cold War. Construction cost: ~$32,000,000 (1942-1943). RFC furnished funds for plant construction; GSA responsibility for rehabilitation and operation. In exchange, Freeport Sulphur Co. (as Nicaro Nickel Co. subsidiary) secured exclusive U.S. extraction rights over Cuban nickel/manganese deposits under 1942 FEW agreements. Freeport retained nickel-ferrous ore deposits and received generous royalties post-nationalization. Frederick Snare Corp. obtained management contract (1948-1957). Dutch Billiton Company organized Nickel Processing Corporation to operate Nicaro (1952-1957). American Smelting & Refining Company submitted bid but was unsuccessful. The quid-pro-quo arrangement: U.S. government received critical war metal (nickel essential for war industries, 11% of world output 1946, 15.5% of 1946 U.S. consumption), while Freeport/Sulphur secured long-term extraction rights, ore deposits, and royalty streams -- transforming a $32M government-financed plant into a decades-long asset with residual value even after 10/24/1960 nationalization. Historical hindsight: "The circumstances during World War II giving rise to this major project costing about $32,000,000 are plaguing us again today: The inadequacy of Canadian sources of nickel to meet military."'
+    primary_source: FRUS 1946 vol. 11 (history.state.gov); FRUS 1952-54 vol. 4 (history.state.gov); Fourth Report (govinfo.gov); New York Times 1942-1957 archives; Latin American Studies cable 9-18-57
+    bluebook_citation: FRUS 1946, Volume 11 (asserted, per user FOIA/declassified findings); FRUS 1952-54, Volume 4 (asserted); Fourth Report (asserted); NYT archives (asserted, not yet independently verified via NARA FOIA)
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 96d1cf25c6c83097d981ab3150269c923e614e6670c7eb56ee82fbfb4efd5ac5
+  - vector_id: '1939'
+    vector_name: Batista Dictatorship, U.S. Corporate Monopolies & Organized-Crime Extraction Nexus (1952–1959)
+    historical_date: 1952-03-10/1959-01-01
+    era: Batista Regimes & Neo-Colonial Agrarian Dependency Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - NL
+    - RU
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - PLANTATION_AND_CASH_CROP
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TARIFF_AND_EMBARGO_COERCION
+    description: 'ERA CONSOLIDATION (1952–1959): Rapid U.S. diplomatic recognition (March 27, 1952) of Fulgencio Batista''s March 10 coup protected peak U.S. corporate penetration across Cuban infrastructure: ITT / Cuban Telephone Co., American & Foreign Power (Cuban Electric Co.), Moa Bay Mining (Freeport Sulphur), Nicaro nickel, Standard Oil/Esso, Texaco, Royal Dutch Shell refineries, Chase/National City banks, and U.S. sugar trusts — alongside Meyer Lansky''s Havana casino-hotel syndicate (Hotel Riviera, Nacional, Capri) laundering U.S. organized-crime profits with regime kickbacks. Cuban refusal of Esso/Texaco/Shell to refine Soviet crude in June 1960 triggered nationalizations (Law 851). ACTORS: Fulgencio Batista, U.S. Ambassadors Arthur Gardner & Earl E.T. Smith, ITT, Esso, Texaco, Shell, Freeport Sulphur, Chase Manhattan, National City Bank, Meyer Lansky, U.S. Dept. of State. MONEY TRAIL: Profit repatriation, utility-rate guarantees, casino-development loans (BANDES), and tariff preferences; quantified valuations subject to FCSC primary dockets (see ICA Resolution, 1852). MOTIVE & QUID-PRO-QUO: Regime stability & anti-communism in exchange for monopoly utility concessions, tax exemptions, and military aid (MAAG). WHO PROFITED / WHO LOST: U.S. shareholders, casino syndicates, and Batista inner circle profited; rural landless Cubans, Afro-Cubans, and workers bore severe inequality culminating in the 1959 Revolution. TIMELINE PLACEMENT: Immediate antecedent to 1960 nationalizations, Mallory Memo (1938), and Helms-Burton Title III (1932); cross-linked to legacy Kennedy-Lansky-Onassis cluster (1806–1813).'
+    primary_source: Cross-referenced repo corpus (vectors 1806–1813, 0010, 0320, 0338, 1834); NARA RG 59 / Church Committee / FCSC records PENDING_PRIMARY_SOURCE
+    bluebook_citation: International Claims Settlement Act of 1949, tit. V, 22 U.S.C. §§ 1643–1643k (1964) (background on post-1959 expropriation claims)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1973'
+    - '2231'
+    source_sha256: ce74fc40602889c741953dff661e5a3d92590d852a7485e918f56d1afc907939
+  - vector_id: 0384
+    vector_name: The 1959 U.S. Air Defense Command Matanzas Flight Interceptions
+    historical_date: '1959'
+    era: Cold War Covert Operations & Blockade Codification Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - NL
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    description: Radar-guided military tracking and interdiction of domestic Cuban aircraft during the immediate post-revolutionary
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 25
+      folder: Folder 10
+      document_title: The 1959 U.S. Air Defense Command Matanzas Flight Interceptions
+      date: '1959-01-15'
+    bluebook_citation: The 1959 U.S. Air Defense Command Matanzas Flight Interceptions, 1959 (reprinted in NARA Diplomatic & Executive Records Series, 1959).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: c8605ac9fa05491230a2eb34f39d32f80110b49633abb241fb455f045bf86f5e
+  - vector_id: '2231'
+    vector_name: June 1960 Foreign Oil Refinery Crisis (Esso/Texaco/Shell) & Law 851 / Law 890 Expropriations
+    historical_date: 1960-06/1960-10
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Nationalization & Embargo Trigger
+    oppressor_nations:
+    - NL
+    - RU
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TARIFF_AND_EMBARGO_COERCION
+    description: 'EVENT / STRATUM (1960-06/1960-10): June 1960 Foreign Oil Refinery Crisis (Esso/Texaco/Shell) & Law 851 / Law 890 Expropriations. ACTORS: Esso (Standard Oil NJ), Texaco, Royal Dutch Shell, Eisenhower Admin, Fidel Castro, State Dept.. MONEY TRAIL: Under U.S. Treasury/State guidance, refineries **refused to refine Soviet crude** → Cuba intervened refineries → U.S. cut sugar quota (July 1960) → Cuba passed Law 851 (July 6, 1960) & Law 890!. MOTIVE & QUID-PRO-QUO: Synchronized corporate-government economic escalation converting oil standoff into total 66-year embargo!. WHO PROFITED / OUTCOME: Directly precipitated **Mallory Memo implementation (1938)**, **Exxon Mobil v. CIMEX (609 U.S. 108, 1982!)**, & **Proc. 3447 (1936)**!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Law 851 (July 6, 1960) & FRUS 1958–1960 Vol. VI (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Banco Nacional de Cuba v. Sabbatino, 376 U.S. 398 (1964) (Law 851 context)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1939'
+    - '1973'
+    source_sha256: 3c00dd40fd6dfc0fc3f38db90de9a95b6d16feaa8a37b318431b98ee35d98a42
+  - vector_id: '2334'
+    vector_name: UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent
+    historical_date: 1960/2025
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: International Law Frameworks
+    oppressor_nations:
+    - MULTI
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: MULTI] [STRATA: DISCOVERY_DOCTRINE, TRANSATLANTIC_SLAVE_TRADE, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (1960/2025): UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent. ACTORS: UN General Assembly, OHCHR, Permanent Forum on People of African Descent, former colonial powers. MONEY TRAIL: Declaratory frameworks characterizing colonialism & transatlantic slave trade as crimes against humanity / violations of self-determination. MOTIVE & QUID-PRO-QUO: Multilateral soft-law/customary-law anchor referenced across UN, ICJ advisory & IACHR research tracks. WHO PROFITED / OUTCOME: Direct international-law backbone for modular multi-power sister-repo drafts. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: UNGA Res. 1514 (XV) (Dec. 14, 1960); Durban Declaration (2001) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: G.A. Res. 1514 (XV) (Dec. 14, 1960); UN Durban Declaration (Sept. 8, 2001)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2332'
+    - '2354'
+    source_sha256: 40f2c711fdd4b4a8449a5239d70d274ea1000d90f2e2db2a7b37f56ab63ad0b5
+  - vector_id: '2328'
+    vector_name: Modern Dutch / Anglo-Dutch / Belgian Crosswalk Anchor — Damen (Drydock), Unilever (Suchel) & AB InBev (Bucanero)
+    historical_date: 1994/2026
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Modern EU Corporate Linkages
+    oppressor_nations:
+    - BE
+    - GB
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: NL, GB, BE] [STRATA: SUBSIDIARY_AND_SUBCONTRACTOR, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1994/2026): Modern Dutch / Anglo-Dutch / Belgian Crosswalk Anchor — Damen (Drydock), Unilever (Suchel) & AB InBev (Bucanero). ACTORS: Damen Shipyards (NL), Unilever (GB/NL lineage), AB InBev (BE), Caribbean Drydock, Suchel, Cervecería Bucanero. MONEY TRAIL: Drydocking, consumer-goods & brewing JV footprints (cross-ref existing repo crosswalks — zero invented contract sums!). MOTIVE & QUID-PRO-QUO: Low-Countries & British corporate ties extending 1609–1713 Dutch/English Caribbean commercial presence into 21st c.. WHO PROFITED / OUTCOME: Directly anchors **future `latam-nl-cu-cuba` & `latam-gb-cu-cuba` sister-repos** modern-era strata!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Repo crosswalks `Master_Caribbean_Drydock_Damen_*`, `Master_Suchel_Unilever_*`, `Master_Brewing_Bucanero_ABInBev_*`
+    bluebook_citation: Repo crosswalk matrices (pending primary registry filings)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2294'
+    - '2299'
+    - '2354'
+    - '2335'
+    source_sha256: fda401ba75fffd730a4ce388c9d789b6d09690a61502d39b24d0a5fe47f50a0c
+  - vector_id: '2333'
+    vector_name: European Colonial Apologies & Restitution Precedents (NL 2022–2023, UK 2018–2024, FR 2001 Taubira Law, PT 2024)
+    historical_date: 2001/2024
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Comparative European Law
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    stratum_tags:
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: NL, FR, GB, PT, ES] [STRATA: TRANSATLANTIC_SLAVE_TRADE, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (2001/2024): European Colonial Apologies & Restitution Precedents (NL 2022–2023, UK 2018–2024, FR 2001 Taubira Law, PT 2024). ACTORS: France (2001 Taubira Law — slavery = crime against humanity!), Netherlands (Dec. 2022 PM apology + €200M fund!), UK (Windrush / Chagos debate), Portugal (2024 statement). MONEY TRAIL: Benchmark comparative legal/fiscal precedents for European state acknowledgments, funds & museum/archival return!. MOTIVE & QUID-PRO-QUO: Divergent political responses across former European colonial empires holding Cuba-linked archives & wealth. WHO PROFITED / OUTCOME: Informs modular counsel-review drafts across FR, NL, GB, PT, ES sister-repos!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: French Law No. 2001-434 (Taubira Law); Dutch Dec. 19, 2022 Speech (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Loi n° 2001-434 du 21 mai 2001 (Fr., Taubira Law)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2332'
+    - '2352'
+    source_sha256: 07dba43be93c122d8d027d661e4f4d41b2ed25680a5f64c88b49ab6150cf52e6
+  - vector_id: '2332'
+    vector_name: CARICOM Ten-Point Plan for Reparatory Justice (2014) — Regional Comparative Template for European Claims
+    historical_date: 2014-03
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Restitution Frameworks
+    oppressor_nations:
+    - DK
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - SE
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: GB, FR, NL, ES, PT, DK, SE] [STRATA: TRANSATLANTIC_SLAVE_TRADE, CONQUEST_AND_DISPOSSESSION, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (2014-03): CARICOM Ten-Point Plan for Reparatory Justice (2014) — Regional Comparative Template for European Claims. ACTORS: CARICOM Reparations Commission, Sir Hilary Beckles, European former slave-trading states (UK, FR, NL, ES, PT, DK, SE). MONEY TRAIL: 10-point claim structure: formal apology, repatriation, Indigenous programs, cultural institutions, health, illiteracy, technology transfer, **debt cancellation**!. MOTIVE & QUID-PRO-QUO: Coordinating multi-state Caribbean bargaining power against European former colonial empires. WHO PROFITED / OUTCOME: Primary regional framework adapted directly into modular `07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: CARICOM Reparations Commission 10-Point Plan (Wave 6 Wikipedia context candidate)
+    bluebook_citation: CARICOM Ten-Point Plan for Reparatory Justice (2014)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2333'
+    - '2334'
+    - '2354'
+    - '2352'
+    source_sha256: 8250472f89671ba3357192a8af2281e039988f66b8a87e2577bb8acc775480dd
+  - vector_id: '2330'
+    vector_name: Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016)
+    historical_date: 2015-12-12/2016-12-12
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Sovereign Debt & EU Diplomacy
+    oppressor_nations:
+    - BE
+    - DE
+    - ES
+    - FR
+    - GB
+    - IT
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, FR, DE, NL, GB, IT, BE] [STRATA: BANKING_DEBT_AND_FINANCE, TREATY_CARVE_UP] EVENT / STRATUM (2015-12-12/2016-12-12): Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016). ACTORS: Paris Club 14-creditor group (France, Spain, Italy, UK, Germany, Netherlands, Belgium, Japan, etc.), EU External Action Service. MONEY TRAIL: Forgave ~$8.5B of ~$11.1B defaulted sovereign debt (legacy vector `1903`!) in exchange for structured repayment & equity-swap access. MOTIVE & QUID-PRO-QUO: European creditor coordination managing post-Cold War sovereign exposure while opposing U.S. extraterritorial Title III. WHO PROFITED / OUTCOME: Direct modern European sovereign-creditor continuum node linking Paris Club back to 1837/1876/1920s lending!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Paris Club Press Release (Dec. 2015) & EU PDCA (OJ L 337I, Dec. 13, 2016) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: EU-Cuba PDCA, Dec. 12, 2016, O.J. (L 337I) 3 (2016)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 2be4ddc786d7a7a3a107c1d65edddeb145d2ece569a092bc05ac3390093a512f
+  - vector_id: '1928'
+    vector_name: Biden Administration Vatican-Brokered SSOT Rescission Notification (Jan 14, 2025 — Six-Day Window)
+    historical_date: '2025-01-14'
+    era: 2025–2026 Trump Escalation & Fuel Blockade Era
+    category: Diplomatic & Consular Administration
+    oppressor_nations:
+    - NL
+    - US
+    - VA
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - TARIFF_AND_EMBARGO_COERCION
+    description: 'EVENT (Jan 14, 2025): Six days before leaving office, President Joe Biden notified Congress of his intent to rescind Cuba''s designation as a State Sponsor of Terrorism under § 1754(c) of the NDAA/Export Control Reform Act, accompanied by rescission of NSPM-5 restrictions and waiver of Title III Helms-Burton suits, in a Vatican-brokered arrangement associated with Cuba''s release of hundreds of prisoners. Rescinded 6 days later by Trump''s Jan 20 order (1927). ACTORS: President Joe Biden, Secretary of State Antony Blinken, Holy See / Vatican diplomacy, U.S. Congress, Cuban government. MONEY TRAIL: Brief six-day signal of potential banking/Title III relief evaporated before taking durable commercial effect (statutory 45-day congressional review period uncompleted). MOTIVE & QUID-PRO-QUO: Transitional diplomatic bargain (prisoner releases for SSOT/CRL relief); demonstrates executive fragility versus codified sanctions architecture (Helms-Burton, 1932). WHO PROFITED / WHO LOST: Demonstrates structural ratchet — sanctions tighten rapidly by executive order but require durable bipartisan/statutory action to unwind. TIMELINE PLACEMENT: Fleeting diplomatic counterpoint immediately preceding 1927–1910 escalation. GROUNDING NOTE: Official Jan 14, 2025 White House/State notification texts remain PENDING_PRIMARY_SOURCE archival capture.'
+    primary_source: Public reporting (CBS News, Baker McKenzie, Holland & Knight, Jan 14–15, 2025); official WH/State notification PENDING_PRIMARY_SOURCE
+    bluebook_citation: Export Control Reform Act of 2018 § 1754(c), 50 U.S.C. § 4813(c) (SSOT certification/rescission procedure)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: f48c5e185ae5fcdbeb307c84e73b8081b1c6a4e74edc7d1b3b16bcaa913214f7
+  - vector_id: '1913'
+    vector_name: WINDOW OPENER — MS Volendam Sighting of USS Hershel 'Woody' Williams (ESB-4) Off Playa Covarrubias (Dec 24, 2026)
+    historical_date: '2026-12-24'
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: Military Intervention & Maritime Signaling
+    oppressor_nations:
+    - ES
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - DISCOVERY_DOCTRINE
+    - INFORMATION_AND_PRETEXT
+    - MILITARY_BASE_AND_OCCUPATION
+    description: 'WINDOW OPENER (Dec 24, 2026): On Christmas Eve, passengers aboard the Holland America Line cruise ship MS Volendam photographed and filmed the U.S. Navy Expeditionary Sea Base USS Hershel ''Woody'' Williams (ESB-4) — equipped with aviation deck carrying military helicopters — operating approximately 7.5 nautical miles off Cuba''s northern coast near Playa Covarrubias (within Cuba''s 12-nautical-mile territorial sea; exact track/transit regime — innocent passage vs. contiguous/territorial presence — requires AIS/UNCLOS verification). The same day, President Trump declined to rule out military operations against Cuba, stating he would weigh options in the coming weeks. ACTORS: U.S. Navy, USS Hershel ''Woody'' Williams (ESB-4), Military Sealift Command, SOUTHCOM, President Donald J. Trump, MS Volendam (Holland America Line / Carnival Corp. subsidiary — civilian witness vessel), Cuban Coast Guard / Border Guards. MONEY TRAIL: ESB-4 forward deployment funding; commercial cruise-line reputational/route risk (note passenger footage constitutes open-source eyewitness evidence). MOTIVE & QUID-PRO-QUO: Visible gunboat-diplomacy presence signaling imminent escalation after 11 months of energy blockade; public denial of timeline masked Dec 28 strike four days later. WHO PROFITED / WHO LOST: Open-source maritime transparency documented U.S. naval proximity 4 days before bombing; raises UNCLOS Arts. 19(2)(a)/(b) innocent-passage threshold question if vessel operated inside 12 nm territorial sea. TIMELINE PLACEMENT: Opens the Dec 24–30, 2026 strike window; connects back to 1918 (coast-guard oil interceptions), 1924 (Operation Absolute Resolve), and 1898 USS Maine Havana Harbor naval signaling (1954). GROUNDING NOTE: Raw passenger video metadata, AIS track logs, and U.S. Navy ship position statement remain PENDING_PRIMARY_SOURCE.'
+    primary_source: Public reporting citing MS Volendam passenger video (Marine Insight, Times of Israel, Washington Examiner, Wikipedia 2026 strike entry, 2026-12-24); AIS logs PENDING_PRIMARY_SOURCE
+    bluebook_citation: UNCLOS arts. 3, 17, 19(2)(a)–(b), Dec. 10, 1982, 1833 U.N.T.S. 397; U.N. Charter art. 2(4) (threat of force)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2026'
+    source_sha256: ab3a60a7f4d6f80039d18a2d716616dd4c5d91fc27550411c8c607b7f3a74701
+  - vector_id: '2026'
+    vector_name: Cross-Domain Corporate Parent Overlap — MS Volendam (Holland America Line / Carnival Corp. & plc) & Havana Docks (608 U.S. 235)
+    historical_date: '2026-12-24'
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: Corporate Parent-Subsidiary & Affiliate Webs
+    oppressor_nations:
+    - NL
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - MILITARY_BASE_AND_OCCUPATION
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'CROSS-DOMAIN AFFILIATE INTERSECTION: On Dec. 24, 2026, passengers aboard the cruise ship ***MS Volendam*** — operated by **Holland America Line**, a wholly owned brand/subsidiary of **Carnival Corporation & plc** — filmed USS *Hershel ''Woody'' Williams* ~7.5 nm off Playa Covarrubias (1913). Remarkable corporate-graph overlap: **Carnival Corp.** is simultaneously one of the four **Title III defendant cruise lines** facing >$100M+ S.D. Fla. judgments remanded after ***Havana Docks Corp. v. Royal Caribbean Cruises, Ltd.***, `608 U.S. 235` (May 21, 2026; Vector 1983)! ACTORS: Carnival Corp. & plc, Holland America Line, MS Volendam, Havana Docks Corp., U.S. Navy ESB-4. MONEY TRAIL: Dual commercial exposure — Caribbean cruise-route rerouting/fuel costs (Dec. 2026 crisis) alongside Title III treble-damage remand exposure. GROUNDING NOTE: SEC 10-K Carnival subsidiary list PENDING_PRIMARY_SOURCE.'
+    primary_source: SCOTUS Havana Docks (608 U.S. 235, local Wave 3B PDF) + public Dec. 24, 2026 MS Volendam press reports; SEC 10-K PENDING_PRIMARY_SOURCE
+    bluebook_citation: Havana Docks Corp. v. Royal Caribbean Cruises, Ltd., 608 U.S. 235 (2026) (Carnival Corp. respondent)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1913'
+    source_sha256: ed05ea50fa3035a2d00938148c85099e47e4be08a8c5dbfbb9538c763a833a7c

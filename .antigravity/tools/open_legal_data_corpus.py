@@ -27,7 +27,7 @@ STATUTORY_VIOLATION_PATTERNS = [
 
 class CorpusProcessor:
     def __init__(self, corpus_root=None):
-        self.corpus_root = corpus_root or os.path.join("W:\\Legal\\US_CUBA", "00_Master_Knowledge_Base")
+        self.corpus_root = corpus_root or os.path.join(str(Path(__file__).resolve().parents[2]), "00_Master_Knowledge_Base")
 
     def extract_entities(self, text):
         """Extract sovereign entities, corporate alter egos, and FCSC claim references."""

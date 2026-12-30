@@ -1,8 +1,8 @@
 vector_index:
   file_range: 1401-1600
   total_vectors: 200
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: '1401'
     vector_name: The 1865 State Department Post-War Diplomatic Instructions
@@ -3946,7 +3946,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1960
     bluebook_citation: The FOIA Declassified Executive Office Memoranda on the Mallory Memo, 1960 (reprinted in NARA Diplomatic & Executive Records Series, 1960).
-    sha256_hash: b87caf6feccee0c3283db8aa94fa601373962a83a9422708d8cae6bb5a189299
+    sha256_hash: f826135bef876a441022bf98762837350225f655aed52fe4f321799ca5b5de63
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3956,6 +3956,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1938'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: global-tribunals-envoy & agent-hydra-warden
     verification_authority: Supplemental Rule C In Rem Maritime Arrest & UNCSI Art. 10/12 Commercial Property Execution

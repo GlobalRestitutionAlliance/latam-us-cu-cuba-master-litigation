@@ -1,0 +1,18 @@
+{
+  "filename": "AVALON_1898_Treaty_of_Paris.html",
+  "requested_url": "https://avalon.law.yale.edu/19th_century/sp1898.asp",
+  "captured_at": "2026-12-30T05:50:11.282492+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://avalon.law.yale.edu/19th_century/sp1898.asp",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 20504,
+  "sha256": "5ce4ae2955ebfe03b37981b02bff16c3086715dd78e90b88e9bb4f4346fbebf7",
+  "response_headers": {
+    "Content-Length": "8191",
+    "Content-Type": "text/html",
+    "Date": "Wed, 30 Dec 2026 05:50:04 GMT",
+    "Server": "Microsoft-IIS/10.0"
+  }
+}

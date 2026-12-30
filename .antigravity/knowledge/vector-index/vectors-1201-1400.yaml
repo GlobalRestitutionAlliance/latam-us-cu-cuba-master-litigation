@@ -1,8 +1,8 @@
 vector_index:
   file_range: 1201-1400
   total_vectors: 200
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: '1201'
     vector_name: The 1805 Thomas Jefferson Cabinet Memoranda
@@ -502,7 +502,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1819)
     bluebook_citation: The 1819 Adams-Onís Treaty Ratification Instruments, 1819 (reprinted in NARA Diplomatic & Executive Records Series, 1819).
-    sha256_hash: eff6cda12a4004c33377a1cf73096532b7f008d04a05ce45d80ca8697d375985
+    sha256_hash: 3ba53e3b1e305609233a3bf2562e77c1cf9339721933095a4027ae4785b68ef2
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -512,6 +512,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1964'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: sun-tzu-strategist & archival-sentinel
     verification_authority: Dickinson Continuous Taking Stabilization Doctrine & 28 U.S.C. § 2501 Equitable Tolling
@@ -638,7 +639,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1823)
     bluebook_citation: The 1823 John Quincy Adams "Ripe Fruit" Despatch, 1823 (reprinted in NARA Diplomatic & Executive Records Series, 1823).
-    sha256_hash: cd01f9d71ce17e7f8a7e090a5a16f89e03c42f0dbefc2a127b1634576ad2950e
+    sha256_hash: 1d011877305baa19b845b87016a2cd9b5801a7260077eadd9e8d4ba2f930e15f
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -648,6 +649,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1963'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: sun-tzu-strategist & archival-sentinel
     verification_authority: Dickinson Continuous Taking Stabilization Doctrine & 28 U.S.C. § 2501 Equitable Tolling
@@ -3570,7 +3572,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1854)
     bluebook_citation: The 1854 New Orleans Federal Court Acquittal Rulings, 1854 (reprinted in NARA Diplomatic & Executive Records Series, 1854).
-    sha256_hash: 57964ada9a1ddae5ba5169e82c373e16de95f47d0aefd8356220f5f63e2d2a60
+    sha256_hash: 4e5c1f3b13661031fda87d45761ca0c72d1984867c95e22cb2fe3009972894dc
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3580,6 +3582,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1959'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: sun-tzu-strategist & archival-sentinel
     verification_authority: Dickinson Continuous Taking Stabilization Doctrine & 28 U.S.C. § 2501 Equitable Tolling
@@ -4150,7 +4153,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1851)
     bluebook_citation: The 1851 Mississippi Governor John A. Quitman Records, 1851 (reprinted in NARA Diplomatic & Executive Records Series, 1851).
-    sha256_hash: f9674330b4b8bcdf5ca4e67a1e8a64bc2f3aafdf18749405dd77bee0ee9c3bc8
+    sha256_hash: 4e56d47e3749a751ee4e5c199f42aceb6a1694095925c97879baedf5a0690133
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4160,6 +4163,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1959'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: sun-tzu-strategist & archival-sentinel
     verification_authority: Dickinson Continuous Taking Stabilization Doctrine & 28 U.S.C. § 2501 Equitable Tolling

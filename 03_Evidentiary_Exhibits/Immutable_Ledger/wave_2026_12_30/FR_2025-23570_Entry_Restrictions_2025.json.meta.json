@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2025-23570_Entry_Restrictions_2025.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2025-23570.json",
+  "captured_at": "2026-12-30T05:50:09.799505+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2025-23570.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 2920,
+  "sha256": "fbcb46a2b3f0cbfb8624b6f492be82c44dcbb537a372572ecc165f7e88ff9040",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:04 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1141"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "filename": "WIKISOURCE_1494_Treaty_of_Tordesillas.html",
+  "requested_url": "https://en.wikisource.org/wiki/Treaty_of_Tordesillas",
+  "final_url": "https://en.wikisource.org/wiki/Treaty_of_Tordesillas",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 54855,
+  "captured_at": "2026-12-30T07:36:26.872646+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "sha256": "3c8b3898d9703558ea4b28c2078e454fddcad798e4b3a52bbf8102f9f559b3af",
+  "keyword_hits": [
+    "tordesillas"
+  ],
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

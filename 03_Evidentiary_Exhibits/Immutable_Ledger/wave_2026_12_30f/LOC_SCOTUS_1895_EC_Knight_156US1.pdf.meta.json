@@ -1,0 +1,12 @@
+{
+  "filename": "LOC_SCOTUS_1895_EC_Knight_156US1.pdf",
+  "requested_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep156/usrep156001/usrep156001.pdf",
+  "final_url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep156/usrep156001/usrep156001.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 1579375,
+  "captured_at": "2026-12-30T07:45:01.931896+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "1a9d0e9a6d141d02b2528b63dd1be54c214f9ec034fb41c4992a574934ea12e2"
+}

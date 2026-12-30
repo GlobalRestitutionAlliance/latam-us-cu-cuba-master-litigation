@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2026-25224_Termination_Parole_Dec11_2026.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2026-25224.json",
+  "captured_at": "2026-12-30T05:50:06.722518+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2026-25224.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 5337,
+  "sha256": "8152c80b590dadf290ad38c7da4def3b611c781665691f3a983f8f13315639b8",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:01 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1877"
+  }
+}

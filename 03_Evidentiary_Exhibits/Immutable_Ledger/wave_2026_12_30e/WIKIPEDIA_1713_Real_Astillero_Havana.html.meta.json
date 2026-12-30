@@ -1,0 +1,12 @@
+{
+  "filename": "WIKIPEDIA_1713_Real_Astillero_Havana.html",
+  "requested_url": "https://en.wikipedia.org/wiki/Havana_Shipyard",
+  "final_url": "https://en.wikipedia.org/wiki/Havana_Shipyard",
+  "http_status": 404,
+  "content_type": "text/html",
+  "bytes": 0,
+  "captured_at": "2026-12-30T07:36:28.083162+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "error": "HTTP 404"
+}

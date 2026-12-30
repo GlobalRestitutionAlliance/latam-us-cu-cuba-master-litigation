@@ -1,0 +1,30 @@
+{
+  "offender_iso2": "DK",
+  "label": "Denmark-Norway / Danish West India Co. (St. Thomas)",
+  "planned_slug": "latam-dk-cu-cuba-master-litigation",
+  "key_archives": [
+    "Rigsarkivet (Copenhagen)"
+  ],
+  "generated_utc": "2026-12-30T11:11:14.837977+00:00",
+  "vector_count": 5,
+  "actor_count": 7,
+  "year_span": [
+    1452,
+    2014
+  ],
+  "strata_counts": {
+    "TRANSATLANTIC_SLAVE_TRADE": 4,
+    "DISCOVERY_DOCTRINE": 2,
+    "RESISTANCE_AND_ANTI_COLONIAL": 2,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 1,
+    "TREATY_CARVE_UP": 1,
+    "BANKING_DEBT_AND_FINANCE": 1,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 1,
+    "CONQUEST_AND_DISPOSSESSION": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "d10d3d14e70d9afac75d1fdb2cad28086be457bcd555dd1a3d3958f7938d81e7",
+    "timeline_slice.csv": "291f3c41df53d8047b5e8224a39569e029c2509bb14b551e5209cc479b52fa62",
+    "actor_matrix_slice.csv": "cd5c0ac8db25a4b1a3b2d780e245a87be80de702647834965ef28569c2031736"
+  }
+}

@@ -1,8 +1,8 @@
 vector_index:
   file_range: 0001-0200
   total_vectors: 200
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: '0001'
     vector_name: The 1854 Ostend Manifesto
@@ -24,7 +24,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1854)
     bluebook_citation: The 1854 Ostend Manifesto, 1854 (reprinted in NARA Diplomatic & Executive Records Series, 1854).
-    sha256_hash: a5e5f7384835140fedd5eb61182cec3f0797e0c551fbb02c8fcf5fae4529e446
+    sha256_hash: cdd72fd54d11806e6a88e8d81761a09a424769ab9add31e31d228b1f33676766
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -45,6 +45,9 @@ vector_index:
     - '1848'
     - '1849'
     - '1860'
+    - '1908'
+    - '1958'
+    - '1962'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -69,7 +72,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1859)
     bluebook_citation: The 1859 Thirty Million Dollar Bill (S. 497), 1859 (reprinted in NARA Diplomatic & Executive Records Series, 1859).
-    sha256_hash: 6805de702917ba53a967eac6b4319d1fb622f31c5b54ec5dc5e39be89da72685
+    sha256_hash: 4d25b1f7743003f23170410b7c8a8263d4d72b1479641f787aa87afdde2e2581
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -79,6 +82,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1957'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -103,7 +107,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1898, American Republics Volume
     bluebook_citation: The 1898 USS Maine Incident & Forensic Hull Disparity, 1898 (reprinted in NARA Diplomatic & Executive Records Series, 1898).
-    sha256_hash: 57a4e269dc4bca2420560b0b8e97f2140349791c37174adc7e60cb8989cf00c6
+    sha256_hash: 7da856f521edc9b49cf893a4aba6798c8cd5e5cced1356a4f417ce79cdb00c82
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -113,6 +117,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1913'
+    - '1956'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -137,7 +143,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1898, American Republics Volume
     bluebook_citation: The 1898 Treaty of Paris (Article XVI Fiduciary Pledge), 1898 (reprinted in NARA Diplomatic & Executive Records Series, 1898).
-    sha256_hash: 984411976ba6af0b6fad6878afe95bf845fa1d85b94dee4bf3e2511bba899aa4
+    sha256_hash: c31afd752b8ad8f9d7cf2b24724441cca87a0b276e39f70a9b7b3a9541334ad6
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -147,6 +153,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1954'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -171,7 +178,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1901, American Republics Volume
     bluebook_citation: The 1901 Platt Amendment & Army Appropriations Act, 1901 (reprinted in NARA Diplomatic & Executive Records Series, 1901).
-    sha256_hash: 1b16b252196840e7193d02c86d314d1bb4082b4e7a020f4208439535256ab984
+    sha256_hash: 637513da4de77c03d41b219d18e81cac90ea0f2cbe473f41cc3a8703622f22c7
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -181,6 +188,7 @@ vector_index:
     - 6
     - 12
     - 14
+    - '1951'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -205,7 +213,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1898, American Republics Volume
     bluebook_citation: General Smedley Butler's Military Exploitation Confessions, 1898 (reprinted in NARA Diplomatic & Executive Records Series, 1898).
-    sha256_hash: aeab8d04cca8c585451befcbaa666496e4b3cdeff03707950cf95a73ed64e20b
+    sha256_hash: 860574ce07159ff104c7b9afeffbef282263f1f318c8181918c5b70c221feb46
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -215,6 +223,9 @@ vector_index:
     - 5
     - 7
     - 12
+    - '1944'
+    - '1971'
+    - '1973'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -273,7 +284,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1900, American Republics Volume
     bluebook_citation: Public Utility and Railroad U.S. Monopoly Data (1900–1950s), 1900 (reprinted in NARA Diplomatic & Executive Records Series, 1900).
-    sha256_hash: 13d2f6d8b056990644eaa3a8eb178d510753f8baf330079aa481718be04700be
+    sha256_hash: 61d99e71b572c7f78c5d62e61f020cbd3c1b8310fcb5e3154a63edfbb6d8aa88
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -283,6 +294,7 @@ vector_index:
     - 5
     - 7
     - 9
+    - '1973'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -341,7 +353,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1952, American Republics Volume
     bluebook_citation: The 1952 Fulgencio Batista Military Coup & 1940 Constitution Suspension, 1952 (reprinted in NARA Diplomatic & Executive Records Series, 1952).
-    sha256_hash: a2a850a32c4cb6c9323134e9fddf10587799781997f545e6e05fa75a52f289a3
+    sha256_hash: 88477a1783b0460af74f4a66acd391e8a45f4d90f962c9931020d84270ed15fc
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -355,6 +367,7 @@ vector_index:
     - '1813'
     - '1814'
     - '1815'
+    - '1939'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -413,7 +426,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1960
     bluebook_citation: The 1960 Mallory Memorandum (State-Induced Economic Siege), 1960 (reprinted in NARA Diplomatic & Executive Records Series, 1960).
-    sha256_hash: 097b4acf687286997ff156e28f22f0e6c935fb45407e0ca6de858ec238c629e2
+    sha256_hash: 6b0ed2839b8fde91bb51ad68867cfaa11386bd1d29a6bed0cc6fa8cc6c6e8eb6
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -423,6 +436,9 @@ vector_index:
     - 5
     - 11
     - 13
+    - '1923'
+    - '1936'
+    - '1938'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -447,7 +463,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1961
     bluebook_citation: The 1961 Bay of Pigs (Brigade 2506) Operational Betrayal, 1961 (reprinted in NARA Diplomatic & Executive Records Series, 1961).
-    sha256_hash: 31e89178eb8f62e52ab9df2734a836ea525456a07d7b1400a472e6f84b5165c9
+    sha256_hash: fc6307d968d6bf8495e73f15eb88eefc7bba79e9c99598c4c0b93041573c30b8
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -457,6 +473,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1905'
+    - '1937'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -481,7 +499,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1962
     bluebook_citation: The 1962 Operation Northwoods Declassified Pentagon False-Flag Plan, 1962 (reprinted in NARA Diplomatic & Executive Records Series, 1962).
-    sha256_hash: 1530b86923416d36789d1282eeb20961dcb13897cadb1f11747d6b4674c7df3d
+    sha256_hash: 88cd3eb1742aaeeb92a070e16081e229c0c461631280fcca9a9c63ae112f4c22
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -491,6 +509,8 @@ vector_index:
     - 5
     - 12
     - 13
+    - '1908'
+    - '1937'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -515,7 +535,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1962
     bluebook_citation: The 1962 Operation Mongoose CIA Sabotage and Crop-Contamination Files, 1962 (reprinted in NARA Diplomatic & Executive Records Series, 1962).
-    sha256_hash: 38faceef38b943c03259b4b12dad74d71a71a48fed1ecd52cae3a1b2c1c568e4
+    sha256_hash: 12c3aff029edc6dc80da85cb49e7215d3a64770fbd99910e4507339446c56203
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -526,6 +546,7 @@ vector_index:
     - '0012'
     - '0014'
     - '1819'
+    - '1937'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -1264,7 +1285,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1898, American Republics Volume
     bluebook_citation: The Cuban Assets Control Regulations (31 C.F.R. Part 515) OFAC Freeze Data, 1898 (reprinted in NARA Diplomatic & Executive Records Series, 1898).
-    sha256_hash: 28df537d300a06029824c3b6fd27a0e7df8fda6803e7c6346367d7115bc9bf33
+    sha256_hash: e4acca663d1a1270a7c0be2434664c5a422cde6a21df9f4a558fdb796dadc209
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -1274,6 +1295,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1917'
+    - '1935'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -1916,7 +1939,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1899, American Republics Volume
     bluebook_citation: General Leonard Wood's 1899–1902 U.S. Military Government Decree Codes, 1899 (reprinted in NARA Diplomatic & Executive Records Series, 1899).
-    sha256_hash: 6b548771b2712fbbf0710a4fbb9696c890a9eeefe7aad47a6718873e4b3501bc
+    sha256_hash: 15904268a5e47219d1babc8c68edd234cada14c145caeb644fa51ab52e1979f5
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -1926,6 +1949,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1951'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -1950,7 +1974,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1903, American Republics Volume
     bluebook_citation: The 1903 Cuban-American Treaty of Relations (Lease of Guantánamo Bay), 1903 (reprinted in NARA Diplomatic & Executive Records Series, 1903).
-    sha256_hash: 6e4b7b81929e26d761ee963749bda02ead87a575ab9dfc8bd5d3feca0cc54678
+    sha256_hash: 5a9547b108d61c1677e6ca6c23ee066179bc3b539db2539ef83af373b17c7c98
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -1960,6 +1984,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1940'
+    - '1950'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -1984,7 +2010,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1902, American Republics Volume
     bluebook_citation: The 1902 Reciprocity Treaty (Tied Cuban Tariffs to U.S. Monopolies) 10/30/26, 2:42 AM The 1871 US Incorporation Myth, 1902 (reprinted in NARA Diplomatic & Executive Records Series, 1902).
-    sha256_hash: b1f7684cb21c7335db8737dbe4f646e39fdd74827b1aeb60fd237eb1f55f3905
+    sha256_hash: 29f308f2a2210efd4bc82f2cf1dbabb359ce7892d405e45fde80309f313285bc
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -1994,6 +2020,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1941'
+    - '1949'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -2018,7 +2046,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1906, American Republics Volume
     bluebook_citation: The 1906–1909 Second Provisional Government of Cuba (Magoon Administration), 1906 (reprinted in NARA Diplomatic & Executive Records Series, 1906).
-    sha256_hash: 606770348f068e0dac83208a28ac08ef3114eb4aa425975b3948b1a58e5412d0
+    sha256_hash: e86cca1fb31688d4d2f19213846fcfa6dc8c7b6d48c76c893d611ebbe22d4dc1
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2028,6 +2056,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1948'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -2052,7 +2081,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1917, American Republics Volume
     bluebook_citation: The 1917–1922 "Sugar Intervention" and Third Marine Occupation, 1917 (reprinted in NARA Diplomatic & Executive Records Series, 1917).
-    sha256_hash: fd62986d62bd2ccdb6b27238b8d7f665ea5999bb37fd9258385e4d95f425a0dc
+    sha256_hash: 5b9d4d5578ee9278e24fe0138de7ba36fda3350167f71deedca14754910c6242
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2062,6 +2091,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1945'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -2154,7 +2184,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1933, American Republics Volume
     bluebook_citation: The 1933 Sumner Welles Mediation and the Fall of Gerardo Machado, 1933 (reprinted in NARA Diplomatic & Executive Records Series, 1933).
-    sha256_hash: ab559dc20052b3f9e3954af9de458b39e7915f186e61b66ae7711743668be382
+    sha256_hash: 2b425d9b89e1b357793207be717e78cbb2b78e26516a5e4706969ecd67152a60
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2164,6 +2194,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1942'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -2429,7 +2460,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1955, American Republics Volume
     bluebook_citation: The 1955 United Fruit Company Land Exemption Privileges in Cuba, 1955 (reprinted in NARA Diplomatic & Executive Records Series, 1955).
-    sha256_hash: 06617091d7a4b88c8ee25c5a3b24ffff0016b5fa59562801e3148008d8738bdf
+    sha256_hash: 4593e8a9240b8cac3fdb072f13ade31664572f55332882899a63fbe39c5d3830
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2439,6 +2470,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1972'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -3008,7 +3040,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1992
     bluebook_citation: The 1992 Torricelli Act (Cuban Democracy Act, 1992 (reprinted in NARA Diplomatic & Executive Records Series, 1992).
-    sha256_hash: 585bc10a83c897ca92e091d89d8365b7f75c09790da9fd3b6b9cbace0b6d05e5
+    sha256_hash: adbc481075ada1d5391685ef2191f9404289921d16d184124c44b28e1fcacdf2
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3018,6 +3050,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1932'
+    - '1933'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -3212,7 +3246,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2017
     bluebook_citation: The 2017 National Security Presidential Memorandum (NSPM-5 Reversing Detente), 2017 (reprinted in NARA Diplomatic & Executive Records Series, 2017).
-    sha256_hash: 1f5c65a7b5723abf31e00da30f87f2aca8e57faf046361ffc8adcdd63d718b10
+    sha256_hash: 006ca89b606bfe59ce6758bb838a65340ca671d8c415ce65274730e6052c7576
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -3222,6 +3256,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1930'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -3246,7 +3281,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2019
     bluebook_citation: The 2019 Title III Helms-Burton Waiver Suspensions Lifted by the Trump Administration, 2019 (reprinted in NARA Diplomatic & Executive Records Series, 2019).
-    sha256_hash: 8fd4a601f3770046b1f1c102ad18c3664b08294d31e01af93448a2bd12696854
+    sha256_hash: 8fc73b609eb85a637b337abb6fd141cc3031da6254dbb93ae5d840115ad155a6
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -3256,6 +3291,9 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1929'
+    - '1930'
+    - '1932'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -3858,7 +3896,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1898, American Republics Volume
     bluebook_citation: The April 1898 Teller Amendment (Self-Serving Disclaimer of Permanent Annexation), 1898 (reprinted in NARA Diplomatic & Executive Records Series, 1898).
-    sha256_hash: 8ac0f799e37ccbbbb3cbc26fcc48cabc6d2ea84c2d31eb5205ad0392c1995d62
+    sha256_hash: c949f22bf82cd417e29c92315500ed826d2d028ba00c577c54aaceb94c51c0ae
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3868,6 +3906,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1954'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -4164,7 +4203,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1909, American Republics Volume
     bluebook_citation: The 1909 Charles Edward Magoon Provisional Administration Economic Concessions, 1909 (reprinted in NARA Diplomatic & Executive Records Series, 1909).
-    sha256_hash: d379092e63b97ccc19835c7cf66af593d0996e86be996657f6373b5a9065fbca
+    sha256_hash: f496c0382b4ba937da4c98477fab5973667c45d1841c65cd1b2579ff90b7b800
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4174,6 +4213,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1948'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -4232,7 +4272,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1917, American Republics Volume
     bluebook_citation: The 1917 "Veterans' Revolt" and the Establishment of the U.S. Naval Operating Base at Guantánamo Bay, 1917 (reprinted in NARA Diplomatic & Executive Records Series, 1917).
-    sha256_hash: 39831b408a2adbbe95016bb3934e58d74706b6a2995f3e93f87ba7db3168e9d4
+    sha256_hash: 6a257d016a2b60fa047a5c060afcef67ec298b7b0c056a5c4142008687db4205
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4242,6 +4282,9 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1940'
+    - '1945'
+    - '1950'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -6034,7 +6077,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1901, American Republics Volume
     bluebook_citation: The 1901 Supreme Court Insular Cases (Downes v. Bidwell) establishing colonial subject status doctrine, 1901 (reprinted in NARA Diplomatic & Executive Records Series, 1901).
-    sha256_hash: e781e6f75f48ad3e3c0d7b708f2698821d08a8fbc239a0880cea3720c9baefe6
+    sha256_hash: 7bf1a29ac57026d0531370eef1dad4dfc3ffced2f6952d6d41bacd9a181830a8
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -6044,6 +6087,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1959'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -6408,7 +6452,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1930, American Republics Volume
     bluebook_citation: The 1930 Sumner Welles Secret Dispatches Detailing the Suppression of Student Protests in Havana, 1930 (reprinted in NARA Diplomatic & Executive Records Series, 1930).
-    sha256_hash: 2e9430bb302c9fefa16ea7052889bea0040932e5b03f4c2d83bfbfb2a6d36d54
+    sha256_hash: 0170114f36ecbd640a5f2c1516e7155c949c56d1e07c3c6a0d4b8512701c08af
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -6418,6 +6462,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1956'
+    - '1975'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -6816,7 +6862,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1961
     bluebook_citation: The 1961 Allen Dulles CIA Post-Mortem Reports on the Intelligence Failures of Operation Zapata, 1961 (reprinted in NARA Diplomatic & Executive Records Series, 1961).
-    sha256_hash: aab63ed21af781bee26b82b530e29cc3461cf2ac4fcfd7b74fd818d81d72ee26
+    sha256_hash: 9b76642efd1c5f2f767f800e0da20d2c55203c3c087061790746adcd486765b4
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -6826,6 +6872,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1974'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule

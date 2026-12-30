@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2026-24498_TIP_Determination_2026.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2026-24498.json",
+  "captured_at": "2026-12-30T05:50:10.204764+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2026-24498.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 26232,
+  "sha256": "4e70e9fd701821db357fb741f60c668d21a09180c21f97a5d9997d91fe7887d3",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:04 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "4573"
+  }
+}

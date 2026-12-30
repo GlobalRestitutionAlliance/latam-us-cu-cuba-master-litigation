@@ -1,0 +1,12 @@
+{
+  "filename": "UN_S_PV_10314_docs_portal.html",
+  "requested_url": "https://docs.un.org/en/S/PV.10314",
+  "final_url": "https://docs.un.org/en/S/PV.10314",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 4175,
+  "captured_at": "2026-12-30T06:06:23.775294+00:00",
+  "custodian": "GRA Phase-F Wave 3B Extra (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "b44a473fe61785c73f51fdd7a3bed59767f8d4501c2ad7d4042d1494e87817d1"
+}

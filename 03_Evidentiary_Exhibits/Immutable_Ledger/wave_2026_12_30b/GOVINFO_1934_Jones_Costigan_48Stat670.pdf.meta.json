@@ -1,0 +1,19 @@
+{
+  "filename": "GOVINFO_1934_Jones_Costigan_48Stat670.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg670.pdf",
+  "captured_at": "2026-12-30T06:05:42.007436+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg670.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 2269612,
+  "sha256": "84cac5205c9d941714d8b6df367c43bc6ddac14162e3a02d0eb474f3a7685c95",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:35 GMT",
+    "Content-Type": "application/pdf",
+    "Content-Length": "2269612",
+    "Server": "cloudflare",
+    "Last-Modified": "Wed, 29 Apr 2026 17:52:52 GMT"
+  }
+}

@@ -4,7 +4,7 @@
 **Corpus Horizon:** 1805–2026 Continuum (221 Years) | **Corpus Status:** 100% Verified (`VERIFIED_EVIDENTIARY_HOOK`)  
 **Financial Recovery Target:** **$146,511,643,800.00** (Statutory Treble Damages across 25 Premier Targets)  
 **Overarching Fund Anchor:** **$1.805 Trillion Class Restitution Trust**  
-**Repository Anchor:** [`W:/Legal/US_CUBA`](file:///W:/Legal/US_CUBA)
+**Repository Anchor:** [`.`]
 
 ---
 
@@ -40,18 +40,18 @@ This **Master Corporate Disgorgement & Prejudgment Attachment Dashboard** execut
 ## 2. EXPANDED 12-AGENT SWARM COMMAND (FULL FINANCIAL AUDIT SPECTRUM)
 The Swarm has been reinforced with 2 specialized forensic and attachment commanders:
 
-1. [`omni-counsel-architect`](file:///W:/Legal/US_CUBA/.antigravity/agents/omni-counsel-architect.yaml) — Supreme Strategic Command & Lead Litigation Architect.
-2. [`archival-sentinel`](file:///W:/Legal/US_CUBA/.antigravity/agents/archival-sentinel.yaml) — NARA RG 140/234 & LOC Deep Archival Forensics.
-3. [`procedural-blacksmith`](file:///W:/Legal/US_CUBA/.antigravity/agents/procedural-blacksmith.yaml) — FRCP Rules 23, 56, 64, 65 & FSIA 1605(a)(2) Jurisdictional Hooks.
-4. [`red-team-adversary`](file:///W:/Legal/US_CUBA/.antigravity/agents/red-team-adversary.yaml) — DOJ/Corporate Defense Simulation & Rule 12 Stress-Testing.
-5. [`global-tribunals-envoy`](file:///W:/Legal/US_CUBA/.antigravity/agents/global-tribunals-envoy.yaml) — UNCITRAL, DIAC, SIAC & Transnational Exequatur Execution.
-6. [`sun-tzu-strategist`](file:///W:/Legal/US_CUBA/.antigravity/agents/sun-tzu-strategist.yaml) — Asymmetric Corporate Successor Entrapment Dilemma Architect.
-7. [`agent-omega-harvester`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-omega-harvester.yaml) — SEC EDGAR CIK Ingestion & Corporate Succession Harvesting.
-8. [`agent-hydra-warden`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-hydra-warden.yaml) — Decentralized Systems, Cryptographic Escrow & OpSec Evasion.
-9. [`agent-fiduciary-liquidator`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-fiduciary-liquidator.yaml) — FRCP Rule 53 Special Master, Rule 70 Equity Receivership & 221-Year Compound Damages.
-10. [`agent-admiralty-marshal`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-admiralty-marshal.yaml) — Supplemental Rule C Maritime Arrest & London Mareva Worldwide Freezing.
-11. [`agent-corporate-auditor`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-corporate-auditor.yaml) — **NEW:** Corporate Successor Forensic Accounting, CIK Mappings & Offshore Tax Haven Tracing.
-12. [`agent-prejudgment-attache`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-prejudgment-attache.yaml) — **NEW:** FRCP Rule 64, D.C. Code § 16-501, Fedwire & Clearinghouse Prejudgment Attachment.
+1. [`omni-counsel-architect`](.antigravity/agents/omni-counsel-architect.yaml) — Supreme Strategic Command & Lead Litigation Architect.
+2. [`archival-sentinel`](.antigravity/agents/archival-sentinel.yaml) — NARA RG 140/234 & LOC Deep Archival Forensics.
+3. [`procedural-blacksmith`](.antigravity/agents/procedural-blacksmith.yaml) — FRCP Rules 23, 56, 64, 65 & FSIA 1605(a)(2) Jurisdictional Hooks.
+4. [`red-team-adversary`](.antigravity/agents/red-team-adversary.yaml) — DOJ/Corporate Defense Simulation & Rule 12 Stress-Testing.
+5. [`global-tribunals-envoy`](.antigravity/agents/global-tribunals-envoy.yaml) — UNCITRAL, DIAC, SIAC & Transnational Exequatur Execution.
+6. [`sun-tzu-strategist`](.antigravity/agents/sun-tzu-strategist.yaml) — Asymmetric Corporate Successor Entrapment Dilemma Architect.
+7. [`agent-omega-harvester`](.antigravity/agents/agent-omega-harvester.yaml) — SEC EDGAR CIK Ingestion & Corporate Succession Harvesting.
+8. [`agent-hydra-warden`](.antigravity/agents/agent-hydra-warden.yaml) — Decentralized Systems, Cryptographic Escrow & OpSec Evasion.
+9. [`agent-fiduciary-liquidator`](.antigravity/agents/agent-fiduciary-liquidator.yaml) — FRCP Rule 53 Special Master, Rule 70 Equity Receivership & 221-Year Compound Damages.
+10. [`agent-admiralty-marshal`](.antigravity/agents/agent-admiralty-marshal.yaml) — Supplemental Rule C Maritime Arrest & London Mareva Worldwide Freezing.
+11. [`agent-corporate-auditor`](.antigravity/agents/agent-corporate-auditor.yaml) — **NEW:** Corporate Successor Forensic Accounting, CIK Mappings & Offshore Tax Haven Tracing.
+12. [`agent-prejudgment-attache`](.antigravity/agents/agent-prejudgment-attache.yaml) — **NEW:** FRCP Rule 64, D.C. Code § 16-501, Fedwire & Clearinghouse Prejudgment Attachment.
 
 ---
 

@@ -1,0 +1,39 @@
+{
+  "offender_iso2": "FR",
+  "label": "Kingdom / Republic of France (Saint-Domingue / Atlantic Ports)",
+  "planned_slug": "latam-fr-cu-cuba-master-litigation",
+  "key_archives": [
+    "ANOM (Aix-en-Provence)",
+    "Nantes/La Rochelle/Bordeaux Archives"
+  ],
+  "generated_utc": "2026-12-30T11:11:08.661122+00:00",
+  "vector_count": 77,
+  "actor_count": 148,
+  "year_span": [
+    1452,
+    2026
+  ],
+  "strata_counts": {
+    "TRANSATLANTIC_SLAVE_TRADE": 22,
+    "TREATY_CARVE_UP": 21,
+    "CORSAIR_PRIVATEER_PIRACY": 21,
+    "PLANTATION_AND_CASH_CROP": 21,
+    "BANKING_DEBT_AND_FINANCE": 20,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 15,
+    "MILITARY_BASE_AND_OCCUPATION": 14,
+    "BULLION_AND_MINING_EXTRACTION": 13,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 11,
+    "DISCOVERY_DOCTRINE": 6,
+    "RESISTANCE_AND_ANTI_COLONIAL": 6,
+    "INSURANCE_AND_MARITIME_RISK": 5,
+    "CONQUEST_AND_DISPOSSESSION": 5,
+    "INFORMATION_AND_PRETEXT": 4,
+    "TARIFF_AND_EMBARGO_COERCION": 4,
+    "ENCOMIENDA_AND_FORCED_LABOR": 2
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "7f76f037f264f9f70401fe0831b6ea0a506aa54362b38693969f9e6766fa7a89",
+    "timeline_slice.csv": "51f4c0d39f41ea8981b36d3c24821705aecc2eaafc1534459b1f7905d10b5060",
+    "actor_matrix_slice.csv": "1499020e8d7c5e0caeea45124b9fc1cde2e9121bdf0a6573a3ffd3f371be5b6a"
+  }
+}

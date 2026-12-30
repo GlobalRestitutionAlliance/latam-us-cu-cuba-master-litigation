@@ -1,0 +1,369 @@
+sister_repo_pack:
+  offender_iso2: DE
+  planned_repo_slug: latam-de-cu-cuba-master-litigation
+  source_corpus: W:\Legal\LATIN_AMERICA\US_CU_CUBA
+  generated_utc: '2026-12-30T07:48:27.138536+00:00'
+  total_vectors_in_slice: 16
+  year_span:
+  - 1452
+  - 2019
+  vectors:
+  - vector_id: '2353'
+    vector_name: Cross-Power Successor-Institution Genealogy Queue (1452–2026) — Banks, Insurers, Monopolies & States
+    historical_date: 1452/2026
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Corporate Successors & Follow-the-Money
+    oppressor_nations:
+    - DE
+    - ES
+    - FR
+    - GB
+    - IT
+    - NL
+    - PT
+    - US
+    - VA
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - INSURANCE_AND_MARITIME_RISK
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, DE, IT, VA, US] [STRATA: BANKING_DEBT_AND_FINANCE, INSURANCE_AND_MARITIME_RISK, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026): Cross-Power Successor-Institution Genealogy Queue (1452–2026) — Banks, Insurers, Monopolies & States. ACTORS: Modern successors of historic colonial banks, marine insurers (Lloyd''s, Royal Exchange/RSA, Baring/ING, Schroder, Rothschild, Kleinwort, Banco Hispano Colonial/Santander lineages — verify each M&A chain!), shipping & energy firms. MONEY TRAIL: Research queue (NOT an assertion of liability!) guiding volunteers to trace exact corporate M&A filings, annual reports & sovereign-succession records!. MOTIVE & QUID-PRO-QUO: Closing the 500-year custody chain from original colonial charter/loan/asiento straight to modern legal persons. WHO PROFITED / OUTCOME: Standardized template sheet replicated across every sister-repo!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'SEC/Companies House/Registro Mercantil/EUR-Lex M&A queue (Wave 6B local capture: SEC_EDGAR_HELMS_BURTON_HAVANA_DOCKS_SEARCH.json)'
+    bluebook_citation: Open corporate-genealogy research docket (verify each chain individually)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2318'
+    - '2326'
+    - '2354'
+    source_sha256: 453761b640bedbbb68cbd749a4d27c5d08293e77792a5d99e42d0dc5e7ab7b93
+  - vector_id: '2354'
+    vector_name: Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`)
+    historical_date: 1452/2026-12-30
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Modular Toolkit Anchor
+    oppressor_nations:
+    - BE
+    - DE
+    - DK
+    - ES
+    - FR
+    - GB
+    - IT
+    - MULTI
+    - NL
+    - PT
+    - RU
+    - SE
+    - US
+    - VA
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, VA, DE, IT, BE, DK, SE, US, RU, MULTI] [STRATA: DISCOVERY_DOCTRINE, TREATY_CARVE_UP, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026-12-30): Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`). ACTORS: GRA Modular Toolkit (`slice_sister_repo.py` + `MODULAR_COLONIAL_STRATA_SCHEMA.yaml` + exported packs for `ES`, `GB`, `FR`, `NL`, `PT`, `VA`, `DE`, `IT`, `US`!). MONEY TRAIL: Single standardized routing node enabling ANY future `<region>-<oppressing_nation>-<victim>-master-litigation` repo to extract its exact timeline, actor matrix, stratum tags & counsel-review draft pack in 1 command!. MOTIVE & QUID-PRO-QUO: Replicating Cuba''s 574-year (`1452–2026`, `2,354`-vector) depth across ALL global decolonization & colonial-subjugation sister campaigns without starting from scratch!. WHO PROFITED / OUTCOME: Feeds `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` + `04_International_Tribunals/Modular_Multi_Power_Drafts/07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Local toolkit `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` (SCAFFOLD / modular builder)
+    bluebook_citation: GRA Cuba Baseline Standard (2026) & Modular Colonial Strata Schema v1.0
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2329'
+    - '2353'
+    - '2334'
+    source_sha256: ab0286cfeb1c3d0f29a9820a88fb56d4d6ae18cfd69dfd65b6302f747be50b0b
+  - vector_id: '2335'
+    vector_name: Antwerp & Bruges Spice/Sugar/Silver Clearinghouse (1500–1585) — Habsburg-Flemish Node Feeding Cuba
+    historical_date: 1500/1585
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: European Port Cities & Finance
+    oppressor_nations:
+    - BE
+    - DE
+    - ES
+    - NL
+    - PT
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    description: '[OPPRESSOR_NATIONS: BE, NL, ES, DE, PT] [STRATA: BANKING_DEBT_AND_FINANCE, ASIENTO_AND_MONOPOLY_CHARTER] EVENT / STRATUM (1500/1585): Antwerp & Bruges Spice/Sugar/Silver Clearinghouse (1500–1585) — Habsburg-Flemish Node Feeding Cuba. ACTORS: Antwerp Bourse (est. 1531!), Fuggers/Welsers (2270!), Portuguese pepper factors, Spanish wool/silver fleets. MONEY TRAIL: Re-exported colonial sugar, hides & Havana-routed bullion into northern European debt/armaments markets before shifting to Amsterdam (1585/2294)!. MOTIVE & QUID-PRO-QUO: Habsburg Netherlands operated as Spain''s financial treasury vault & munitions supplier. WHO PROFITED / OUTCOME: Explains why Belgium/Flanders (`BE`) sits directly inside early Cuba colonial money trails (modern successor: AB InBev, 2328)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Stadsarchief Antwerpen / Plantin-Moretus records (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Antwerp Bourse Ledgers (1531–1585, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2270'
+    source_sha256: f529a3974fce82d587c611d5e13b8258317bf5590c8e31712d3d6e963d807ff4
+  - vector_id: '2270'
+    vector_name: German Bankers — Fuggers & Welsers of Augsburg Financing Charles V's Atlantic Empire (1519–1556)
+    historical_date: 1519/1556
+    era: Early Spanish Conquest, Encomienda, Mining & European Bankers (1493–1551)
+    category: European Banking & Imperial Debt
+    oppressor_nations:
+    - DE
+    - ES
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    description: '[OPPRESSOR_NATIONS: DE, ES] [STRATA: BANKING_DEBT_AND_FINANCE, ASIENTO_AND_MONOPOLY_CHARTER, BULLION_AND_MINING_EXTRACTION] EVENT / STRATUM (1519/1556): German Bankers — Fuggers & Welsers of Augsburg Financing Charles V''s Atlantic Empire (1519–1556). ACTORS: Jakob & Anton Fugger (Augsburg!), Bartholomäus Welser, Emperor Charles V (elected via ~850K-florin Fugger/Welser bribes!), Caribbean/Venezuela grants. MONEY TRAIL: Backed imperial debt secured directly by **Spanish silver fleets clearing Havana** & Almadén mercury mines (essential for American silver refining!) + Venezuela colony + slave-trade permits!. MOTIVE & QUID-PRO-QUO: First documented Central-European banking lien over transatlantic colonial extraction & Caribbean bullion routes. WHO PROFITED / OUTCOME: Proves German/Habsburg finance was co-creditor of early Cuba-routed empire (preceding modern Daimler/industrial nexus!). RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Welser Venezuela Patent (1528) & Fugger Archives (Wave 6 Wikipedia context candidate)
+    bluebook_citation: Asiento de los Welser (Mar. 27, 1528, AGI); Fugger-Archiv Dillingen
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2288'
+    - '2273'
+    - '2329'
+    - '2335'
+    source_sha256: 40ecf04cbbbf3fe4fdd6dae7510658b73403230175a8b7549853e2dc91d45726
+  - vector_id: '2273'
+    vector_name: Santiago del Prado / El Cobre Copper Mine (1530s–1599) — Oldest Open-Pit Copper Mine in Americas
+    historical_date: 1530/1599
+    era: Early Spanish Conquest, Encomienda, Mining & European Bankers (1493–1551)
+    category: Mining Extraction & Forced Labor
+    oppressor_nations:
+    - DE
+    - ES
+    - IT
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - ENCOMIENDA_AND_FORCED_LABOR
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: ES, DE, IT] [STRATA: BULLION_AND_MINING_EXTRACTION, TRANSATLANTIC_SLAVE_TRADE, ENCOMIENDA_AND_FORCED_LABOR] EVENT / STRATUM (1530/1599): Santiago del Prado / El Cobre Copper Mine (1530s–1599) — Oldest Open-Pit Copper Mine in Americas. ACTORS: Spanish Crown, German mining master Gaspar Loman (1530s!) / Juan de Tejada / Francisco Sánchez de Moya (1599!), enslaved African *cobreros*. MONEY TRAIL: Supplied bronze copper smelting **cannons for Morro Castle, Havana & Seville fleet** — directly monetized strategic metal extraction!. MOTIVE & QUID-PRO-QUO: First major heavy-industrial mining enclave in Cuba; enslaved Africans converted directly to royal property (*esclavos del Rey*)!. WHO PROFITED / OUTCOME: Decades of *cobrero* strikes/rebellions culminated in **1800 royal freedom decree**; modern El Cobre sanctuary (Virgen de la Caridad!) born from enslaved resistance!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: AGI Santo Domingo copper-mine contracts (Wave 6 Wikipedia context candidate)
+    bluebook_citation: AGI Seville, Santo Domingo 99–115 (Minas de Santiago del Prado, pending)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2270'
+    - '2329'
+    source_sha256: 03951aa415ffa29baaf24c9aed2f694f2af7dd59ef43555cd5e90dc8a627f581
+  - vector_id: '2288'
+    vector_name: Spanish Treasure Fleet (*Flota de Indias*, 1561/1564) — Havana as Choke Point of Global Silver
+    historical_date: 1561/1564
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Imperial Logistics & Bullion
+    oppressor_nations:
+    - DE
+    - ES
+    - IT
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - MILITARY_BASE_AND_OCCUPATION
+    description: '[OPPRESSOR_NATIONS: ES, IT, DE] [STRATA: BULLION_AND_MINING_EXTRACTION, MILITARY_BASE_AND_OCCUPATION, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1561/1564): Spanish Treasure Fleet (*Flota de Indias*, 1561/1564) — Havana as Choke Point of Global Silver. ACTORS: Philip II, Pedro Menéndez de Avilés (architect of system!), Seville *Consulado* (2281), Mexico/Peru silver galleons. MONEY TRAIL: Mandatory annual convoy uniting *Flota* (Veracruz) & *Galeones* (Cartagena/Portobello) **inside Havana Harbor** before crossing Gulf Stream!. MOTIVE & QUID-PRO-QUO: Protecting bullion carrying Spain''s credit repayments to German/Genoese bankers (2270, 2271) against French/English corsairs. WHO PROFITED / OUTCOME: Turned Havana into the single most strategically coveted port in the Western Hemisphere for 250 years!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Royal Ordinances of 1561/1564 (Wave 6 Wikipedia context candidate)
+    bluebook_citation: Recopilación de Indias, Lib. IX, Tít. XXX (Flotas y Galeones, 1561–1564)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2270'
+    source_sha256: 4f87b084d89519b5daa61c961472d3bb6a01a7cc84727150aadbedb21b17cea4
+  - vector_id: '2305'
+    vector_name: War of the Spanish Succession (1701–1714) — European Great-Power Fight Over Spain's Cuba & Silver
+    historical_date: 1701/1714
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Imperial Rivalry & War
+    oppressor_nations:
+    - DE
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BULLION_AND_MINING_EXTRACTION
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES, GB, NL, DE] [STRATA: TREATY_CARVE_UP, ASIENTO_AND_MONOPOLY_CHARTER, BULLION_AND_MINING_EXTRACTION] EVENT / STRATUM (1701/1714): War of the Spanish Succession (1701–1714) — European Great-Power Fight Over Spain''s Cuba & Silver. ACTORS: Louis XIV (Bourbon!), Habsburg Austria, Great Britain, Dutch Republic, Havana *Flota* & French escorts. MONEY TRAIL: French Navy literally escorted Spanish-American silver through Havana; Britain pivoted toward seizing Havana/Panama/Cartagena & *asiento* prize!. MOTIVE & QUID-PRO-QUO: Preventing Franco-Spanish merger from locking Britain/Netherlands out of Spanish American trade. WHO PROFITED / OUTCOME: Ended with **Treaty of Utrecht (1713, Vector 2306)** handing Britain the Cuban slave *asiento*!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Treaties of Utrecht (1713) & Rastatt (1714) (Wave 6 Avalon candidate)
+    bluebook_citation: Treaty of Utrecht, Gr. Brit.-Spain, July 13, 1713, 28 Parry 295
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice: []
+    source_sha256: 51c957fb165e3d3b006f7bfafb21890a09f2b960ca2b694d32943eb8f52e32d9
+  - vector_id: '2318'
+    vector_name: London Merchant Banks in 19th-c. Cuba — Baring Brothers, N.M. Rothschild, J.H. Schröder & Kleinwort
+    historical_date: 1820/1898
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: European Banking & Imperial Finance
+    oppressor_nations:
+    - DE
+    - GB
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - PLANTATION_AND_CASH_CROP
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: GB, DE, US] [STRATA: BANKING_DEBT_AND_FINANCE, PLANTATION_AND_CASH_CROP, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1820/1898): London Merchant Banks in 19th-c. Cuba — Baring Brothers, N.M. Rothschild, J.H. Schröder & Kleinwort. ACTORS: Baring Brothers, N.M. Rothschild & Sons, J. Henry Schröder & Co. (German-British!), Kleinwort Sons (began in Havana 1860s!). MONEY TRAIL: Underwrote Cuban railways (2168!), sugar-cargo bills of exchange, Matanzas/Havana merchant credits & Spanish colonial loans!. MOTIVE & QUID-PRO-QUO: Capturing trade-finance spreads across Cuba''s global sugar/tobacco exports during peak 19th-c. slavery!. WHO PROFITED / OUTCOME: **Direct institutional lineages survive today** inside modern European/global investment banks (ING-Barings, Schroders, Rothschild & Co., Kleinwort Hambros!). RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'Baring/Rothschild/Schroder Archive Finding Aids (Wave 6B local capture: UK_TNA_KEW_Cuba_Baring_Rothschild_Schroder_Records.json)'
+    bluebook_citation: Guildhall Library / Rothschild Archive (Cuba loan & bill books, pending)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2330'
+    - '2353'
+    source_sha256: a1e2df62bbf0299d9a2b3fed5b0c920648858a18763f3d6b6ff5d4f69f03cca4
+  - vector_id: '1962'
+    vector_name: Monroe Doctrine — Seventh Annual Message to Congress (Dec 2, 1823)
+    historical_date: '1823-12-02'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Executive Doctrines & Hemispheric Hegemony
+    oppressor_nations:
+    - DE
+    - ES
+    - GB
+    - RU
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - TRANSATLANTIC_SLAVE_TRADE
+    - TREATY_CARVE_UP
+    description: 'DOCTRINAL FOUNDATION (Dec 2, 1823): President James Monroe''s Seventh Annual Message to Congress (substantially shaped by Secretary of State John Quincy Adams) proclaimed non-colonization and non-intervention in the Western Hemisphere — declaring European extension dangerous to U.S. ''peace and safety.'' Branded and reasserted 203 YEARS LATER as ''The Donroe Doctrine'' in the Dec 28, 2026 White House Fact Sheet (1908) justifying precision airstrikes on Havana! ACTORS: President James Monroe, Secretary of State John Quincy Adams, U.S. Congress, British Foreign Secretary George Canning, European Holy Alliance. MONEY TRAIL: Shielded expanding U.S. maritime commerce across newly independent Latin America and reserved Cuba as future U.S. commercial/territorial sphere. MOTIVE & QUID-PRO-QUO: Unilateral hemispheric claim lacking consent of Latin American states (subsequently expanded by the 1904 Roosevelt Corollary into an ''international police power'' doctrine). WHO PROFITED / WHO LOST: Became the enduring rhetorical-legal umbrella for U.S. interventions from 1898 through 2026. GROUNDING NOTE: Full original text captured locally from Yale Avalon Project via Phase F.'
+    primary_source: President James Monroe, Seventh Annual Message to Congress (Dec. 2, 1823), local Phase-F Avalon capture
+    bluebook_citation: James Monroe, Seventh Annual Message to Congress (Dec. 2, 1823), in 2 A Compilation of the Messages and Papers of the Presidents 207–20 (James D. Richardson ed., 1897)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice: []
+    source_sha256: 3778f47c6ba4bc1a33eeedd1a601ecdd3bc5cc40e78276174b9e94d070b7eb2a
+  - vector_id: '1946'
+    vector_name: Manuel Rionda, Czarnikow-Rionda & Cuba Cane Sugar Corporation — $50M Wall Street Trust (Dec 31, 1915)
+    historical_date: '1915-12-31'
+    era: Platt Amendment Protectorate & Wall Street Receivership Era
+    category: Financial & Corporate Extraction
+    oppressor_nations:
+    - DE
+    - ES
+    - GB
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    - CORSAIR_PRIVATEER_PIRACY
+    - DISCOVERY_DOCTRINE
+    - PLANTATION_AND_CASH_CROP
+    description: 'CORPORATE CONSOLIDATION (Dec 31, 1915): Spanish-born merchant Manuel Rionda (head of Czarnikow-Rionda) partnered with Wall Street syndicate J. & W. Seligman & Co., J.P. Morgan & Co., and National City Bank — with elite corporate counsel Sullivan & Cromwell (partner Alfred Jaretzki) — to incorporate Cuba Cane Sugar Corporation ($50M capital), absorbing 17 major Cuban sugar mills (including Central Álava, Conchita, Mercedes, and linked holdings) to become the world''s largest sugar producer. Rionda/Sullivan & Cromwell similarly structured Manatí Sugar Company and Francisco Sugar Company. ACTORS: Manuel Rionda, Czarnikow-Rionda, Cuba Cane Sugar Corp., J. & W. Seligman & Co., J.P. Morgan & Co., National City Bank, Sullivan & Cromwell (Alfred Jaretzki). MONEY TRAIL: $50M New York equity/underwriting flotation centralizing cane profits, railway freight tariffs, and mill-store receipts outside Cuba; over-leveraged WWI expansion later triggered 1920s restructurings transferring equity to creditor banks. MOTIVE & QUID-PRO-QUO: Capturing European beet-sugar wartime collapse; banker/underwriter/legal fee harvesting regardless of post-war bust. WHO PROFITED / WHO LOST: Wall Street underwriters and Sullivan & Cromwell collected massive origination/restructuring fees; Cuban colonos and landless cane cutters faced vertical monopsony pricing. TIMELINE PLACEMENT: Scales up 1882 Atkins pioneer model (1955) and 1900 Cuba Company rail bypass (1952); sets up 1920–1921 collapse (1944). GROUNDING NOTE: Corporate charter/SEC-precursor Moody''s Manual entries & UF Rionda Papers PENDING_PRIMARY_SOURCE capture.'
+    primary_source: Public economic histories & Braga/Rionda Papers (University of Florida) reference (PENDING_PRIMARY_SOURCE capture)
+    bluebook_citation: Cuba Cane Sugar Corp. Certificate of Incorporation (N.Y. Dec. 31, 1915) (archival filing pending capture)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: db6ae53ccb9ab6a36812821e7f8bbb211c1089fd7792ce67d1d6a5fd93e6946f
+  - vector_id: '0466'
+    vector_name: The 1917 U.S. Naval Intelligence German Submarine Caches Reports
+    historical_date: '1917'
+    era: Platt Amendment Protectorate & Wall Street Receivership Era
+    category: Military Intervention & Occupation
+    oppressor_nations:
+    - DE
+    - ES
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - MILITARY_BASE_AND_OCCUPATION
+    description: Secret wartime intelligence files investigating alleged German refueling caches and wireless stations in Cuban cays.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 17
+      folder: Folder 17
+      document_title: The 1917 U.S. Naval Intelligence German Submarine Caches Reports
+      date: '1917-01-15'
+    bluebook_citation: The 1917 U.S. Naval Intelligence German Submarine Caches Reports, 1917 (reprinted in NARA Diplomatic & Executive Records Series, 1917).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: f9c6bbe69ea06b1b8d164f8df26c70366b49180bd3d2f071fadf56dc1f68004e
+  - vector_id: '2334'
+    vector_name: UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent
+    historical_date: 1960/2025
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: International Law Frameworks
+    oppressor_nations:
+    - MULTI
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: MULTI] [STRATA: DISCOVERY_DOCTRINE, TRANSATLANTIC_SLAVE_TRADE, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (1960/2025): UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent. ACTORS: UN General Assembly, OHCHR, Permanent Forum on People of African Descent, former colonial powers. MONEY TRAIL: Declaratory frameworks characterizing colonialism & transatlantic slave trade as crimes against humanity / violations of self-determination. MOTIVE & QUID-PRO-QUO: Multilateral soft-law/customary-law anchor referenced across UN, ICJ advisory & IACHR research tracks. WHO PROFITED / OUTCOME: Direct international-law backbone for modular multi-power sister-repo drafts. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: UNGA Res. 1514 (XV) (Dec. 14, 1960); Durban Declaration (2001) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: G.A. Res. 1514 (XV) (Dec. 14, 1960); UN Durban Declaration (Sept. 8, 2001)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2354'
+    source_sha256: 40f2c711fdd4b4a8449a5239d70d274ea1000d90f2e2db2a7b37f56ab63ad0b5
+  - vector_id: '2326'
+    vector_name: Modern European Hospitality & Tourism Joint Ventures in Cuba (Meliá / Iberostar / Barceló / Accor / Kempinski)
+    historical_date: 1990/2026
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Modern EU Corporate Linkages
+    oppressor_nations:
+    - CH
+    - DE
+    - ES
+    - FR
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: ES, FR, DE, CH] [STRATA: SUBSIDIARY_AND_SUBCONTRACTOR, MILITARY_BASE_AND_OCCUPATION] EVENT / STRATUM (1990/2026): Modern European Hospitality & Tourism Joint Ventures in Cuba (Meliá / Iberostar / Barceló / Accor / Kempinski). ACTORS: Spanish chains (Meliá, Iberostar, Barceló), Accor (FR), Kempinski (CH/DE lineage), Cuban JV partners (Gaviota/Habaguanex/Gran Caribe!). MONEY TRAIL: Cross-referenced directly with legacy vectors `1884–1904` & `Master_GAESA_Hospitality_Resort_Crosswalk_Matrix.csv` — European JV management fees!. MOTIVE & QUID-PRO-QUO: Post-1990 Special Period tourism JV wave filling gap left by U.S. embargo & attracting EU/Helms-Burton Title III exposure. WHO PROFITED / OUTCOME: Connects modern EU corporate nexus straight back to 1492–1898 Spanish/European commercial continuum (pending primary JV contracts!). RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Repo crosswalk `Master_GAESA_Hospitality_Resort_Crosswalk_Matrix.csv` + EU Blocking Reg. (EC) 2271/96 (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Council Regulation (EC) No. 2271/96 (EU Blocking Statute, Nov. 22, 1996)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1900'
+    - '2330'
+    - '2353'
+    source_sha256: e08f880036d78622b28f3abd9929ae16c0329a31911bae21f46b8a17c43552cf
+  - vector_id: '2329'
+    vector_name: Modern German & Canadian Crosswalk Anchor — Daimler (MCV Comercial) & Sherritt International (Nickel)
+    historical_date: 1994/2026
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Modern European/Commonwealth Linkages
+    oppressor_nations:
+    - CA
+    - DE
+    - GB
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: DE, CA, GB] [STRATA: SUBSIDIARY_AND_SUBCONTRACTOR, BULLION_AND_MINING_EXTRACTION] EVENT / STRATUM (1994/2026): Modern German & Canadian Crosswalk Anchor — Daimler (MCV Comercial) & Sherritt International (Nickel). ACTORS: Daimler/Mercedes-Benz (MCV Comercial, DE!), Sherritt International (CA, Moa Bay nickel JV — legacy Vector `1897`!). MONEY TRAIL: Heavy-vehicle service JVs & nickel/cobalt extraction continuing historic Moa/Nicaro mineral line (2227, 1852!). MOTIVE & QUID-PRO-QUO: Post-1990 capital partnership navigating U.S. Helms-Burton / secondary sanctions. WHO PROFITED / OUTCOME: Links straight back to 1528–1530s German Fugger/Welser/Loman mining-finance stratum (2270, 2273)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Repo crosswalks `Master_MCV_Comercial_Daimler_*` & `Master_Cubaniquel_Sherritt_Mining_*`
+    bluebook_citation: Helms-Burton Act, Pub. L. 104-114 (cross-ref legacy 1897)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2270'
+    - '2273'
+    - '2354'
+    source_sha256: 0a81c9274cf26b01f1bbe2a746016c05c769e71cb56b1af7466d21fc9e5fd366
+  - vector_id: '2330'
+    vector_name: Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016)
+    historical_date: 2015-12-12/2016-12-12
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Sovereign Debt & EU Diplomacy
+    oppressor_nations:
+    - BE
+    - DE
+    - ES
+    - FR
+    - GB
+    - IT
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, FR, DE, NL, GB, IT, BE] [STRATA: BANKING_DEBT_AND_FINANCE, TREATY_CARVE_UP] EVENT / STRATUM (2015-12-12/2016-12-12): Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016). ACTORS: Paris Club 14-creditor group (France, Spain, Italy, UK, Germany, Netherlands, Belgium, Japan, etc.), EU External Action Service. MONEY TRAIL: Forgave ~$8.5B of ~$11.1B defaulted sovereign debt (legacy vector `1903`!) in exchange for structured repayment & equity-swap access. MOTIVE & QUID-PRO-QUO: European creditor coordination managing post-Cold War sovereign exposure while opposing U.S. extraterritorial Title III. WHO PROFITED / OUTCOME: Direct modern European sovereign-creditor continuum node linking Paris Club back to 1837/1876/1920s lending!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Paris Club Press Release (Dec. 2015) & EU PDCA (OJ L 337I, Dec. 13, 2016) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: EU-Cuba PDCA, Dec. 12, 2016, O.J. (L 337I) 3 (2016)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2318'
+    - '2326'
+    source_sha256: 2be4ddc786d7a7a3a107c1d65edddeb145d2ece569a092bc05ac3390093a512f
+  - vector_id: '1900'
+    vector_name: 'Accor S.A. & Kempinski Executive Management: JV Hospitality Exposure'
+    historical_date: '2019'
+    era: Title III Counterparty Exposure Era
+    category: Title III Counterparty Exposure
+    oppressor_nations:
+    - DE
+    - FR
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'INTERDICT-020 target per repo crosswalk: Accor S.A. and Kempinski Hotels executive management as JV hospitality exposure surfaces ($10B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): Accor (French hospitality group) and Kempinski (luxury hotel operator) with international/Cuba-adjacent operations. THEORY (per crosswalk architecture, attributed): executive exposure where JV management or brand-franchise arrangements touch confiscated-property-derived hospitality assets (Title III trafficking theory; 22 U.S.C. § 6082(a)(1)(A)); management-contract and franchise-royalty garnishment surfaces. ACTORS: executive management, brand/franchise structures, JV partners, GAESA/MINFAR tourism vehicles. MONEY TRAIL: management fees, franchise royalties, booking/GDS economics, JV profit splits. LEGAL MECHANISM: repo luxury-brand Title III disgorgement + hotel-management contract disgorgement skills. WHO PROFITED: brand owners (royalties); JV partners (access); military tourism monopoly (dividends). DATING: anchored to 2019 Title III activation.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-020 row; theory attributed); Public: Accor/Kempinski operations record (hedged)'
+    bluebook_citation: 22 U.S.C. § 6082(a)(1)(A); Pub. L. 104-114
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice:
+    - '2326'
+    source_sha256: 5e864bb94d9e9f92d30dbc8f42b0550249097e40da47a78e0836f79925c7f623

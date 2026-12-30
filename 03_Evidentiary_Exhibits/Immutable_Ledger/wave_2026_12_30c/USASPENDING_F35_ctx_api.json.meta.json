@@ -1,0 +1,11 @@
+{
+  "filename": "USASPENDING_F35_ctx_api.json",
+  "requested_url": "https://api.usaspending.gov/api/v2/autocomplete/funding_agency/",
+  "final_url": "https://api.usaspending.gov/api/v2/autocomplete/funding_agency/",
+  "http_status": 405,
+  "content_type": "application/json",
+  "bytes": 40,
+  "captured_at": "2026-12-30T06:37:33.133663+00:00",
+  "custodian": "GRA Phase-F Wave 4 (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED"
+}

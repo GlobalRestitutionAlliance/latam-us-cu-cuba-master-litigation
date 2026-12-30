@@ -1,0 +1,11 @@
+{
+  "filename": "EQUASIS_IMO_Ship_Registry",
+  "requested_url": "https://www.equasis.org/",
+  "final_url": "https://www.equasis.org/",
+  "http_status": 401,
+  "bytes": 0,
+  "captured_at": "2026-12-30T07:45:49.735312+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "error": "AUTH_ACCOUNT_REQUIRED (Equasis requires free registered login; never bypass credential boundary)"
+}

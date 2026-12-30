@@ -1,0 +1,32 @@
+{
+  "offender_iso2": "SE",
+  "label": "Kingdom of Sweden / St. Barth\u00e9lemy",
+  "planned_slug": "latam-se-cu-cuba-master-litigation",
+  "key_archives": [
+    "Riksarkivet (Stockholm)"
+  ],
+  "generated_utc": "2026-12-30T11:11:15.698871+00:00",
+  "vector_count": 6,
+  "actor_count": 9,
+  "year_span": [
+    1452,
+    2014
+  ],
+  "strata_counts": {
+    "TRANSATLANTIC_SLAVE_TRADE": 4,
+    "DISCOVERY_DOCTRINE": 2,
+    "RESISTANCE_AND_ANTI_COLONIAL": 2,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 1,
+    "TREATY_CARVE_UP": 1,
+    "BANKING_DEBT_AND_FINANCE": 1,
+    "CORSAIR_PRIVATEER_PIRACY": 1,
+    "BULLION_AND_MINING_EXTRACTION": 1,
+    "MILITARY_BASE_AND_OCCUPATION": 1,
+    "CONQUEST_AND_DISPOSSESSION": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "a8c1a094f7abedfb0d8424445d5e5cfadb293be297580e70acfccb8ffe59c7ba",
+    "timeline_slice.csv": "4251973d101eb3096c15b1b846abb440224fc35fce6ebcafc784b5431d891497",
+    "actor_matrix_slice.csv": "0b1d36cbb1ed085936615d9beaf02b4ac4ef1ffb90ffc225a006d2764937aaeb"
+  }
+}

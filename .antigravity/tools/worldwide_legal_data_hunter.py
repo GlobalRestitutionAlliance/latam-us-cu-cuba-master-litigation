@@ -47,7 +47,7 @@ JURISDICTION_REGISTRY = {
 
 class LegalDataHunter:
     def __init__(self, output_dir=None):
-        self.output_dir = output_dir or os.path.join("W:\\Legal\\US_CUBA", "00_Master_Knowledge_Base", "worldwide_legal_cache")
+        self.output_dir = output_dir or os.path.join(str(Path(__file__).resolve().parents[2]), "00_Master_Knowledge_Base", "worldwide_legal_cache")
         os.makedirs(self.output_dir, exist_ok=True)
 
     def resolve_jurisdiction(self, country_code):

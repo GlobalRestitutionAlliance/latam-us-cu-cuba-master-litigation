@@ -1,8 +1,8 @@
 vector_index:
   file_range: 0201-0400
   total_vectors: 200
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave5_2026_12_30_deep_1493_2026_sweep
   vectors:
   - vector_id: '0201'
     vector_name: The 1954 CIA Project PBSUCCESS in Guatemala
@@ -160,7 +160,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1966
     bluebook_citation: The 1966 Cuban Adjustment Act (Public Law 89-732), 1966 (reprinted in NARA Diplomatic & Executive Records Series, 1966).
-    sha256_hash: 282ce0684fd2f8ee6165e0c4dccd0b12feaad9c9e0f5541d0cdbb0f29107591b
+    sha256_hash: bd5381a9bb7b1ca3cf0546d04a2549b8f1bc2e21373916d97e52d33248f9e6be
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -170,6 +170,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1934'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -262,7 +263,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1975
     bluebook_citation: The 1975 Church Committee Staff Study on CIA Covert Actions in Cuba, 1975 (reprinted in NARA Diplomatic & Executive Records Series, 1975).
-    sha256_hash: 23a3885e4108e13e70d8b7ad2d86da63bda508443eac6c2ca05bd6c6858db9e5
+    sha256_hash: 7cbbbe468edbc166e7b126151a7a6ab7a2fadd4d7a25379b6d8b9bf33b2cc529
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -272,6 +273,10 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1947'
+    - '1954'
+    - '1975'
+    - '2205'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -1113,7 +1118,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2014
     bluebook_citation: The 2014 Department of Justice BNP Paribas $8.9 Billion Forfeiture, 2014 (reprinted in NARA Diplomatic & Executive Records Series, 2014).
-    sha256_hash: 12054cf714d12dbbf4fa725e25b5251b0bc7c282f85adbd8ccc55bf848126ee1
+    sha256_hash: 13b1728055991a266344db27eff57b8c634424b113cb5aace33e970b82da1c26
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -1123,6 +1128,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '2229'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -1661,7 +1667,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 2025
     bluebook_citation: The 2025–2026 Executive Maintenance of the § 1605A Terrorism Designation, 2025 (reprinted in NARA Diplomatic & Executive Records Series, 2025).
-    sha256_hash: 7e29e360982379a49ffe8be976e59e7ff98f362d6ba4650ebf8f4f3034736f63
+    sha256_hash: 0ef85fab2c36229d492b899a27006c482d42cff228f4add05eecb0f6f9344408
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(8)
     linked_vectors:
@@ -1671,6 +1677,9 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1927'
+    - '1928'
+    - '1929'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: archival-sentinel
     verification_authority: FRE 803(16) / Ancient Document Rule
@@ -1730,7 +1739,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1823)
     bluebook_citation: The 1823 John Quincy Adams "Ripe Fruit" Diplomatic Instruction, 1823 (reprinted in NARA Diplomatic & Executive Records Series, 1823).
-    sha256_hash: c0da3fe79a8bf4608b5c1a52c55d53f7a7a07982022f775ec28f5b332771020f
+    sha256_hash: 20f71a8932235ed68c8928b4cae869368da6200b63f4cfaa92a6a2afb238159d
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -1740,6 +1749,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1963'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -2274,7 +2284,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1908, American Republics Volume
     bluebook_citation: The 1908 Charles Magoon Public Works Decrees, 1908 (reprinted in NARA Diplomatic & Executive Records Series, 1908).
-    sha256_hash: 151bcefa72c6bb817a68f423aa946340b553f550122651c3886a4670cc8f9f52
+    sha256_hash: bb8474d55bdabe414ed7af2745f2980ef0ec91ac075c36bf2f5fc48c6d1d3676
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2284,6 +2294,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1948'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -2478,7 +2489,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1926, American Republics Volume
     bluebook_citation: The 1926 National City Bank Mortgage Consolidations, 1926 (reprinted in NARA Diplomatic & Executive Records Series, 1926).
-    sha256_hash: c28a5fd3696016bb9d631bc7f9868814072bccfdde958276509bfb7093a59fca
+    sha256_hash: 0620b3c79f45211f59cc06bc1d8e6d49054c28342d6cdce280fde1bac7c78e73
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -2488,6 +2499,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1944'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -3126,7 +3138,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1973
     bluebook_citation: The 1973 Bilateral Memorandum of Understanding on Hijacking of Aircraft and Vessels, 1973 (reprinted in NARA Diplomatic & Executive Records Series, 1973).
-    sha256_hash: a22495d1a85b1dc10332f9a7d4cb637b25bde371e0bae1456dac74f0247144d1
+    sha256_hash: 4329b7332d7d3be36a3b3d4bdda7fe764ed7a214db3bc140be7dca42cc478753
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3136,6 +3148,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1907'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -3432,7 +3445,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1887, American Republics Volume
     bluebook_citation: The 1887 American Sugar Refining Company ("Sugar Trust") Consolidation, 1887 (reprinted in NARA Diplomatic & Executive Records Series, 1887).
-    sha256_hash: bd37b39aeb13cbd46c6c582c41ac474363156c8f42087d6f197edcc11800508a
+    sha256_hash: b1817aaceba66ec628af79e460c258b0fd076aed6e48367e6425511fe99275c5
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3442,6 +3455,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1972'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -3912,7 +3926,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1919, American Republics Volume
     bluebook_citation: The 1919 National City Bank Sugar Solvency Syndicate, 1919 (reprinted in NARA Diplomatic & Executive Records Series, 1919).
-    sha256_hash: b076cbaa2992fdaa0ebc27c94aa76c3f724bf65edce1f8ad18b7d1175288578d
+    sha256_hash: f13ef9ed8dbf2cfe21ad13f8d8962212da4a4f7388227dd391d0f12d3ef3739d
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -3922,6 +3936,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1944'
+    - '1971'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -4014,7 +4030,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1923, American Republics Volume
     bluebook_citation: The 1923 Hershey Corporation Batey Company-Town System, 1923 (reprinted in NARA Diplomatic & Executive Records Series, 1923).
-    sha256_hash: 8bfdc2350fd9547a3a60c97a2519a10a4c6d6bd2f1785ede24845b2567bae64f
+    sha256_hash: 11bf98588557dda4fd03a15655f30ad55c42abff5788605f590e96cdd44ea28b
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4024,6 +4040,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1972'
+    - '2217'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -4082,7 +4100,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1928, American Republics Volume
     bluebook_citation: The 1928 Standard Oil of New Jersey (Esso) Belot Refinery Monopsony, 1928 (reprinted in NARA Diplomatic & Executive Records Series, 1928).
-    sha256_hash: f6793d80912b24b7aa62b78cb95ed3cf3a2929566d4bd15893d973cfbb25fabb
+    sha256_hash: fb684e541686cf99f3b16cd981733333e00c3f77ae64cf0ce7a0508058eed2d5
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4092,6 +4110,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1939'
+    - '1973'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -4357,7 +4377,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1946, American Republics Volume
     bluebook_citation: The 1946 Texas Company (Texaco) Santiago de Cuba Refinery Privileges, 1946 (reprinted in NARA Diplomatic & Executive Records Series, 1946).
-    sha256_hash: 3fb7dac85144f64af4aa2e6e63b10017d58edf72e2b51335c708b3dd20881c32
+    sha256_hash: 06140aa4571366c0b5c211760e349ebe968d4dc14bedad9e03f74b08fe967bce
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4367,6 +4387,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1973'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -4723,7 +4744,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1959, American Republics Volume
     bluebook_citation: The June 1959 Corporate Refinery Strike (Texaco, Esso, and Shell), 1959 (reprinted in NARA Diplomatic & Executive Records Series, 1959).
-    sha256_hash: 83087001c5cbabb8e649c74efdc774dc7b2301e44e18890e80cf790c5b767a6b
+    sha256_hash: a006270f3c4d9c8d30d0434b105ad203574c7b74a898a07ac8f811ebac654e0d
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -4733,6 +4754,8 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1939'
+    - '1973'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -5543,7 +5566,7 @@ vector_index:
     - archive: Foreign Relations of the United States (FRUS)
       reference: FRUS 1903, American Republics Volume
     bluebook_citation: The 1903 Isle of Pines (Isla de la Juventud) Squatter Land Syndicate, 1903 (reprinted in NARA Diplomatic & Executive Records Series, 1903).
-    sha256_hash: 697f5d3ed901c1b7f4ceb377df2e43073ee9488bb1a05156cbfaf1e6a229db1b
+    sha256_hash: 2137b11f9ec662f1ea82646fb9bbd9d1f04a1fe4efa18396175ea0c5f41ad129
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -5553,6 +5576,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1943'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules

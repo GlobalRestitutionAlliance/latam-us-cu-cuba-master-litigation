@@ -1,0 +1,12 @@
+{
+  "filename": "NPS_Jamestown_Christopher_Newport.html",
+  "requested_url": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm",
+  "final_url": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "bytes": 49022,
+  "captured_at": "2026-12-30T06:37:30.522856+00:00",
+  "custodian": "GRA Phase-F Wave 4 (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "8115ecd7f1e21aadcf2be82dcae5df171f5ed8b2d498af6b51074b4cb90a27b7"
+}

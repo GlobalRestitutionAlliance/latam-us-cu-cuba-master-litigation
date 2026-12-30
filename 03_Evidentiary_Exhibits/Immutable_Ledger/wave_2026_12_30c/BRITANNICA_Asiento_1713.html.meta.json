@@ -1,0 +1,11 @@
+{
+  "filename": "BRITANNICA_Asiento_1713.html",
+  "requested_url": "https://www.britannica.com/topic/Asiento-de-Negros",
+  "final_url": "https://www.britannica.com/topic/Asiento-de-Negros",
+  "http_status": 403,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 5302,
+  "captured_at": "2026-12-30T06:37:30.965719+00:00",
+  "custodian": "GRA Phase-F Wave 4 (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED"
+}

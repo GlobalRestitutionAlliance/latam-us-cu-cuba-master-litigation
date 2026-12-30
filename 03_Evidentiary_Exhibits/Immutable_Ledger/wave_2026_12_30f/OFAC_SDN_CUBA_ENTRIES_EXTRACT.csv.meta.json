@@ -1,0 +1,15 @@
+{
+  "filename": "OFAC_SDN_CUBA_ENTRIES_EXTRACT.csv",
+  "requested_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+  "final_url": "https://wc2h-sls-prod-public-published.s3.us-gov-west-1.amazonaws.com/Published/bf258769-884c-4571-8eb4-1b17b6b83f0f/2026-12-17/ae957352-ab32-4129-a597-8d1196153457/SDN.CSV (via OFAC PublicationPreview SDN.CSV redirect; query params stripped)",
+  "http_status": 200,
+  "content_type": "text/csv",
+  "bytes": 40013,
+  "captured_at": "2026-12-30T07:45:43.896321+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "7c66cbdc78dc1063baeca0b8eab8ee051481019502de14345131710b6bd2a249",
+  "upstream_full_sdn_bytes": 5873521,
+  "upstream_full_sdn_sha256": "067395a42033cca889fc746155a93f79a566d625c94673ae0e34c12714ceb0f8",
+  "cuba_matching_rows": 212
+}

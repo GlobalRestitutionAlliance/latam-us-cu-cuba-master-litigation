@@ -1,0 +1,12 @@
+{
+  "filename": "SENATE_LDA_CUBA_LOBBYING_FILINGS.json",
+  "requested_url": "https://lda.gov/api/v1/filings/?filing_specific_lobbying_issues=Cuba&page_size=50",
+  "final_url": "https://lda.gov/api/v1/filings/?filing_specific_lobbying_issues=Cuba&page_size=50",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 1051512,
+  "captured_at": "2026-12-30T07:46:49.232433+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "aa670ea156bb6d98b1b097712730956361e7558e29f2371a19fffd683b9f5e5c"
+}

@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2026-03272_Cuba_Emergency_Continuation_2026.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2026-03272.json",
+  "captured_at": "2026-12-30T05:50:02.308702+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2026-03272.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 3021,
+  "sha256": "a7aecd36c9da4e85cafa6629df0b15fbc50562310d68b4aa9288f2044fff5954",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:49:56 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1154"
+  }
+}

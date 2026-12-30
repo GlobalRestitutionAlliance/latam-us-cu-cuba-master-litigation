@@ -1,0 +1,12 @@
+{
+  "filename": "SEC_CIK0000884887_Royal_Caribbean_Submissions.json",
+  "requested_url": "https://data.sec.gov/submissions/CIK0000884887.json",
+  "final_url": "https://data.sec.gov/submissions/CIK0000884887.json",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 156413,
+  "captured_at": "2026-12-30T07:45:45.102787+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "5626f9ae1ddddaa5eb121843982fbbd5ed886ff7e2c64271a935a070dbb0ec08"
+}

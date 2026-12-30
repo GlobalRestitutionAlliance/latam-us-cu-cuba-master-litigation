@@ -1,0 +1,402 @@
+[
+  {
+    "offender_iso2": "ES",
+    "label": "Kingdom of Spain (Castile-Aragon / Habsburg / Bourbon / Modern)",
+    "planned_slug": "latam-es-cu-cuba-master-litigation",
+    "key_archives": [
+      "AGI Seville",
+      "AGS Simancas",
+      "AHN Madrid",
+      "PARES"
+    ],
+    "generated_utc": "2026-12-30T11:11:06.687177+00:00",
+    "vector_count": 877,
+    "actor_count": 686,
+    "year_span": [
+      1400,
+      2026
+    ],
+    "strata_counts": {
+      "PLANTATION_AND_CASH_CROP": 386,
+      "MILITARY_BASE_AND_OCCUPATION": 293,
+      "INFORMATION_AND_PRETEXT": 274,
+      "TRANSATLANTIC_SLAVE_TRADE": 177,
+      "BANKING_DEBT_AND_FINANCE": 156,
+      "TREATY_CARVE_UP": 127,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 109,
+      "CONQUEST_AND_DISPOSSESSION": 108,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 87,
+      "BULLION_AND_MINING_EXTRACTION": 62,
+      "CORSAIR_PRIVATEER_PIRACY": 62,
+      "TARIFF_AND_EMBARGO_COERCION": 58,
+      "DISCOVERY_DOCTRINE": 47,
+      "RESISTANCE_AND_ANTI_COLONIAL": 35,
+      "ENCOMIENDA_AND_FORCED_LABOR": 20,
+      "INSURANCE_AND_MARITIME_RISK": 9
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "8f2b0ede9a4557371bf67854f848c7862524a0b55c60b5e9766968051ba32a4a",
+      "timeline_slice.csv": "017a4707b9867cfb29b271afd58cf9ec9d1692cb5766d18a12e20d4535853bab",
+      "actor_matrix_slice.csv": "eb34b78c0e7e6023f440bad329ec7cd4052993453b84bd66424375b2e80a088a"
+    }
+  },
+  {
+    "offender_iso2": "GB",
+    "label": "Kingdom of England / Great Britain / United Kingdom",
+    "planned_slug": "latam-gb-cu-cuba-master-litigation",
+    "key_archives": [
+      "TNA (Kew)",
+      "UK Parliament Archives",
+      "UCL LBS DB"
+    ],
+    "generated_utc": "2026-12-30T11:11:07.715749+00:00",
+    "vector_count": 242,
+    "actor_count": 350,
+    "year_span": [
+      1347,
+      2026
+    ],
+    "strata_counts": {
+      "PLANTATION_AND_CASH_CROP": 101,
+      "TRANSATLANTIC_SLAVE_TRADE": 89,
+      "CORSAIR_PRIVATEER_PIRACY": 66,
+      "BANKING_DEBT_AND_FINANCE": 64,
+      "MILITARY_BASE_AND_OCCUPATION": 59,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 58,
+      "BULLION_AND_MINING_EXTRACTION": 41,
+      "TREATY_CARVE_UP": 40,
+      "INFORMATION_AND_PRETEXT": 40,
+      "DISCOVERY_DOCTRINE": 36,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 31,
+      "TARIFF_AND_EMBARGO_COERCION": 19,
+      "CONQUEST_AND_DISPOSSESSION": 16,
+      "RESISTANCE_AND_ANTI_COLONIAL": 13,
+      "INSURANCE_AND_MARITIME_RISK": 12,
+      "ENCOMIENDA_AND_FORCED_LABOR": 5
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "2e4c535fdbbd199f6102d1364d3858922d83585e0f3e1110243b1f20a9d76969",
+      "timeline_slice.csv": "0c2631a874b1b35fa36af7ddce26b673ac45049a719e90eba15dd307d7b688f7",
+      "actor_matrix_slice.csv": "2b795fd67b6afb2247cb32ffc7ec20ee8b9798f00d32d5b7faf6f7e0bcb96a1d"
+    }
+  },
+  {
+    "offender_iso2": "FR",
+    "label": "Kingdom / Republic of France (Saint-Domingue / Atlantic Ports)",
+    "planned_slug": "latam-fr-cu-cuba-master-litigation",
+    "key_archives": [
+      "ANOM (Aix-en-Provence)",
+      "Nantes/La Rochelle/Bordeaux Archives"
+    ],
+    "generated_utc": "2026-12-30T11:11:08.661122+00:00",
+    "vector_count": 77,
+    "actor_count": 148,
+    "year_span": [
+      1452,
+      2026
+    ],
+    "strata_counts": {
+      "TRANSATLANTIC_SLAVE_TRADE": 22,
+      "TREATY_CARVE_UP": 21,
+      "CORSAIR_PRIVATEER_PIRACY": 21,
+      "PLANTATION_AND_CASH_CROP": 21,
+      "BANKING_DEBT_AND_FINANCE": 20,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 15,
+      "MILITARY_BASE_AND_OCCUPATION": 14,
+      "BULLION_AND_MINING_EXTRACTION": 13,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 11,
+      "DISCOVERY_DOCTRINE": 6,
+      "RESISTANCE_AND_ANTI_COLONIAL": 6,
+      "INSURANCE_AND_MARITIME_RISK": 5,
+      "CONQUEST_AND_DISPOSSESSION": 5,
+      "INFORMATION_AND_PRETEXT": 4,
+      "TARIFF_AND_EMBARGO_COERCION": 4,
+      "ENCOMIENDA_AND_FORCED_LABOR": 2
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "7f76f037f264f9f70401fe0831b6ea0a506aa54362b38693969f9e6766fa7a89",
+      "timeline_slice.csv": "51f4c0d39f41ea8981b36d3c24821705aecc2eaafc1534459b1f7905d10b5060",
+      "actor_matrix_slice.csv": "1499020e8d7c5e0caeea45124b9fc1cde2e9121bdf0a6573a3ffd3f371be5b6a"
+    }
+  },
+  {
+    "offender_iso2": "NL",
+    "label": "Dutch Republic / Kingdom of the Netherlands (WIC)",
+    "planned_slug": "latam-nl-cu-cuba-master-litigation",
+    "key_archives": [
+      "Nationaal Archief (The Hague)",
+      "Stadsarchief Amsterdam"
+    ],
+    "generated_utc": "2026-12-30T11:11:09.564432+00:00",
+    "vector_count": 72,
+    "actor_count": 134,
+    "year_span": [
+      1347,
+      2026
+    ],
+    "strata_counts": {
+      "TRANSATLANTIC_SLAVE_TRADE": 32,
+      "PLANTATION_AND_CASH_CROP": 27,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 20,
+      "BANKING_DEBT_AND_FINANCE": 18,
+      "MILITARY_BASE_AND_OCCUPATION": 15,
+      "INFORMATION_AND_PRETEXT": 15,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 13,
+      "BULLION_AND_MINING_EXTRACTION": 12,
+      "CONQUEST_AND_DISPOSSESSION": 10,
+      "TREATY_CARVE_UP": 9,
+      "CORSAIR_PRIVATEER_PIRACY": 9,
+      "DISCOVERY_DOCTRINE": 8,
+      "TARIFF_AND_EMBARGO_COERCION": 7,
+      "RESISTANCE_AND_ANTI_COLONIAL": 5,
+      "INSURANCE_AND_MARITIME_RISK": 3,
+      "ENCOMIENDA_AND_FORCED_LABOR": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "871ce3fd2b570af52972af99ceb38832b5acbd4de8f0d2ad8390b47c46a6af55",
+      "timeline_slice.csv": "b6a2cd1e919366688f25166328a017b4fdd1f1aeb33c87daa3bb457ad5ec97db",
+      "actor_matrix_slice.csv": "a94c891dc4b796ffa4496a488c853c97258f0e261e846aa5defcf30b27722db5"
+    }
+  },
+  {
+    "offender_iso2": "PT",
+    "label": "Kingdom of Portugal / Portuguese Empire",
+    "planned_slug": "latam-pt-cu-cuba-master-litigation",
+    "key_archives": [
+      "Torre do Tombo (Lisbon)",
+      "AHU (Lisbon)"
+    ],
+    "generated_utc": "2026-12-30T11:11:10.432275+00:00",
+    "vector_count": 30,
+    "actor_count": 45,
+    "year_span": [
+      1450,
+      2023
+    ],
+    "strata_counts": {
+      "TRANSATLANTIC_SLAVE_TRADE": 17,
+      "DISCOVERY_DOCTRINE": 11,
+      "BANKING_DEBT_AND_FINANCE": 6,
+      "TREATY_CARVE_UP": 6,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 6,
+      "PLANTATION_AND_CASH_CROP": 5,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 5,
+      "RESISTANCE_AND_ANTI_COLONIAL": 5,
+      "ENCOMIENDA_AND_FORCED_LABOR": 4,
+      "BULLION_AND_MINING_EXTRACTION": 3,
+      "CONQUEST_AND_DISPOSSESSION": 2,
+      "CORSAIR_PRIVATEER_PIRACY": 2,
+      "INSURANCE_AND_MARITIME_RISK": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "af01a67a83ed0fc53f7469ed9a229068a0e13e5221f9ee234907b6d2cb0b7f34",
+      "timeline_slice.csv": "dbc25d41d8ece8010c2045d6471d8c491db747ccac13ca2626aff17de8dfad11",
+      "actor_matrix_slice.csv": "ae1be5973eaa53b33ca23fbe2e4838cb7099c255ccd7eeff322504248922245c"
+    }
+  },
+  {
+    "offender_iso2": "VA",
+    "label": "Holy See / Papal States",
+    "planned_slug": "latam-va-cu-cuba-master-litigation",
+    "key_archives": [
+      "Vatican Apostolic Archive",
+      "Holy See Press Office"
+    ],
+    "generated_utc": "2026-12-30T11:11:11.335119+00:00",
+    "vector_count": 25,
+    "actor_count": 43,
+    "year_span": [
+      1452,
+      2025
+    ],
+    "strata_counts": {
+      "DISCOVERY_DOCTRINE": 16,
+      "CONQUEST_AND_DISPOSSESSION": 7,
+      "ENCOMIENDA_AND_FORCED_LABOR": 7,
+      "TREATY_CARVE_UP": 5,
+      "PLANTATION_AND_CASH_CROP": 5,
+      "MILITARY_BASE_AND_OCCUPATION": 5,
+      "TRANSATLANTIC_SLAVE_TRADE": 4,
+      "TARIFF_AND_EMBARGO_COERCION": 4,
+      "RESISTANCE_AND_ANTI_COLONIAL": 3,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 2,
+      "BANKING_DEBT_AND_FINANCE": 1,
+      "INSURANCE_AND_MARITIME_RISK": 1,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 1,
+      "BULLION_AND_MINING_EXTRACTION": 1,
+      "INFORMATION_AND_PRETEXT": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "8657a110e4174f2c00fca81f528c67a3be07fd436deeb630ee5b6b1673cc4d95",
+      "timeline_slice.csv": "4b498a18ec91d636091d495b0333856a81b36a33d15cce5eb5da024df111dfe0",
+      "actor_matrix_slice.csv": "58edbe9d582485db8d2d3fc66b2b06945858e2201028d4bdff7df5cfccc66e03"
+    }
+  },
+  {
+    "offender_iso2": "DE",
+    "label": "German / HRE Banking Houses, Brandenburg & Modern Germany",
+    "planned_slug": "latam-de-cu-cuba-master-litigation",
+    "key_archives": [
+      "Fugger-Archiv (Dillingen)",
+      "GStA PK (Berlin)",
+      "Bundesarchiv"
+    ],
+    "generated_utc": "2026-12-30T11:11:12.217695+00:00",
+    "vector_count": 16,
+    "actor_count": 40,
+    "year_span": [
+      1452,
+      2019
+    ],
+    "strata_counts": {
+      "BANKING_DEBT_AND_FINANCE": 7,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 6,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 5,
+      "BULLION_AND_MINING_EXTRACTION": 5,
+      "TREATY_CARVE_UP": 4,
+      "DISCOVERY_DOCTRINE": 3,
+      "TRANSATLANTIC_SLAVE_TRADE": 3,
+      "MILITARY_BASE_AND_OCCUPATION": 3,
+      "PLANTATION_AND_CASH_CROP": 2,
+      "INFORMATION_AND_PRETEXT": 2,
+      "INSURANCE_AND_MARITIME_RISK": 1,
+      "ENCOMIENDA_AND_FORCED_LABOR": 1,
+      "CORSAIR_PRIVATEER_PIRACY": 1,
+      "RESISTANCE_AND_ANTI_COLONIAL": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "3bb97b7b85375b17605400e0b99c80237bdb758867367dfd6ac2ee331caf72df",
+      "timeline_slice.csv": "644d2c316f6d3779eedccf0c05e458a63ae039ee51a104794d84120c9265b931",
+      "actor_matrix_slice.csv": "82d3b3fa98327407216cb8c8d52a3896156e9232a2b535cc213dac39d23101c7"
+    }
+  },
+  {
+    "offender_iso2": "IT",
+    "label": "Italian Maritime Republics & Banking Houses (Genoa / Venice / Florence)",
+    "planned_slug": "latam-it-cu-cuba-master-litigation",
+    "key_archives": [
+      "Archivio di Stato di Genova",
+      "Archivio di Stato di Firenze"
+    ],
+    "generated_utc": "2026-12-30T11:11:13.089157+00:00",
+    "vector_count": 25,
+    "actor_count": 28,
+    "year_span": [
+      1347,
+      2015
+    ],
+    "strata_counts": {
+      "BANKING_DEBT_AND_FINANCE": 13,
+      "TRANSATLANTIC_SLAVE_TRADE": 10,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 7,
+      "DISCOVERY_DOCTRINE": 6,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 5,
+      "BULLION_AND_MINING_EXTRACTION": 5,
+      "CONQUEST_AND_DISPOSSESSION": 4,
+      "PLANTATION_AND_CASH_CROP": 3,
+      "TREATY_CARVE_UP": 3,
+      "INSURANCE_AND_MARITIME_RISK": 2,
+      "MILITARY_BASE_AND_OCCUPATION": 2,
+      "ENCOMIENDA_AND_FORCED_LABOR": 1,
+      "CORSAIR_PRIVATEER_PIRACY": 1,
+      "RESISTANCE_AND_ANTI_COLONIAL": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "e6fd79bfa22a393bdaacc9e5fd9b3169cf19c8654ca127c3cf02de5b7decb41b",
+      "timeline_slice.csv": "074d65d0d242466b162b6231bf3db2abb510420ff672f7d645d1fcf477b5a552",
+      "actor_matrix_slice.csv": "4e81d9694ff4791650f952c63bab342430b1a482dadc0ef41a14a9b9df974c0c"
+    }
+  },
+  {
+    "offender_iso2": "BE",
+    "label": "Habsburg Netherlands / Antwerp / Modern Belgium",
+    "planned_slug": "latam-be-cu-cuba-master-litigation",
+    "key_archives": [
+      "Stadsarchief Antwerpen",
+      "State Archives of Belgium"
+    ],
+    "generated_utc": "2026-12-30T11:11:13.963659+00:00",
+    "vector_count": 5,
+    "actor_count": 10,
+    "year_span": [
+      1452,
+      2015
+    ],
+    "strata_counts": {
+      "BANKING_DEBT_AND_FINANCE": 3,
+      "DISCOVERY_DOCTRINE": 2,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 2,
+      "TREATY_CARVE_UP": 2,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 1,
+      "RESISTANCE_AND_ANTI_COLONIAL": 1,
+      "TRANSATLANTIC_SLAVE_TRADE": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "c41b36a5931c93ed3e89d782e00fb939d63db75bd18ca57b914c1bda49081576",
+      "timeline_slice.csv": "052bfa3f1be4f08f1ae392acecce3645f52fbe13b8d73449038e088e76e0ac41",
+      "actor_matrix_slice.csv": "09e4da3f121fa6a9a600af0e94f2b66c58ac57bc7b61c76c973580c9d7a8c0e9"
+    }
+  },
+  {
+    "offender_iso2": "DK",
+    "label": "Denmark-Norway / Danish West India Co. (St. Thomas)",
+    "planned_slug": "latam-dk-cu-cuba-master-litigation",
+    "key_archives": [
+      "Rigsarkivet (Copenhagen)"
+    ],
+    "generated_utc": "2026-12-30T11:11:14.837977+00:00",
+    "vector_count": 5,
+    "actor_count": 7,
+    "year_span": [
+      1452,
+      2014
+    ],
+    "strata_counts": {
+      "TRANSATLANTIC_SLAVE_TRADE": 4,
+      "DISCOVERY_DOCTRINE": 2,
+      "RESISTANCE_AND_ANTI_COLONIAL": 2,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 1,
+      "TREATY_CARVE_UP": 1,
+      "BANKING_DEBT_AND_FINANCE": 1,
+      "ASIENTO_AND_MONOPOLY_CHARTER": 1,
+      "CONQUEST_AND_DISPOSSESSION": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "d10d3d14e70d9afac75d1fdb2cad28086be457bcd555dd1a3d3958f7938d81e7",
+      "timeline_slice.csv": "291f3c41df53d8047b5e8224a39569e029c2509bb14b551e5209cc479b52fa62",
+      "actor_matrix_slice.csv": "cd5c0ac8db25a4b1a3b2d780e245a87be80de702647834965ef28569c2031736"
+    }
+  },
+  {
+    "offender_iso2": "SE",
+    "label": "Kingdom of Sweden / St. Barth\u00e9lemy",
+    "planned_slug": "latam-se-cu-cuba-master-litigation",
+    "key_archives": [
+      "Riksarkivet (Stockholm)"
+    ],
+    "generated_utc": "2026-12-30T11:11:15.698871+00:00",
+    "vector_count": 6,
+    "actor_count": 9,
+    "year_span": [
+      1452,
+      2014
+    ],
+    "strata_counts": {
+      "TRANSATLANTIC_SLAVE_TRADE": 4,
+      "DISCOVERY_DOCTRINE": 2,
+      "RESISTANCE_AND_ANTI_COLONIAL": 2,
+      "SUBSIDIARY_AND_SUBCONTRACTOR": 1,
+      "TREATY_CARVE_UP": 1,
+      "BANKING_DEBT_AND_FINANCE": 1,
+      "CORSAIR_PRIVATEER_PIRACY": 1,
+      "BULLION_AND_MINING_EXTRACTION": 1,
+      "MILITARY_BASE_AND_OCCUPATION": 1,
+      "CONQUEST_AND_DISPOSSESSION": 1
+    },
+    "files_sha256": {
+      "vectors_pack.yaml": "a8c1a094f7abedfb0d8424445d5e5cfadb293be297580e70acfccb8ffe59c7ba",
+      "timeline_slice.csv": "4251973d101eb3096c15b1b846abb440224fc35fce6ebcafc784b5431d891497",
+      "actor_matrix_slice.csv": "0b1d36cbb1ed085936615d9beaf02b4ac4ef1ffb90ffc225a006d2764937aaeb"
+    }
+  }
+]

@@ -4,11 +4,11 @@
 The repository is governed by the **Global Restitution Alliance Maintainer Council**, comprising specialized custodial roles:
 - **Lead Strategic Counsel / Omni-Counsel Architect:** Master campaign coordination and architectural integrity.
 - **Archival Sentinel:** Primary custodian of `00_Master_Knowledge_Base/`, `.antigravity/datasets/`, and NARA/LOC muniments.
-- **Procedural Blacksmith:** Custodian of `01_Pleadings_and_Complaints/`, `03_Motions_and_Briefs/`, and federal court compliance.
+- **Procedural Blacksmith:** Custodian of `01_Pleadings_and_Complaints/`, `04_Motions_and_Briefs/`, and federal court compliance.
 - **Agent Omega (Corporate Registry Analyst):** Custodian of `02_Discovery_and_Evidentiary/` and corporate lineage matrices.
 - **Legal Technology & Tool Warden:** Custodian of `.antigravity/tools/` (open-source court scrapers, Docassemble document automation, and LegalBench evaluation harnesses).
-- **Global Tribunals Envoy:** Custodian of `04_International_Tribunals/` and multilateral arbitration agreements.
-- **Senior Strategic Analyst:** Custodian of `05_Strategic_Doctrines_and_Red_Team/` and procedural legal risk assessments.
+- **Global Tribunals Envoy:** Custodian of `05_International_Tribunals/` and multilateral arbitration agreements.
+- **Senior Strategic Analyst:** Custodian of `07_Strategic_Doctrines_and_Red_Team/` and procedural legal risk assessments.
 
 ## Specialized Legal Practice Groups (174 Agents / 261 Skills / 7 Tools)
 The Council exercises strategic oversight over 174 specialized autonomous research agents deployed across focused legal practice areas:

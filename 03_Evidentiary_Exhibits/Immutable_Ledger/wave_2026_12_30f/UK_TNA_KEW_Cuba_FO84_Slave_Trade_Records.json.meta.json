@@ -1,0 +1,12 @@
+{
+  "filename": "UK_TNA_KEW_Cuba_FO84_Slave_Trade_Records.json",
+  "requested_url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=Havana+slave+trade",
+  "final_url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=Havana+slave+trade",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 16582,
+  "captured_at": "2026-12-30T07:46:49.508302+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "896c6fdb223ec95b13844960f3eabf43ef8581776dbf2a840ba497f333949500"
+}

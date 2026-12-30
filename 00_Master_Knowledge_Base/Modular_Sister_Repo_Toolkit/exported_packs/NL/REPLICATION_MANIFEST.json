@@ -1,0 +1,39 @@
+{
+  "offender_iso2": "NL",
+  "label": "Dutch Republic / Kingdom of the Netherlands (WIC)",
+  "planned_slug": "latam-nl-cu-cuba-master-litigation",
+  "key_archives": [
+    "Nationaal Archief (The Hague)",
+    "Stadsarchief Amsterdam"
+  ],
+  "generated_utc": "2026-12-30T11:11:09.564432+00:00",
+  "vector_count": 72,
+  "actor_count": 134,
+  "year_span": [
+    1347,
+    2026
+  ],
+  "strata_counts": {
+    "TRANSATLANTIC_SLAVE_TRADE": 32,
+    "PLANTATION_AND_CASH_CROP": 27,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 20,
+    "BANKING_DEBT_AND_FINANCE": 18,
+    "MILITARY_BASE_AND_OCCUPATION": 15,
+    "INFORMATION_AND_PRETEXT": 15,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 13,
+    "BULLION_AND_MINING_EXTRACTION": 12,
+    "CONQUEST_AND_DISPOSSESSION": 10,
+    "TREATY_CARVE_UP": 9,
+    "CORSAIR_PRIVATEER_PIRACY": 9,
+    "DISCOVERY_DOCTRINE": 8,
+    "TARIFF_AND_EMBARGO_COERCION": 7,
+    "RESISTANCE_AND_ANTI_COLONIAL": 5,
+    "INSURANCE_AND_MARITIME_RISK": 3,
+    "ENCOMIENDA_AND_FORCED_LABOR": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "871ce3fd2b570af52972af99ceb38832b5acbd4de8f0d2ad8390b47c46a6af55",
+    "timeline_slice.csv": "b6a2cd1e919366688f25166328a017b4fdd1f1aeb33c87daa3bb457ad5ec97db",
+    "actor_matrix_slice.csv": "a94c891dc4b796ffa4496a488c853c97258f0e261e846aa5defcf30b27722db5"
+  }
+}

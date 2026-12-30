@@ -1,0 +1,11 @@
+{
+  "filename": "FRANCE_ANOM_Portal_Metadata.html",
+  "requested_url": "http://anom.archivesnationales.culture.gouv.fr/ark:/61561/wz818",
+  "final_url": "http://anom.archivesnationales.culture.gouv.fr/ark:/61561/wz818",
+  "http_status": 404,
+  "bytes": 0,
+  "captured_at": "2026-12-30T07:45:49.733312+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "error": "HTTP 404"
+}

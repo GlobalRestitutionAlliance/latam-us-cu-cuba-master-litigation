@@ -1,0 +1,687 @@
+<!doctype html>
+<!--[if lt IE 7]>
+<html class="no-js ie6 oldie" lang="en"> <![endif]-->
+<!--[if IE 7]>
+<html class="no-js ie7 oldie" lang="en"> <![endif]-->
+<!--[if IE 8]>
+<html class="no-js ie8 oldie" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en"> <!--<![endif]-->
+<head>
+    <!-- <meta charset="utf-8"> -->
+    <meta charset="ISO-8859-1"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+    <title>Search |         Legacies of British Slavery</title>
+
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+
+    <!-- CSS
+    ================================================== -->
+
+    <link rel="stylesheet" href="/lbs/css/load.css">
+    <link rel="stylesheet" href="/lbs/css/leaflet.css" type="text/css"/>
+    <link rel="stylesheet" href="/lbs/css/MarkerCluster.css" type="text/css"/>
+    <link rel="stylesheet" href="/lbs/css/MarkerCluster.Default.css" type="text/css"/>
+    <link rel="stylesheet" href="/lbs/css/maps-main.css" type="text/css"/>
+    <link rel="stylesheet" href="/lbs/css/slick.css" type="text/css"/>
+
+    <!-- Scripts
+    ================================================== -->
+    <script src="/lbs/js/modernizr-2.0.6.min.js"></script>
+
+    <!-- Favicons
+    ================================================== -->
+    <link rel="shortcut icon" href="/lbs/images/favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="/lbs/images/favicon/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="/lbs/images/favicon/apple-touch-icon-precomposed.png">
+    <link rel="apple-touch-icon" sizes="57x57"
+          href="/lbs/images/favicon/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" sizes="72x72"
+          href="/lbs/images/favicon/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" sizes="114x114"
+          href="/lbs/images/favicon/apple-touch-icon-114x114-precomposed.png">
+
+</head>
+<body>
+<!--
+ -->
+
+<div class="header"><!-- full width bg -->
+    <header class="container">
+        <div class="sixteen columns headerbox">
+            <div id="site-title"><a href="/lbs/">
+                    <img src="/lbs/images/lbs-new-logo-small.png" width="80"/>
+                    <div>Centre for the Study of the <br><span>Legacies of British Slavery</span></div>
+                </a></div>
+            <!-- UCL Logo -->
+            <a href="http://ucl.ac.uk/" class="ir" id="ucl" title="University College London">UCL</a>
+        </div>
+    </header><!-- .container -->
+</div><!-- .header -->
+
+<div id="menusurround"><!-- for dropshadow only -->
+    <div id="menu"><!-- full width bg -->
+        <div class="container">
+                            <nav class="sixteen columns" id="nav">
+                    <ul
+                    >
+                        <li><a href="/lbs/">Home</a></li
+                        >
+                        <li class="current"><a href="/lbs/search/">Search the Database</a></li
+                        >
+                        <li class="sub"><a href="/lbs/legacies/">Legacies</a>
+                            <ul>
+                                <li><a href="/lbs/commercial/">Commercial Legacies</a></li>
+                                <li><a href="/lbs/firms/">Commercial Firms</a></li>
+                                <li><a href="/lbs/cultural/">Cultural Legacies</a></li>
+                                <li><a href="/lbs/historical/">Historical Legacies</a></li>
+                                <li><a href="/lbs/imperial/">Imperial Legacies</a></li>
+                                <li><a href="/lbs/physical/">Physical Legacies</a></li>
+                                <li><a href="/lbs/political/">Political Legacies</a></li>
+                                <li><a href="/lbs/people/">People of Interest</a></li>
+                            </ul>
+                        </li
+                        >
+                        <li><a href="/lbs/estates/">Estates</a></li
+                        >
+                        <li><a href="/lbs/inventories/">Inventories</a></li
+                        >
+                        <li class="sub" ><a href="/lbs/maps/">Maps</a>
+                            <ul>
+                                <li><a href="/lbs/maps/britain">Britain</a></li>
+                                <li><a href="/lbs/maps/caribbean/jamaica">Jamaica</a></li>
+                                <li><a href="/lbs/maps/caribbean/barbados">Barbados</a></li>
+                                <li><a href="/lbs/maps/caribbean/grenada">Grenada</a></li>
+                            </ul>
+                        </li
+                        >
+                        <li><a href="/lbs/project/">Resources</a></li
+                        >
+                        <li><a href="/lbs/project/contact">Contact</a></li
+                        >
+                    </ul>
+                </nav>
+                    </div>
+        <!-- .container -->
+    </div>
+</div><!-- #menu #menusurround -->
+
+<div id="page"><!-- full width bg -->
+    <!-- row1 -->
+    <div class="container">
+
+
+<form id="form1" method="post" action="/lbs/search/" class="main search">
+    <!-- start value -->
+    <input type="hidden" value="0" id="start" name="start"/>
+
+    <div class="columns sixteen searchheader">
+        <h1>Advanced Search</h1>
+        <p class="more">
+            <a href="/lbs/project/search-notes/">Search guidance notes</a> |
+            <a href="/lbs/legacies/">Browse &amp; search the legacy strands</a> |
+            <a href="/lbs/estates/">Browse &amp; search Estate information</a>
+        </p>
+    </div>
+
+    <!-- search box -->
+    
+<div class="searchbox clearfix content-box ">
+
+    <header><h2>Search Options</h2><span></span></header>
+
+    <section><!-- turned on/off by header -->
+
+        <!-- INDIVIDUAL -->
+        <div class="row">
+            <fieldset>
+                <legend>Individual's Details</legend>
+
+                <p class="small"><em>Clicking on one of the red labels below will take you to the <a
+                                href="/lbs/project/search-notes/">guidance notes on searching</a>.</em></p>
+
+                <!-- ROW 1 -->
+                <div class="three columns">
+                    <label for="input_surname"><a href="/lbs/project/search-notes#notes-names"
+                                                  title="View the guidance notes for this field &rarr;">Surname</a></label><br/>
+                    <input type="text" id="input_surname" class="full"
+                           value="" name="input_surname"/>
+                                    </div>
+
+                <div class="three columns">
+                    <label for="input_firstname"><a href="/lbs/project/search-notes#notes-names"
+                                                    title="View the guidance notes for this field &rarr;">First
+                            Name(s)</a></label><br/>
+                    <input type="text" id="input_firstname" class="full"
+                           value="" name="input_firstname"/>
+                                    </div>
+
+                <div class="three columns">
+                    <label for="input_sex"><a href="/lbs/project/search-notes#notes-sex"
+                                              title="View the guidance notes for this field &rarr;">Sex</a></label><br/>
+                    <select id="input_sex" class="full" name="input_sex">
+                        <option value="">
+                            All
+                        </option>
+                        <option value="NK">
+                            Not known [NK]
+                        </option>
+                        <option value="F">
+                            Female [F]
+                        </option>
+                        <option value="F?">
+                            Possibly female [F?]
+                        </option>
+                        <option value="M">
+                            Male [M]
+                        </option>
+                        <option value="M?">
+                            Possibly male [M?]
+                        </option>
+                    </select>
+                    <p class="tiny">F or M will also find all F? or M?</p>
+                </div>
+
+                <div class="three columns">
+                    <label for="input_type"><a href="/lbs/project/search-notes#notes-type"
+                                               title="View the guidance notes for this field &rarr;">Individual Type</a></label><br/>
+                    <select id="input_type" class="full" name="input_type">
+                        <option value="">
+                            All
+                        </option>
+                        <option value="CB">
+                            Claimants/Beneficiaries
+                        </option>
+                        <option value="NC">
+                            Non-Claimants
+                        </option>
+                        <option value="MA">
+                            Modern Authors
+                        </option>
+                    </select>
+                </div>
+
+                <div class="three columns">
+                    <label for="input_keyword"><a href="/lbs/project/search-notes#notes-keyword"
+                                                  title="View the guidance notes for this field &rarr;">Notes Search</a></label><br/>
+                    <input type="text" id="input_keyword" class="full"
+                           value="" name="input_keyword" title="Searches individual, will, and claim notes"/>
+                                    </div><!-- end row 1 -->
+
+                <!-- ROW 2 -->
+                <div style="clear:both;">
+
+                    <div class="three columns">
+                        <label for="input_education">Education</label><br/>
+                        <input type="text" id="input_education" class="full"
+                               value="" name="input_education" title="School or university"/>
+                        <p class="tiny"><!-- spacer -->&nbsp;</p>                    </div>
+
+                    <div class="three columns">
+                        <label for="input_occupation">Occupation</label><br/>
+                        <input type="text" id="input_occupation" class="full"
+                               value="" name="input_occupation"/>
+                                            </div>
+
+                    <div class="three columns">
+                        <label for="input_religion">Religion</label><br/>
+                        <input type="text" id="input_religion" class="full"
+                               value="" name="input_religion"/>
+                                            </div>
+
+                    <div class="three columns"><a href="/lbs/project/search-notes#notes-resident"
+                                                  title="View the guidance notes for this field &rarr;">Absentee/Resident?</a><br/>
+                        <select name="input_absentee" id="input_absentee" class="full">        <option value="">Please choose a value</option>            <option value="0">Resident</option>
+                        <option value="0?">Resident?</option>
+                        <option value="1">British/Irish</option>
+                        <option value="1?">British/Irish?</option>
+                        <option value="F">'Foreign'</option>
+                        <option value="F?">'Foreign'?</option>
+                        <option value="T">Transatlantic</option>
+                        <option value="T?">Transatlantic?</option>
+                        <option value="U">USA</option>
+                        <option value="U?">USA?</option>
+                        <option value="WI">West Indian</option>
+                        <option value="WI?">West Indian?</option>
+                </select>
+    
+                    </div>
+
+                    <div class="three columns"><br/>
+                        <u>or</u> &nbsp;<label for="input_allabsentees">Select <em>all</em> Absentees</label> <input
+                                type="checkbox" id="input_allabsentees"
+                                name="input_allabsentees" />
+                        <!-- <p class="tiny">Tiny note on what that means here</p> -->
+                    </div>
+
+                </div><!-- end row 2 -->
+
+                <!-- ROW 3 -->
+                <div style="clear:both;">
+
+                    <div class="three columns">
+                        <label for="input_sources">
+                            <!-- <a href="/lbs/project/search-notes#notes-sources" title="View the guidance notes for this field &rarr;"> -->
+                            Sources<!-- </a> --></label><br/>
+                        <input type="text" id="input_sources" class="full"
+                               value="" name="input_sources"/>
+                                            </div>
+
+                    
+                    <div class="four columns sub">
+                        <em>Birth/Death</em><br/>
+                        <label>Birth</label> <input type="text" class="short"
+                                                    value="" id="input_birth" name="input_birth"/>
+                        <label>Death</label> <input type="text" class="short"
+                                                    value="" id="input_death" name="input_death"/>
+                        <p class="tiny">DD/MM/YYYY or YYYY</p>
+                    </div>
+
+                    
+                    <div class="four columns sub">
+                        <em>Wealth at Death</em><br/>
+                        <label>Between <strong>&pound;</strong></label> <input type="text" class="short"
+                                                                               value="" id="input_wealth_min"
+                                                                               name="input_wealth_min"/>
+                        <label>and <strong>&pound;</strong></label> <input type="text" class="short"
+                                                                           value="" id="input_wealth_max"
+                                                                           name="input_wealth_max"/>
+                    </div>
+
+                </div><!-- end row 3 -->
+
+            </fieldset>
+        </div><!-- END INDIVIDUAL -->
+
+        <!-- ADDRESS -->
+        <div class="row">
+            <fieldset>
+                <legend>Address Details</legend>
+
+                <div class="three columns">
+                    <label for="input_address"><a href="/lbs/project/search-notes#notes-address"
+                                                  title="View the guidance notes for this field &rarr;">Quick Address
+                            Search</a></label><br/>
+                    <input type="text" id="input_address" class="full"
+                           value="" name="input_address" title="Street, town/city, county, region, or country"/>
+                                    </div>
+
+                <div class="two columns">
+                    <label for="input_street"><a href="/lbs/project/search-notes#notes-address"
+                                                 title="View the guidance notes for this field &rarr;">Street</a></label><br/>
+                    <input type="text" id="input_street" class="full" value="" name="input_street"/>
+                                    </div>
+
+                <div class="two columns">
+                    <label for="input_district"><a href="/lbs/project/search-notes#notes-address"
+                                                   title="View the guidance notes for this field &rarr;">District</a></label><br/>
+                    <input type="text" id="input_district" class="full"
+                           value="" name="input_district"/>
+                                    </div>
+
+                <div class="two columns">
+                    <label for="input_city"><a href="/lbs/project/search-notes#notes-address"
+                                               title="View the guidance notes for this field &rarr;">Town/City</a></label><br/>
+                    <input type="text" id="input_city" class="full" value="" name="input_city"/>
+                                    </div>
+
+                <div class="two columns">
+                    <label for="input_county"><a href="/lbs/project/search-notes#notes-address"
+                                                 title="View the guidance notes for this field &rarr;">County</a></label><br/>
+                    <input type="text" id="input_county" class="full" value="" name="input_county"/>
+                                    </div>
+
+                <div class="two columns">
+                    <label for="input_region"><a href="/lbs/project/search-notes#notes-address"
+                                                 title="View the guidance notes for this field &rarr;">Region</a></label><br/>
+                    <input type="text" id="input_region" class="full" value="" name="input_region"/>
+                                    </div>
+
+                <div class="two columns">
+                    <label for="input_country"><a href="/lbs/project/search-notes#notes-address"
+                                                  title="View the guidance notes for this field &rarr;">Country</a></label><br/>
+                    <input type="text" id="input_country" class="full"
+                           value="" name="input_country"/>
+                                    </div>
+
+            </fieldset>
+        </div><!-- END ADDRESS -->
+
+        <!-- CLAIM -->
+        <div class="row">
+            <fieldset>
+                <legend>Claim Details</legend>
+
+                <div class="three columns">
+                    <label for="input_claim"><a href="/lbs/project/search-notes#notes-claim"
+                                                title="View the guidance notes for this field &rarr;">Claim
+                            Number</a></label><br/>
+                    <input type="text" id="input_claim" class="full" value="" name="input_claim"/>
+                    <p class="tiny"><!-- spacer -->&nbsp;</p>
+                </div>
+
+                <div class="three columns">
+                    <label for="input_colony">Colony</label><br/><select name="input_colony" id="input_colony" class="full">        <option value="">All Colonies</option>            <option value="Anguilla">Anguilla</option>
+                        <option value="Antigua">Antigua</option>
+                        <option value="Bahamas">Bahamas</option>
+                        <option value="Barbados">Barbados</option>
+                        <option value="Bermuda">Bermuda</option>
+                        <option value="British Guiana">British Guiana</option>
+                        <option value="Cape of Good Hope">Cape of Good Hope</option>
+                        <option value="Caymanas, Jamaica">Caymanas, Jamaica</option>
+                        <option value="Dominica">Dominica</option>
+                        <option value="Grenada">Grenada</option>
+                        <option value="Honduras">Honduras</option>
+                        <option value="Jamaica">Jamaica</option>
+                        <option value="Mauritius">Mauritius</option>
+                        <option value="Montserrat">Montserrat</option>
+                        <option value="Nevis">Nevis</option>
+                        <option value="St Kitts">St Kitts</option>
+                        <option value="St Lucia">St Lucia</option>
+                        <option value="St Vincent">St Vincent</option>
+                        <option value="Tobago">Tobago</option>
+                        <option value="Trinidad">Trinidad</option>
+                        <option value="Virgin Islands">Virgin Islands</option>
+                </select>
+                    </div>
+
+                
+                <div class="four columns">
+                    <label for="input_parish">Parish (only applies to Jamaica)</label><br/><select name="input_parish" id="input_parish" class="full">        <option value="">All Parishes</option>            <option value="Clarendon">Clarendon</option>
+                        <option value="Hanover">Hanover</option>
+                        <option value="Kingston">Kingston</option>
+                        <option value="Manchester">Manchester</option>
+                        <option value="Port Royal">Port Royal</option>
+                        <option value="Portland">Portland</option>
+                        <option value="St Andrew">St Andrew</option>
+                        <option value="St Ann">St Ann</option>
+                        <option value="St Catherine">St Catherine</option>
+                        <option value="St David">St David</option>
+                        <option value="St Dorothy">St Dorothy</option>
+                        <option value="St Elizabeth">St Elizabeth</option>
+                        <option value="St George">St George</option>
+                        <option value="St James">St James</option>
+                        <option value="St John">St John</option>
+                        <option value="St Mary">St Mary</option>
+                        <option value="St Thomas-in-the-East, Surrey">St Thomas-in-the-East, Surrey</option>
+                        <option value="St Thomas-in-the-Vale">St Thomas-in-the-Vale</option>
+                        <option value="Trelawny">Trelawny</option>
+                        <option value="Vere">Vere</option>
+                        <option value="Westmoreland">Westmoreland</option>
+                </select>
+                    </div>
+
+                <div class="three columns">
+                    <label for="input_collectedby"><a href="/lbs/project/search-notes#notes-collectedby"
+                                                      title="View the guidance notes for this field &rarr;">Collected
+                            By</a></label><br/>
+                    <input type="text" id="input_collectedby" class="full"
+                           value="" name="input_collectedby"/>
+                                    </div>
+
+                <!-- ROW 2 -->
+                <div style="clear:both;">
+
+                    <div class="three columns">
+                        <label for="input_category">Claimant Category</label><br/><select name="input_category" id="input_category" class="full">        <option value="">Please choose a value</option>            <option value="Administrator">Administrator</option>
+                        <option value="Annuitant">Annuitant</option>
+                        <option value="Assignee">Assignee</option>
+                        <option value="Attorney">Attorney</option>
+                        <option value="Committee">Committee</option>
+                        <option value="Executor or executrix">Executor or executrix</option>
+                        <option value="Guardian">Guardian</option>
+                        <option value="Heir-at-law">Heir-at-law</option>
+                        <option value="Judgement creditor">Judgement creditor</option>
+                        <option value="Legatee">Legatee</option>
+                        <option value="Mortgagee">Mortgagee</option>
+                        <option value="Mortgagee-in-possession">Mortgagee-in-possession</option>
+                        <option value="Official assignee">Official assignee</option>
+                        <option value="Owner-in-fee">Owner-in-fee</option>
+                        <option value="Receiver">Receiver</option>
+                        <option value="Residuary Legatee">Residuary Legatee</option>
+                        <option value="Sequestrator">Sequestrator</option>
+                        <option value="Tenant-for-life">Tenant-for-life</option>
+                        <option value="Tenant-in-tail or Remainderman">Tenant-in-tail or Remainderman</option>
+                        <option value="Trustee">Trustee</option>
+                </select>
+                        </div>
+
+                    <div class="three columns"><br/>
+                        <u>or</u> &nbsp;<label for="input_allcategories">Select <em>all</em> Categories</label> <input
+                                type="checkbox" id="input_allcategories"
+                                name="input_allcategories" />
+                        <!-- <p class="tiny">Tiny note on what that means here</p> -->
+                    </div>
+
+                    <div class="four columns sub">
+                        <em>Amount of compensation</em><br/>
+                        <label>Between <strong>&pound;</strong></label> <input type="text" class="short"
+                                                                               value="" id="input_compensation_min"
+                                                                               name="input_compensation_min"/>
+                        <label>and <strong>&pound;</strong></label> <input type="text" class="short"
+                                                                           value="" id="input_compensation_max"
+                                                                           name="input_compensation_max"/>
+                    </div>
+
+                    <div class="four columns sub">
+                        <em>Number of enslaved</em><br/>
+                        <label>Between</label> <input type="text" class="short"
+                                                      value="" id="input_enslaved_min" name="input_enslaved_min"/>
+                        <label>and</label> <input type="text" class="short"
+                                                  value="" id="input_enslaved_max" name="input_enslaved_max"/>
+                    </div>
+
+                </div><!-- end row 2 -->
+
+            </fieldset>
+        </div><!-- CLAIM -->
+
+        <!-- SUBMIT -->
+        <div class="submit clearfix">
+
+            <div class="twelve columns">
+                <p class="more">&nbsp; <a href="/lbs/project/search-notes/">Search guidance notes</a> | <a
+                            href="/lbs/legacies/">Browse &amp; search the legacy strands</a> | <a
+                            href="/lbs/estates/">Browse &amp; search Estate information</a></p>
+            </div>
+
+            <div class="four columns right">
+                <fieldset><input type="submit" class="btn btn-green" value="View Records" id="submit" name="submit"/>
+                    <!--  <input type="reset" class="btn btn-red" value="Reset"/> --></fieldset>
+            </div>
+
+        </div><!-- SUBMIT -->
+
+
+    </section>
+
+</div><!-- .searchbox -->
+
+            <p>Please choose some search options and try again...</p>
+    </form>
+
+</div><!-- .container --></div><!-- #page -->
+
+<div id="footer"><!-- full width bg -->
+
+            <!-- row2 -->
+
+        <div class="container">
+
+            <section class="one-third column further">
+                <h3>Further Information</h3>
+                <ul class="linklist">
+                    <li><a href="/lbs/project/">Project overview</a></li>
+
+                                        <li><a href="/lbs/contribute/">Contribute</a></li>
+                </ul>
+            </section>
+
+            
+            <section class="one-third column">
+                <h3>People of Interest</h3>
+                <h4>
+                    <a href="/lbs/person/view/2146635635">Richard Walker</a>
+                </h4>
+                <p class="date"><em>9<sup>th</sup> Oct <span>1760</span> - 1801</em></p>
+                <p>Prominent Liverpool merchant and slave-trader</p>
+                <p class="more"><a href="/lbs/people/">Visit the people of interest section</a></p>
+            </section>
+
+            
+                <section class="one-third column">
+                    <h3>Documents of Interest</h3>
+
+                                            <h4>
+                            <a href="/lbs/media/view/297">Windsor and Williamsfield Inventory of Slaves 1814 p8</a>
+                        </h4>
+                        <p class="right"><a
+                                    href="/lbs/media/view/297"><img
+                                        src="/lbs/media-new/thumb/Windsor p8.jpg"></a>
+                        </p>
+                                            <p>Document comprises 4 parts, written recto and verso across 5 folios:
+ 
+1.  An inventory and valuation of enslaved persons at Windsor Estate, St Elizabeth parish, Jamaica, 1814.
+2.  An inventory and valuation of enslaved persons at Williamsfield settlement, St Elisabeth parish, Jamaica, 1814.
+3.  An inventory of animals at Windsor Estate, St Elizabeth parish, Jamaica, 1814.
+4.  A cover note outlining the contents of the document.
+</p>
+                    <p class="more clear"><a href="/lbs/documents/">Visit the document of interest
+                            section</a></p>
+                </section>
+                
+        </div><!-- .container -->
+
+    
+    <div class="container">
+        <hr/>
+        <div class="nine columns">
+            <p class="vcard no">&copy; Copyright <a href="/lbs/" class="fn org url">Legacies of British
+                    Slavery</a> - UCL Department of History 2026</p>
+
+            <!-- citation -->
+            
+            
+            
+        </div>
+        <div class="seven columns">
+            <div class="esrc">
+                <a href="http://www.ahrc.ac.uk/"><img title="Arts and Humanities Research Council"
+                                                      src="/lbs/images/ahrc_logo.jpg"/></a>
+                <a href="http://www.esrc.ac.uk/"><img title="The Economic and Social Research Council"
+                                                      src="/lbs/images/esrc.png" width="100"/></a>
+                <a href="http://hutchinscenter.fas.harvard.edu"><img title="Hutchins Center"
+                                                                     src="/lbs/images/hutchins_center_logo.jpg"/></a>
+            </div>
+        </div>
+    </div><!-- .container -->
+
+</div><!-- #footer -->
+
+<div id="histlink"><a href="">UCL History Dept</a></div>
+
+<!-- <div id="fixed-footer"><div class="container"><a href="">Incomplete/Incorrect? <span>Contribute to this information &rarr;</span></a></div></div> -->
+
+<!-- scripts -->
+<script type="text/javascript" src="/lbs/js/jquery-1.7.1.min.js"></script>
+<script type="text/javascript" src="/lbs/js/jquery.poshytip.min.js"></script>
+<script type="text/javascript" src="/lbs/js/slick.min.js"></script>
+<script type="text/javascript" src="/lbs/js/main.js"></script>
+
+
+<!--[if lt IE 7 ]>
+<script src="//ajax.googleapis.com/ajax/libs/chrome-frame/1.0.2/CFInstall.min.js"></script>
+<script>window.attachEvent("onload", function () {
+    CFInstall.check({mode: "overlay"})
+})</script>
+<![endif]-->
+
+<script>
+    $(document).ready(function () {
+
+//poshytip
+        $('input[title]').poshytip({
+            className: 'tip-yellowsimple',
+            showOn: 'focus',
+            alignTo: 'target',
+            alignX: 'inner-left',
+            alignY: 'bottom',
+            offsetX: 0,
+            offsetY: 5
+        });
+
+        $('a[title], span[title], legend[title], h1[title]').poshytip({
+            className: 'tip-twitter',
+            showTimeout: 1,
+            alignTo: 'target',
+            alignX: 'inner-left',
+            offsetY: 5,
+            offsetX: 0,
+            allowTipHover: false,
+            fade: false,
+            slide: false
+        });
+
+// setup content boxes
+        if ($(".content-box").length) {
+            // Give the header in content-box a different cursor
+            $(".content-box header").click(
+                function () {
+                    $(this).parent().find('section').toggle(); // Toggle the content
+                    $(this).parent().toggleClass("content-box-closed"); // Toggle the class "content-box-closed" on the content
+                    $(this).mousedown(function () {
+                        return false;
+                    }); // Stop Selections
+                });
+        }
+
+
+    });
+</script>
+
+<!-- disable parish list based upon colony list -->
+<script type="text/javascript">
+    $(document).ready(function () {
+
+//filter parish list dependant upon colony
+        function checkParish() {
+            var colony = $('#input_ColonyID');
+            var val = colony.val();
+            var sub = $('#input_ParishID');
+            console.log(val);
+            if (val == '') {
+                sub.show();
+                sub.find('option').show();
+            } else {
+                $("#input_ParishID option").each(function () {
+                    if ($(this).attr('data-group') == val || $(this).val() == '') {
+                        $(this).show();
+                        $(this).removeAttr('disabled');
+                    } else {
+                        $(this).hide();
+                        $(this).attr('disabled', 'disabled');
+                    }
+                });
+            }
+        };
+
+        $('#input_ColonyID').change(function () {
+            checkParish();
+            $('#input_ParishID').val(0);
+        });
+
+        checkParish();
+
+    });
+
+</script>
+
+<script data-goatcounter="https://cslbs.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "filename": "WH_2026-12-28_Fact_Sheet_Cuba_Strike.html",
+  "requested_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+  "captured_at": "2026-12-30T05:50:14.697069+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 305000,
+  "sha256": "0a4287fc446b46aa863f8a9026bb190d1dea472d7b3f89775ad5e2cf31674cfa",
+  "response_headers": {
+    "Server": "nginx",
+    "Date": "Wed, 30 Dec 2026 05:50:08 GMT",
+    "Content-Type": "text/html; charset=UTF-8"
+  }
+}

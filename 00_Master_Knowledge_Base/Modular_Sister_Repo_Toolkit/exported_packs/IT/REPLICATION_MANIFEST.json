@@ -1,0 +1,37 @@
+{
+  "offender_iso2": "IT",
+  "label": "Italian Maritime Republics & Banking Houses (Genoa / Venice / Florence)",
+  "planned_slug": "latam-it-cu-cuba-master-litigation",
+  "key_archives": [
+    "Archivio di Stato di Genova",
+    "Archivio di Stato di Firenze"
+  ],
+  "generated_utc": "2026-12-30T11:11:13.089157+00:00",
+  "vector_count": 25,
+  "actor_count": 28,
+  "year_span": [
+    1347,
+    2015
+  ],
+  "strata_counts": {
+    "BANKING_DEBT_AND_FINANCE": 13,
+    "TRANSATLANTIC_SLAVE_TRADE": 10,
+    "SUBSIDIARY_AND_SUBCONTRACTOR": 7,
+    "DISCOVERY_DOCTRINE": 6,
+    "ASIENTO_AND_MONOPOLY_CHARTER": 5,
+    "BULLION_AND_MINING_EXTRACTION": 5,
+    "CONQUEST_AND_DISPOSSESSION": 4,
+    "PLANTATION_AND_CASH_CROP": 3,
+    "TREATY_CARVE_UP": 3,
+    "INSURANCE_AND_MARITIME_RISK": 2,
+    "MILITARY_BASE_AND_OCCUPATION": 2,
+    "ENCOMIENDA_AND_FORCED_LABOR": 1,
+    "CORSAIR_PRIVATEER_PIRACY": 1,
+    "RESISTANCE_AND_ANTI_COLONIAL": 1
+  },
+  "files_sha256": {
+    "vectors_pack.yaml": "e6fd79bfa22a393bdaacc9e5fd9b3169cf19c8654ca127c3cf02de5b7decb41b",
+    "timeline_slice.csv": "074d65d0d242466b162b6231bf3db2abb510420ff672f7d645d1fcf477b5a552",
+    "actor_matrix_slice.csv": "4e81d9694ff4791650f952c63bab342430b1a482dadc0ef41a14a9b9df974c0c"
+  }
+}

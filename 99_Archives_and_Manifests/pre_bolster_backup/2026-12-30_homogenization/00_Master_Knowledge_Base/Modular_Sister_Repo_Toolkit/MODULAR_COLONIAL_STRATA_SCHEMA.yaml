@@ -1,0 +1,64 @@
+schema_version: "1.0.0"
+name: "GRA Modular Colonial Strata & Multi-Power Slicer Schema"
+purpose: "Reusable template for ANY <track>-<region>-<oppressing_nation>-<victim>-master-litigation sister repository."
+baseline_exemplar: "LATIN_AMERICA/US_CU_CUBA (GlobalRestitutionAlliance/latam-us-cu-cuba-master-litigation)"
+framing: "Research, collection, labeling, association, and draft generation only. No legal determinations or adjudications; counsel reviews final outputs."
+
+naming_contract:
+  pattern: "[<track>-]<region>-<offender_iso2>-<victim_self_id>-master-litigation"
+  examples:
+    - "latam-es-cu-cuba-master-litigation"
+    - "latam-gb-cu-cuba-master-litigation"
+    - "latam-fr-cu-cuba-master-litigation"
+    - "latam-nl-cu-cuba-master-litigation"
+    - "latam-pt-cu-cuba-master-litigation"
+    - "latam-va-cu-cuba-master-litigation"
+    - "latam-de-cu-cuba-master-litigation"
+    - "latam-it-cu-cuba-master-litigation"
+    - "latam-be-cu-cuba-master-litigation"
+    - "latam-dk-cu-cuba-master-litigation"
+    - "latam-se-cu-cuba-master-litigation"
+    - "latam-us-cu-cuba-master-litigation"
+
+oppressor_nations:
+  ES: { label: "Kingdom of Spain (Castile-Aragon / Habsburg / Bourbon / Modern)", key_archives: ["AGI Seville", "AGS Simancas", "AHN Madrid", "PARES"] }
+  PT: { label: "Kingdom of Portugal / Portuguese Empire", key_archives: ["Torre do Tombo (Lisbon)", "AHU (Lisbon)"] }
+  VA: { label: "Holy See / Papal States", key_archives: ["Vatican Apostolic Archive", "Holy See Press Office"] }
+  FR: { label: "Kingdom / Republic of France (Saint-Domingue / Atlantic Ports)", key_archives: ["ANOM (Aix-en-Provence)", "Nantes/La Rochelle/Bordeaux Archives"] }
+  GB: { label: "Kingdom of England / Great Britain / United Kingdom", key_archives: ["TNA (Kew)", "UK Parliament Archives", "UCL LBS DB"] }
+  NL: { label: "Dutch Republic / Kingdom of the Netherlands (WIC)", key_archives: ["Nationaal Archief (The Hague)", "Stadsarchief Amsterdam"] }
+  DE: { label: "German / HRE Banking Houses, Brandenburg & Modern Germany", key_archives: ["Fugger-Archiv (Dillingen)", "GStA PK (Berlin)", "Bundesarchiv"] }
+  IT: { label: "Italian Maritime Republics & Banking Houses (Genoa / Venice / Florence)", key_archives: ["Archivio di Stato di Genova", "Archivio di Stato di Firenze"] }
+  BE: { label: "Habsburg Netherlands / Antwerp / Modern Belgium", key_archives: ["Stadsarchief Antwerpen", "State Archives of Belgium"] }
+  DK: { label: "Denmark-Norway / Danish West India Co. (St. Thomas)", key_archives: ["Rigsarkivet (Copenhagen)"] }
+  SE: { label: "Kingdom of Sweden / St. Barthélemy", key_archives: ["Riksarkivet (Stockholm)"] }
+  RU: { label: "Russian Empire / Soviet Union / Russian Federation", key_archives: ["AVPRI / GARF (Moscow)"] }
+  CA: { label: "Canada (Modern Extractive / Banking Links)", key_archives: ["SEDAR+", "Corporations Canada"] }
+  CH: { label: "Switzerland (Banking / Hospitality / Trading Houses)", key_archives: ["ZEFIX", "Swiss Federal Archives"] }
+  US: { label: "United States of America (1584 Colonial Lineage -> 2026)", key_archives: ["NARA", "LoC", "GovInfo", "Federal Register", "USAspending"] }
+  MULTI: { label: "Multilateral / Cross-Power Framework", key_archives: ["UN Digital Library", "ICJ", "OAS/IACHR", "CARICOM"] }
+
+strata_taxonomy:
+  DISCOVERY_DOCTRINE: "Papal bulls, royal patents, legal pretexts extinguishing Indigenous title."
+  CONQUEST_AND_DISPOSSESSION: "Invasions, massacres, forced removals, land seizures, municipal land grants."
+  ENCOMIENDA_AND_FORCED_LABOR: "Encomienda, repartimiento, reducciones, indenture, coolie contracts, convict labor."
+  TRANSATLANTIC_SLAVE_TRADE: "Capture, trafficking, auctions, barracoons, licenses, illegal post-ban landings."
+  ASIENTO_AND_MONOPOLY_CHARTER: "Exclusive crown contracts, royal companies, port/guild monopolies, sub-franchises."
+  CORSAIR_PRIVATEER_PIRACY: "Letters of marque, sacks, ransoms, maritime raids, fencing ports."
+  BULLION_AND_MINING_EXTRACTION: "Gold/silver placers, copper/nickel/iron mines, convoys, strategic minerals."
+  PLANTATION_AND_CASH_CROP: "Sugar mills, tobacco, coffee, cotton, timber, monoculture dependency."
+  BANKING_DEBT_AND_FINANCE: "Merchant banks, sovereign loans, odious war debt, foreclosures, clearinghouses."
+  INSURANCE_AND_MARITIME_RISK: "Bottomry loans, marine underwriting, Lloyd's/P&I war-risk exclusions."
+  TREATY_CARVE_UP: "Peace treaties, lines of amity, territorial swaps, cessions, annexations."
+  SUBSIDIARY_AND_SUBCONTRACTOR: "Frontmen, JVs, shell companies, sub-charters, prime/sub-tier defense or trade chains."
+  MILITARY_BASE_AND_OCCUPATION: "Fortresses, shipyards, garrisons, naval blockades, airstrikes, occupations."
+  TARIFF_AND_EMBARGO_COERCION: "Tariff swings, quotas, embargoes, blockades, secondary sanctions."
+  INFORMATION_AND_PRETEXT: "Propaganda tracts, censors, press amplification, Inquisition, intelligence ops."
+  RESISTANCE_AND_ANTI_COLONIAL: "Indigenous defense, Hatuey/Guamá, palenques, cimarrones, abolitionism, labor/anti-colonial revolts."
+
+replication_steps:
+  - "1. Copy starter structure via W:/Legal/.opencode/build_candidate_repos.py (CUBA_BASELINE_STANDARD.md)."
+  - "2. Run slice_sister_repo.py --offender <ISO2> --out <target_dir> to extract tagged vectors, timeline, and actor slice."
+  - "3. Copy 04_International_Tribunals/Modular_Multi_Power_Drafts/07_European_Colonial_Era_Framework_ES_PT_VA_FR_GB_NL_DE_DRAFT.md and tailor placeholders."
+  - "4. Execute Phase F captures against the offender nation's key_archives above; preserve SHA-256 sidecars."
+  - "5. Regenerate timeline/actor matrix and run post-expansion audit gate."

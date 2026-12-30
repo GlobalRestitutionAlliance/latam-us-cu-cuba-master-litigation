@@ -1,0 +1,12 @@
+{
+  "filename": "VATICAN_2023_Doctrine_of_Discovery_Statement.html",
+  "requested_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGJsfg-gESAKbjtZt5CDQG1JTYUGk4JBE1uJyofB4Wy-y4GLvajTf1OabqTfuIyzVDledTrCbvu0MLwQVSNXWfCvOzaj2jgjZI06GUNWM2ojxKXkb-ERLs1SIk-3_WfuBWBU-bcC30IceuSUmH7uAOdHThUxukBsJ8lAc1R5OFVEdREPYHwX9IPVkf-fKYVFU=",
+  "final_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330b.html",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 14065,
+  "captured_at": "2026-12-30T07:45:32.627216+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "bad26bb1d3480308ef5ab32aea7148d99349e7a017df4c72e626269634fca6bd"
+}

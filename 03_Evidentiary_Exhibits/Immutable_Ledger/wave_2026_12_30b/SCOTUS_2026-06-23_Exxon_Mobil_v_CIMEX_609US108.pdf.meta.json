@@ -1,0 +1,12 @@
+{
+  "filename": "SCOTUS_2026-06-23_Exxon_Mobil_v_CIMEX_609US108.pdf",
+  "requested_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r56_3e04.pdf",
+  "final_url": "https://www.supremecourt.gov/opinions/25pdf/609us1r56_3e04.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 303874,
+  "captured_at": "2026-12-30T06:06:21.109973+00:00",
+  "custodian": "GRA Phase-F Wave 3B Extra (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "254a9dab62bcebff86c860f7b5b2e69222295e2c4fd806d21ae66684e83682b5"
+}

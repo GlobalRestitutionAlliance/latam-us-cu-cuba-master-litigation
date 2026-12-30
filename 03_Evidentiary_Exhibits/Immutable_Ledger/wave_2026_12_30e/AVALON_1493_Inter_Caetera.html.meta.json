@@ -1,0 +1,15 @@
+{
+  "filename": "AVALON_1493_Inter_Caetera.html",
+  "requested_url": "https://avalon.law.yale.edu/15th_century/mod001.asp",
+  "final_url": "https://avalon.law.yale.edu/15th_century/mod001.asp",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 30511,
+  "captured_at": "2026-12-30T07:36:22.657419+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "sha256": "e1b9309865a347ae95e1f484f56acb57d8706a12b266fca8b659f6cbb211a96e",
+  "keyword_hits": [
+    "ferdinand"
+  ],
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2017_NSPM5_search.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22National+Security+Presidential+Memorandum%22+Cuba&conditions[publication_date][year]=2017&per_page=3",
+  "captured_at": "2026-12-30T06:05:30.267077+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22National+Security+Presidential+Memorandum%22+Cuba&conditions%5Bpublication_date%5D%5Byear%5D=2017&per_page=3",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 7008,
+  "sha256": "2cb1069d522449240807b86a5484542065ccd536f3addd0623dd8f349d6e7d09",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:24 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "2226"
+  }
+}

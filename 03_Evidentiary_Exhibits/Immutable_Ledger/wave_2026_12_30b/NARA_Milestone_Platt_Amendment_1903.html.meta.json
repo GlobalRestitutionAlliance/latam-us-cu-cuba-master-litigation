@@ -1,0 +1,19 @@
+{
+  "filename": "NARA_Milestone_Platt_Amendment_1903.html",
+  "requested_url": "https://www.archives.gov/milestone-documents/platt-amendment",
+  "captured_at": "2026-12-30T06:05:36.173405+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.archives.gov/milestone-documents/platt-amendment",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 42717,
+  "sha256": "9506e2f78fa4f6b46823a80efaf9237fdeda29b3fb28f609153784ffceb55a56",
+  "response_headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Content-Length": "11239",
+    "Date": "Tue, 29 Dec 2026 09:07:30 GMT",
+    "ETag": "\"1798455418-0\"",
+    "Last-Modified": "Mon, 28 Dec 2026 10:56:58 GMT"
+  }
+}

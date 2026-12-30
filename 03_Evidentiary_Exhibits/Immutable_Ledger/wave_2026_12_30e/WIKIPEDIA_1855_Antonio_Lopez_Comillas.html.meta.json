@@ -1,0 +1,12 @@
+{
+  "filename": "WIKIPEDIA_1855_Antonio_Lopez_Comillas.html",
+  "requested_url": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez,_1st_Marquess_of_Comillas",
+  "final_url": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez,_1st_Marquess_of_Comillas",
+  "http_status": 404,
+  "content_type": "text/html",
+  "bytes": 0,
+  "captured_at": "2026-12-30T07:36:30.348972+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "error": "HTTP 404"
+}

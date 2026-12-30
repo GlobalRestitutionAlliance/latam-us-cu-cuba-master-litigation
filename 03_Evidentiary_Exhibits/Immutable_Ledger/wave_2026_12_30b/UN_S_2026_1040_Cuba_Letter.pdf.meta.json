@@ -1,0 +1,10 @@
+{
+  "filename": "UN_S_2026_1040_Cuba_Letter.pdf",
+  "requested_url": "https://documents.un.org/api/symbol/access?j=S/2026/1040&t=pdf&l=E",
+  "captured_at": "2026-12-30T06:05:32.938585+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "CAPTURE_FAILED",
+  "http_status": 400,
+  "bytes": 107,
+  "error": "HTTP 400 (107 B)"
+}

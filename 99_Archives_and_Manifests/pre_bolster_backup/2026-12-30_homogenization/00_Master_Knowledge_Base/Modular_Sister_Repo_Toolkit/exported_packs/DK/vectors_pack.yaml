@@ -1,0 +1,129 @@
+sister_repo_pack:
+  offender_iso2: DK
+  planned_repo_slug: latam-dk-cu-cuba-master-litigation
+  source_corpus: W:\Legal\LATIN_AMERICA\US_CU_CUBA
+  generated_utc: '2026-12-30T07:48:29.864169+00:00'
+  total_vectors_in_slice: 5
+  year_span:
+  - 1452
+  - 2014
+  vectors:
+  - vector_id: '2354'
+    vector_name: Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`)
+    historical_date: 1452/2026-12-30
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Modular Toolkit Anchor
+    oppressor_nations:
+    - BE
+    - DE
+    - DK
+    - ES
+    - FR
+    - GB
+    - IT
+    - MULTI
+    - NL
+    - PT
+    - RU
+    - SE
+    - US
+    - VA
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, VA, DE, IT, BE, DK, SE, US, RU, MULTI] [STRATA: DISCOVERY_DOCTRINE, TREATY_CARVE_UP, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026-12-30): Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`). ACTORS: GRA Modular Toolkit (`slice_sister_repo.py` + `MODULAR_COLONIAL_STRATA_SCHEMA.yaml` + exported packs for `ES`, `GB`, `FR`, `NL`, `PT`, `VA`, `DE`, `IT`, `US`!). MONEY TRAIL: Single standardized routing node enabling ANY future `<region>-<oppressing_nation>-<victim>-master-litigation` repo to extract its exact timeline, actor matrix, stratum tags & counsel-review draft pack in 1 command!. MOTIVE & QUID-PRO-QUO: Replicating Cuba''s 574-year (`1452–2026`, `2,354`-vector) depth across ALL global decolonization & colonial-subjugation sister campaigns without starting from scratch!. WHO PROFITED / OUTCOME: Feeds `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` + `04_International_Tribunals/Modular_Multi_Power_Drafts/07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Local toolkit `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` (SCAFFOLD / modular builder)
+    bluebook_citation: GRA Cuba Baseline Standard (2026) & Modular Colonial Strata Schema v1.0
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2332'
+    - '2351'
+    - '2334'
+    source_sha256: ab0286cfeb1c3d0f29a9820a88fb56d4d6ae18cfd69dfd65b6302f747be50b0b
+  - vector_id: '2351'
+    vector_name: Trans-Atlantic Slave Trade Database (*SlaveVoyages*) — Quantitative Cuba Landing Series (1513–1867)
+    historical_date: 1513/1867
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Quantitative Data Anchors
+    oppressor_nations:
+    - DK
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - SE
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: ES, PT, GB, FR, NL, US, DK, SE] [STRATA: TRANSATLANTIC_SLAVE_TRADE, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1513/1867): Trans-Atlantic Slave Trade Database (*SlaveVoyages*) — Quantitative Cuba Landing Series (1513–1867). ACTORS: Multi-nation carriers delivering enslaved Africans to Cuba (~800,000+ estimated documented arrivals across 1513–1867 — verify exact latest DB export before citing final figures!). MONEY TRAIL: Cross-national vessel registry linking port of departure, flag, owners, investors, insurers, mortality & Cuban disembarkation port (Havana, Matanzas, Santiago, Trinidad). MOTIVE & QUID-PRO-QUO: Flagging exact public dataset needed for non-fabricated vessel-level follow-the-money quantification!. WHO PROFITED / OUTCOME: Mandatory Phase-F pull for ALL European & American slave-trade sister-repos (`US`, `ES`, `GB`, `FR`, `NL`, `PT`, `DK`, `SE`!). RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'SlaveVoyages Database (Rice/Emory/Harvard — Wave 6B local capture: SLAVEVOYAGES_Portal_Landing_Metadata.html CSV export)'
+    bluebook_citation: Trans-Atlantic Slave Trade Database (slavevoyages.org — export pending)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2354'
+    source_sha256: 26f0135fef53a49e7915f30ddaf647a7057c63a933ba9b137d294de4445d50f8
+  - vector_id: '2339'
+    vector_name: Danish West India Co. / St. Thomas (1671–1807) — Neutral Slave-Transit Corridor to Cuba
+    historical_date: 1671/1807
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Minor European Powers & Neutral Flags
+    oppressor_nations:
+    - DK
+    - ES
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: DK, ES, US] [STRATA: TRANSATLANTIC_SLAVE_TRADE, ASIENTO_AND_MONOPOLY_CHARTER] EVENT / STRATUM (1671/1807): Danish West India Co. / St. Thomas (1671–1807) — Neutral Slave-Transit Corridor to Cuba. ACTORS: Danish West India & Guinea Co. (1671), Brandenburg African Co. (1682 — Prussian/German enclave on St. Thomas!), Cuban/U.S. buyers. MONEY TRAIL: Neutral free port at Charlotte Amalie (St. Thomas) laundered enslaved Africans & contraband cargo straight to Puerto Rico & Cuba during Anglo-Spanish wars!. MOTIVE & QUID-PRO-QUO: Monetizing Scandinavian neutrality as a wartime flag-of-convenience clearing depot!. WHO PROFITED / OUTCOME: Also brings **Prussia/Brandenburg (`DE`)** directly into 17th-c. Caribbean slave-transit network!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Danish National Archives (Rigsarkivet, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Charter of Danish West India Co. (Mar. 11, 1671)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 3302b5205b6395fc0ea274c3d6105afb43f9cfd6db83b0b8af116de5c651c43a
+  - vector_id: '2334'
+    vector_name: UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent
+    historical_date: 1960/2025
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: International Law Frameworks
+    oppressor_nations:
+    - MULTI
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: MULTI] [STRATA: DISCOVERY_DOCTRINE, TRANSATLANTIC_SLAVE_TRADE, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (1960/2025): UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent. ACTORS: UN General Assembly, OHCHR, Permanent Forum on People of African Descent, former colonial powers. MONEY TRAIL: Declaratory frameworks characterizing colonialism & transatlantic slave trade as crimes against humanity / violations of self-determination. MOTIVE & QUID-PRO-QUO: Multilateral soft-law/customary-law anchor referenced across UN, ICJ advisory & IACHR research tracks. WHO PROFITED / OUTCOME: Direct international-law backbone for modular multi-power sister-repo drafts. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: UNGA Res. 1514 (XV) (Dec. 14, 1960); Durban Declaration (2001) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: G.A. Res. 1514 (XV) (Dec. 14, 1960); UN Durban Declaration (Sept. 8, 2001)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2332'
+    - '2354'
+    source_sha256: 40f2c711fdd4b4a8449a5239d70d274ea1000d90f2e2db2a7b37f56ab63ad0b5
+  - vector_id: '2332'
+    vector_name: CARICOM Ten-Point Plan for Reparatory Justice (2014) — Regional Comparative Template for European Claims
+    historical_date: 2014-03
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Restitution Frameworks
+    oppressor_nations:
+    - DK
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - SE
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: GB, FR, NL, ES, PT, DK, SE] [STRATA: TRANSATLANTIC_SLAVE_TRADE, CONQUEST_AND_DISPOSSESSION, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (2014-03): CARICOM Ten-Point Plan for Reparatory Justice (2014) — Regional Comparative Template for European Claims. ACTORS: CARICOM Reparations Commission, Sir Hilary Beckles, European former slave-trading states (UK, FR, NL, ES, PT, DK, SE). MONEY TRAIL: 10-point claim structure: formal apology, repatriation, Indigenous programs, cultural institutions, health, illiteracy, technology transfer, **debt cancellation**!. MOTIVE & QUID-PRO-QUO: Coordinating multi-state Caribbean bargaining power against European former colonial empires. WHO PROFITED / OUTCOME: Primary regional framework adapted directly into modular `07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: CARICOM Reparations Commission 10-Point Plan (Wave 6 Wikipedia context candidate)
+    bluebook_citation: CARICOM Ten-Point Plan for Reparatory Justice (2014)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2334'
+    - '2354'
+    source_sha256: 8250472f89671ba3357192a8af2281e039988f66b8a87e2577bb8acc775480dd

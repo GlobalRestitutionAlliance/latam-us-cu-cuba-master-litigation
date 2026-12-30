@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2026-09173_EO14404_Cuba_Sanctions_2026.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2026-09173.json",
+  "captured_at": "2026-12-30T05:50:03.086468+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2026-09173.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 3047,
+  "sha256": "29c2ae2a57fcba47fbfadc60fba13f00e56cace199c26797e96be6b12b505dd2",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:49:57 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1191"
+  }
+}

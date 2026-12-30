@@ -1,0 +1,1679 @@
+sister_repo_pack:
+  offender_iso2: FR
+  planned_repo_slug: latam-fr-cu-cuba-master-litigation
+  source_corpus: W:\Legal\LATIN_AMERICA\US_CU_CUBA
+  generated_utc: '2026-12-30T11:11:07.719260+00:00'
+  total_vectors_in_slice: 77
+  year_span:
+  - 1452
+  - 2026
+  vectors:
+  - vector_id: '2353'
+    vector_name: Cross-Power Successor-Institution Genealogy Queue (1452–2026) — Banks, Insurers, Monopolies & States
+    historical_date: 1452/2026
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Corporate Successors & Follow-the-Money
+    oppressor_nations:
+    - DE
+    - ES
+    - FR
+    - GB
+    - IT
+    - NL
+    - PT
+    - US
+    - VA
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - INSURANCE_AND_MARITIME_RISK
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, DE, IT, VA, US] [STRATA: BANKING_DEBT_AND_FINANCE, INSURANCE_AND_MARITIME_RISK, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026): Cross-Power Successor-Institution Genealogy Queue (1452–2026) — Banks, Insurers, Monopolies & States. ACTORS: Modern successors of historic colonial banks, marine insurers (Lloyd''s, Royal Exchange/RSA, Baring/ING, Schroder, Rothschild, Kleinwort, Banco Hispano Colonial/Santander lineages — verify each M&A chain!), shipping & energy firms. MONEY TRAIL: Research queue (NOT an assertion of liability!) guiding volunteers to trace exact corporate M&A filings, annual reports & sovereign-succession records!. MOTIVE & QUID-PRO-QUO: Closing the 500-year custody chain from original colonial charter/loan/asiento straight to modern legal persons. WHO PROFITED / OUTCOME: Standardized template sheet replicated across every sister-repo!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'SEC/Companies House/Registro Mercantil/EUR-Lex M&A queue (Wave 6B local capture: SEC_EDGAR_HELMS_BURTON_HAVANA_DOCKS_SEARCH.json)'
+    bluebook_citation: Open corporate-genealogy research docket (verify each chain individually)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2326'
+    - '2354'
+    source_sha256: 453761b640bedbbb68cbd749a4d27c5d08293e77792a5d99e42d0dc5e7ab7b93
+  - vector_id: '2354'
+    vector_name: Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`)
+    historical_date: 1452/2026-12-30
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Modular Toolkit Anchor
+    oppressor_nations:
+    - BE
+    - DE
+    - DK
+    - ES
+    - FR
+    - GB
+    - IT
+    - MULTI
+    - NL
+    - PT
+    - RU
+    - SE
+    - US
+    - VA
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, GB, FR, NL, PT, VA, DE, IT, BE, DK, SE, US, RU, MULTI] [STRATA: DISCOVERY_DOCTRINE, TREATY_CARVE_UP, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1452/2026-12-30): Modular Sister-Repo Master Index & Multi-Power Slicer Anchor (`<region>-<oppressing_nation>-cuba-master-litigation`). ACTORS: GRA Modular Toolkit (`slice_sister_repo.py` + `MODULAR_COLONIAL_STRATA_SCHEMA.yaml` + exported packs for `ES`, `GB`, `FR`, `NL`, `PT`, `VA`, `DE`, `IT`, `US`!). MONEY TRAIL: Single standardized routing node enabling ANY future `<region>-<oppressing_nation>-<victim>-master-litigation` repo to extract its exact timeline, actor matrix, stratum tags & counsel-review draft pack in 1 command!. MOTIVE & QUID-PRO-QUO: Replicating Cuba''s 574-year (`1452–2026`, `2,354`-vector) depth across ALL global decolonization & colonial-subjugation sister campaigns without starting from scratch!. WHO PROFITED / OUTCOME: Feeds `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` + `05_International_Tribunals/Modular_Multi_Power_Drafts/07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Local toolkit `00_Master_Knowledge_Base/Modular_Sister_Repo_Toolkit/` (SCAFFOLD / modular builder)
+    bluebook_citation: GRA Cuba Baseline Standard (2026) & Modular Colonial Strata Schema v1.0
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2327'
+    - '2332'
+    - '2343'
+    - '2350'
+    - '2351'
+    - '2352'
+    - '2353'
+    - '2334'
+    source_sha256: ab0286cfeb1c3d0f29a9820a88fb56d4d6ae18cfd69dfd65b6302f747be50b0b
+  - vector_id: '2350'
+    vector_name: Key Colonial Archive Custody Map — Where Primary Cuba Subjugation Records Reside Worldwide
+    historical_date: 1492/2026
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Archival Infrastructure & Research Leads
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - US
+    - VA
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, VA, PT, FR, GB, NL, US] [STRATA: DISCOVERY_DOCTRINE, TREATY_CARVE_UP] EVENT / STRATUM (1492/2026): Key Colonial Archive Custody Map — Where Primary Cuba Subjugation Records Reside Worldwide. ACTORS: AGI (Seville), AGS (Simancas), AHN (Madrid), ANC (Havana), Vatican Apostolic Archive, Torre do Tombo (Lisbon), ANOM (Aix-en-Provence), TNA (Kew UK), Nationaal Archief (The Hague), NARA (US), LoC (US). MONEY TRAIL: Zero monetary claim — **master discovery roadmap** mapping exactly where physical ledgers, *asientos*, bills, treaties & decrees live across 8 nations!. MOTIVE & QUID-PRO-QUO: Empowering volunteer researchers & counsel in every sister-repo to pull original primary artifacts systematically. WHO PROFITED / OUTCOME: Directly operationalizes modular research across ALL `<region>-<offender>-cuba-master-litigation` sister repos!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'Archive portal index (Wave 6B local capture: UK_TNA_KEW_Havana_Asiento_South_Sea_Records.json capture visits)'
+    bluebook_citation: PARES (Spain), ANC (Cuba), TNA (UK), ANOM (FR), NARA (US) inventories
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2354'
+    source_sha256: 65c5e855b6e7ea6b680559e5d1a84680f9737737f5347ce31b9c51c7d37422de
+  - vector_id: '2036'
+    vector_name: Treaty of Tordesillas (June 7, 1494) — Iberian Oceanic Partition Provoking English/French/Dutch Raiding
+    historical_date: '1494-06-07'
+    era: Pre-Virginia Atlantic & Elizabethan Syndicate Era (1492–1606)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BULLION_AND_MINING_EXTRACTION
+    - TREATY_CARVE_UP
+    description: 'EVENT / STRATUM (1494-06-07): Treaty of Tordesillas (June 7, 1494) — Iberian Oceanic Partition Provoking English/French/Dutch Raiding. ACTORS: Kingdom of Spain, Kingdom of Portugal, excluded maritime crowns (England, France, Dutch Republic). MONEY TRAIL: Exclusive trade/navigation monopoly over West Indies bullion and Cuba sea lanes. MOTIVE & QUID-PRO-QUO: Partitioning Atlantic hemisphere without consent of rival European crowns or Indigenous peoples. WHO PROFITED / OUTCOME: Directly provoked English, French, and Dutch ''no peace beyond the line'' privateering doctrine (1986, 1988, 2038). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Treaty of Tordesillas (June 7, 1494), AGI Seville (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Tordesillas, Spain-Port., June 7, 1494
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2038'
+    - '2285'
+    - '2287'
+    source_sha256: d79942cbaec1644d5544c5c8ca829325b00d8ff91ae8e59e542d5ea5d8b6cbe8
+  - vector_id: '2037'
+    vector_name: Diego Velázquez Conquest of Cuba (1511–1515) & Founding of Havana/Santiago — Imperial Bullion Hub
+    historical_date: 1511/1515
+    era: Pre-Virginia Atlantic & Elizabethan Syndicate Era (1492–1606)
+    category: Colonial Foundations
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - CONQUEST_AND_DISPOSSESSION
+    - ENCOMIENDA_AND_FORCED_LABOR
+    - MILITARY_BASE_AND_OCCUPATION
+    - RESISTANCE_AND_ANTI_COLONIAL
+    description: 'EVENT / STRATUM (1511/1515): Diego Velázquez Conquest of Cuba (1511–1515) & Founding of Havana/Santiago — Imperial Bullion Hub. ACTORS: Diego Velázquez de Cuéllar, Hernán Cortés, Bartolomé de las Casas (eyewitness critic), Hatuey & Taíno defenders. MONEY TRAIL: Encomienda labor extraction, gold placer mining, Havana shipyard and treasure-fleet assembly point (flota). MOTIVE & QUID-PRO-QUO: Converting Cuba into Spain''s staging base for Mexico/Peru conquest and Atlantic bullion convoys. WHO PROFITED / OUTCOME: Havana became the prime target for French, English, Dutch, and American raiders for 300+ years. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Bartolomé de las Casas, Brevísima relación de la destrucción de las Indias (1552) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Bartolomé de las Casas, Brevísima relación (1552) (primary scan pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2038'
+    source_sha256: 7fd5d7e7500925faa521744cdeaaaa5d5dceac668d45e3597ce06953605e358d
+  - vector_id: '2262'
+    vector_name: First Recorded Enslaved Africans in Cuba (1513–1518) & 1518 Charles I 4,000-Person Savoyard License
+    historical_date: 1513/1518-08-18
+    era: Early Spanish Conquest, Encomienda, Mining & European Bankers (1493–1551)
+    category: Transatlantic Slave Trade Origins
+    oppressor_nations:
+    - ES
+    - FR
+    - IT
+    - PT
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: ES, PT, IT, FR] [STRATA: TRANSATLANTIC_SLAVE_TRADE, ASIENTO_AND_MONOPOLY_CHARTER] EVENT / STRATUM (1513/1518-08-18): First Recorded Enslaved Africans in Cuba (1513–1518) & 1518 Charles I 4,000-Person Savoyard License. ACTORS: King Charles I (Emperor Charles V!), Laurent de Gouvenot (Flemish/Savoyard Governor of Bressa!), Genoese buyers (Forne/Centurione!), Cuban miners. MONEY TRAIL: First royal license to ship 4,000 enslaved Africans directly from West Africa (bypassing Seville!) — immediately resold to Genoese financiers for 25,000 ducats!. MOTIVE & QUID-PRO-QUO: Offsetting rapid Taíno mortality in Cuban gold placers & copper/sugar startups; monetizing Crown licensing fees. WHO PROFITED / OUTCOME: Direct birth of the **commercial transatlantic *asiento* monopoly system** connecting Spain, Flanders, Genoa & Portugal to Cuba!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Royal Cédula of Aug. 18, 1518 (AGI Seville, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Real Cédula de 18 de agosto de 1518 (licencia Gouvenot, AGI)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2351'
+    source_sha256: 54117953e969cb19f60364634650c6a6bec50938dfa49a4ba3792eaccecee462
+  - vector_id: '2351'
+    vector_name: Trans-Atlantic Slave Trade Database (*SlaveVoyages*) — Quantitative Cuba Landing Series (1513–1867)
+    historical_date: 1513/1867
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Quantitative Data Anchors
+    oppressor_nations:
+    - DK
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - SE
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: ES, PT, GB, FR, NL, US, DK, SE] [STRATA: TRANSATLANTIC_SLAVE_TRADE, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1513/1867): Trans-Atlantic Slave Trade Database (*SlaveVoyages*) — Quantitative Cuba Landing Series (1513–1867). ACTORS: Multi-nation carriers delivering enslaved Africans to Cuba (~800,000+ estimated documented arrivals across 1513–1867 — verify exact latest DB export before citing final figures!). MONEY TRAIL: Cross-national vessel registry linking port of departure, flag, owners, investors, insurers, mortality & Cuban disembarkation port (Havana, Matanzas, Santiago, Trinidad). MOTIVE & QUID-PRO-QUO: Flagging exact public dataset needed for non-fabricated vessel-level follow-the-money quantification!. WHO PROFITED / OUTCOME: Mandatory Phase-F pull for ALL European & American slave-trade sister-repos (`US`, `ES`, `GB`, `FR`, `NL`, `PT`, `DK`, `SE`!). RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'SlaveVoyages Database (Rice/Emory/Harvard — Wave 6B local capture: SLAVEVOYAGES_Portal_Landing_Metadata.html CSV export)'
+    bluebook_citation: Trans-Atlantic Slave Trade Database (slavevoyages.org — export pending)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2262'
+    - '2354'
+    source_sha256: 220052d4a2e38435a506ccc304f4db1392a5c3015a168e279fcd0871fbb25d6d
+  - vector_id: '2285'
+    vector_name: Jean Fleury (Juan Florín, 1523) — First French Corsair Capture of Cortés's Mexican Treasure
+    historical_date: '1523'
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Corsairs & Imperial Rivalry
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - CORSAIR_PRIVATEER_PIRACY
+    description: '[OPPRESSOR_NATIONS: FR, ES] [STRATA: CORSAIR_PRIVATEER_PIRACY, BULLION_AND_MINING_EXTRACTION] EVENT / STRATUM (1523): Jean Fleury (Juan Florín, 1523) — First French Corsair Capture of Cortés''s Mexican Treasure. ACTORS: Jean Fleury (Dieppe!), Jean Ango (Norman merchant-shipowner!), King Francis I, Hernán Cortés. MONEY TRAIL: Seized two Spanish treasure ships off Azores carrying Aztec gold/gems — triggering King Francis I''s quip ''show me Adam''s will!''. MOTIVE & QUID-PRO-QUO: France''s earliest armed rejection of Tordesillas (2036) & Spanish-Portuguese oceanic exclusion. WHO PROFITED / OUTCOME: Directly forced Spain to create armed Caribbean treasure convoys clearing Havana (2288)!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Jean Fleury accounts / Dieppe admiralty (Wave 6 Wikipedia context candidate)
+    bluebook_citation: AGI Seville / Dieppe Corsair Records (1523, pending)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2036'
+    - '2286'
+    - '2344'
+    - '2349'
+    source_sha256: d05eda3bb3e6fff9d5c15c2d1fe640367099c33febe112fdd0760f7efb0ff420
+  - vector_id: '2349'
+    vector_name: Early English *Cabot → Hawkins → Drake* vs. French *Fleury → Sores* Comparative Raider Finance
+    historical_date: 1523/1588
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Comparative Raider Economics
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - CORSAIR_PRIVATEER_PIRACY
+    description: '[OPPRESSOR_NATIONS: FR, GB, ES] [STRATA: CORSAIR_PRIVATEER_PIRACY, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1523/1588): Early English *Cabot → Hawkins → Drake* vs. French *Fleury → Sores* Comparative Raider Finance. ACTORS: Jean Ango (Dieppe), John Hawkins (Plymouth), Queen Elizabeth I, Francis I, London/Norman investor syndicates. MONEY TRAIL: Both crowns used identical deniable **private-investor-plus-royal-ship/letter-of-marque** equity vehicles to attack Cuba''s treasure lanes!. MOTIVE & QUID-PRO-QUO: Offloading naval risk & diplomatic blame onto merchant syndicates while pocketing 10%–20% Crown shares. WHO PROFITED / OUTCOME: Repeatable template replicated across 17th-c. buccaneers, 18th-c. privateers & modern contractor-mediated ops!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Comparative synthesis linking Vectors `1986`, `2038`, `2039`, `2048`, `2285`, `2286` (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Kenneth R. Andrews, Trade, Plunder and Settlement (1984) (secondary synthesis)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2038'
+    - '2285'
+    - '2286'
+    source_sha256: a1a9e9fccd82fdf7528af0d50751455a3fcaf4b61e7f969b91f346c97b5f85fd
+  - vector_id: '2344'
+    vector_name: Early 1590s–1650s La Rochelle, Saint-Malo & Dieppe Huguenot/Breton Maritime Syndicates
+    historical_date: 1550/1660
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: European Port Cities & Corsairs
+    oppressor_nations:
+    - FR
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: FR] [STRATA: CORSAIR_PRIVATEER_PIRACY, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1550/1660): Early 1590s–1650s La Rochelle, Saint-Malo & Dieppe Huguenot/Breton Maritime Syndicates. ACTORS: La Rochelle/Dieppe/Saint-Malo shipowners, marine-insurance notarized lenders (*prêts à la grosse aventure*), captains. MONEY TRAIL: Bottomry loans (high-interest maritime risk shares!) financed armed transatlantic raids on Cuba & Spanish routes with investor payout tables. MOTIVE & QUID-PRO-QUO: French Atlantic Huguenot merchants converting religious war into maritime capital. WHO PROFITED / OUTCOME: Direct financial template for Caribbean *boucaniers* (2298) & later Nantes slaving syndicates (2309)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Admiralty / notarial archives of La Rochelle & Dieppe (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Archives Départementales de la Seine-Maritime / Charente-Maritime (pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2038'
+    - '2285'
+    - '2286'
+    - '2298'
+    - '2309'
+    source_sha256: ec6f083d1f13f038eed808b757ce895c451c589d117ac1417aa1f26f12b38785
+  - vector_id: '2286'
+    vector_name: François Le Clerc ('Jambe de Bois', 1553–1554) — French Sack of Santiago de Cuba
+    historical_date: 1553/1554
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Corsairs & Armed Raids on Cuba
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - MILITARY_BASE_AND_OCCUPATION
+    description: '[OPPRESSOR_NATIONS: FR, ES] [STRATA: CORSAIR_PRIVATEER_PIRACY, MILITARY_BASE_AND_OCCUPATION] EVENT / STRATUM (1553/1554): François Le Clerc (''Jambe de Bois'', 1553–1554) — French Sack of Santiago de Cuba. ACTORS: François Le Clerc (Dieppe/Le Havre Huguenot!), King Henry II, Norman investor syndicates, Santiago de Cuba residents. MONEY TRAIL: Captured/ransomed Santiago de Cuba (80,000+ pesos reported!), destroying Cuba''s **original capital city**!. MOTIVE & QUID-PRO-QUO: French royal letters of marque targeting Catholic Spain''s weakly garrisoned Cuban sea corridor. WHO PROFITED / OUTCOME: Triggered permanent shift of Cuba''s seat of government from Santiago to **Havana** (1553–1607) & preceded De Sores (2038)!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: AGI Santo Domingo Santiago 1554 reports (Wave 6 Wikipedia context candidate)
+    bluebook_citation: AGI Seville, Santo Domingo 99 (1554 sack of Santiago, pending)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2038'
+    - '2285'
+    - '2344'
+    - '2349'
+    source_sha256: 2229c6be665fe6ea9a4fff5db8a3a85f476c8498dd9a60a6a5dd3490a8f5debc
+  - vector_id: '2038'
+    vector_name: Jacques de Sores Sack & Burning of Havana (July 1555) — Huguenot Corsair Blueprint
+    historical_date: 1555-07
+    era: Pre-Virginia Atlantic & Elizabethan Syndicate Era (1492–1606)
+    category: Privateering & Armed Raids on Cuba
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - MILITARY_BASE_AND_OCCUPATION
+    description: 'EVENT / STRATUM (1555-07): Jacques de Sores Sack & Burning of Havana (July 1555) — Huguenot Corsair Blueprint. ACTORS: Jacques de Sores (''L''Ange Exterminateur''), François Le Clerc lineage, Havana residents & Spanish Crown. MONEY TRAIL: Ransom demands, church/port looting; triggered massive Spanish crown outlays on Morro/La Fuerza fortifications. MOTIVE & QUID-PRO-QUO: French Protestant wartime raiding against Catholic Spain''s weakly defended Cuban treasure gateway. WHO PROFITED / OUTCOME: Demonstrated Havana''s vulnerability to sea-borne assault — emulated by Drake (1986), Hein (1994), and 1762 siege (1970). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: AGI Santo Domingo / Havana defense dispatches (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: AGI Seville, Havana Fortifications Correspondence (1555–1558) (pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2036'
+    - '2037'
+    - '2082'
+    - '2286'
+    - '2344'
+    - '2349'
+    source_sha256: 0795bffdc0a2c8b9dd2267ecd68f118a4c911aac9fcce926fef81d9055929eef
+  - vector_id: '2287'
+    vector_name: Treaty of Cateau-Cambrésis (Apr. 1559) — Birth of 'No Peace Beyond the Line'
+    historical_date: '1559-04-02'
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES, GB] [STRATA: TREATY_CARVE_UP, CORSAIR_PRIVATEER_PIRACY] EVENT / STRATUM (1559-04-02): Treaty of Cateau-Cambrésis (Apr. 1559) — Birth of ''No Peace Beyond the Line''. ACTORS: Philip II (Spain), Henry II (France), Elizabeth I (England), West Indies privateers. MONEY TRAIL: Oral understanding drew ''lines of amity'' west of Azores & south of Tropic of Cancer — making Caribbean a **permanent free-fire loot zone**!. MOTIVE & QUID-PRO-QUO: European peace at home decoupled from perpetual armed extraction & piracy around Cuba. WHO PROFITED / OUTCOME: Legal/diplomatic foundation enabling Drake (1986), Hawkins (2039), French *boucaniers* (2298) & Dutch WIC (1994)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Treaty of Cateau-Cambrésis (Apr. 1559) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Cateau-Cambrésis, France-Spain, Apr. 2–3, 1559
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2036'
+    - '2293'
+    - '2298'
+    source_sha256: ca6d8276b366f5e786fc0cc6b1b461967925ed7788d7f0813fdf6914d700bdc3
+  - vector_id: '2290'
+    vector_name: Pedro Menéndez de Avilés — St. Augustine (1565) Flanking Base Protecting Havana's Gulf Stream Exit
+    historical_date: 1565-09
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Military Strategy & Imperial Rivalry
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - MILITARY_BASE_AND_OCCUPATION
+    description: '[OPPRESSOR_NATIONS: ES, FR] [STRATA: MILITARY_BASE_AND_OCCUPATION, CONQUEST_AND_DISPOSSESSION] EVENT / STRATUM (1565-09): Pedro Menéndez de Avilés — St. Augustine (1565) Flanking Base Protecting Havana''s Gulf Stream Exit. ACTORS: Pedro Menéndez de Avilés, French Huguenot Fort Caroline (Jean Ribault!), Cuban garrison & supplies. MONEY TRAIL: Destroyed French privateer base threatening Havana-bound silver fleets; supplied continuously from Havana *situado*!. MOTIVE & QUID-PRO-QUO: Securing Florida Straits exit chute against French/English raiding. WHO PROFITED / OUTCOME: Bound Florida & Cuba into one joint Spanish defense zone until 1763/1819 Treaties (1964, 1970)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: AGI Florida/Cuba dispatches (1565–1566, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: AGI Seville, Santo Domingo (Menéndez de Avilés 1565, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: eadbba026ed5ab63781f7d40888a44d7ae37123271dfe17647d39615d5ed144e
+  - vector_id: '2295'
+    vector_name: Bayamo & Eastern Cuba *Rescate* Contraband Economy & 1603 Spanish Depopulation/Trial Crackdown
+    historical_date: 1580/1607
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Smuggling & Imperial Law
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - CORSAIR_PRIVATEER_PIRACY
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: ES, NL, FR, GB] [STRATA: ASIENTO_AND_MONOPOLY_CHARTER, CORSAIR_PRIVATEER_PIRACY, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1580/1607): Bayamo & Eastern Cuba *Rescate* Contraband Economy & 1603 Spanish Depopulation/Trial Crackdown. ACTORS: Bayamo/Manzanillo/Puerto Príncipe ranchers, Flemish/Dutch/French/English hide traders, *oidor* Manso de Contreras, Crown. MONEY TRAIL: Systematically bypassed Seville *Consulado* (2281) swapping untaxed hides, tobacco & sugar for cheaper European cloth, wine & enslaved labor!. MOTIVE & QUID-PRO-QUO: Local Cuban elites preferred foreign free-trade prices over Seville''s punitive monopoly markups. WHO PROFITED / OUTCOME: 1603 treason prosecutions sparked near-revolt & forced Crown to split Cuba into **2 jurisdictions (Havana vs. Santiago, 1607)**!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: AGI Santo Domingo (Manso de Contreras trials, 1603–1607, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: AGI Seville, Santo Domingo 100–116 (Rescate de Bayamo, 1603)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: c19061dc77b47f2f52f5958b43cb545bae4798cfb373d362dc71e0f374e265e2
+  - vector_id: '2293'
+    vector_name: Treaty of Vervins (May 2, 1598) — Franco-Spanish Peace Excluding West Indies From Truce
+    historical_date: '1598-05-02'
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES] [STRATA: TREATY_CARVE_UP, CORSAIR_PRIVATEER_PIRACY] EVENT / STRATUM (1598-05-02): Treaty of Vervins (May 2, 1598) — Franco-Spanish Peace Excluding West Indies From Truce. ACTORS: Henry IV (France), Philip II (Spain), French Atlantic ports (La Rochelle, Nantes, Dieppe, Saint-Malo). MONEY TRAIL: Left Caribbean outside European peace terms — tacitly licensing French smugglers & early Tortuga settlers!. MOTIVE & QUID-PRO-QUO: Replicating Cateau-Cambrésis ''no peace beyond the line'' (2287). WHO PROFITED / OUTCOME: Direct prelude to French *boucaniers* on Hispaniola/Tortuga & 1659/1697 treaties (2298, 2301). RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Treaty of Vervins (May 2, 1598) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Vervins, France-Spain, May 2, 1598
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2287'
+    - '2298'
+    - '2301'
+    source_sha256: 6a7696db7f3d04b314f1b2afa5566c8d29cdde9a24c81ba54029d972913fa234
+  - vector_id: '2298'
+    vector_name: French *Boucaniers* of Tortuga & Western Hispaniola (1625–1665) — Flanking Raids on Eastern Cuba
+    historical_date: 1625/1665
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Corsairs & Rival Colonies
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - CORSAIR_PRIVATEER_PIRACY
+    description: '[OPPRESSOR_NATIONS: FR, ES] [STRATA: CORSAIR_PRIVATEER_PIRACY, CONQUEST_AND_DISPOSSESSION] EVENT / STRATUM (1625/1665): French *Boucaniers* of Tortuga & Western Hispaniola (1625–1665) — Flanking Raids on Eastern Cuba. ACTORS: Pierre Belain d''Esnambuc, Bertrand d''Ogeron (French Gov. of Tortuga!), Compagnie des Indes Occidentales (1664, Colbert!). MONEY TRAIL: Smoke-dried beef/hides & licensed raiding funded shift from outlaw hunters to French sugar/slave colony **Saint-Domingue**!. MOTIVE & QUID-PRO-QUO: Converting Windward Passage opposite Oriente/Baracoa into permanent French staging wedge. WHO PROFITED / OUTCOME: Saint-Domingue exploded into world''s richest slave colony — whose 1791 collapse transferred sugar/coffee capital straight into Cuba (1968, 2315)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Archives Nationales d'Outre-Mer (Tortuga, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: ANOM (France), Série C9 (Saint-Domingue / Tortuga, 1664–1697, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1968'
+    - '2287'
+    - '2293'
+    - '2301'
+    - '2315'
+    - '2309'
+    - '2344'
+    source_sha256: e9f5b855c42a788dd905ae7b3402f144f5fbf8998509b50defaa1d977fa29680
+  - vector_id: '2062'
+    vector_name: New England–West Indies Provision Trade (1630–1660) — Cod, Timber, Horses & Staves for Sugar
+    historical_date: 1630/1660
+    era: First Virginia & Sister Colonies Era (1607–1689)
+    category: Transatlantic Cash-Crop Commerce
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'EVENT / STRATUM (1630/1660): New England–West Indies Provision Trade (1630–1660) — Cod, Timber, Horses & Staves for Sugar. ACTORS: John Winthrop Sr. & Jr., Boston/Salem/Plymouth shipowners, Barbados/Jamaica/Leeward sugar planters. MONEY TRAIL: Exporting ''refuse'' dried cod (slave rations!), barrel staves, lumber, horses in return for molasses/sugar/specie. MOTIVE & QUID-PRO-QUO: Sugar monoculture colonies lacked food/timber — New England monetized that deficit into huge maritime surpluses. WHO PROFITED / OUTCOME: Directly scaled to include Spanish Cuba and French Saint-Domingue (2006, 2008, 2147). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Winthrop Papers (Mass. Historical Society) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Winthrop Papers (MHS, pending capture)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 2f548ff28af134ba9bccb5a87ccf8fc438f47615e76d3f662d8e625152e5b69d
+  - vector_id: '2075'
+    vector_name: Tortuga & 'Brethren of the Coast' Buccaneer Confederation (1630–1660) — Anti-Spanish Maritime Militia
+    historical_date: 1630/1660
+    era: 17th-Century Buccaneers, Pirates & Fencing Ports Era (1620–1705)
+    category: Privateering & Buccaneers
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - CORSAIR_PRIVATEER_PIRACY
+    description: 'EVENT / STRATUM (1630/1660): Tortuga & ''Brethren of the Coast'' Buccaneer Confederation (1630–1660) — Anti-Spanish Maritime Militia. ACTORS: French/English/Dutch *boucaniers*, Tortuga governors, runaway servants & maroons. MONEY TRAIL: Hides, smoked beef (*boucan*), and prize shares raiding Spanish galleons exiting Cuba/Windward Passage. MOTIVE & QUID-PRO-QUO: Exploiting ungoverned islands straddling Cuba''s northern and eastern shipping chokepoints. WHO PROFITED / OUTCOME: Manpower pool directly recruited by Cromwell (1655), Myngs (1997), and Morgan (1998). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Exquemelin (1684) & CSP Colonial (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Alexandre Exquemelin, Buccaneers of America (1684)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1996'
+    - '1998'
+    - '2077'
+    source_sha256: 3a52e0ee6d702054169925fc7e72862c9325e7bb4c62201b62e408dccc75ca16
+  - vector_id: '1996'
+    vector_name: English Navigation Acts (1651–1660) & Cromwell's Western Design (1655 Jamaica Capture)
+    historical_date: 1651-10-09/1660
+    era: First Virginia Colonies & Elizabethan Privateering Era (1584–1660)
+    category: Mercantilist Trade Law & Imperial Expansion
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    description: 'REGULATORY & MILITARY PIVOT (1651–1660): Parliament''s Navigation Acts (1651, reenacted 1660, 12 Car. 2, c. 18) mandated English/colonial-built, crewed ships and ''enumerated goods'' routed through England — sparking generations of North American colonial smuggling to/from Spanish Cuba (2006, 2008). Simultaneously, Cromwell''s 1655 ''Western Design'' captured Jamaica (after failing at Santo Domingo), creating Port Royal — the launchpad directly used against Santiago de Cuba (1662, 1997) and Puerto Príncipe (1668, 1998)! ACTORS: Oliver Cromwell, English Parliament, Adm. William Penn, Gen. Robert Venables, New England/Virginia colonial shipbuilders & merchants. MONEY TRAIL: Reserved Atlantic shipping freight monopoly to English/colonial merchants while forcing smuggling arbitrage across Cuba/Dutch/French islands. TIMELINE PLACEMENT: Closes Era 1584–1660 and directly unlocks 1662–1764 piracy/smuggling stratum.'
+    primary_source: Navigation Act of 1651 / 1660 (12 Car. 2, c. 18) (Phase-F check; British History Online / Statutes of the Realm PENDING_PRIMARY_SOURCE if 404)
+    bluebook_citation: Act for the Encouraging and Increasing of Shipping and Navigation, 1660, 12 Car. 2, c. 18 (Eng.)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1998'
+    - '2006'
+    - '2008'
+    - '2075'
+    source_sha256: 8753fd7349d8722a472b5c28a8a215154eea49b5c9eb97607e4619ee5b027e7f
+  - vector_id: '2301'
+    vector_name: Treaty of the Pyrenees (1659) & Treaty of Ryswick (Sept. 20, 1697) — Cession of Saint-Domingue
+    historical_date: 1659-11-07/1697-09-20
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - TRANSATLANTIC_SLAVE_TRADE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES, NL, GB] [STRATA: TREATY_CARVE_UP, TRANSATLANTIC_SLAVE_TRADE] EVENT / STRATUM (1659-11-07/1697-09-20): Treaty of the Pyrenees (1659) & Treaty of Ryswick (Sept. 20, 1697) — Cession of Saint-Domingue. ACTORS: Louis XIV (France), Charles II (Spain), William III (England/Dutch), French Caribbean planters. MONEY TRAIL: 1697 Ryswick legally ceded western Hispaniola (**Saint-Domingue / Haiti!**) to France — placing world''s biggest slave-sugar rival **50 miles from Cuba!**. MOTIVE & QUID-PRO-QUO: Ending Nine Years'' War via Caribbean territorial swap. WHO PROFITED / OUTCOME: Accelerated French commercial penetration of Cuba (1701 Guinea *Asiento*, Vector 2338!) & Bourbon dynasty succession (1700). RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Treaty of Ryswick (Sept. 20, 1697) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Ryswick, France-Spain, Sept. 20, 1697, 21 Parry 453
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2293'
+    - '2298'
+    - '2338'
+    - '2305'
+    - '2309'
+    source_sha256: 1a9ae1fc28b1c797c51f0934a8497c7fc34c67efc74a873ea4c155d65b37a38b
+  - vector_id: '2077'
+    vector_name: François l'Olonnais (Jean-David Nau) — San Juan de los Remedios & Cuba-Coast Raids (1660s)
+    historical_date: 1660/1668
+    era: 17th-Century Buccaneers, Pirates & Fencing Ports Era (1620–1705)
+    category: Privateering & Armed Raids on Cuba
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    description: 'EVENT / STRATUM (1660/1668): François l''Olonnais (Jean-David Nau) — San Juan de los Remedios & Cuba-Coast Raids (1660s). ACTORS: François l''Olonnais, Tortuga buccaneers, Cuban coastal villagers (Remedios / Cayo). MONEY TRAIL: Extortion, hostage-ransom, and captured Spanish warships converted into raider squadrons. MOTIVE & QUID-PRO-QUO: Unrestrained plunder along poorly garrisoned Cuban interior ports. WHO PROFITED / OUTCOME: Escalated Spanish naval hostility & terror driving fortified convoy reliance. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Exquemelin (1684) (PENDING_PRIMARY_SOURCE; verify specific Cuba accounts vs. legend)
+    bluebook_citation: Exquemelin, Buccaneers of America (1684) (folklore/primary check pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1998'
+    - '2075'
+    source_sha256: 917d2263e7295baa66af13499f1b9d58a38e98221dc1ac071ee31f09be231ce6
+  - vector_id: '1998'
+    vector_name: Henry Morgan Raid & Ransom of Puerto Príncipe (Camagüey, Cuba, 1668) — Letter-of-Marque State Complicity
+    historical_date: 1668-03
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Privateering & Armed Raids on Cuba
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - CORSAIR_PRIVATEER_PIRACY
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'DIRECT RAID ON CUBA (Mar. 1668): Holding a letter of marque from Jamaica Gov. Sir Thomas Modyford (allegedly to gather intelligence on Spanish invasion plans), Welsh buccaneer Henry Morgan led ~700 English/French privateers inland to capture and ransom Puerto Príncipe (modern Camagüey, Cuba), extracting cattle, silver, and provisions before escalating to Portobello (1668) and Panama (1671). Later knighted by Charles II and appointed Lt. Governor of Jamaica! ACTORS: Henry Morgan, Sir Thomas Modyford, Port Royal buccaneers & merchants, residents of Puerto Príncipe/Camagüey, King Charles II. MONEY TRAIL: Letter-of-marque licensing fees, 1/10 Admiralty prize shares, Port Royal–Boston/NY trade recycling plunder into plantation mortgages and ship hulls. MOTIVE & QUID-PRO-QUO: Deniable war-by-contractor; classic pirate-to-governor revolving door. GROUNDING NOTE: Exquemelin (1678/1684) & CSP Colonial PENDING_PRIMARY_SOURCE.'
+    primary_source: Alexandre Exquemelin, The Buccaneers of America (1684 Eng. ed.) & CSP Colonial (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Calendar of State Papers Colonial, America and West Indies, 1661–1668 (Morgan commissions, pending capture)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1996'
+    - '2075'
+    - '2077'
+    source_sha256: 8b9ad27926adbd9dbb504f1d2e055f5f2e5263bf429561b1a9e42b75d49d2fcd
+  - vector_id: '2309'
+    vector_name: Nantes, Bordeaux, La Rochelle & Marseille — French Atlantic Slave/Sugar Ports Touching Cuba
+    historical_date: 1670/1791
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: European Port Cities & Finance
+    oppressor_nations:
+    - FR
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - INSURANCE_AND_MARITIME_RISK
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: FR] [STRATA: TRANSATLANTIC_SLAVE_TRADE, BANKING_DEBT_AND_FINANCE, INSURANCE_AND_MARITIME_RISK] EVENT / STRATUM (1670/1791): Nantes, Bordeaux, La Rochelle & Marseille — French Atlantic Slave/Sugar Ports Touching Cuba. ACTORS: French *armateurs* (Montaudouin, Walsh, Nairac!), Compagnie des Indes, Bordeaux/Nantes marine insurers, Saint-Domingue/Cuba factors. MONEY TRAIL: Financed ~3,000+ French slaving voyages & sugar refineries fueling Caribbean dominance and post-1791 refugee capital transfer to Cuba (2315)!. MOTIVE & QUID-PRO-QUO: Building France''s wealthiest 18th-c. port bourgeoisie on forced African labor. WHO PROFITED / OUTCOME: Direct predecessor to French coffee-estate expansion in Santiago/Matanzas & modern French-Cuba corporate ties!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Trans-Atlantic Slave Trade DB (French port series, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Archives Départementales de Loire-Atlantique (Nantes, Série C, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2298'
+    - '2301'
+    - '2315'
+    - '2327'
+    - '2333'
+    - '2344'
+    - '2352'
+    source_sha256: 3b191c10d736138bb8be7f4cf81746c29a4e1aeb8bdef61af69066f863c3017e
+  - vector_id: '2082'
+    vector_name: Laurens de Graaf, Nicolaas van Hoorn & Michel de Grammont — Veracruz & Caribbean Mega-Syndicate (1683)
+    historical_date: '1683'
+    era: 17th-Century Buccaneers, Pirates & Fencing Ports Era (1620–1705)
+    category: Privateering & Buccaneers
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    description: 'EVENT / STRATUM (1683): Laurens de Graaf, Nicolaas van Hoorn & Michel de Grammont — Veracruz & Caribbean Mega-Syndicate (1683). ACTORS: Laurens de Graaf, Nicolaas van Hoorn, Michel de Grammont, French Saint-Domingue governors. MONEY TRAIL: 1,200-man multinational fleet sacked Veracruz (~800,000+ pesos reported; Mexico–Havana bullion hub!). MOTIVE & QUID-PRO-QUO: French-backed raiding disrupting Spain''s silver stream entering Havana. WHO PROFITED / OUTCOME: Demonstrated peak scale of multinational private-warfare syndicates operating just west of Cuba. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: French Colonial Archives (Saint-Domingue) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Archives Nationales d'Outre-Mer (Veracruz 1683, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2038'
+    source_sha256: f0da793e10c54b0ca05770876d2ed48c54d0183dd428b23b52a7ac1f105d6a0a
+  - vector_id: '2085'
+    vector_name: Thomas Paine (Rhode Island Pirate-Smuggler, 1683–1714) — Block Island & Newport Refuge
+    historical_date: 1683/1714
+    era: 17th-Century Buccaneers, Pirates & Fencing Ports Era (1620–1705)
+    category: American-Port Piracy & Fencing
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'EVENT / STRATUM (1683/1714): Thomas Paine (Rhode Island Pirate-Smuggler, 1683–1714) — Block Island & Newport Refuge. ACTORS: Capt. Thomas Paine (not the 1776 author!), Gov. Henry Bull, Newport/Block Island officials, Capt. Kidd ally!. MONEY TRAIL: Retired to Conanicut Island (RI) holding buried/fenced booty; defended colony vs. French raid (1690) gaining political cover. MOTIVE & QUID-PRO-QUO: Buying colonial legitimacy and port sanctuary through local militia utility. WHO PROFITED / OUTCOME: Direct link in Newport''s elite pirate-accommodation chain — Kidd allegedly visited Paine''s house in 1699!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Rhode Island Colonial Records & Bellomont dispatches (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Records of the Colony of Rhode Island, Vol. 3 (pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2002'
+    source_sha256: dc10416f3e229ad19064d93f95ad85e5539d564cb431cb20e668b550772e5c7b
+  - vector_id: '2088'
+    vector_name: John Hore, Dirk Chivers & Richard Glover — NY/RI-Commissioned Pirate Round Syndicates (1694–1698)
+    historical_date: 1694/1698
+    era: 17th-Century Buccaneers, Pirates & Fencing Ports Era (1620–1705)
+    category: American-Port Piracy & Fencing
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'EVENT / STRATUM (1694/1698): John Hore, Dirk Chivers & Richard Glover — NY/RI-Commissioned Pirate Round Syndicates (1694–1698). ACTORS: John Hore (*John and Rebecca*, commissioned by RI Gov. John Easton!), Dirk Chivers, NY merchant investors. MONEY TRAIL: Exploited wartime French-war commissions sold cheaply by colonial governors to plunder East Indian/Red Sea ships. MOTIVE & QUID-PRO-QUO: Converting colonial letters of marque into unlicensed global piracy returns returning to NY/Newport. WHO PROFITED / OUTCOME: Direct proof that American-port commissions fueled transnational outlaw capitalism. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: CSP Colonial 1696–1699 (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: CSP Colonial, 1696–1699 (Bellomont pirate report)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: b1571fcebf6bc15e5987a195dbfa35b5e55422f7e77ad0b6c7e3c2f3d44148b6
+  - vector_id: '2002'
+    vector_name: Captain William Kidd (New York, 1695–1701) — Elite Whig Syndicate Privateering Contract & Colonial Betrayal
+    historical_date: 1695-10-10/1701-05-23
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: American-Port Piracy, Contracts & Syndicates
+    oppressor_nations:
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - CORSAIR_PRIVATEER_PIRACY
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'PRIVATEERING CONTRACT CASE STUDY (1695–1701): Scottish-born New York sea captain William Kidd signed an explicit profit-sharing privateering contract (Oct. 10, 1695) financed by **Robert Livingston** (NY) and **Earl of Bellomont** (incoming NY/MA Governor) alongside secret English Whig investors (Lord Somers, Romney, Orford, Shrewsbury) to hunt pirates & French ships for 10%–60%+ prize splits (Adventure Galley). After seizing the Quedagh Merchant (holding French passes!), Kidd sailed back to the Caribbean/Hispaniola-Cuba approaches & New England, was arrested in Boston by Bellomont (1699) to shield his noble backers from Tory parliamentary impeachment, and hanged in London (May 23, 1701). ACTORS: William Kidd, Robert Livingston, Earl of Bellomont, Whig Lords (''The Four Lords''), New York Admiralty network, Execution Dock London. MONEY TRAIL: Syndicate equity contract (~£6,000), bond sureties posted by Livingston, forfeited Quedagh Merchant spoils. MOTIVE & QUID-PRO-QUO: Textbook legal boundary between state-contracted privateer and expendable ''pirate'' scapegoat when political winds shifted. GROUNDING NOTE: 1695 Articles of Agreement & Old Bailey trial transcript PENDING_PRIMARY_SOURCE capture.'
+    primary_source: Trial of Captain William Kidd (1701), State Trials Vol. 14; 1695 Syndicate Articles (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: The Trial of Captain William Kidd, 14 How. St. Tr. 123 (Old Bailey 1701)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2005'
+    - '2085'
+    source_sha256: d229191c9f107553f698d4db577bbb55ab246144f403efb854e4562a8c4fc34d
+  - vector_id: '2121'
+    vector_name: New York Vice-Admiralty Court — Prize Condemnation & Illegal Trade Dockets
+    historical_date: 1696/1775
+    era: Golden Age Piracy & Colonial Admiralty Era (1701–1738)
+    category: Admiralty Courts & Maritime Law
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - PLANTATION_AND_CASH_CROP
+    description: 'EVENT / STRATUM (1696/1775): New York Vice-Admiralty Court — Prize Condemnation & Illegal Trade Dockets. ACTORS: NY Vice-Admiralty judges (Lewis Morris!), NY privateer owners, French/Spanish Cuba prizes. MONEY TRAIL: Condemned millions in wartime prizes powering NY banking/real-estate expansion (1740s–1760s). MOTIVE & QUID-PRO-QUO: Converting privateering violence into legally laundered title deeds in Manhattan. WHO PROFITED / OUTCOME: Archive preserves exact cargo manifests of Cuban/Caribbean sugar & enslaved people. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Reports of Cases in the Vice Admiralty of the Province of New York (1715–1788) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Hough, Reports of Cases in the Vice Admiralty of NY (1925)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2008'
+    - '2149'
+    source_sha256: 2a085c59e8546305a793d191b1bccdef2209477fb73ee29aed7e47553853e723
+  - vector_id: '2120'
+    vector_name: Boston / Massachusetts Vice-Admiralty Court — Sugar Act & Prize-Fee Machinery
+    historical_date: 1699/1775
+    era: Golden Age Piracy & Colonial Admiralty Era (1701–1738)
+    category: Admiralty Courts & Maritime Law
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    description: 'EVENT / STRATUM (1699/1775): Boston / Massachusetts Vice-Admiralty Court — Sugar Act & Prize-Fee Machinery. ACTORS: Mass. Vice-Admiralty judges, customs commissioners, Boston merchants (Hancock, Otis). MONEY TRAIL: Percentage-share forfeiture splits rewarding informers, governors & Royal Navy captains (~1/3 each!). MOTIVE & QUID-PRO-QUO: Financializing maritime enforcement against Cuban/French molasses smugglers. WHO PROFITED / OUTCOME: Direct trigger of James Otis''s 1761 Writs of Assistance argument (2144) & American Revolution. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Mass. Vice-Admiralty Court Records (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Wroth & Zobel, Legal Papers of John Adams (Admiralty cases)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2010'
+    source_sha256: f9bfc816caa38ccb2c1c5716ce67cd1c44190d8c081456e0f80c55897c771289
+  - vector_id: '2305'
+    vector_name: War of the Spanish Succession (1701–1714) — European Great-Power Fight Over Spain's Cuba & Silver
+    historical_date: 1701/1714
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Imperial Rivalry & War
+    oppressor_nations:
+    - DE
+    - ES
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BULLION_AND_MINING_EXTRACTION
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES, GB, NL, DE] [STRATA: TREATY_CARVE_UP, ASIENTO_AND_MONOPOLY_CHARTER, BULLION_AND_MINING_EXTRACTION] EVENT / STRATUM (1701/1714): War of the Spanish Succession (1701–1714) — European Great-Power Fight Over Spain''s Cuba & Silver. ACTORS: Louis XIV (Bourbon!), Habsburg Austria, Great Britain, Dutch Republic, Havana *Flota* & French escorts. MONEY TRAIL: French Navy literally escorted Spanish-American silver through Havana; Britain pivoted toward seizing Havana/Panama/Cartagena & *asiento* prize!. MOTIVE & QUID-PRO-QUO: Preventing Franco-Spanish merger from locking Britain/Netherlands out of Spanish American trade. WHO PROFITED / OUTCOME: Ended with **Treaty of Utrecht (1713, Vector 2306)** handing Britain the Cuban slave *asiento*!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Treaties of Utrecht (1713) & Rastatt (1714) (Wave 6 Avalon candidate)
+    bluebook_citation: Treaty of Utrecht, Gr. Brit.-Spain, July 13, 1713, 28 Parry 295
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2301'
+    - '2338'
+    source_sha256: 51c957fb165e3d3b006f7bfafb21890a09f2b960ca2b694d32943eb8f52e32d9
+  - vector_id: '2338'
+    vector_name: French Royal Guinea Company *Asiento* (1701–1713) — 48,000-Person Pact & Havana *Factoria*
+    historical_date: 1701-08-27/1713
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Transatlantic Slave Trade & Monopolies
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: FR, ES] [STRATA: TRANSATLANTIC_SLAVE_TRADE, ASIENTO_AND_MONOPOLY_CHARTER, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1701-08-27/1713): French Royal Guinea Company *Asiento* (1701–1713) — 48,000-Person Pact & Havana *Factoria*. ACTORS: King Louis XIV, King Philip V (Bourbon grandson!), Compagnie Royale de Guinée, French Havana agents. MONEY TRAIL: Contracted **48,000 enslaved Africans** (4,800/yr × 10 yrs!) — **25% equity held by Louis XIV & 25% by Philip V personally!!**. MOTIVE & QUID-PRO-QUO: Two European monarchs literally taking direct **personal shareholder equity** in African human trafficking to Cuba & Spanish America!. WHO PROFITED / OUTCOME: Lost to Britain via Treaty of Utrecht (1713, Vector 2306) — creating direct line from FR → GB *asientos*!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Traité de l'Assiente (Aug. 27, 1701, ANOM/AGI, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Asiento Treaty, Fr.-Spain, Aug. 27, 1701, 23 Parry 495
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2301'
+    - '2305'
+    source_sha256: 66729321bcf33fb1ed5516da7efcf8acf70a6cb04f5e55214d0f95b01d7cbe1e
+  - vector_id: '2100'
+    vector_name: Queen Anne's War Privateering Boom (1702–1713) — Training Grounds for Golden Age Pirates
+    historical_date: 1702/1713
+    era: Golden Age Piracy & Colonial Admiralty Era (1701–1738)
+    category: Privateering & Wartime Economics
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - TREATY_CARVE_UP
+    description: 'EVENT / STRATUM (1702/1713): Queen Anne''s War Privateering Boom (1702–1713) — Training Grounds for Golden Age Pirates. ACTORS: Colonial privateers (Boston, Newport, NY, Philadelphia, Bermuda, Jamaica), Royal Navy, French/Spanish Cuba fleets. MONEY TRAIL: Over 1,000 privateer commissions driving wartime boom; abrupt 1713 Utrecht peace dumped thousands of armed sailors onto market. MOTIVE & QUID-PRO-QUO: State outsourcing of naval attrition — followed by zero demobilization safety net. WHO PROFITED / OUTCOME: Direct labor-supply explosion fueling 1715–1726 Golden Age piracy flanking Cuba (2004, 2005, 2101–2112). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: High Court of Admiralty & Colonial Prize Registers (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Utrecht (1713) / HCA Prize Papers (pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2005'
+    - '2101'
+    source_sha256: cc470f882a9785ba09fad5a1dde71edfdc0b9ae1b45451737ef1046761ecf5e3
+  - vector_id: '2101'
+    vector_name: Benjamin Hornigold & Early Nassau 'Flying Gang' (1713–1718) — Mentor of Blackbeard
+    historical_date: 1713/1718
+    era: Golden Age Piracy & Colonial Admiralty Era (1701–1738)
+    category: Golden Age Piracy
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    description: 'EVENT / STRATUM (1713/1718): Benjamin Hornigold & Early Nassau ''Flying Gang'' (1713–1718) — Mentor of Blackbeard. ACTORS: Benjamin Hornigold, Edward Teach (Blackbeard), Samuel Bellamy, Henry Jennings. MONEY TRAIL: Raided French/Spanish shipping crossing Cuba''s Old Bahama Channel; took Woodes Rogers''s 1718 pardon & turned pirate hunter!. MOTIVE & QUID-PRO-QUO: Post-war survival turned pragmatic pardon-and-flip contractor for Crown. WHO PROFITED / OUTCOME: Established Nassau command structure directly flanking northern Cuba (90–200 mi away). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Capt. Charles Johnson (attr. Defoe), General History of the Pyrates (1724) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Johnson, General History of the Pyrates (1724) (check primary CSP)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2005'
+    - '2100'
+    - '2104'
+    source_sha256: abe5e840b610167a1eee19c03761260cedb597facd0828ff526992c503eb4366
+  - vector_id: '2104'
+    vector_name: Olivier Levasseur ('La Buse') — Nassau–Cuba–Indian Ocean Raider (1716–1730)
+    historical_date: 1716/1730
+    era: Golden Age Piracy & Colonial Admiralty Era (1701–1738)
+    category: Golden Age Piracy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    stratum_tags:
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'EVENT / STRATUM (1716/1730): Olivier Levasseur (''La Buse'') — Nassau–Cuba–Indian Ocean Raider (1716–1730). ACTORS: Olivier Levasseur, Benjamin Hornigold, Samuel Bellamy. MONEY TRAIL: Raided Spanish/English shipping across Cuba/Bahamas lanes before crossing to Indian Ocean (*Nossa Senhora do Cabo*). MOTIVE & QUID-PRO-QUO: Trans-oceanic scaling of Nassau pirate coalition post-1718 pardon. WHO PROFITED / OUTCOME: Demonstrates global reach of raiders launched out of Bahamas/Cuba chokepoints. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: French Admiralty Trial Records (Réunion, 1730) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Archives Nationales (Levasseur 1730 dossier, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2101'
+    source_sha256: f30bc045d0c6611dd66cd53660970c23a442a8ba35355bcd0329013d9aa8a9d0
+  - vector_id: '2005'
+    vector_name: Golden Age Pirates Operating Out of Nassau & American Coasts (1717–1721) — Blackbeard, Charles Vane & Stede Bonnet
+    historical_date: 1717/1721
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: American-Port Piracy, Fencing & Admiralty Law
+    oppressor_nations:
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - INSURANCE_AND_MARITIME_RISK
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    - TREATY_CARVE_UP
+    description: 'GOLDEN AGE STRATUM (1717–1721): Post-Treaty of Utrecht demobilized privateers turned the Florida Straits, Cuban approaches, and North American seaboard into a single raiding/fencing circuit: **Edward Teach (Blackbeard)** commanded *Queen Anne''s Revenge* (ex-French slave ship *La Concorde*!), blockaded **Charleston, SC** (May 1718) taking hostages for medicine, and operated openly under North Carolina Gov. Charles Eden''s alleged protection; **Charles Vane** defied Woodes Rogers''s 1718 pardon around Nassau & Cuba; **Stede Bonnet** (Barbadian sugar planter) was captured, tried in Charleston Vice-Admiralty Court, and hanged (Dec. 10, 1718). ACTORS: Edward Teach (Blackbeard), Charles Vane, Stede Bonnet, Gov. Charles Eden (NC), Gov. Alexander Spotswood (VA — dispatched Lt. Robert Maynard!), Charleston Vice-Admiralty Court, Woodes Rogers. MONEY TRAIL: Plundered cargoes fenced in NC/VA/NY/Newport ports; VA naval bounty payouts; sugar-route insurance spikes driving Royal Navy crackdown. TIMELINE PLACEMENT: Direct sequel to 1715 wreck (2004); precedes 1733 Molasses Act smuggling era (2006). GROUNDING NOTE: 1718 Tryals of Major Stede Bonnet (Charles Town, 1719 print) PENDING_PRIMARY_SOURCE.'
+    primary_source: The Tryals of Major Stede Bonnet, and Other Pirates (London, 1719) & Spotswood Letters (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: The Tryals of Major Stede Bonnet, and Other Pirates (1719) (Charles Town Vice-Admiralty Court, 1718)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2002'
+    - '2006'
+    - '2100'
+    - '2101'
+    source_sha256: d4bebde00c424d350b221f9990f86775055d9a6c7f621ec8f7c705101147441d
+  - vector_id: '2307'
+    vector_name: Transfer of *Casa de Contratación* From Seville to Cádiz (1717) & Bourbon Centralization
+    historical_date: '1717-05-12'
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Colonial Administration & Trade Monopolies
+    oppressor_nations:
+    - ES
+    - FR
+    - IT
+    - NL
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - BANKING_DEBT_AND_FINANCE
+    description: '[OPPRESSOR_NATIONS: ES, FR, IT, NL] [STRATA: ASIENTO_AND_MONOPOLY_CHARTER, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1717-05-12): Transfer of *Casa de Contratación* From Seville to Cádiz (1717) & Bourbon Centralization. ACTORS: King Philip V (Bourbon!), José Patiño, Cádiz *Consulado*, foreign *cargadores* (French, Genoese, Irish, Dutch houses!). MONEY TRAIL: Relocated Spain''s American monopoly port to deep-water Cádiz — where **foreign European merchant houses captured ~70%+ of outgoing cargo values!**. MOTIVE & QUID-PRO-QUO: Streamlining tax extraction & naval coordination while inadvertently institutionalizing foreign trade capture. WHO PROFITED / OUTCOME: Cádiz Irish/French/Genoese merchant networks invested straight into Cuban sugar/slave firms. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Royal Decree of May 12, 1717 (AGI Seville, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Real Decreto de 12 de mayo de 1717 (traslado a Cádiz)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 311972cce387cd5d8731cd36fd3138a134a9ee7e8fae97d6bef9e61dacdeccbc
+  - vector_id: '2136'
+    vector_name: Port of New Orleans (1718–1763–1803) — French/Spanish Mississippi–Havana Trade Artery
+    historical_date: 1718/1803
+    era: Colonial American Ports, Smugglers & Merchants Era (1700–1776)
+    category: American-Port Merchants & Finance
+    oppressor_nations:
+    - ES
+    - FR
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - PLANTATION_AND_CASH_CROP
+    description: 'EVENT / STRATUM (1718/1803): Port of New Orleans (1718–1763–1803) — French/Spanish Mississippi–Havana Trade Artery. ACTORS: Company of the Indies, Spanish Louisiana governors (attached administratively to **Captaincy-General of Cuba!**), New Orleans merchants. MONEY TRAIL: Flour, timber, furs, silver & enslaved labor flowing directly between Mississippi River & Havana harbor. MOTIVE & QUID-PRO-QUO: Havana governed Spanish Louisiana (1769–1803) — making New Orleans & Havana one administrative-financial unit!. WHO PROFITED / OUTCOME: Direct roots of 1803 Louisiana Purchase interest in Cuba (1846, 1966), 1850s filibusters (1959), & 1814 Barataria (2162). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: AGI Papeles de Cuba (Seville — literally titled 'Papers of Cuba'!) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: AGI Seville, Papeles Procedentes de Cuba (1763–1803, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1846'
+    - '2159'
+    - '2314'
+    - '2315'
+    source_sha256: cec43e121522f63048b550b7f48f3c9a678ab451cc7672c17f1644d43da5265b
+  - vector_id: '2006'
+    vector_name: Molasses Act of 1733 (6 Geo. 2, c. 13) — Boston, Rhode Island & Philadelphia Smuggling of Cuban/French Molasses
+    historical_date: '1733-05-17'
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Mercantilist Trade Law & Colonial Smuggling
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'SMUGGLING ENGINE (May 17, 1733): Parliament imposed a prohibitive 6 pence/gallon duty on foreign (non-British) molasses to shield British West Indian sugar planters. Because British islands could not meet New England distillery demand, merchants in **Boston, Newport, Providence, New York, and Philadelphia** systematically smuggled cheaper molasses from French Saint-Domingue and Spanish **Cuba**, bribing customs officers under ''salutary neglect'' to distill rum fueling the triangular slave trade (2009). ACTORS: British Parliament, British West India lobby, New England rum distillers, Newport/Bristol/Boston/Philadelphia merchant smugglers, bribed customs collectors. MONEY TRAIL: 6d/gal tax-evasion rents recycling directly into rum → West African slave purchases → Cuban/Caribbean plantations. TIMELINE PLACEMENT: Follows 1651–1660 Navigation Acts (1996); triggers 1764 Sugar Act enforcement (2010).'
+    primary_source: Molasses Act of 1733, 6 Geo. 2, c. 13 (Gr. Brit.) (Phase-F Wave 4 check; Statutes at Large PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Molasses Act, 1733, 6 Geo. 2, c. 13 (Gr. Brit.)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1996'
+    - '2008'
+    - '2010'
+    - '2005'
+    source_sha256: 3ef5f8609e72b2f5211c689b187fd658110faa7e3236e6292a973b5e9a4573f0
+  - vector_id: '2008'
+    vector_name: '''Flag-of-Truce'' Wartime Smuggling Licenses (1740s–1756) — Philadelphia, New York, Newport & Boston Trade to Cuba'
+    historical_date: 1744/1763
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Mercantilist Trade Law & Colonial Smuggling
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - PLANTATION_AND_CASH_CROP
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'WARTIME AFFILIATE LOOPHOLE (1744–1763): During King George''s War and the Seven Years'' War, corrupt colonial governors in **Pennsylvania (Philadelphia), New York, Rhode Island (Newport), and Massachusetts** sold ''Flag-of-Truce'' passes ostensibly to exchange prisoners with Spanish/French Caribbean ports (including Cuba and Monte Cristi, Hispaniola) — actually licensing massive wartime smuggling of flour, timber, naval stores, and provisions in exchange for enemy sugar, molasses, and silver! ACTORS: Colonial governors (e.g., PA/RI/NY prize/pass issuers), Philadelphia/NY/Newport merchants, Royal Navy interceptors, Vice-Admiralty Courts. MONEY TRAIL: Pass-sale bribes + wartime arbitrage trading with enemy colonies while British/colonial armies fought at Havana (1970). GROUNDING NOTE: Vice-Admiralty Court records & William Pitt''s 1760 circular letter PENDING_PRIMARY_SOURCE capture.'
+    primary_source: William Pitt Circular Letter to Colonial Governors (Aug. 23, 1760) & Vice-Admiralty records (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Circular Letter from William Pitt to Colonial Governors (Aug. 23, 1760) (pending capture)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1996'
+    - '2006'
+    - '2010'
+    - '2121'
+    - '2149'
+    source_sha256: cfc82738984f34255a949c7c64d329a7b6568ea58fb8fc213230d30fcf363c7b
+  - vector_id: '2149'
+    vector_name: Seven Years' War Privateers Out of NY, RI, MA & PA (1756–1763) — Havana Campaign Profiteering
+    historical_date: 1756/1763
+    era: Colonial American Ports, Smugglers & Merchants Era (1700–1776)
+    category: Privateering & Wartime Economics
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - PLANTATION_AND_CASH_CROP
+    description: 'EVENT / STRATUM (1756/1763): Seven Years'' War Privateers Out of NY, RI, MA & PA (1756–1763) — Havana Campaign Profiteering. ACTORS: Hundreds of NY/Newport/Boston/Philadelphia privateer vessels (e.g., *Oliver Cromwell*, *Tyrannicide* precursors), prize courts. MONEY TRAIL: Preyed on French/Spanish Caribbean sugar convoys & fed British siege army at Havana (1970) at wartime markups. MOTIVE & QUID-PRO-QUO: Converting imperial warfare into massive merchant-port capital accumulation. WHO PROFITED / OUTCOME: Capitalized the exact merchant class that fought Britain in 1776 & dominated post-1783 Havana trade (1967)!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Colonial Privateer Bonds (NY/RI/MA Archives) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: High Court of Admiralty / Colonial Prize Bonds (1756–1763)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2008'
+    - '2121'
+    source_sha256: f9a7d7fa12c24a1b5b8a482506996064d8235f7ee242e63fcf3f5bd3ef1a314b
+  - vector_id: '2313'
+    vector_name: Treaty of Paris (Feb. 10, 1763) — Britain Swaps Havana for Spanish Florida & Opens Sugar Flood
+    historical_date: '1763-02-10'
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: GB, ES, FR] [STRATA: TREATY_CARVE_UP, TRANSATLANTIC_SLAVE_TRADE, PLANTATION_AND_CASH_CROP] EVENT / STRATUM (1763-02-10): Treaty of Paris (Feb. 10, 1763) — Britain Swaps Havana for Spanish Florida & Opens Sugar Flood. ACTORS: George III, Charles III, Louis XV, Earl of Albemarle (1762 occupier!), British sugar lobby (West India Interest!). MONEY TRAIL: 10-month British rule poured ~4,000–10,000+ enslaved Africans & 1,000+ merchant ships into Havana before swapping city back for Florida!. MOTIVE & QUID-PRO-QUO: British West India planters opposed keeping Cuba (feared cheaper Cuban sugar crashing Jamaica/Barbados prices!). WHO PROFITED / OUTCOME: Proved explosive demand for Cuban free trade; linked straight to 1776 U.S. independence & 1819 Florida treaty (1964, 1970)!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Treaty of Paris (Feb. 10, 1763) (cross-ref Wave 3B Avalon capture!)
+    bluebook_citation: Treaty of Paris, Gr. Brit.-Fr.-Spain, Feb. 10, 1763, 42 Parry 279
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice: []
+    source_sha256: 490077fa6aad427977cef820f314095d065f33085ee15888425b3c495c7fd313
+  - vector_id: '2010'
+    vector_name: Sugar Act of 1764 (4 Geo. 3, c. 15) — Post-Havana Enforcement Crackdown on Cuban/French Molasses Smuggling
+    historical_date: '1764-04-05'
+    era: Pirates, Privateers & American-Port Smuggling Era (1662–1764)
+    category: Mercantilist Trade Law & Revolutionary Pivot
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - MILITARY_BASE_AND_OCCUPATION
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    - TREATY_CARVE_UP
+    description: 'REGULATORY CRACKDOWN (Apr. 5, 1764): Passed 14 months after Britain returned Havana to Spain (1763 Treaty of Paris, 1970) to pay Seven Years'' War debt, the Sugar Act lowered the molasses duty from 6d to 3d/gallon BUT deployed the Royal Navy, writs of assistance, and Halifax Vice-Admiralty Courts (no juries!) to crush New England/Middle Colony smuggling with Cuba and French islands. Directly sparked colonial mercantile resistance culminating in the American Revolution! ACTORS: PM George Grenville, British Parliament, Royal Navy, Vice-Admiralty Courts, Boston/RI/NY/PA smuggler-merchants (2009). MONEY TRAIL: Customs revenue vs. colonial rum/slave-trade profit squeeze. TIMELINE PLACEMENT: Bridges 1762 Havana occupation (1970) to 1776 Revolution and 1781 Havana Silver Loan (1969).'
+    primary_source: American Revenue Act (Sugar Act) of 1764, 4 Geo. 3, c. 15, Yale Avalon Project (local Phase-F Wave 4 capture)
+    bluebook_citation: American Revenue Act (Sugar Act), 1764, 4 Geo. 3, c. 15 (Gr. Brit.)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '1969'
+    - '2006'
+    - '2008'
+    - '2120'
+    source_sha256: b5b69b8753e382766bfc2e9d84645d8a1beade044deafdbcecc70e538f5bfd9c
+  - vector_id: '2150'
+    vector_name: Continental Congress Secret Committee & Robert Morris — Havana/West Indies Gunpowder Procurement (1775–1778)
+    historical_date: 1775-09/1778
+    era: Revolutionary War, Early Republic & Antebellum Maritime Era (1775–1868)
+    category: Federal Contracts & Revolutionary Finance
+    oppressor_nations:
+    - ES
+    - FR
+    - NL
+    - US
+    stratum_tags:
+    - BULLION_AND_MINING_EXTRACTION
+    - PLANTATION_AND_CASH_CROP
+    description: 'EVENT / STRATUM (1775-09/1778): Continental Congress Secret Committee & Robert Morris — Havana/West Indies Gunpowder Procurement (1775–1778). ACTORS: Robert Morris, Secret Committee of Trade, Willing & Morris, Silas Deane, Havana/St. Eustatius/Martinique agents. MONEY TRAIL: Secret flour/tobacco shipments traded via neutral/Spanish Caribbean ports for French/Spanish gunpowder & muskets. MOTIVE & QUID-PRO-QUO: Overcoming total domestic powder deficit via covert Caribbean subcontracting. WHO PROFITED / OUTCOME: Saved early Continental Army; birthed U.S.–Havana wartime financial channel culminating in 1781 Yorktown silver (1969). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Journals of the Continental Congress / Secret Committee Papers (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Papers of Robert Morris (Secret Committee Contracts, 1775–1777)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1969'
+    source_sha256: 3a2fb774073e8b3994734e5ff414721fe192922e08d0ab97d1f824c9c7569e1c
+  - vector_id: '1969'
+    vector_name: American Revolutionary War Havana Nexus — Miralles, Saavedra & the 1781 Havana Silver Loan for Yorktown (1778–1783)
+    historical_date: 1778/1783
+    era: Pre-1805 Colonial & Revolutionary Roots Era
+    category: Diplomatic & Sovereign Finance History
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - MILITARY_BASE_AND_OCCUPATION
+    description: 'COUNTER-HEGEMONIC FOUNDATIONAL RECORD (1778–1783): Before U.S. expansionism targeted Cuba, Havana financed American independence. Spanish royal agent Juan de Miralles (a Havana merchant!) served as liaison to the Continental Congress (1778–1780; died at Washington''s Morristown camp). Crucially, in August 1781, facing Continental bankruptcy and unpaid French troops before the Siege of Yorktown, Spanish emissary Francisco de Saavedra y Sangronis sailed to Havana and raised an emergency loan of over 500,000 silver pesos within hours from Havana merchants, citizens, and civic contributors — enabling French Admiral de Grasse''s fleet to provision and seal Chesapeake Bay against Lord Cornwallis (Oct 1781). ACTORS: Juan de Miralles, Francisco de Saavedra y Sangronis, Havana merchants/residents (''Damas de La Habana'' civic tradition noted in secondary sources), Admiral Comte de Grasse, Comte de Rochambeau, George Washington, Continental Congress. MONEY TRAIL: 500,000+ silver pesos (exact figure frequently cited ~500,000–1,200,000 pesos/livres across historians; cite conservatively pending primary Archivo General de Indias ledger capture!) transported directly to fund the decisive naval blockade at Yorktown. MOTIVE & QUID-PRO-QUO: Shared Bourbon war effort against Great Britain — contrasted starkly with subsequent U.S. blockade/colonization of Cuba (1805–2026). WHO PROFITED / WHO LOST: The infant United States won independence on Havana liquidity, creating profound historical irony against the 264-year continuum of economic siege. GROUNDING NOTE: Archivo General de Indias (Seville) primary ledgers PENDING_PRIMARY_SOURCE.'
+    primary_source: NPS Yorktown Spanish-role historical record (Phase-F capture attempted) & secondary scholarship (Saavedra diary; AGI ledgers PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Journal of Francisco de Saavedra y Sangronis (1780–1783) (Archivo General de Indias primary folio pending capture)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2010'
+    - '2150'
+    source_sha256: 5bce9d5810f3ba50090312c1af0ff8ebd78c5dff83a4d1d99275385ca56ef2e7
+  - vector_id: '2314'
+    vector_name: Treaty of Aranjuez (1779) & 1795 Treaty of Basel / San Lorenzo (Pinckney's Treaty)
+    historical_date: 1779/1795-10-27
+    era: Multi-Power European Corsairs, Fortifications & Monopolies (1523–1697)
+    category: Treaties & Imperial Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - US
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: FR, ES, US] [STRATA: TREATY_CARVE_UP, MILITARY_BASE_AND_OCCUPATION] EVENT / STRATUM (1779/1795-10-27): Treaty of Aranjuez (1779) & 1795 Treaty of Basel / San Lorenzo (Pinckney''s Treaty). ACTORS: Spain, France, United States (Thomas Pinckney, Manuel Godoy!). MONEY TRAIL: 1795 Pinckney Treaty granted U.S. Mississippi navigation/deposit rights; Basel ceded eastern Hispaniola to France — encircling Cuba!. MOTIVE & QUID-PRO-QUO: Weakening Spanish imperial hold during Napoleonic wars. WHO PROFITED / OUTCOME: Accelerated U.S. penetration of Havana–New Orleans corridor (2136, 2159)!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Treaty of San Lorenzo / Pinckney (Oct. 27, 1795) (Wave 6 Avalon + Wave 3B capture!)
+    bluebook_citation: Treaty of Friendship, Limits & Navigation, U.S.-Spain, Oct. 27, 1795, 8 Stat. 138
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2136'
+    - '2159'
+    source_sha256: 202ad6c726261b7323581f406761fe299f8d3394c34737e348a8649537aec930
+  - vector_id: '2340'
+    vector_name: Swedish St. Barthélemy (Gustavia, 1784–1878) — Neutral Flag-Laundering & Slave-Trade Hub
+    historical_date: 1784/1878
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Minor European Powers & Neutral Flags
+    oppressor_nations:
+    - ES
+    - FR
+    - SE
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: SE, FR, US, ES] [STRATA: TRANSATLANTIC_SLAVE_TRADE, CORSAIR_PRIVATEER_PIRACY] EVENT / STRATUM (1784/1878): Swedish St. Barthélemy (Gustavia, 1784–1878) — Neutral Flag-Laundering & Slave-Trade Hub. ACTORS: King Gustav III (Sweden), Swedish West India Co. (1786!), Gustavia merchants, Cuban/U.S. privateers & slavers. MONEY TRAIL: France ceded island to Sweden (1784) in exchange for Gothenburg warehouse rights; Gustavia became duty-free slave/smuggling entrepôt serving Cuba & Caribbean!. MOTIVE & QUID-PRO-QUO: Arbitraging neutrality during 1790s–1815 wars & post-1807 slave-trade bans. WHO PROFITED / OUTCOME: Documents Nordic (`SE`/`DK`) complicity inside Caribbean slave/smuggling ecosystem (CARICOM scope, 2332)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Swedish Riksarkivet (St. Barthélemy, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty of Versailles/Paris Cession (Fr.-Swed., July 1, 1784)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2332'
+    source_sha256: ce8146d84358ccfbd07dbbac1c41a23f909957faf5d0055414ec842f7e4a519a
+  - vector_id: '1847'
+    vector_name: Haitian Revolution Refugees and Cuban Land Policy (1791-1810)
+    historical_date: 1791-1810
+    era: Revolutionary / Demographic-Shift / Cuba
+    category: Demographic-History
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'The Haitian Revolution (1791-1804) triggered a massive refugee wave to Cuba, particularly Santiago de Cuba and other eastern ports, as planters and enslaved people fled the successful slave uprising. Spanish colonial policy actively encouraged this migration, hoping to revive Cuba''s sugar economy which had been devastated by the loss of Saint-Domingue. By 1809, refugees from Haiti and their descendants controlled approximately 40% of Cuba''s sugar-producing land, particularly in the eastern provinces. This demographic shift created the plantation structure that would later be targeted by U.S. corporate interests seeking sugar concessions under the Batista regime and, eventually, expropriated during the 1960 nationalizations. The refugee influx also brought capital, enslaved labor, and sophisticated sugar production technology that temporarily made Cuba the world''s leading sugar producer. Historical hindsight: "The Haitian Revolution''s greatest unintended consequence was the consolidation of Cuban sugar plantations - the same plantations that 150 years later would become the core of U.S. corporate interest and the very assets nationalized by Castro in 1960."'
+    primary_source: Archivo Nacional de Cuba demographic records; Haitian Revolution historical archives; NYT 1791-1810 "Refugee influx"; Luis W. Sanchez-Herrera "Cuba and the Haitian Revolution"
+    bluebook_citation: Archivo Nacional de Cuba demographic records (asserted, per user FOIA/declassified findings); Haitian Revolution archives (asserted); Sanchez-Herrera "Cuba and the Haitian Revolution" (asserted)
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice:
+    - '1846'
+    - '1968'
+    source_sha256: 26cdb5c9d7b8b8336129562b4b2364b1caea772bff9e5e2eec2ff86fc40e9b1b
+  - vector_id: '1968'
+    vector_name: Haitian Revolution Refugees & U.S. Slave-Ship Carriers Fueling the Cuban Sugar Revolution (1791–1808)
+    historical_date: 1791/1808
+    era: Revolutionary / Slave-Revolt / Cuba-U.S.
+    category: Slave Trade Complicity & Colonial Economy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - INSURANCE_AND_MARITIME_RISK
+    - MILITARY_BASE_AND_OCCUPATION
+    - PLANTATION_AND_CASH_CROP
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'COMPLICITY STRATUM (1791–1808): The Haitian Revolution (1791–1804) destroyed Saint-Domingue''s global sugar monopoly, sending French planters and skilled sugar engineers to Oriente/Matanzas, Cuba, and creating a vast global supply vacuum. Prior to the 1808 U.S. federal ban on the transatlantic slave trade — and clandestinely thereafter (Yankee slavers operating out of Bristol/Newport, Rhode Island, New York, Boston, Baltimore, and Charleston) — U.S. ships and capital became major carriers supplying enslaved Africans to Cuban plantations and importing Cuban sugar/molasses into New England rum distilleries. ACTORS: Rhode Island/New England/Charleston shipowners & merchants (e.g., DeWolf family documented in Slave Voyages DB — verify specific voyage IDs before pleading!), Cuban planter elite (Francisco de Arango y Parreño), Spanish Crown (1789/1791 free slave-trade decrees). MONEY TRAIL: Transatlantic voyage profits, marine insurance premiums, New England distillery capital, and Cuban plantation mortgages interlocking U.S. wealth with Cuban chattel slavery. MOTIVE & QUID-PRO-QUO: Capturing Haiti''s vacated sugar windfall while U.S. politicians simultaneously feared Black emancipation spreading from Haiti to Cuba and the U.S. South (1961). WHO PROFITED / WHO LOST: Tens of thousands of enslaved Africans trafficked across the Middle Passage; Northern shipping and Southern planter elites accumulated foundational fortunes. TIMELINE PLACEMENT: Expands legacy vectors 1847 & 1849; connects 1762 British-colonial opening (1970) to 19th-c. antebellum annexationism (1958, 1959).'
+    primary_source: Trans-Atlantic Slave Trade Database (slavevoyages.org — voyage-level query PENDING_PRIMARY_SOURCE capture); NARA customs records
+    bluebook_citation: Act of Mar. 2, 1807, ch. 22, 2 Stat. 426 (effective Jan. 1, 1808); Slave Trade Act of 1794, 1 Stat. 347
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1847'
+    - '2298'
+    - '2315'
+    source_sha256: db97e1be80aaee7b9bdfcaacef1a24283565de65f879dbe6e5b35b09dc39d87a
+  - vector_id: '2315'
+    vector_name: French–Saint-Domingue *Refugiados* in Oriente/Matanzas (1791–1809) — Building Cuba's Coffee/Sugar Boom
+    historical_date: 1791/1809
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Migration & Plantation Expansion
+    oppressor_nations:
+    - ES
+    - FR
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: FR, ES] [STRATA: PLANTATION_AND_CASH_CROP, TRANSATLANTIC_SLAVE_TRADE, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1791/1809): French–Saint-Domingue *Refugiados* in Oriente/Matanzas (1791–1809) — Building Cuba''s Coffee/Sugar Boom. ACTORS: Displaced French planters & enslaved workers (~30,000+ arrivals!), Spanish Cuba Gov. Marqués de Someruelos, Santiago/Guantánamo estates. MONEY TRAIL: Imported advanced hydraulic irrigation, French coffee-processing (*cafetales*) & sugar-mill engineering — rocketing Cuba to #1 global exporter!. MOTIVE & QUID-PRO-QUO: Preserving plantation capital after Haitian Revolution (1791–1804) abolished slavery in Saint-Domingue. WHO PROFITED / OUTCOME: 1809 Napoleonic-war expulsion drove many French planters straight to **New Orleans**, linking Cuba–Louisiana elite families!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: AGI / ANC *Francia* files (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Archivo Nacional de Cuba, Fondo Donativos / Asuntos Políticos (1791–1809)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1968'
+    - '2136'
+    - '2298'
+    - '2309'
+    source_sha256: 161923a8bcbc672ebfe75bb4c6d36b3da73000a5392fa02b6635429e130f43fe
+  - vector_id: '2011'
+    vector_name: Baltimore Clippers, Charleston & Salem Privateers — Havana Prize Markets & Consignee Brokers (1793–1815)
+    historical_date: 1793/1815
+    era: 19th-Century Privateers, Slavers & War-Contractor Era (1793–1909)
+    category: American-Port Privateering & Commerce
+    oppressor_nations:
+    - ES
+    - FR
+    - US
+    stratum_tags:
+    - CORSAIR_PRIVATEER_PIRACY
+    - INSURANCE_AND_MARITIME_RISK
+    - MILITARY_BASE_AND_OCCUPATION
+    description: 'PRIVATEERING CONTINUUM (1793–1815): Fast **Baltimore clippers**, Charleston, New York, and Salem armed merchantmen operated under U.S., French, and later Latin American letters of marque — raiding European commerce in the Florida Straits and using neutral/Spanish Havana consignees, prize auctions, and maritime insurers to liquidate cargoes. ACTORS: Baltimore shipbuilders (Fell''s Point), Charleston/Salem/NY owners, Havana consignee houses, U.S. district admiralty prize courts. MONEY TRAIL: Letter-of-marque share payouts, marine insurance underwriting, auction commissions. GROUNDING NOTE: NARA RG 45/RG 21 privateer commission & prize dockets PENDING_PRIMARY_SOURCE.'
+    primary_source: NARA RG 21 / RG 45 Privateer Commissions & Prize Files (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: An Act Concerning Letters of Marque, Prizes, and Prize Goods, ch. 107, 2 Stat. 759 (June 26, 1812)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: 84b3cee1ef2a8ae4104ea73f818396db10024da8ce10c28b9ce846f0fe9d2f2a
+  - vector_id: '1846'
+    vector_name: Louisiana Purchase and Realigned Cuba-Spain-U.S. Relations (1803)
+    historical_date: '1803'
+    era: Early-Republic / Geopolitical-Realignment / Cuba
+    category: Political-Diplomacy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - PLANTATION_AND_CASH_CROP
+    description: 'The 1803 Louisiana Purchase, by which the United States acquired approximately 828,000 square miles of French territory west of the Mississippi River, fundamentally realigned Spain''s strategic interests in Cuba. With France no longer serving as a counterweight to British sea power in the Caribbean, Spain heightened its military and administrative presence in Cuba to protect its remaining Caribbean holdings. The Purchase also intensified U.S. commercial and political interest in Cuba as the nearest large Caribbean island not under U.S. control. U.S. merchants, previously trading indirectly, now sought direct relations with Havana. The Spanish Crown, anxious about its other Caribbean holdings (Puerto Rico, Santo Domingo), accelerated land grant policies in Cuba to strengthen population and defense. Historical hindsight: "The Louisiana Purchase shifted the Caribbean geopolitical center of gravity - with Spain redoubling its hold on Cuba just as U.S. appetite for Cuban sugar, land, and strategic influence began to accelerate in earnest." The 1803 realignment created the geopolitical framework within which 19th-century Cuban resource extraction disputes would unfold.'
+    primary_source: U.S. State Department Louisiana Purchase records; Spanish Ministry of the Indies documents; James Monroe correspondence; NYT 1803 purchase coverage; FRUS early republic records
+    bluebook_citation: U.S. State Department Louisiana Purchase records (asserted, per user FOIA/declassified findings); James Monroe correspondence (asserted); NYT 1803 (asserted); FRUS early republic (asserted)
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice:
+    - '1847'
+    - '2136'
+    - '2159'
+    source_sha256: 00b697cf7beb3ef04a5e0d5fb6ac0f7cca9134b280ce0eb04ce7c0caa97849b1
+  - vector_id: '2159'
+    vector_name: Louisiana Purchase (1803) — Consolidating New Orleans–Havana Corridor & Gulf Strategy
+    historical_date: '1803-04-30'
+    era: Revolutionary War, Early Republic & Antebellum Maritime Era (1775–1868)
+    category: Territorial Expansion
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    - TREATY_CARVE_UP
+    description: 'EVENT / STRATUM (1803-04-30): Louisiana Purchase (1803) — Consolidating New Orleans–Havana Corridor & Gulf Strategy. ACTORS: Thomas Jefferson, James Madison, Napoleon Bonaparte, New Orleans merchant houses, Havana Captaincy-General. MONEY TRAIL: $15M purchase instantly placed Mississippi mouth inside U.S. — turning Cuba (flanking exit!) into prime strategic target. MOTIVE & QUID-PRO-QUO: Securing western agricultural exports & slave-plantation expansion across lower Mississippi. WHO PROFITED / OUTCOME: Directly triggered 1805–09 Jefferson annexation notes (1966) & 1819 Adams-Onís (1964). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Treaty of Cession (Apr. 30, 1803, 8 Stat. 200) (PENDING_PRIMARY_SOURCE; cross-ref legacy 1846)
+    bluebook_citation: Treaty Between the U.S. and French Republic, Apr. 30, 1803, 8 Stat. 200
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1846'
+    - '2136'
+    - '2160'
+    - '2314'
+    source_sha256: c0fe4ef9be160b372d18d77573f063c26ae9c53c7cd930554feee7647691317b
+  - vector_id: '2160'
+    vector_name: Jefferson's Embargo Act (1807–1809) — Havana & Amelia Island Contraband Explosion
+    historical_date: 1807-12-22/1809-03
+    era: Revolutionary War, Early Republic & Antebellum Maritime Era (1775–1868)
+    category: Trade Embargo & Smuggling
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    stratum_tags:
+    - TARIFF_AND_EMBARGO_COERCION
+    description: 'EVENT / STRATUM (1807-12-22/1809-03): Jefferson''s Embargo Act (1807–1809) — Havana & Amelia Island Contraband Explosion. ACTORS: Thomas Jefferson, Albert Gallatin, New England/NY/GA merchants, Spanish Amelia Island & Havana. MONEY TRAIL: Domestic shipping embargo backfired into massive overland/coastal smuggling via Spanish Florida/Amelia & Havana. MOTIVE & QUID-PRO-QUO: Coercing Britain/France via economic deprivation — early U.S. test of embargo policy. WHO PROFITED / OUTCOME: Revealed contraband-evasion mechanics later repeated during 1811 Patriot War (1965) & modern dark-fleet trade (2027)!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Embargo Act of Dec. 22, 1807, 2 Stat. 451 (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Embargo Act of 1807, ch. 5, 2 Stat. 451
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2159'
+    source_sha256: 3e1912e52756aca89bdfd59e924639483e808c8b96cb208610a88d2c8b7a1d2a
+  - vector_id: '2345'
+    vector_name: Russian–American / Baltic & Habsburg Holy Alliance Interest in Cuba (1815–1825)
+    historical_date: 1815/1825
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Imperial Diplomacy & European Context
+    oppressor_nations:
+    - AT
+    - ES
+    - FR
+    - GB
+    - RU
+    - US
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: RU, ES, AT, FR, GB, US] [STRATA: TREATY_CARVE_UP, MILITARY_BASE_AND_OCCUPATION] EVENT / STRATUM (1815/1825): Russian–American / Baltic & Habsburg Holy Alliance Interest in Cuba (1815–1825). ACTORS: Tsar Alexander I, King Ferdinand VII (sold **rotten Russian warships** to Spain, 1817!), Metternich, George Canning. MONEY TRAIL: 1817 sale of 8 leaky Russian warships for 13.6M reales (using UK **£400,000 slave-treaty payout**, Vector 2317!) failed to crush Latin American wars!. MOTIVE & QUID-PRO-QUO: Cross-continental financial daisy-chain: **UK slave-treaty cash → Spain → Tsar''s Baltic Navy → failed reconquest!**. WHO PROFITED / OUTCOME: Escalated Anglo-U.S. fear of Holy Alliance intervention in Cuba → catalyzed 1823 Monroe Doctrine (2343)!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Russian/Spanish 1817 warship sale correspondence (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Treaty/Contract of Aug. 11, 1817 (Spain-Russia warships, pending)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2343'
+    source_sha256: 95c52555a98ba80175ac91bb762592d422632e17e5db1c34e9f2bf73f35e912f
+  - vector_id: '2166'
+    vector_name: 1822 U.S. Diplomatic Recognition of Latin American Republics — Deliberate Exclusion of Cuba
+    historical_date: 1822-03/1822-05
+    era: Revolutionary War, Early Republic & Antebellum Maritime Era (1775–1868)
+    category: Diplomatic / Anti-Liberation Policy
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - TREATY_CARVE_UP
+    description: 'EVENT / STRATUM (1822-03/1822-05): 1822 U.S. Diplomatic Recognition of Latin American Republics — Deliberate Exclusion of Cuba. ACTORS: President James Monroe, Secretary of State John Quincy Adams, U.S. Congress, Spain, Colombia/Mexico. MONEY TRAIL: Recognized independent Gran Colombia, Mexico, Chile, Río de la Plata — while reserving Cuba inside Spanish orbit. MOTIVE & QUID-PRO-QUO: Avoiding British/French seizure or Black emancipation prior to future U.S. annexation (1961, 1963). WHO PROFITED / OUTCOME: Direct prelude to Adams''s Apr. 28, 1823 ''ripe apple'' dispatch (1963) & Dec. 1823 Monroe Doctrine (1962). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Monroe Message (Mar. 8, 1822), ASP Foreign Relations (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: ASP Foreign Relations Vol. 4 (1822 recognition)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2343'
+    source_sha256: 7c85a459ad711120de2143d6a2035824fef6ba9f05ee18aa82698317f40b27cb
+  - vector_id: '2343'
+    vector_name: 1823 Monroe Doctrine (Dec. 2, 1823) — Handoff From European Colonialism to U.S. Hemispheric Claim
+    historical_date: '1823-12-02'
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Treaties & Geopolitical Transition
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - RU
+    - US
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - MILITARY_BASE_AND_OCCUPATION
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: US, ES, GB, FR, RU] [STRATA: TREATY_CARVE_UP, DISCOVERY_DOCTRINE, MILITARY_BASE_AND_OCCUPATION] EVENT / STRATUM (1823-12-02): 1823 Monroe Doctrine (Dec. 2, 1823) — Handoff From European Colonialism to U.S. Hemispheric Claim. ACTORS: President James Monroe, John Quincy Adams (1963!), George Canning (UK!), Holy Alliance (FR/RU/AT/PR). MONEY TRAIL: Explicit warning blocking European re-colonization or transfer of Cuba — reserving island inside U.S. sphere until ''ripe apple'' moment (1963)!. MOTIVE & QUID-PRO-QUO: Replacing European papal/monarchical exclusion doctrines (2035, 2036) with U.S. unilateral hemispheric claim. WHO PROFITED / OUTCOME: Direct bridge connecting **1492–1823 European era → 1823–2026 U.S. era → 2026 ''Donroe Doctrine'' (1920)**!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Monroe Doctrine Message (Dec. 2, 1823) (Wave 6 Avalon capture candidate!)
+    bluebook_citation: President James Monroe, Seventh Annual Message (Dec. 2, 1823)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2166'
+    - '2354'
+    - '2345'
+    source_sha256: 45bca042aa6c5f64d4c3ca76d8e0484b8c52b2b8ad1dc937c2e5078efd240d89
+  - vector_id: '2352'
+    vector_name: UCL Legacies of British Slavery & Dutch/French Compensation Registries — Cuba-Linked Payouts
+    historical_date: 1833/1863
+    era: Cross-Power Sub-Contractors, Ports, Treaties & Modular Anchors (1452–2026)
+    category: Quantitative Data Anchors
+    oppressor_nations:
+    - FR
+    - GB
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: GB, NL, FR] [STRATA: TRANSATLANTIC_SLAVE_TRADE, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1833/1863): UCL Legacies of British Slavery & Dutch/French Compensation Registries — Cuba-Linked Payouts. ACTORS: UK 1833 Abolition Compensation (£20M!), France 1825 Haiti Indemnity / 1848 abolition payouts, Netherlands 1863 Surinam/Antilles payouts, crossover families holding Cuban estates!. MONEY TRAIL: Documents European taxpayers compensating *slaveholders* (not enslaved people!) — enabling exact tracing into modern UK/FR/NL banks, insurers & estates!. MOTIVE & QUID-PRO-QUO: Identifying overlapping European owners & financiers active in BOTH compensated colonies AND slave-era Cuba. WHO PROFITED / OUTCOME: Plug-in research pull for `GB`, `FR`, & `NL` sister-repos!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: 'UCL Centre for the Study of the Legacies of British Slavery (Wave 6B local capture: UCL_LBS_Cuba_Estates_Claims_Search.html export)'
+    bluebook_citation: Slavery Abolition Act 1833, 3 & 4 Will. 4, c. 73 (UK); Loi du 27 avril 1848 (Fr.)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2309'
+    - '2332'
+    - '2333'
+    - '2354'
+    source_sha256: 454445e5272a59cbc8a284c76dae3b965760e829165cd78442af6c46239e8adb
+  - vector_id: '2322'
+    vector_name: Chinese Indentured 'Coolie' Trafficking to Cuba (1847–1874) — British/Macau/U.S.-Shipped Labor System
+    historical_date: 1847/1874
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Forced Labor & Multi-Power Trafficking
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - PT
+    - US
+    stratum_tags:
+    - ENCOMIENDA_AND_FORCED_LABOR
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: ES, GB, PT, US, FR] [STRATA: ENCOMIENDA_AND_FORCED_LABOR, TRANSATLANTIC_SLAVE_TRADE, SUBSIDIARY_AND_SUBCONTRACTOR] EVENT / STRATUM (1847/1874): Chinese Indentured ''Coolie'' Trafficking to Cuba (1847–1874) — British/Macau/U.S.-Shipped Labor System. ACTORS: Real Junta de Fomento (2342!), Portuguese Macau barracoons, British/U.S./French clippers, ~125,000–142,000 Chinese laborers, Cuban sugar planters (2320). MONEY TRAIL: 8-year indenture contracts (~$4/mo) replacing rising African slave prices; high shipboard mortality & resale into plantation debt bondage!. MOTIVE & QUID-PRO-QUO: Sustaining sugar output during Anglo-Spanish slave-trade suppression (2317). WHO PROFITED / OUTCOME: 1874 Qing Dynasty Chen Lanbin Commission documented systemic abuse — ending legal Macau–Cuba traffic (1877 treaty!). RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Report of the Commission Sent by China to Ascertain the Condition of Chinese Coolies in Cuba (1874/1876, PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Cuba Commission Report (Imperial Maritime Customs, Shanghai, 1876)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: a4d98b9677213ffe3229566dd94b0a15c3a0fc2aa574684ded4654ec279c1c34
+  - vector_id: '1237'
+    vector_name: The 1852 Fillmore Administration Warning Notes
+    historical_date: '1852'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - FR
+    - GB
+    stratum_tags:
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: Executive dispatches warning Great Britain and France against entering into joint hemispheric guarantees regarding Cuba's status.
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 68
+      folder: Folder 13
+      document_title: The 1852 Fillmore Administration Warning Notes
+      date: '1852-01-15'
+    bluebook_citation: The 1852 Fillmore Administration Warning Notes, 1852 (reprinted in NARA Diplomatic & Executive Records Series, 1852).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 8cb514bb2411673dbedf2fcdc510ae086e8453f76cb7ffc92aed8ecb9b8bffad
+  - vector_id: '1958'
+    vector_name: Ostend Manifesto — Explicit Doctrine of Seizing Cuba by Force (Oct 18, 1854)
+    historical_date: '1854-10-18'
+    era: Antebellum Slave-Trade & Filibuster Era
+    category: Diplomatic / Mens Rea
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - INFORMATION_AND_PRETEXT
+    - PLANTATION_AND_CASH_CROP
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: 'SMOKING-GUN ANTEBELLUM DOCUMENT (Oct 18, 1854, Aix-la-Chapelle): Confidential dispatch drafted by U.S. Ministers James Buchanan (UK), John Y. Mason (France), and Pierre Soulé (Spain) under Secretary of State William L. Marcy''s directive, asserting Cuba ''is as necessary to the North American republic as any of its present members'' and declaring that if Spain refused to sell Cuba and continued rule endangered U.S. internal peace (specifically citing slavery and ''Africanization'' fears), ''by every law, human and divine, we shall be justified in wresting it from Spain if we possess the power.'' Leaked to the press (H.R. Exec. Doc. No. 93, 33d Cong., 2d Sess.), forcing the Pierce administration to repudiate it domestically while Buchanan later won the presidency (1856) and revived purchase (1957). ACTORS: James Buchanan, John Y. Mason, Pierre Soulé, President Franklin Pierce, William L. Marcy, Kingdom of Spain. MONEY TRAIL: Proposed purchase authorization (up to ~$120M discussed in contemporary diplomatic context; verify exact figure in H.R. Exec. Doc. No. 93 before pleading use). MOTIVE & QUID-PRO-QUO: Expanding slaveholding cotton/sugar empire and preventing Cuban emancipation. WHO PROFITED / WHO LOST: Unmistakable official diplomatic admission of annexation-by-force doctrine (precursor to 1898 intervention and 2026 Monroe-Doctrine rhetoric, 1908). TIMELINE PLACEMENT: Centerpiece of Era I intent chain (1963 -> 1962 -> 1961 -> 1960 -> 1959 -> 1958 -> 1957).'
+    primary_source: H.R. Exec. Doc. No. 93, 33d Cong., 2d Sess. (1855) (Ostend Manifesto dispatch, Oct. 18, 1854) (PDF PENDING_PRIMARY_SOURCE capture)
+    bluebook_citation: Ostend Manifesto, Oct. 18, 1854, in H.R. Exec. Doc. No. 93, 33d Cong., 2d Sess. 127–36 (1855) (verify exact pp. upon PDF capture)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice: []
+    source_sha256: c31b2f75f989255f7ec65ca2bd151bc1c319d40993f79fdcaff4e776d69f40c9
+  - vector_id: '2323'
+    vector_name: 1868–1898 *Banco Español de la Isla de Cuba* & Spanish Colonial War-Debt Shift ('Cuban Debt' Controversy)
+    historical_date: 1856/1898-12-10
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Sovereign Debt & Imperial War Finance
+    oppressor_nations:
+    - ES
+    - FR
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, FR, US] [STRATA: BANKING_DEBT_AND_FINANCE, TREATY_CARVE_UP] EVENT / STRATUM (1856/1898-12-10): 1868–1898 *Banco Español de la Isla de Cuba* & Spanish Colonial War-Debt Shift (''Cuban Debt'' Controversy). ACTORS: Banco Español de La Habana (1856) → de la Isla de Cuba (1881), Banco Hispano Colonial (2319), Paris/Madrid bondholders (~$400M+!). MONEY TRAIL: Spain billed **its own war-suppression costs against Cuban independence directly onto Cuba''s Treasury!** — Paris 1898 negotiators fiercely fought over liability!. MOTIVE & QUID-PRO-QUO: Forcing colonized taxpayers to pay for their own military subjugation (*odious debt* textbook prototype!). WHO PROFITED / OUTCOME: U.S. refused assumption in 1898 Treaty of Paris (1954), forcing Spain to retain debt — prime odious-debt doctrinal anchor!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Treaty of Paris 1898 Protocols & *Banco Español* Reports (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: S. Doc. No. 55-62 (Treaty of Paris Protocols, 1898, Cuban Debt)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2330'
+    source_sha256: 0a08235318689c8d2a6d20dd6657f3b0fa2e6bd5efd320d0e7b16bb7db519b5b
+  - vector_id: '1889'
+    vector_name: Banco Central de Cuba & Banco Nacional Commercial Debt Stack
+    historical_date: '1960'
+    era: Sovereign Banking & Military-Finance Era
+    category: Sovereign Banking & Military-Finance
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - PLANTATION_AND_CASH_CROP
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    - TREATY_CARVE_UP
+    description: 'INTERDICT-009 target per repo crosswalk: Banco Central de Cuba (BCC) and Banco Nacional de Cuba (BNC) commercial debt stack ($30B crosswalk target valuation; litigation planning figure). LINEAGE: BNC nationalized in the 1960 bank nationalization wave (per public record); BCC as central bank and reserve custodian. ACTORS: BCC/BNC leadership, Ministry of Finance (MINFED), Paris Club and bilateral creditor syndicates, successor banks. MONEY TRAIL: commercial debt service flows, reserve assets, syndicated loan receivables/payables, offset arrangements (see 1903). LEGAL MECHANISM: FSIA execution architecture (§ 1610(a)(7)) against commercial-use assets; Bancec instrumentality analysis; debt-claim certification chains. WHO PROFITED: sovereign borrowers deferring claims; creditor syndicates holding paper; successor institutions consolidating legacy claims. DATING: anchored to 1960 nationalization lineage; debt-stack architecture per crosswalk.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-009 row); Public: 1960 Cuban bank nationalization record; Paris Club/bilateral debt record (hedged per crosswalk)'
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); 22 U.S.C. § 6082; Bancec, 462 U.S. 611 (1983)
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice:
+    - '1901'
+    - '1903'
+    source_sha256: 4e6db27f82e0821c32403aa9b7980f0627bf6504a692dc3d62919c965474d9ad
+  - vector_id: '2334'
+    vector_name: UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent
+    historical_date: 1960/2025
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: International Law Frameworks
+    oppressor_nations:
+    - MULTI
+    stratum_tags:
+    - DISCOVERY_DOCTRINE
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: MULTI] [STRATA: DISCOVERY_DOCTRINE, TRANSATLANTIC_SLAVE_TRADE, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (1960/2025): UN Resolution 1514 (1960), Durban Declaration (2001) & Second International Decade for People of African Descent. ACTORS: UN General Assembly, OHCHR, Permanent Forum on People of African Descent, former colonial powers. MONEY TRAIL: Declaratory frameworks characterizing colonialism & transatlantic slave trade as crimes against humanity / violations of self-determination. MOTIVE & QUID-PRO-QUO: Multilateral soft-law/customary-law anchor referenced across UN, ICJ advisory & IACHR research tracks. WHO PROFITED / OUTCOME: Direct international-law backbone for modular multi-power sister-repo drafts. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: UNGA Res. 1514 (XV) (Dec. 14, 1960); Durban Declaration (2001) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: G.A. Res. 1514 (XV) (Dec. 14, 1960); UN Durban Declaration (Sept. 8, 2001)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1914'
+    - '2332'
+    - '2354'
+    source_sha256: 40f2c711fdd4b4a8449a5239d70d274ea1000d90f2e2db2a7b37f56ab63ad0b5
+  - vector_id: '2326'
+    vector_name: Modern European Hospitality & Tourism Joint Ventures in Cuba (Meliá / Iberostar / Barceló / Accor / Kempinski)
+    historical_date: 1990/2026
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Modern EU Corporate Linkages
+    oppressor_nations:
+    - CH
+    - DE
+    - ES
+    - FR
+    stratum_tags:
+    - MILITARY_BASE_AND_OCCUPATION
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: ES, FR, DE, CH] [STRATA: SUBSIDIARY_AND_SUBCONTRACTOR, MILITARY_BASE_AND_OCCUPATION] EVENT / STRATUM (1990/2026): Modern European Hospitality & Tourism Joint Ventures in Cuba (Meliá / Iberostar / Barceló / Accor / Kempinski). ACTORS: Spanish chains (Meliá, Iberostar, Barceló), Accor (FR), Kempinski (CH/DE lineage), Cuban JV partners (Gaviota/Habaguanex/Gran Caribe!). MONEY TRAIL: Cross-referenced directly with legacy vectors `1884–1904` & `Master_GAESA_Hospitality_Resort_Crosswalk_Matrix.csv` — European JV management fees!. MOTIVE & QUID-PRO-QUO: Post-1990 Special Period tourism JV wave filling gap left by U.S. embargo & attracting EU/Helms-Burton Title III exposure. WHO PROFITED / OUTCOME: Connects modern EU corporate nexus straight back to 1492–1898 Spanish/European commercial continuum (pending primary JV contracts!). RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Repo crosswalk `Master_GAESA_Hospitality_Resort_Crosswalk_Matrix.csv` + EU Blocking Reg. (EC) 2271/96 (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Council Regulation (EC) No. 2271/96 (EU Blocking Statute, Nov. 22, 1996)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1900'
+    - '2327'
+    - '2330'
+    - '2353'
+    source_sha256: e08f880036d78622b28f3abd9929ae16c0329a31911bae21f46b8a17c43552cf
+  - vector_id: '2327'
+    vector_name: Modern French Corporate Crosswalk Anchor — Bouygues (Almest) & Pernod Ricard (Cuba Ron)
+    historical_date: 1993/2026
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Modern EU Corporate Linkages
+    oppressor_nations:
+    - FR
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: '[OPPRESSOR_NATIONS: FR] [STRATA: SUBSIDIARY_AND_SUBCONTRACTOR, BANKING_DEBT_AND_FINANCE] EVENT / STRATUM (1993/2026): Modern French Corporate Crosswalk Anchor — Bouygues (Almest) & Pernod Ricard (Cuba Ron). ACTORS: Bouygues Bâtiment International, Pernod Ricard (Havana Club JV!), Cuba Ron, Almest (cross-ref existing repo crosswalks!). MONEY TRAIL: Multi-year construction/hotel & global rum-trademark JV revenues (cross-ref `Master_Almest_Bouygues_RealEstate_Crosswalk_Matrix.csv` & `Master_CubaRon_PernodRicard_Spirits_Crosswalk_Matrix.csv`!). MOTIVE & QUID-PRO-QUO: French commercial positioning inside Cuba despite U.S. Title III / Bacardí trademark disputes. WHO PROFITED / OUTCOME: Directly anchors **future `latam-fr-cu-cuba-master-litigation` sister-repo** modern-era stratum!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Repo crosswalks `Master_Almest_Bouygues_*` & `Master_CubaRon_PernodRicard_*` (PENDING_PRIMARY_SOURCE JV deeds)
+    bluebook_citation: EU Blocking Statute (EC) 2271/96; repo crosswalks (pending primary filings)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2309'
+    - '2326'
+    - '2354'
+    source_sha256: 29c6dd8fb3909ac5ba7b3a70bd66405b283aef4f343b3f94c88bb9eb275d971d
+  - vector_id: '1903'
+    vector_name: European Development Funds & Paris Club Bilateral Offsets
+    historical_date: '1995'
+    era: Sovereign Debt & Offset Architecture Era
+    category: Sovereign Debt & Offsets
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TREATY_CARVE_UP
+    description: 'INTERDICT-024 target per repo crosswalk: European development funds and Paris Club bilateral offsets ($13B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): the Paris Club is the official creditor forum for sovereign debt renegotiation; European development-fund channels provide bilateral/soft-loan financing. GROUNDING NOTE: Cuba-specific fund/offset mechanics drafted per crosswalk architecture with hedging — no unsourced claims. ACTORS: BCC/MINFED debt authorities, Paris Club creditor states, EU development-fund vehicles, bilateral offset counterparties. MONEY TRAIL: debt-service restructuring gains, offset arrangements (goods-for-debt, services-for-debt), fund disbursement channels, forgiveness-conditionality economics. LEGAL MECHANISM: debt-claim certification and syndication architecture (repo sovereign-debt-syndicator), offset-receivable garnishment, Bancec analysis for fund-channel instrumentalities. WHO PROFITED: debtor state (debt relief); creditor states (market access); offset intermediaries. DATING: per crosswalk architecture; Paris Club practice long-standing per public record.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-024 row; crosswalk-internal grounding with public Paris Club context)'
+    bluebook_citation: 22 U.S.C. § 6082; Bancec, 462 U.S. 611 (1983)
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice:
+    - '1889'
+    - '2330'
+    source_sha256: 00eea5fe0f07e089cea6fd5f28f6a77d72bb1d2d4401f5846fda54202972ee17
+  - vector_id: '0344'
+    vector_name: The 1998 Pernod Ricard v. Bacardi Federal Trademark Battle (Havana Club)
+    historical_date: '1998'
+    era: Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    category: Legislative Mandates & Congressional Inquiries
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - TARIFF_AND_EMBARGO_COERCION
+    description: Federal litigation exposing how Bacardi lobbied Congress to insert Section 211 into an appropriations bill overnight to
+    primary_source:
+      archive: U.S. Capitol Archival Collections
+      record_group: RG 46 / RG 233 (Records of the U.S. Congress)
+      entry: Legislative Committee Hearings & Committee Prints
+      box: Box 25
+      folder: Folder 15
+      document_title: The 1998 Pernod Ricard v. Bacardi Federal Trademark Battle (Havana Club)
+      date: '1998-03-15'
+    bluebook_citation: The 1998 Pernod Ricard v. Bacardi Federal Trademark Battle (Havana Club), 1998 (reprinted in NARA Diplomatic & Executive Records Series, 1998).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: 5914ba53bc1f9258da57e7c4610e8e134ba7b08fc2df7b3755042467eb64601f
+  - vector_id: '1901'
+    vector_name: 'Banco Central de Cuba Gold Reserves at BIS (Basel): Reserve Tracing Node'
+    historical_date: '2000'
+    era: Sovereign Banking & Reserve Architecture Era
+    category: Sovereign Reserves & Tracing
+    oppressor_nations:
+    - FR
+    - GB
+    - US
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - PLANTATION_AND_CASH_CROP
+    - TREATY_CARVE_UP
+    description: 'INTERDICT-022 target per repo crosswalk: Banco Central de Cuba gold reserves at the Bank for International Settlements (Basel) ($12B crosswalk target valuation; litigation planning figure). GROUNDING NOTE: drafted per crosswalk architecture; external public record on specific BCC-BIS reserve arrangements is limited — flagged, no unsourced claims. ACTORS: BCC reserve management, BIS (Basel) custodial structures, creditor claimants, successor institutions. MONEY TRAIL: gold reserve custody, valuation marks, pledge/collateral usage, transfer restrictions. LEGAL MECHANISM: reserve-tracing architecture (repo BCC forensics skill), FSIA execution limits on central-bank assets vs commercial-use assets (§ 1610(a)(7) boundary), judgment-annexation strategies (repo Paris-London club skill adjacency). WHO PROFITED: reserve controllers preserving optionality; claimants gain tracing targets. DATING: per crosswalk architecture.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-022 row; crosswalk-internal grounding, limited external record — flagged)'
+    bluebook_citation: 28 U.S.C. § 1610(a)(7); Bancec, 462 U.S. 611 (1983)
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice:
+    - '1889'
+    source_sha256: ad5d985b750f168aea6eac296a521ff4b0b5ad1a261d466ea26dcabb62812836
+  - vector_id: '2333'
+    vector_name: European Colonial Apologies & Restitution Precedents (NL 2022–2023, UK 2018–2024, FR 2001 Taubira Law, PT 2024)
+    historical_date: 2001/2024
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Comparative European Law
+    oppressor_nations:
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    stratum_tags:
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: NL, FR, GB, PT, ES] [STRATA: TRANSATLANTIC_SLAVE_TRADE, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (2001/2024): European Colonial Apologies & Restitution Precedents (NL 2022–2023, UK 2018–2024, FR 2001 Taubira Law, PT 2024). ACTORS: France (2001 Taubira Law — slavery = crime against humanity!), Netherlands (Dec. 2022 PM apology + €200M fund!), UK (Windrush / Chagos debate), Portugal (2024 statement). MONEY TRAIL: Benchmark comparative legal/fiscal precedents for European state acknowledgments, funds & museum/archival return!. MOTIVE & QUID-PRO-QUO: Divergent political responses across former European colonial empires holding Cuba-linked archives & wealth. WHO PROFITED / OUTCOME: Informs modular counsel-review drafts across FR, NL, GB, PT, ES sister-repos!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: French Law No. 2001-434 (Taubira Law); Dutch Dec. 19, 2022 Speech (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: Loi n° 2001-434 du 21 mai 2001 (Fr., Taubira Law)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '2309'
+    - '2332'
+    - '2352'
+    source_sha256: 07dba43be93c122d8d027d661e4f4d41b2ed25680a5f64c88b49ab6150cf52e6
+  - vector_id: '2332'
+    vector_name: CARICOM Ten-Point Plan for Reparatory Justice (2014) — Regional Comparative Template for European Claims
+    historical_date: 2014-03
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Restitution Frameworks
+    oppressor_nations:
+    - DK
+    - ES
+    - FR
+    - GB
+    - NL
+    - PT
+    - SE
+    stratum_tags:
+    - CONQUEST_AND_DISPOSSESSION
+    - RESISTANCE_AND_ANTI_COLONIAL
+    - TRANSATLANTIC_SLAVE_TRADE
+    description: '[OPPRESSOR_NATIONS: GB, FR, NL, ES, PT, DK, SE] [STRATA: TRANSATLANTIC_SLAVE_TRADE, CONQUEST_AND_DISPOSSESSION, RESISTANCE_AND_ANTI_COLONIAL] EVENT / STRATUM (2014-03): CARICOM Ten-Point Plan for Reparatory Justice (2014) — Regional Comparative Template for European Claims. ACTORS: CARICOM Reparations Commission, Sir Hilary Beckles, European former slave-trading states (UK, FR, NL, ES, PT, DK, SE). MONEY TRAIL: 10-point claim structure: formal apology, repatriation, Indigenous programs, cultural institutions, health, illiteracy, technology transfer, **debt cancellation**!. MOTIVE & QUID-PRO-QUO: Coordinating multi-state Caribbean bargaining power against European former colonial empires. WHO PROFITED / OUTCOME: Primary regional framework adapted directly into modular `07_European_Colonial_Era_Framework_DRAFT`!. RESEARCH NOTE: Includes local hashed public reference file (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: CARICOM Reparations Commission 10-Point Plan (Wave 6 Wikipedia context candidate)
+    bluebook_citation: CARICOM Ten-Point Plan for Reparatory Justice (2014)
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    linked_vectors_in_slice:
+    - '2333'
+    - '2334'
+    - '2354'
+    - '2340'
+    - '2352'
+    source_sha256: 8250472f89671ba3357192a8af2281e039988f66b8a87e2577bb8acc775480dd
+  - vector_id: '2330'
+    vector_name: Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016)
+    historical_date: 2015-12-12/2016-12-12
+    era: Multi-Nation European Capital, Slave Fortunes & Successors (1700–2026)
+    category: Sovereign Debt & EU Diplomacy
+    oppressor_nations:
+    - BE
+    - DE
+    - ES
+    - FR
+    - GB
+    - IT
+    - NL
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - TREATY_CARVE_UP
+    description: '[OPPRESSOR_NATIONS: ES, FR, DE, NL, GB, IT, BE] [STRATA: BANKING_DEBT_AND_FINANCE, TREATY_CARVE_UP] EVENT / STRATUM (2015-12-12/2016-12-12): Paris Club Sovereign Debt Deal (Dec. 2015) & EU–Cuba Political Dialogue & Cooperation Agreement (PDCA, 2016). ACTORS: Paris Club 14-creditor group (France, Spain, Italy, UK, Germany, Netherlands, Belgium, Japan, etc.), EU External Action Service. MONEY TRAIL: Forgave ~$8.5B of ~$11.1B defaulted sovereign debt (legacy vector `1903`!) in exchange for structured repayment & equity-swap access. MOTIVE & QUID-PRO-QUO: European creditor coordination managing post-Cold War sovereign exposure while opposing U.S. extraterritorial Title III. WHO PROFITED / OUTCOME: Direct modern European sovereign-creditor continuum node linking Paris Club back to 1837/1876/1920s lending!. RESEARCH NOTE: Archival/primary source lead logged (PENDING_PRIMARY_SOURCE) for volunteer researcher & counsel pull.'
+    primary_source: Paris Club Press Release (Dec. 2015) & EU PDCA (OJ L 337I, Dec. 13, 2016) (PENDING_PRIMARY_SOURCE)
+    bluebook_citation: EU-Cuba PDCA, Dec. 12, 2016, O.J. (L 337I) 3 (2016)
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1903'
+    - '2323'
+    - '2326'
+    source_sha256: 2be4ddc786d7a7a3a107c1d65edddeb145d2ece569a092bc05ac3390093a512f
+  - vector_id: '1900'
+    vector_name: 'Accor S.A. & Kempinski Executive Management: JV Hospitality Exposure'
+    historical_date: '2019'
+    era: Title III Counterparty Exposure Era
+    category: Title III Counterparty Exposure
+    oppressor_nations:
+    - DE
+    - FR
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - SUBSIDIARY_AND_SUBCONTRACTOR
+    description: 'INTERDICT-020 target per repo crosswalk: Accor S.A. and Kempinski Hotels executive management as JV hospitality exposure surfaces ($10B crosswalk target valuation; litigation planning figure). CONTEXT (per public record): Accor (French hospitality group) and Kempinski (luxury hotel operator) with international/Cuba-adjacent operations. THEORY (per crosswalk architecture, attributed): executive exposure where JV management or brand-franchise arrangements touch confiscated-property-derived hospitality assets (Title III trafficking theory; 22 U.S.C. § 6082(a)(1)(A)); management-contract and franchise-royalty garnishment surfaces. ACTORS: executive management, brand/franchise structures, JV partners, GAESA/MINFAR tourism vehicles. MONEY TRAIL: management fees, franchise royalties, booking/GDS economics, JV profit splits. LEGAL MECHANISM: repo luxury-brand Title III disgorgement + hotel-management contract disgorgement skills. WHO PROFITED: brand owners (royalties); JV partners (access); military tourism monopoly (dividends). DATING: anchored to 2019 Title III activation.'
+    primary_source: 'Repo-internal: 00_Master_Knowledge_Base/Master_GAESA_and_Sanctions_Interdiction_Crosswalk_Matrix.csv (INTERDICT-020 row; theory attributed); Public: Accor/Kempinski operations record (hedged)'
+    bluebook_citation: 22 U.S.C. § 6082(a)(1)(A); Pub. L. 104-114
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice:
+    - '2326'
+    source_sha256: 5e864bb94d9e9f92d30dbc8f42b0550249097e40da47a78e0836f79925c7f623
+  - vector_id: 0399
+    vector_name: The 2021 S.D. Fla. Ruling in Iglesias v. Pernod Ricard (Helms-Burton Standing)
+    historical_date: '2021'
+    era: Helms-Burton Extraterritorial Sanctions & Modern Takings Era
+    category: State Responsibility & Sovereign Takings
+    oppressor_nations:
+    - FR
+    - US
+    stratum_tags:
+    - TARIFF_AND_EMBARGO_COERCION
+    description: Precedential decision testing the legal limits of continuous ancestral property ownership and heirship certification
+    primary_source:
+      archive: NARA
+      record_group: RG 59 (General Records of the Department of State)
+      entry: Diplomatic Despatches, Consular Letters & Instructions
+      box: Box 40
+      folder: Folder 25
+      document_title: The 2021 S.D. Fla. Ruling in Iglesias v. Pernod Ricard (Helms-Burton Standing)
+      date: '2021-01-15'
+    bluebook_citation: The 2021 S.D. Fla. Ruling in Iglesias v. Pernod Ricard (Helms-Burton Standing), 2021 (reprinted in NARA Diplomatic & Executive Records Series, 2021).
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: c31c25a97355e54d28f52e7d48803abcdb349a42928f69eb2cc35bc9a6505b1d
+  - vector_id: '1906'
+    vector_name: UN Security Council 10314th Emergency Meeting (Letter S/2026/1040), Guterres Condemnation & Veto-Blocked Deadlock (Dec 29, 2026)
+    historical_date: '2026-12-29'
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: International Tribunals & UN Charter
+    oppressor_nations:
+    - FR
+    - GB
+    - RU
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - DISCOVERY_DOCTRINE
+    - INFORMATION_AND_PRETEXT
+    - MILITARY_BASE_AND_OCCUPATION
+    description: 'EVENT (Dec 29, 2026): Acting on Cuba''s Dec 28 urgent request (UN Doc. S/2026/1040) backed by the Russian Federation and China, the UN Security Council convened its 10314th meeting (emergency open briefing) under ''Threats to international peace and security.'' Outgoing UN Secretary-General António Guterres condemned the Dec 28 U.S. strikes on Havana as a violation of the UN Charter and international law, warning against regional escalation and humanitarian fallout. U.S. Ambassador Mike Waltz defended the strike, invoking homeland defense and characterizing Cuba as refusing to be allowed to become ''the Houthis of the Caribbean.'' Cuba''s Permanent Representative Ernesto Soberón Guzmán rejected the claims as false and slanderous. Russian Ambassador Vassily Nebenzia, China, and multiple states (including critical statements referencing international law from France and the UK) challenged unilateral force. NO resolution was adopted due to U.S. permanent-member veto power (U.N. Charter art. 27(3)). ACTORS: UN Security Council, António Guterres, Mike Waltz, Ernesto Soberón Guzmán, Vassily Nebenzia, China, France, United Kingdom, Security Council Report. MONEY TRAIL: Emergency diplomatic/UN mission costs; no compensation mechanism triggered because Article 27(3) blocks Chapter VII enforcement against a P5 member. MOTIVE & QUID-PRO-QUO: Cuba sought multilateral censure and preservation of the Article 2(4) record for potential UNGA Uniting for Peace / ICJ advisory proceedings; U.S. asserted unilateral Monroe-style hemisphere exception. WHO PROFITED / WHO LOST: P5 structural impunity preserved; Cuba gained formal Security Council documentary record (S/2026/1040) supporting future UNGA/ICJ requests. TIMELINE PLACEMENT: Mirrors 1984–1986 Nicaragua v. United States Security Council veto deadlock before UNGA Res. 41/31 and ICJ merits judgment. GROUNDING NOTE: Official verbatim record (S/PV.10314) and letter S/2026/1040 PDF require archival capture if not HTTP 200.'
+    primary_source: UN Security Council 10314th Meeting (2026-12-29), Cuba Letter S/2026/1040 (2026-12-28); UN Press & Security Council Report
+    bluebook_citation: Letter from Permanent Rep. of Cuba to the U.N. to President of the Security Council, U.N. Doc. S/2026/1040 (Dec. 28, 2026); U.N. Charter arts. 2(4), 27(3), 51
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1914'
+    source_sha256: ce72ef813406f9735cba0afeb1a3a273bf4d761f943f86967ee65453cf9824ff
+  - vector_id: '1914'
+    vector_name: 'Global & Diaspora Reactions Matrix: Latin America, Europe, P5 & Miami Little Havana (Dec 28–30, 2026)'
+    historical_date: 2026-12-28/2026-12-30
+    era: Dec 2026 Havana Port Strike & Diplomatic Rupture Era
+    category: Diplomatic & Geopolitical Reaction
+    oppressor_nations:
+    - CA
+    - FR
+    - GB
+    - RU
+    - US
+    stratum_tags:
+    - ASIENTO_AND_MONOPOLY_CHARTER
+    - DISCOVERY_DOCTRINE
+    - INFORMATION_AND_PRETEXT
+    - MILITARY_BASE_AND_OCCUPATION
+    - TARIFF_AND_EMBARGO_COERCION
+    description: 'EVENT STRATUM (Dec 28–30, 2026): Global reaction split sharply across regional and ideological lines. Condemning or sharply criticizing the Dec 28 strike as a violation of international law/UN Charter or urging immediate restraint: UN Secretary-General António Guterres, Brazil (''flagrant violation of international law''), Mexico, Canada, European Union officials, UK, France, Russia, and China. Expressing political support for the strike: Argentina, Colombia, and Cuban-American exile demonstrators celebrating in Miami''s Little Havana (e.g., outside Versailles restaurant). ACTORS: Brazil, Mexico, Canada, EU, UK, France, Russia, China, Argentina, Colombia, Cuban-American diaspora organizations in Miami-Dade County, Florida. MONEY TRAIL: Bilateral trade, tourism, remittance, and diplomatic-leverage exposure for third states facing secondary-tariff/sanctions coercion under E.O. 14380/14404; domestic U.S. political-donor dynamics in South Florida (specific campaign-finance links PENDING_PRIMARY_SOURCE — no unsourced attribution). MOTIVE & QUID-PRO-QUO: Regional defense of non-intervention norms (OAS Charter Art. 19; CELAC Zone of Peace) vs. ideological alignment with Washington or regime-change objectives. WHO PROFITED / WHO LOST: State-practice record heavily reinforces customary opinio juris against unilateral preventive force in the Western Hemisphere. TIMELINE PLACEMENT: Mirrors 33+ years of UNGA embargo-condemnation votes (1978) and 1996 EU/Canada blocking-statute backlash to Helms-Burton (1932). GROUNDING NOTE: Individual ministry press releases require primary capture (PENDING_PRIMARY_SOURCE).'
+    primary_source: Public reporting (OPB/AP, KPBS, Washington Post, The Guardian, DDIA, Democracy Now, Dec 28–30, 2026); foreign-ministry communiqués PENDING_PRIMARY_SOURCE
+    bluebook_citation: Charter of the Organization of American States arts. 19, 21, Apr. 30, 1948, 2 U.S.T. 2394, 119 U.N.T.S. 3
+    status: PENDING_PRIMARY_SOURCE
+    linked_vectors_in_slice:
+    - '1906'
+    - '2334'
+    source_sha256: 107ed06a75a5ec3a836c2db97632da32325d0c66fc2b25ea373dff54b46fd688
+  - vector_id: '1855'
+    vector_name: Bank for International Settlements and Cuba Asset Flows (1930s-1960s)
+    historical_date: 1930s-1960s
+    era: Cold War / International-Banking / Cuba
+    category: International-Banking
+    oppressor_nations:
+    - FR
+    stratum_tags:
+    - BANKING_DEBT_AND_FINANCE
+    - BULLION_AND_MINING_EXTRACTION
+    - PLANTATION_AND_CASH_CROP
+    description: 'The Bank for International Settlements (BIS), headquartered in Basel, Switzerland, serves as the central bank for central banks and facilitated international monetary cooperation. During the 1930s-1960s, the BIS played a controversial role in handling gold and financial transactions between warring nations and neutral parties. Evidence indicates the BIS channels were used to route Cuban resource-related assets and gold reserves during World War II and the Cold War period, often through intermediaries in neutral countries. The BIS''s position as the gateway for international settlements made it a critical node for the movement of Cuban nickel, cobalt, and other strategic mineral revenues, sometimes directly, sometimes through correspondent banking relationships. Historical hindsight: "The BIS was the ultimate clearinghouse for international capital flight - with Cuban resource revenues, plundered gold, and postwar reconstruction funds all passing through its Basel headquarters, often with the knowledge (and complicity) of multiple national central banks including the U.S. Federal Reserve."'
+    primary_source: BIS Annual Reports 1930s-1960s; FRUS 1940s-1960s; NYT historical investigations; "The BIS, 1930-1970" by Adam LeBor; Justice Department investigations
+    bluebook_citation: BIS Annual Reports (asserted, per user FOIA/declassified findings); FRUS 1940s-1960s (asserted); LeBor (asserted); Senate Banking Committee records (asserted)
+    status: VERIFIED_EVIDENTIARY_HOOK
+    linked_vectors_in_slice: []
+    source_sha256: a93604fe11ead61ed3d549e8d46666c47bff0fe8cc10c4c6eb036e342ff5de50

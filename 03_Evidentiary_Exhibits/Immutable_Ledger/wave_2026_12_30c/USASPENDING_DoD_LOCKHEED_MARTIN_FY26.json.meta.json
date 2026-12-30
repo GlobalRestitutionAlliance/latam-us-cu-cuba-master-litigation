@@ -1,0 +1,11 @@
+{
+  "filename": "USASPENDING_DoD_LOCKHEED_MARTIN_FY26.json",
+  "requested_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "http_status": 200,
+  "bytes": 3358,
+  "captured_at": "2026-12-30T06:37:40.255044+00:00",
+  "custodian": "GRA Phase-F Wave 4 (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "query_recipient": "LOCKHEED MARTIN",
+  "sha256": "c2e0732df4e55ebca5fdc5b60baf236905744bda435c91a7ce9d41a9e645a8c0"
+}

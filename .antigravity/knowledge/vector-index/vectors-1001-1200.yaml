@@ -1,8 +1,8 @@
 vector_index:
   file_range: 1001-1200
   total_vectors: 200
-  last_updated: '2026-10-30T03:54:40-04:00'
-  updated_by: agent-omega-harvester
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: '1001'
     vector_name: The 1807 U.S. Act Prohibiting Importation of Slaves
@@ -5515,7 +5515,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1859)
     bluebook_citation: The 1859 Philadelphia Financial Factor Records, 1859 (reprinted in NARA Diplomatic & Executive Records Series, 1859).
-    sha256_hash: b8c92f3a2e57356f6a8da2f9d231961f00ee47416c46d40cedac1446b08cdcf0
+    sha256_hash: da0fa973f3fd87b3ef369fceb59fb22e2be72b9633c5645e99e68cd201a4a661
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -5525,6 +5525,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1943'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: sun-tzu-strategist & archival-sentinel
     verification_authority: Dickinson Continuous Taking Stabilization Doctrine & 28 U.S.C. § 2501 Equitable Tolling

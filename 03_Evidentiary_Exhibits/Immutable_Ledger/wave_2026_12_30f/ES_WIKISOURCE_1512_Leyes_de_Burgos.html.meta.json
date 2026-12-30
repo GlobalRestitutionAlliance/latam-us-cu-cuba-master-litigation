@@ -1,0 +1,12 @@
+{
+  "filename": "ES_WIKISOURCE_1512_Leyes_de_Burgos.html",
+  "requested_url": "https://en.wikipedia.org/wiki/Laws_of_Burgos",
+  "final_url": "https://en.wikipedia.org/wiki/Laws_of_Burgos",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 232996,
+  "captured_at": "2026-12-30T07:48:12.683996+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "15185ea7a1f186494f61bb71cb68563c6fe154c893676e2346a5d0539dc96353"
+}

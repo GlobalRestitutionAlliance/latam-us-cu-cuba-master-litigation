@@ -1,0 +1,18 @@
+{
+  "filename": "GUTENBERG_1552_Las_Casas_Brief_Account.txt",
+  "requested_url": "https://www.gutenberg.org/cache/epub/20321/pg20321.txt",
+  "final_url": "https://www.gutenberg.org/cache/epub/20321/pg20321.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "bytes": 207255,
+  "captured_at": "2026-12-30T07:36:25.402538+00:00",
+  "custodian": "GRA Phase-F Wave 6 (2026-12-30)",
+  "sha256": "db8621bc6765a9b97892b3a8e8774415bf642ec719219500aebbff534397095a",
+  "keyword_hits": [
+    "casas",
+    "cuba",
+    "indians",
+    "hispaniola"
+  ],
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

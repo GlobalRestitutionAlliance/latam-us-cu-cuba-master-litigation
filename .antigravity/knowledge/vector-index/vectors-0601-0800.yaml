@@ -1,8 +1,8 @@
 vector_index:
   file_range: 0601-0800
   total_vectors: 200
-  last_updated: '2026-12-27T19:30:00-05:00'
-  updated_by: three-way reconciliation IR-2026-1227-GRA-006852C (canonical from ad6cd4e)
+  last_updated: '2026-12-30'
+  updated_by: wave3_2026_12_30_retroactive_cuba_colonization_and_port_strike
   vectors:
   - vector_id: '0601'
     vector_name: The 1810 U.S. District Court Adjudications in The Nuestra Señora de la Caridad
@@ -1833,7 +1833,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1846)
     bluebook_citation: The 1846 Slidell Mission Preparations, 1846 (reprinted in NARA Diplomatic & Executive Records Series, 1846).
-    sha256_hash: 00b5058728794800cf376b4972a14e196cdf1557bb32fc341f92a04b14efc99b
+    sha256_hash: ff2a1b8e03fba14562d3f403f74845c97f320a05280a0592bdf842e94068ad88
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -1843,6 +1843,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1957'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: agent-omega-harvester & procedural-blacksmith
     verification_authority: Title III Corporate Successor Lineage & SEC EDGAR CIK Mapping / Rule 45 Subpoena Schedules
@@ -5146,7 +5147,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1796)
     bluebook_citation: The 1796 Pinckney Treaty Consular Provisions, 1796 (reprinted in NARA Diplomatic & Executive Records Series, 1796).
-    sha256_hash: 14f1c20f3eba6b91e3fbbff25cd8838556401d445641cf815c7d76de4ae70a3e
+    sha256_hash: c1a21701b7b6d6c08cfcbdb97433717701fad7e397eaad0a2c9aaeb987efd4f8
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -5156,6 +5157,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1967'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens
@@ -5180,7 +5182,7 @@ vector_index:
     - archive: Senate Executive Documents
       reference: Exec. Doc. Series (1819)
     bluebook_citation: The 1819 Adams-Onís Treaty Ratification Records, 1819 (reprinted in NARA Diplomatic & Executive Records Series, 1819).
-    sha256_hash: 4a90024f15b2d4302d6fb98becfd58526a6d37b0158992d23a895509586de3bb
+    sha256_hash: 6e5a4ee645e94cb2919f47ca846aaa64a40fd92b13ea1c81d4d7556efa9e8608
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -5190,6 +5192,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1964'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens
@@ -6510,7 +6513,7 @@ vector_index:
     - archive: National Security Archive
       reference: Declassified Document Index 1973
     bluebook_citation: The 1973 Kissinger Hijacking Accords Memoranda, 1973 (reprinted in NARA Diplomatic & Executive Records Series, 1973).
-    sha256_hash: ae6455b02a9ddb03cfed283081686640e00f2f901643b370ec3378368b6b0d1e
+    sha256_hash: 673e118c7a83ea0b869610bec67fdebe4bf4674c91a98d5c7f65799a82437343
     retrieval_timestamp: '2026-10-30T03:54:40-04:00'
     fre_admissibility: 803(16)
     linked_vectors:
@@ -6520,6 +6523,7 @@ vector_index:
     - 5
     - 12
     - 14
+    - '1907'
     status: VERIFIED_EVIDENTIARY_HOOK
     verification_agent: procedural-blacksmith & red-team-adversary
     verification_authority: Rule 56 Partial Summary Judgment Evidentiary Proffers / Machado Public Works Customs Liens

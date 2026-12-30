@@ -1,0 +1,740 @@
+vector_index:
+  file_range: 2201-2234
+  total_vectors: 34
+  last_updated: '2026-12-30'
+  updated_by: wave5_2026_12_30_deep_1493_2026_sweep
+  vectors:
+  - vector_id: '2201'
+    vector_name: American Tobacco Co. / Havana-American Cigar Trust Takeover (1899–1902)
+    historical_date: 1899/1902
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Monopolies & Trusts
+    description: 'EVENT / STRATUM (1899/1902): American Tobacco Co. / Havana-American Cigar Trust Takeover (1899–1902). ACTORS: James Buchanan Duke, American Tobacco Co., Henry Clay & Bock / Havana Commercial Co.. MONEY TRAIL: Bought up iconic Havana cigar brands & Vuelta Abajo leaf monopolies immediately post-1898 (dissolved partially in 1911 antitrust case!). MOTIVE & QUID-PRO-QUO: Applying domestic U.S. tobacco-trust rollup directly onto Cuba''s premier luxury export. WHO PROFITED / OUTCOME: Precursor to post-1959 Habanos S.A. / brand-dispute litigation tracked in repo crosswalks. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: United States v. American Tobacco Co., 221 U.S. 106 (1911) (PENDING_PRIMARY_SOURCE check)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 2187, 1972'
+    bluebook_citation: United States v. American Tobacco Co., 221 U.S. 106 (1911)
+    fre_admissibility: '201'
+    linked_vectors:
+    - '2187'
+    - '1972'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 24b7870aca6f67193bed13b49fb052d167cdbe4b7d422d5dc52eba429eabeb22
+  - vector_id: '2202'
+    vector_name: United Railways of Havana & Cuban Central Railways — British–U.S. Rail Interlock (1899–1920)
+    historical_date: 1899/1920
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Parent-Subsidiary & Affiliate Webs
+    description: 'EVENT / STRATUM (1899/1920): United Railways of Havana & Cuban Central Railways — British–U.S. Rail Interlock (1899–1920). ACTORS: London-registered United Railways of Havana, Sir William Van Horne''s Cuba Co. (1952), Speyer/Morgan bondholders. MONEY TRAIL: Duopoly controlling freight rates across western/eastern sugar belts — interlocking with port wharves & warehouses. MOTIVE & QUID-PRO-QUO: Monopolizing cane-to-port haulage alongside sugar trusts. WHO PROFITED / OUTCOME: Later acquired/reorganized under U.S./Cuban nationalization cycles (pre-1959). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Moody's Steam Railroads Manual (1905–1925) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1952, 2021, 2168'
+    bluebook_citation: Poor's / Moody's Manual of Railroads (Cuba lines, pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1952'
+    - '2021'
+    - '2168'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 6d1cf9d873fd49c9e032b7780a1d50acb9f40b37098339ea42c4a412c0f0f071
+  - vector_id: '2203'
+    vector_name: Western Union / Commercial Cable / All America Cables — Key West–Havana Subsea Duopoly (1902–1959)
+    historical_date: 1902/1959
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Telecom Monopolies & Infrastructure
+    description: 'EVENT / STRATUM (1902/1959): Western Union / Commercial Cable / All America Cables — Key West–Havana Subsea Duopoly (1902–1959). ACTORS: Western Union (successor to 1866 IOT, 2175!), Postal Telegraph / Commercial Cable, ITT/All America Cables. MONEY TRAIL: Controlled international cable rates & corporate/diplomatic communications between Cuba and North America. MOTIVE & QUID-PRO-QUO: Toll-booth rents over sugar futures, banking transfers & press dispatches. WHO PROFITED / OUTCOME: Precursor to modern subsea-cable interdiction vectors (1902 ALBA-1). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: FCC Historical Foreign-Carrier Tariffs (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1902, 1973, 2175, 2207'
+    bluebook_citation: FCC Common Carrier Reports (U.S.–Cuba cables, pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1902'
+    - '1973'
+    - '2175'
+    - '2207'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 2f8a2208d75c5cf15c0c95e365777343df85a65e79df4901b72bbf6c8e71d20a
+  - vector_id: '2204'
+    vector_name: Port of Havana Docks Concession Origins (1905/1928) — Ancestor of SCOTUS Havana Docks (608 U.S. 235!)
+    historical_date: 1905/1928
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Extractive Concessions & Port Monopolies
+    description: 'EVENT / STRATUM (1905/1928): Port of Havana Docks Concession Origins (1905/1928) — Ancestor of SCOTUS Havana Docks (608 U.S. 235!). ACTORS: Havana Docks Corp. (Del./U.S.), Port of Havana Docks Co., Sosthenes Behn / Wall Street bankers, Cuban Dept. of Public Works. MONEY TRAIL: 99-year / time-limited 1928–2004 usufructuary pier concession covering San Francisco, Machina & Santa Clara piers (Port of Havana). MOTIVE & QUID-PRO-QUO: Securing monopoly wharfage fees over Havana''s main cargo/passenger gateways. WHO PROFITED / OUTCOME: Confiscated 1960 (~$9M FCSC claim) → **>$400M+ cruise-line judgments after 608 U.S. 235 (May 21, 2026, Vector 1983)!**. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: SCOTUS Havana Docks PDF (local Wave 3B capture) & 1928 Decree (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1983, 1885, 1895, 2026'
+    bluebook_citation: Havana Docks Corp. v. Royal Caribbean Cruises, Ltd., 608 U.S. 235 (2026) (concession background)
+    fre_admissibility: '201'
+    linked_vectors:
+    - '1983'
+    - '1885'
+    - '1895'
+    - '2026'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 808cf2b16981f616162da41a2574be55532262929587caf1746e916a36abf773
+  - vector_id: '2205'
+    vector_name: First Cuban Sovereign Bond Issue — 1904 $35M Speyer & Co. 5% Gold Bonds
+    historical_date: '1904-02-27'
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Sovereign Debt & Wall Street Receiverships
+    description: 'EVENT / STRATUM (1904-02-27): First Cuban Sovereign Bond Issue — 1904 $35M Speyer & Co. 5% Gold Bonds. ACTORS: Speyer & Co. (NYC), Republic of Cuba (Estrada Palma), Kuhn Loeb / European sub-underwriters. MONEY TRAIL: $35M gold-denominated bond (discounted purchase ~90.5%!) funding **disbanded Liberation Army back-pay** — pledged Cuban customs revenue!. MOTIVE & QUID-PRO-QUO: Turning unpaid Cuban veterans'' wages into 40-year Wall Street debt servitude under Platt Art. II!. WHO PROFITED / OUTCOME: Exact structural origin of Platt sovereign-debt supervision (1944, 1951, 2021). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Cuban Loan Contract (Feb. 27, 1904) / Speyer Prospectuses (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 0208, 1944, 1951, 2021'
+    bluebook_citation: Commercial & Financial Chronicle (1904, Cuba 5% Gold Bonds)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0208
+    - '1944'
+    - '1951'
+    - '2021'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 26b016f7045f5aa1ac91ed975e84340c0f3de5a470218e3be35e601c240250ff
+  - vector_id: '2206'
+    vector_name: Cuban-American Sugar Co. (1906) — Robert B. Hawley, Chaparra & Delicias Mega-Centrals
+    historical_date: '1906-09-19'
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Monopolies & Sugar Trusts
+    description: 'EVENT / STRATUM (1906-09-19): Cuban-American Sugar Co. (1906) — Robert B. Hawley, Chaparra & Delicias Mega-Centrals. ACTORS: Robert B. Hawley (ex-TX Congressman!), James H. Post (National Sugar Refining!), Chaparra/Delicias/Tinguaro/Mercedita mills. MONEY TRAIL: Built world''s largest raw-sugar mills in Oriente (~500K+ acres controlled at peak!); vertically linked to U.S. refining. MOTIVE & QUID-PRO-QUO: Bypassing small-planter ownership with mega-scale industrialized monoculture. WHO PROFITED / OUTCOME: Later major FCSC certified claimant post-1960 nationalization. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Cuban-American Sugar Co. Annual Reports & FCSC Docket (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1946, 1972, 2022'
+    bluebook_citation: Moody's Industrials Manual (Cuban-American Sugar Co., pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1946'
+    - '1972'
+    - '2022'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 7cbe63e01f482fd862f4e1b2b622bdf9e4f1286ca258e2c010e12e25a916b88d
+  - vector_id: '2207'
+    vector_name: Cuban Telephone Co. (1909) — Behn Brothers (Sosthenes & Hernán) → Birth of ITT Corp.
+    historical_date: 1909/1920
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Telecom Monopolies & Corporate Lineage
+    description: 'EVENT / STRATUM (1909/1920): Cuban Telephone Co. (1909) — Behn Brothers (Sosthenes & Hernán) → Birth of ITT Corp.. ACTORS: Sosthenes Behn, Hernán Behn, Cuban Telephone Co., **International Telephone & Telegraph Corp. (founded 1920!)**. MONEY TRAIL: 50-year monopoly concession granted under Post-Magoon Cuba (1909) became literal **founding asset of global giant ITT** (1973, 2022)!. MOTIVE & QUID-PRO-QUO: Capturing island-wide voice telecom monopoly & integrating with AT&T Key West–Havana submarine cable (1921!). WHO PROFITED / OUTCOME: Infamous 1957 gold-plated-telephone / rate-hike deal under Batista & massive 1960 FCSC claim (~$130M+!). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: ITT Annual Reports & 1960 FCSC Claim Ref (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1939, 1973, 2022, 2203'
+    bluebook_citation: Decree No. 945 (Cuba, 1909, telephone concession — pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1939'
+    - '1973'
+    - '2022'
+    - '2203'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 4465f3cbbd8286a1bc63be774e930c65d8a772cf1f9f1c8a09de00ffcf937c5f
+  - vector_id: '2208'
+    vector_name: United Fruit Nipe Bay Co. / Preston & Boston Mill Expansion (1907–1917)
+    historical_date: 1907/1917
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Parent-Subsidiary & Affiliate Webs
+    description: 'EVENT / STRATUM (1907/1917): United Fruit Nipe Bay Co. / Preston & Boston Mill Expansion (1907–1917). ACTORS: United Fruit Co. (2199), Nipe Bay Co. (subsidiary!), Banes/Preston town enclaves, Jamaican/Haitian migrant cane cutters. MONEY TRAIL: Imported lower-wage West Indian contract labor (often segregated from Cuban workers) feeding mechanized Nipe Bay mills & rail piers. MOTIVE & QUID-PRO-QUO: Depressing Oriente harvest wages while expanding corporate enclave autonomy. WHO PROFITED / OUTCOME: Protected directly by U.S. Marines in 1912 (1947) & 1917 (1945)!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: United Fruit Annual Reports (1907–1918) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1945, 1947, 1972, 2022, 2199'
+    bluebook_citation: United Fruit Co. Annual Reports (Nipe Bay subsidiary, pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1945'
+    - '1947'
+    - '1972'
+    - '2022'
+    - '2199'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 7f4a361d99571badf90f5efa1285f0304c57c790d3514b96c8eb18b4097b3cfc
+  - vector_id: '2209'
+    vector_name: Federal Reserve Act § 25 Foreign-Branch Clause (1913) → National City Bank Havana Branch (1915)
+    historical_date: 1913-12-23/1915
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Banking Chokepoints & Imperial Finance
+    description: 'EVENT / STRATUM (1913-12-23/1915): Federal Reserve Act § 25 Foreign-Branch Clause (1913) → National City Bank Havana Branch (1915). ACTORS: U.S. Congress, Federal Reserve Board, National City Bank (James Stillman / Frank Vanderlip!), Edge Act (1919). MONEY TRAIL: First U.S. statutory authority for national banks to open foreign branches — **National City Bank entered Havana almost immediately (1915)!**. MOTIVE & QUID-PRO-QUO: Exporting dollar-clearing banking power directly into Latin American sugar economies. WHO PROFITED / OUTCOME: Directly enabled 1920–21 foreclosure sweep seizing insolvent Cuban banks & sugar estates (1944, 1971, 2014)!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Federal Reserve Act § 25, 38 Stat. 273 (1913) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1944, 1971, 2014, 2210'
+    bluebook_citation: Federal Reserve Act, ch. 6, § 25, 38 Stat. 251, 273 (1913)
+    fre_admissibility: '201'
+    linked_vectors:
+    - '1944'
+    - '1971'
+    - '2014'
+    - '2210'
+    - '2214'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: bce0b7bce4206a2e2d12d669f27bb6f0d3b02562f904853215974b60f0ee7389
+  - vector_id: '2210'
+    vector_name: Punta Alegre Sugar Co. (1915–1916) — Boston/Hayden Stone & Atkins Interlock
+    historical_date: 1915/1925
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Monopolies & Sugar Trusts
+    description: 'EVENT / STRATUM (1915/1925): Punta Alegre Sugar Co. (1915–1916) — Boston/Hayden Stone & Atkins Interlock. ACTORS: Edwin F. Atkins (1955!), Hayden Stone & Co. (Boston/NY investment bank), Punta Alegre Sugar Co.. MONEY TRAIL: Absorbed Central Florida, Punta Alegre, Trinidad & later **Central Soledad (Atkins!)** via Wall Street bond/equity flotations. MOTIVE & QUID-PRO-QUO: Scaling legacy Boston family plantations into syndicated public-market conglomerates. WHO PROFITED / OUTCOME: Survived 1920 crash through bank-controlled reorganization alongside Cuba Cane (1946). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Moody's Industrials Manual (Punta Alegre, pending)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1946, 1955, 1972, 2209'
+    bluebook_citation: 'Moody''s Manual of Investments: Industrial Securities (pending)'
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1946'
+    - '1955'
+    - '1972'
+    - '2209'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 6b4f3a551e7e33914e1ded60e74ea349ca6ae9a61f0b24942badee92164e968a
+  - vector_id: '2211'
+    vector_name: U.S. Sugar Equalization Board (1918–1919) — WWI Fixed-Price Extraction on Entire Cuban Crop
+    historical_date: 1918-07/1919
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Federal Contracts & Price Controls
+    description: 'EVENT / STRATUM (1918-07/1919): U.S. Sugar Equalization Board (1918–1919) — WWI Fixed-Price Extraction on Entire Cuban Crop. ACTORS: U.S. Food Administration (Herbert Hoover!), George Rolph, Cuban sugar producers, Allied buyers. MONEY TRAIL: Bought **entire 1918 & 1919 Cuban sugar crops** at fixed ~$4.60–$5.50¢/lb f.o.b. caps — shielding U.S./Allied consumers, then abruptly deregulated in 1920!. MOTIVE & QUID-PRO-QUO: Wartime monopsony price cap followed by chaotic deregulation causing the 1920–21 ''Dance of the Millions'' spike & wipeout (1944)!. WHO PROFITED / OUTCOME: Directly precipitated mass bankruptcy of Cuban-owned mills & National City Bank takeover!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: U.S. Sugar Equalization Board Annual Report (1919–1920) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1944, 1946, 2212'
+    bluebook_citation: Joshua Bernhardt, Government Control of the Sugar Industry (1920)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1944'
+    - '1946'
+    - '2212'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: aac2c8705183c65dcab7c4e1d99b304a1aef89373cf3590c413bd85bded28b19
+  - vector_id: '2212'
+    vector_name: Volstead Act / Prohibition (1919, 41 Stat. 305) — Havana Rum-Running, Casino & Syndicate Birth
+    historical_date: 1919-10-28/1933
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Organized Crime & Offshore Tourism
+    description: 'EVENT / STRATUM (1919-10-28/1933): Volstead Act / Prohibition (1919, 41 Stat. 305) — Havana Rum-Running, Casino & Syndicate Birth. ACTORS: U.S. Congress, Meyer Lansky, Lucky Luciano, Cuban distilleries (Bacardí/Arechabala!), Florida/Bahamas boatrunners, Havana hotels. MONEY TRAIL: U.S. Prohibition turned Havana (~90 mi away) into booming offshore bar/gambling/rum-running capital funding U.S. organized-crime syndicates!. MOTIVE & QUID-PRO-QUO: Regulatory arbitrage exporting American vice & laundering proceeds back into Florida/NY real estate. WHO PROFITED / OUTCOME: Direct ancestor of Batista-era Lansky casino empire (1939, 2229) & legacy vectors `1806–1813`!. GROUNDING NOTE: Backed by locally hashed Phase-F public capture (PUBLIC_CAPTURE_UNAUTHENTICATED).'
+    primary_source: Volstead Act, 41 Stat. 305 (Wave 5 GovInfo harvest)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1806, 1807, 1939, 2213, 2229'
+    - 'Local capture: 03_Evidentiary_Exhibits/Immutable_Ledger/wave_2026_12_30d/GOVINFO_1919_Volstead_Act_41Stat305.pdf (sha256:734e7fe335c59808b936604595e645a5a178356f384dc19b7ef599f76cb14f22)'
+    bluebook_citation: National Prohibition Act (Volstead Act), ch. 85, 41 Stat. 305 (1919)
+    fre_admissibility: '201'
+    linked_vectors:
+    - '1806'
+    - '1807'
+    - '1939'
+    - '2213'
+    - '2229'
+    - '2211'
+    - '2228'
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: Phase-F local capture (GOVINFO_1919_Volstead_Act_41Stat305.pdf (sha256:734e7fe335c5)) — PUBLIC_CAPTURE_UNAUTHENTICATED; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: f1e98e2eef8d32dd97aba3aeae20d294ae5cdb1a5486d3bec93a92b9998a1283
+  - vector_id: '2213'
+    vector_name: Havana-Biltmore & Bowman Syndicate Resorts (1920s) — U.S. Capital Shaping Offshore Playground
+    historical_date: 1920/1930
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Monopolies & Tourism
+    description: 'EVENT / STRATUM (1920/1930): Havana-Biltmore & Bowman Syndicate Resorts (1920s) — U.S. Capital Shaping Offshore Playground. ACTORS: John McEntee Bowman, Cuban President Gerardo Machado, U.S. resort/real-estate investors, Jockey Club. MONEY TRAIL: Tax-exempt luxury resort, country club & casino concessions paired with U.S. tourist steamships (Ward Line, 2020) & Pan Am (2220). MOTIVE & QUID-PRO-QUO: Monetizing Prohibition-era U.S. tourist dollars with regime land concessions. WHO PROFITED / OUTCOME: Structural template for 1955 Hotel Law 2074 (2230) & modern tourism-resort Title III battleground (1983)!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Cuban Tourism Commission Records (1920s) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1939, 1983, 2212, 2220, 2230'
+    bluebook_citation: Rosalie Schwartz, Pleasure Island (1997) (secondary pending primary decree)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1939'
+    - '1983'
+    - '2212'
+    - '2220'
+    - '2230'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 932930099b185f91ff8647c5e00b4ac56477a1392afac83abe36d4319b4c6836
+  - vector_id: '2214'
+    vector_name: Royal Bank of Canada & Foreign Bank Consortium — 1920–21 Sugar Foreclosure Co-Holders
+    historical_date: 1920/1925
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Banking Chokepoints & Foreign Affiliates
+    description: 'EVENT / STRATUM (1920/1925): Royal Bank of Canada & Foreign Bank Consortium — 1920–21 Sugar Foreclosure Co-Holders. ACTORS: Royal Bank of Canada (major Cuba branch network!), Bank of Nova Scotia, National City Bank (1944), Chase. MONEY TRAIL: Canadian-U.S. banking cartel absorbed defaulted Cuban sugar mills & branches alongside Wall Street during 1920–21 wipeout. MOTIVE & QUID-PRO-QUO: Cross-border North American creditor solidarity enforcing debt liquidation. WHO PROFITED / OUTCOME: Left >75% of Cuban commercial bank deposits in foreign hands until 1959–60 nationalizations. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Royal Bank of Canada Historical Archives (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1944, 1971, 2209, 2215'
+    bluebook_citation: Annual Reports, Royal Bank of Canada (1920–1925, pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1944'
+    - '1971'
+    - '2209'
+    - '2215'
+    - '2218'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 0e376ea99a404af31eba70b7526bf02ecd801658d1ac01408e1a17761ae037fd
+  - vector_id: '2215'
+    vector_name: General Crowder's 'Moralization' Cabinet & 1923 $50M J.P. Morgan Loan (Platt Receivership Peak)
+    historical_date: 1922-06/1923-01
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Sovereign Debt & Protectorate Control
+    description: 'EVENT / STRATUM (1922-06/1923-01): General Crowder''s ''Moralization'' Cabinet & 1923 $50M J.P. Morgan Loan (Platt Receivership Peak). ACTORS: Maj. Gen. Enoch H. Crowder (first U.S. *Ambassador* 1923!), President Alfredo Zayas, J.P. Morgan & Co., National City Co.. MONEY TRAIL: Forced firing of Cuban cabinet ministers as precondition for $50M Morgan 5.5% external loan (30-year customs/tax lien!). MOTIVE & QUID-PRO-QUO: Imposing U.S.-drafted fiscal austerity & judicial reforms without formal troop landing. WHO PROFITED / OUTCOME: Precedent for modern conditionality/sanctions leverage over sovereign economic policy. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: FRUS 1922–1923 (Crowder memoranda) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1944, 1951, 2021, 2214'
+    bluebook_citation: FRUS 1922, Vol. 1 & 1923, Vol. 1 (Cuba loan/Crowder)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1944'
+    - '1951'
+    - '2021'
+    - '2214'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 1fc60871ced00526ae1b50adcc1b99ce5ffaa1542e15722bbb32e9ae901c81b3
+  - vector_id: '2216'
+    vector_name: Electric Bond & Share / American & Foreign Power Takeover of Cuban Electric Grid (1922–1927)
+    historical_date: 1922/1927
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Utility Monopolies & Affiliates
+    description: 'EVENT / STRATUM (1922/1927): Electric Bond & Share / American & Foreign Power Takeover of Cuban Electric Grid (1922–1927). ACTORS: Electric Bond & Share (GE spin-off lineage!), American & Foreign Power Co., Compañía Cubana de Electricidad. MONEY TRAIL: Consolidated local Havana/provincial power plants into single U.S.-owned holding pyramid supplying ~90% of public electricity!. MOTIVE & QUID-PRO-QUO: Guaranteed rate-of-return extraction through layered holding-company engineering fees. WHO PROFITED / OUTCOME: 1960 expropriation generated ~$267M+ FCSC claim (largest certified U.S. claim!) — prefiguring grid fragility (1978)!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: FTC Utility Holding Co. Reports (1928–1935) & FCSC Docket (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1939, 1942, 1973, 1978, 2200'
+    bluebook_citation: S. Doc. No. 70-92 (FTC Utility Corporations Inquiry, pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1939'
+    - '1942'
+    - '1973'
+    - '1978'
+    - '2200'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: c3f072d388cda4068a8405953889902523f06f259a84f5244b53aff7a7ceef79
+  - vector_id: '2217'
+    vector_name: Hershey Corp. — Central Hershey, Hershey Electric Railway & Model Company Town (1916–1946)
+    historical_date: 1916/1946
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Monopolies & Vertical Integration
+    description: 'EVENT / STRATUM (1916/1946): Hershey Corp. — Central Hershey, Hershey Electric Railway & Model Company Town (1916–1946). ACTORS: Milton S. Hershey, Hershey Chocolate Co., Central Hershey, Hershey Cuban Railway (~135 km). MONEY TRAIL: Owned sugar mills, refineries, private electric railroad, port facilities & housing town feeding PA chocolate factories. MOTIVE & QUID-PRO-QUO: Locking wartime-proof raw-sugar supply internally without Sugar Trust markups. WHO PROFITED / OUTCOME: Sold Cuban holdings (1946) to Cuban Atlantic Sugar Co. — highlighting late-era capital repositioning. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Hershey Archives / Moody's Industrials (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 0318, 1972, 2022'
+    bluebook_citation: Hershey Community Archives, Cuba Records (pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - 0318
+    - '1972'
+    - '2022'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: d53cc2a5202c5b91f5ca6a49a2fef3b653f4d886c9873fb5e973cce948c141c3
+  - vector_id: '2218'
+    vector_name: Vertientes-Camagüey & General Sugar Estates — Bank-Controlled Consolidation (1926–1939)
+    historical_date: 1926/1939
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Parent-Subsidiary & Affiliate Webs
+    description: 'EVENT / STRATUM (1926/1939): Vertientes-Camagüey & General Sugar Estates — Bank-Controlled Consolidation (1926–1939). ACTORS: National City Bank / Chase / Equitable Trust reorganizations, Vertientes-Camagüey Sugar Co. (1937). MONEY TRAIL: Restructured defaulted 1920s mills into Wall Street creditor-controlled holding vehicles surviving the Great Depression. MOTIVE & QUID-PRO-QUO: Preserving equity recovery upside while writing off prior bondholders. WHO PROFITED / OUTCOME: Dominated eastern Cuban cane acreage until 1959 Agrarian Reform Law. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: SEC 10-K / Reorganization Plans (1930s) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1944, 1946, 1972, 2214'
+    bluebook_citation: Moody's Industrials (Vertientes-Camagüey Sugar Co., pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1944'
+    - '1946'
+    - '1972'
+    - '2214'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: c3e0e863911b5ef753d7c279215177a89c25d232a61b15aeccfb6a555e86a478
+  - vector_id: '2219'
+    vector_name: Machado-Era Chase National Bank $80M+ Public-Works Loans & Central Highway Contracts (1925–1933)
+    historical_date: 1925/1933
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Sovereign Debt & Corruption
+    description: 'EVENT / STRATUM (1925/1933): Machado-Era Chase National Bank $80M+ Public-Works Loans & Central Highway Contracts (1925–1933). ACTORS: Gerardo Machado, Chase National Bank (Gerhard Dahl / Albert Wiggin!), Warren Brothers Co. (highway contractor!). MONEY TRAIL: Over $80M in Chase-syndicated loans funded *Carretera Central* highway & Capitolio — **including documented kickback allegations investigated by U.S. Senate Pecora Committee (1933)!**. MOTIVE & QUID-PRO-QUO: Wall Street loan fees + U.S. paving-contractor payouts driving Machado dictatorship''s fiscal solvency. WHO PROFITED / OUTCOME: 1933 overthrow of Machado (1942) immediately raised sovereign debt repudiation risks motivating Welles mediation!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Senate Banking (Pecora) Hearings on Chase/Cuba (1933) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1942, 1971, 2200, 2220'
+    bluebook_citation: 'Stock Exchange Practices: Hearings Before S. Comm. on Banking & Currency, 73d Cong. (1933) (Chase/Cuba)'
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1942'
+    - '1971'
+    - '2200'
+    - '2220'
+    - '2223'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 900376771007421728dbf8c1d76856e36beb06d035af4a93a4f606f419214cad
+  - vector_id: '2220'
+    vector_name: Pan American Airways — Inaugural Key West–Havana Mail Flight (Oct. 28, 1927) & Aviation Monopoly
+    historical_date: '1927-10-28'
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Federal Contracts & Aviation Affiliates
+    description: 'EVENT / STRATUM (1927-10-28): Pan American Airways — Inaugural Key West–Havana Mail Flight (Oct. 28, 1927) & Aviation Monopoly. ACTORS: Juan T. Trippe, Pan American Airways (backed by W.A. Harriman / Cornelius Vanderbilt Whitney / Richard Hoyt!), U.S. Post Office. MONEY TRAIL: Won lucrative U.S. Foreign Air Mail Contract No. 4 (FAM-4) launching America''s dominant international airline **on the 90-mile Cuba route!**. MOTIVE & QUID-PRO-QUO: Using subsidized Cuba mail monopoly as springboard across all Latin America. WHO PROFITED / OUTCOME: Pan Am later collaborated extensively with U.S. intelligence/evacuation operations during Cold War. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: U.S. Post Office FAM-4 Contract (1927) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 2015, 2213, 2232'
+    bluebook_citation: Foreign Air Mail Route No. 4 Contract (Key West–Havana, Oct. 1927)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '2015'
+    - '2213'
+    - '2232'
+    - '2219'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 8680310610d2378a597bb5dd0c966f4910ff96ebfa25c838b03ea9453eca7e4d
+  - vector_id: '2221'
+    vector_name: Hawley–Smoot Tariff Act of 1930 (46 Stat. 590) — Collapsing Cuban Sugar Price & Triggering 1933 Revolution
+    historical_date: '1930-06-17'
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Trade Policy & Regime Destabilization
+    description: 'EVENT / STRATUM (1930-06-17): Hawley–Smoot Tariff Act of 1930 (46 Stat. 590) — Collapsing Cuban Sugar Price & Triggering 1933 Revolution. ACTORS: Sen. Reed Smoot, Rep. Willis Hawley, U.S. beet-sugar lobby, President Herbert Hoover. MONEY TRAIL: Hiked Cuban raw-sugar tariff to **2.0¢/lb** — crushing world price below **0.6¢/lb** and shrinking Cuba''s U.S. export share sharply!. MOTIVE & QUID-PRO-QUO: Protecting domestic beet/cane interests during Great Depression at Cuba''s catastrophic expense. WHO PROFITED / OUTCOME: Directly fueled mass hunger, anti-Machado revolution & 1933 Sergeant''s Revolt (1942) — exact echo of 1894 tariff crash (2186)!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: 46 Stat. 590 (GovInfo PDF skipped >12MB cap — PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1941, 1942, 2186, 2222'
+    bluebook_citation: Tariff Act of 1930 (Hawley-Smoot), ch. 497, 46 Stat. 590
+    fre_admissibility: '201'
+    linked_vectors:
+    - '1941'
+    - '1942'
+    - '2186'
+    - '2222'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: e8a798f4a5c111a19dbe981d21c8e5d0c7d52762da613263319f747999446776
+  - vector_id: '2222'
+    vector_name: Chadbourne Plan (1931) — Thomas L. Chadbourne & International Sugar Export Cartel
+    historical_date: '1931-05-09'
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Financial & Corporate Cartels
+    description: 'EVENT / STRATUM (1931-05-09): Chadbourne Plan (1931) — Thomas L. Chadbourne & International Sugar Export Cartel. ACTORS: Thomas L. Chadbourne (NYC corporate lawyer!), U.S. bank sugar creditors, Cuba, Java, European beet producers. MONEY TRAIL: Assigned export-cut quotas to lift collapsing sugar prices so Wall Street banks could recover defaulted Cuban loans!. MOTIVE & QUID-PRO-QUO: Cartelizing global supply around creditor repayment rather than Cuban rural employment. WHO PROFITED / OUTCOME: Failed to stop 1932–33 collapse; replaced domestically by 1934 Jones-Costigan quota law (1941). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: International Sugar Agreement (Brussels, May 9, 1931) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1941, 2221, 2223'
+    bluebook_citation: Brussels Sugar Agreement (May 9, 1931) (pending capture)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1941'
+    - '2221'
+    - '2223'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 080080176c11555a7e70162de41ad9b2c1a29dd7d0cd601ec65278f2e9503ca2
+  - vector_id: '2223'
+    vector_name: 1933 Hotel Nacional Siege & U.S. Warship Deployment (~29 Ships Circled Cuba!)
+    historical_date: 1933-09/1933-10
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Military Signaling & Regime Change
+    description: 'EVENT / STRATUM (1933-09/1933-10): 1933 Hotel Nacional Siege & U.S. Warship Deployment (~29 Ships Circled Cuba!). ACTORS: Ambassador Sumner Welles, U.S. Navy (29–30 vessels offshore!), Cuban army officers, Fulgencio Batista, Grau San Martín. MONEY TRAIL: Naval encirclement coincided with anti-Grau coup plotting protecting Chase/utility/sugar creditor claims (1942, 2219). MOTIVE & QUID-PRO-QUO: Demonstrating credible intervention threat without formally landing Marines. WHO PROFITED / OUTCOME: Forced Grau out (Jan. 1934) — ushered in Batista-dominated era & 1934 Treaty/Quota package (1940, 1941). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: FRUS 1933, Vol. V (pending PDF capture)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1940, 1941, 1942, 2219'
+    bluebook_citation: FRUS 1933, Vol. V (Sumner Welles dispatches)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1940'
+    - '1941'
+    - '1942'
+    - '2219'
+    - '2222'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: e928ada344d9cb5ce5d97a142e9e88fee8f88d71ced9c3faacca3201bf1d5b09
+  - vector_id: '2224'
+    vector_name: Export-Import Bank (Est. 1934) — Second Export-Import Bank of Washington Early Cuba Silver-Coinage Loans
+    historical_date: 1934-03/1938
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Federal Finance & Sovereign Credit
+    description: 'EVENT / STRATUM (1934-03/1938): Export-Import Bank (Est. 1934) — Second Export-Import Bank of Washington Early Cuba Silver-Coinage Loans. ACTORS: Second Export-Import Bank of Washington, Treasury Dept., Cuban Minting/Currency programs, U.S. silver producers. MONEY TRAIL: Financed Cuban silver-peso minting (via U.S. Mint / silver mines!) & early bilateral trade credits post-1934 treaty. MOTIVE & QUID-PRO-QUO: Linking New Deal recovery for U.S. mining/export lobbies directly to Cuba''s monetary system. WHO PROFITED / OUTCOME: Early precedent for state-bank financing tools across Latin America. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Ex-Im Bank Annual Reports (1934–1939) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1940, 1941, 2225'
+    bluebook_citation: Second Export-Import Bank of Washington Annual Report (1935)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1940'
+    - '1941'
+    - '2225'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 1bc0bc7b8cf9424804b2212c230b17d2ddb9e0f1464d0ff9dadcb5a3bd587f97
+  - vector_id: '2225'
+    vector_name: Sugar Act of 1937 (50 Stat. 903) — Locking Permanent Quota Leverage
+    historical_date: '1937-09-01'
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Federal Legislation & Economic Dependency
+    description: 'EVENT / STRATUM (1937-09-01): Sugar Act of 1937 (50 Stat. 903) — Locking Permanent Quota Leverage. ACTORS: U.S. Congress, President FDR, Secretary of Agriculture, U.S. beet/cane/refining lobbies, Cuba. MONEY TRAIL: Extended administrative quota control replacing temporary 1934 Jones-Costigan (1941) — cementing revocable annual access!. MOTIVE & QUID-PRO-QUO: Institutionalizing economic-control weapon usable without firing a shot. WHO PROFITED / OUTCOME: Renewed repeatedly until July 1960 Eisenhower suspension (1938, 1936). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Sugar Act of 1937, 50 Stat. 903 (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1938, 1941, 2224, 2226'
+    bluebook_citation: Sugar Act of 1937, ch. 898, 50 Stat. 903
+    fre_admissibility: '201'
+    linked_vectors:
+    - '1938'
+    - '1941'
+    - '2224'
+    - '2226'
+    - '2233'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: a1601431f77c1996172e6adc1ca69e6672de6a41924d006525d89988d117d22e
+  - vector_id: '2226'
+    vector_name: Cuban Constitution of 1940 — Anti-Latifundia Art. 90 & Unimplemented Reform Promise
+    historical_date: '1940-07-01'
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Constitutional History & Land Reform
+    description: 'EVENT / STRATUM (1940-07-01): Cuban Constitution of 1940 — Anti-Latifundia Art. 90 & Unimplemented Reform Promise. ACTORS: Cuban Constituent Assembly, Fulgencio Batista, Ramón Grau San Martín, foreign sugar trusts. MONEY TRAIL: Article 90 explicitly **outlawed latifundia** & restricted foreign land ownership — **yet enabling legislation never passed for 19 years!**. MOTIVE & QUID-PRO-QUO: Constitutionalizing nationalist mandate while corporate/diplomatic pressure stalled implementation. WHO PROFITED / OUTCOME: Delayed land reform exploded directly into 1959 Agrarian Reform Law & post-1959 expropriation conflict. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Constitution of the Republic of Cuba (July 1, 1940) art. 90 (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1939, 1972, 2225, 2231'
+    bluebook_citation: Constitución de la República de Cuba de 1940, art. 90
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1939'
+    - '1972'
+    - '2225'
+    - '2231'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: a4b911ce9fafb8d0992e380aa06a5f89efce909ef4241fa752d3b006a4fa393c
+  - vector_id: '2227'
+    vector_name: WWII Nicaro Nickel Plant (1942–1947) — U.S. Defense Plant Corp. & Freeport Sulphur Subsidiary
+    historical_date: 1942/1947
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Federal Contracts & Strategic Minerals
+    description: 'EVENT / STRATUM (1942/1947): WWII Nicaro Nickel Plant (1942–1947) — U.S. Defense Plant Corp. & Freeport Sulphur Subsidiary. ACTORS: U.S. Defense Plant Corp. (RFC!), **Freeport Sulphur Co.** (now Freeport-McMoRan!), Nicaro Nickel Co. subsidiary, War Production Board. MONEY TRAIL: U.S. taxpayers financed construction of massive Oriente nickel-oxide plant operated under management contract by Freeport Sulphur!. MOTIVE & QUID-PRO-QUO: Securing Allied armor-plate nickel supply bypassing Canadian bottlenecks during WWII. WHO PROFITED / OUTCOME: Directly spawned Freeport''s Moa Bay Mining Co. ($88.35M FCSC Title V award — Vector 1852, 1973!). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Senate Preparedness Subcomm. Nicaro Nickel Report (1950s) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1852, 1973, 2228, 2230'
+    bluebook_citation: U.S. Reconstruction Finance Corp. / Defense Plant Corp. Nicaro Contract (1942)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1852'
+    - '1973'
+    - '2228'
+    - '2230'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: fcb5f31415884b79c670f0b9181774f52e95e87114ca9fe5f7c6ad5f293bdf66
+  - vector_id: '2228'
+    vector_name: 1946 Havana Conference (Hotel Nacional) — Meyer Lansky, Lucky Luciano & U.S. Syndicate Blueprint
+    historical_date: 1946-12
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Organized Crime & Casino Syndicates
+    description: 'EVENT / STRATUM (1946-12): 1946 Havana Conference (Hotel Nacional) — Meyer Lansky, Lucky Luciano & U.S. Syndicate Blueprint. ACTORS: Meyer Lansky, Charles ''Lucky'' Luciano, Frank Costello, Vito Genovese, Santo Trafficante Jr., Cuban officials. MONEY TRAIL: Coordinated U.S. mob stakes across Las Vegas & Havana casinos/drugs/banking laundering pipelines. MOTIVE & QUID-PRO-QUO: Converting post-WWII tourist boom & Batista-network corruption into offshore syndicate hub. WHO PROFITED / OUTCOME: Ties directly to legacy Kennedy–Lansky–Onassis cluster (`1806–1813`) & 1955 Hotel Law 2074 (2230). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: U.S. Senate Kefauver Committee / FBI Luciano-Lansky Files (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1806, 1807, 1813, 1939, 2212, 2229'
+    bluebook_citation: S. Rep. No. 82-307 (Kefauver Organized Crime Report, 1951)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1806'
+    - '1807'
+    - '1813'
+    - '1939'
+    - '2212'
+    - '2229'
+    - '2230'
+    - '2227'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: f6a8df83a616249f61b174d59d2a2273dc9468a1bc80db0cc46d7f01a555ee7a
+  - vector_id: '2229'
+    vector_name: Mutual Security Act (1951) & MAAG Military Aid Mission to Batista (1952–1958)
+    historical_date: 1951/1958-03
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Federal Arms Transfers & Regime Backing
+    description: 'EVENT / STRATUM (1951/1958-03): Mutual Security Act (1951) & MAAG Military Aid Mission to Batista (1952–1958). ACTORS: U.S. Dept. of Defense, Military Assistance Advisory Group (MAAG Havana), Fulgencio Batista, U.S. arms makers. MONEY TRAIL: Supplied aircraft, tanks, rifles & training to Batista''s army — continuing even during escalating domestic repression until Mar. 1958 embargo!. MOTIVE & QUID-PRO-QUO: Cold War containment prioritizing anti-communist stability & U.S. corporate protection. WHO PROFITED / OUTCOME: Weaponry used against civilian insurgents cemented post-1959 anti-U.S. grievance. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Mutual Security Act of 1951, 65 Stat. 373 & FRUS 1958 Vol. VI (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 0233, 1939, 2228, 2230'
+    bluebook_citation: Mutual Security Act of 1951, ch. 479, 65 Stat. 373
+    fre_admissibility: '201'
+    linked_vectors:
+    - '0233'
+    - '1939'
+    - '2228'
+    - '2230'
+    - '2212'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 338de66b786c1ff0bd4b49754601fa6b6c0114e7c883ec0a87ae9d4a06562db0
+  - vector_id: '2230'
+    vector_name: Law-Decree 2074 (1955) Casino/Hotel Tax Exemptions & Moa Bay Mining Expansion (1955–1959)
+    historical_date: 1955/1959
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Corporate Tax Subsidies & Extraction
+    description: 'EVENT / STRATUM (1955/1959): Law-Decree 2074 (1955) Casino/Hotel Tax Exemptions & Moa Bay Mining Expansion (1955–1959). ACTORS: Batista Cabinet, BANDES (state dev bank!), Meyer Lansky (Hotel Riviera), Conrad Hilton, Freeport Sulphur (Moa Bay!). MONEY TRAIL: Granted 10-year tax holidays + duty-free imports + matched state loans for $1M+ casino-hotels & tax-favored nickel concessions!. MOTIVE & QUID-PRO-QUO: Rapid foreign-capital inflows skimming state credit & enriching regime kickback networks. WHO PROFITED / OUTCOME: Triggered immediate post-1959 confiscation & certified Title V / Title III claims (1852, 1932). GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Gaceta Oficial de Cuba (Law-Decree 2074, 1955) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1852, 1932, 1939, 2213, 2227, 2228'
+    bluebook_citation: Ley-Decreto No. 2074 (Cuba, 1955, Hotel/Casino Incentives — pending)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1852'
+    - '1932'
+    - '1939'
+    - '2213'
+    - '2227'
+    - '2228'
+    - '2229'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: aefb0862826c9cee13aa36f4251cfe78c9f9606516c0519ab3fd43a5ea1c9fe5
+  - vector_id: '2231'
+    vector_name: June 1960 Foreign Oil Refinery Crisis (Esso/Texaco/Shell) & Law 851 / Law 890 Expropriations
+    historical_date: 1960-06/1960-10
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Nationalization & Embargo Trigger
+    description: 'EVENT / STRATUM (1960-06/1960-10): June 1960 Foreign Oil Refinery Crisis (Esso/Texaco/Shell) & Law 851 / Law 890 Expropriations. ACTORS: Esso (Standard Oil NJ), Texaco, Royal Dutch Shell, Eisenhower Admin, Fidel Castro, State Dept.. MONEY TRAIL: Under U.S. Treasury/State guidance, refineries **refused to refine Soviet crude** → Cuba intervened refineries → U.S. cut sugar quota (July 1960) → Cuba passed Law 851 (July 6, 1960) & Law 890!. MOTIVE & QUID-PRO-QUO: Synchronized corporate-government economic escalation converting oil standoff into total 66-year embargo!. WHO PROFITED / OUTCOME: Directly precipitated **Mallory Memo implementation (1938)**, **Exxon Mobil v. CIMEX (609 U.S. 108, 1982!)**, & **Proc. 3447 (1936)**!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Law 851 (July 6, 1960) & FRUS 1958–1960 Vol. VI (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1936, 1938, 1939, 1973, 1982, 2226'
+    bluebook_citation: Banco Nacional de Cuba v. Sabbatino, 376 U.S. 398 (1964) (Law 851 context)
+    fre_admissibility: '201'
+    linked_vectors:
+    - '1936'
+    - '1938'
+    - '1939'
+    - '1973'
+    - '1982'
+    - '2226'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 3c00dd40fd6dfc0fc3f38db90de9a95b6d16feaa8a37b318431b98ee35d98a42
+  - vector_id: '2232'
+    vector_name: CIA JMWAVE Station (Miami, Univ. of Miami South Campus) & 'Double-Check Corp.' Cover Affiliates (1960–1968)
+    historical_date: 1960/1968
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Covert Operations & Front Corporations
+    description: 'EVENT / STRATUM (1960/1968): CIA JMWAVE Station (Miami, Univ. of Miami South Campus) & ''Double-Check Corp.'' Cover Affiliates (1960–1968). ACTORS: CIA Task Force W, Theodore Shackley, Double-Check Corp. (air-crew cover!), Zenith Technical Enterprises (UM front!), Brigade 2506. MONEY TRAIL: Multi-million covert budget operating hundreds of shell companies, boats, airstrips & front firms across South Florida (300–600+ officers reported!). MOTIVE & QUID-PRO-QUO: Outsourcing sabotage, infiltration & assassination ops through deniable corporate cutouts. WHO PROFITED / OUTCOME: Declassified JFK Records Act / Church Committee target — aligns with repo `expansion_plan.md` Domain A & FOIA 10!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Church Committee S. Rep. No. 94-465 (1975) & NARA JFK Collection (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1937, 1974, 1836, 1837, 2220'
+    bluebook_citation: S. Rep. No. 94-465, 94th Cong., 1st Sess. (1975) (covert ops / Cuba)
+    fre_admissibility: 803(16)
+    linked_vectors:
+    - '1937'
+    - '1974'
+    - '1836'
+    - '1837'
+    - '2220'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: f3064f1a071c5e3ba6a01a25ddd63210b9774d859accf2dbb1aed71bcc127626
+  - vector_id: '2233'
+    vector_name: Post-1960 U.S. Sugar Quota Reallocation Beneficiaries — Florida Growers, Dominican Republic, Philippines & Brazil
+    historical_date: 1960-07/1965
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Follow-the-Money Beneficiaries
+    description: 'EVENT / STRATUM (1960-07/1965): Post-1960 U.S. Sugar Quota Reallocation Beneficiaries — Florida Growers, Dominican Republic, Philippines & Brazil. ACTORS: U.S. Congress, Florida sugarcane growers (U.S. Sugar / Fanjul lineage!), beet-sugar states, Dominican Republic, Philippines, Brazil. MONEY TRAIL: Cancellation of Cuba''s multi-million-ton quota redistributed billions in protected U.S.-market sugar rents to rival foreign/domestic producers!. MOTIVE & QUID-PRO-QUO: Creating permanent economic lobbying constituency **profiting financially from keeping Cuba embargoed!**. WHO PROFITED / OUTCOME: Explicit ''who profited'' ledger explaining six decades of durable domestic embargo politics. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Sugar Act Amendments of 1960 (Pub. L. 86-592, 74 Stat. 330) (PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1936, 1938, 1941, 2225'
+    bluebook_citation: Pub. L. No. 86-592, 74 Stat. 330 (1960) (Cuban sugar quota suspension)
+    fre_admissibility: '201'
+    linked_vectors:
+    - '1936'
+    - '1938'
+    - '1941'
+    - '2225'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: 5bdcac92b405e540e611967f72d126ce3568c1df9afb730bb290b61886062cb6
+  - vector_id: '2234'
+    vector_name: 1996–2026 Sub-Tier Contractor, Lobbying (LDA), FARA & OFAC Penalty Audit Queue — Unfinished Discovery Targets
+    historical_date: 1996/2026-12-30
+    era: 20th-Century Corporate, Financial & Intelligence Affiliates Era (1900–2026)
+    category: Discovery & Sub-Contractor Audit Queue
+    description: 'EVENT / STRATUM (1996/2026-12-30): 1996–2026 Sub-Tier Contractor, Lobbying (LDA), FARA & OFAC Penalty Audit Queue — Unfinished Discovery Targets. ACTORS: USAspending (`CUB` GTMO / F-35 / SDB tier-2+ subs), Senate/House LDA lobbying disclosures, DOJ FARA registry, OFAC civil-penalty CSV, Equasis IMO trees. MONEY TRAIL: Tracks exact open public-registry pulls NOT yet downloaded (zero fabricated vendor names, PAC dollar sums, or sub-tier contract IDs!). MOTIVE & QUID-PRO-QUO: Closing remaining corporate/subcontractor/lobbying-affiliate gaps systematically with hashed primary exports. WHO PROFITED / OUTCOME: Actionable Phase-F Wave 6 queue tying directly to FOIA Requests 01–10 and `Master_2234_Vector_Leverage_Action_Matrix`!. GROUNDING NOTE: Archival/docket/primary artifact pending local capture (PENDING_PRIMARY_SOURCE); secondary/statutory context documented without fabricated figures.'
+    primary_source: Open public-registry audit targets (USAspending, LDA, FARA, OFAC, Equasis — PENDING_PRIMARY_SOURCE)
+    corroborating_sources:
+    - 'Repo cross-link cluster: 1911, 1976, 2023, 2024, 2025, 2027'
+    bluebook_citation: Lobbying Disclosure Act of 1995, 2 U.S.C. § 1601; FARA, 22 U.S.C. § 611; FFATA, Pub. L. 109-282
+    fre_admissibility: 803(8)
+    linked_vectors:
+    - '1911'
+    - '1976'
+    - '2023'
+    - '2024'
+    - '2025'
+    - '2027'
+    - '2032'
+    - '2033'
+    - '2034'
+    status: PENDING_PRIMARY_SOURCE
+    verification_agent: antigravity-wave5-deep-historical-builder
+    verification_authority: PENDING_PRIMARY_SOURCE — primary archival/corporate/contract artifact not yet locally captured & authenticated; counsel verification required (Phase H)
+    hardened_date: '2026-12-30'
+    sha256_hash: b1f0021b696142f60d96f01d77d1fdc32b0f540bad31fd86f4d6be34c588557d

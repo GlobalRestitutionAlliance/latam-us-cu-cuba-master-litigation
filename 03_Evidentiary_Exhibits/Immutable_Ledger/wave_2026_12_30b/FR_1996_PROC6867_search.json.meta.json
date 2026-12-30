@@ -1,0 +1,17 @@
+{
+  "filename": "FR_1996_PROC6867_search.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=6867+Cuba&conditions[publication_date][year]=1996&per_page=3",
+  "captured_at": "2026-12-30T06:05:31.255617+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=6867+Cuba&conditions%5Bpublication_date%5D%5Byear%5D=1996&per_page=3",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 4054,
+  "sha256": "d44380a15ea54203c8269d3ded5065ed655281dbd487cb5ed4e588f006fc445b",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:25 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1491"
+  }
+}

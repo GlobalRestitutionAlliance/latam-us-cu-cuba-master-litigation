@@ -1,0 +1,17 @@
+{
+  "filename": "FR_1996_PROC6867_96-5741.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/96-5741.json",
+  "captured_at": "2026-12-30T06:05:31.381088+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester Wave 3B (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/96-5741.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 3697,
+  "sha256": "3ff576c06a2408fd7306df08919046f0f20554230cb074967a24ec8cbe41ec3d",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 06:05:25 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1574"
+  }
+}

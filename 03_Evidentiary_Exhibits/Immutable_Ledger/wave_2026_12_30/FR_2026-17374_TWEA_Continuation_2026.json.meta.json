@@ -1,0 +1,17 @@
+{
+  "filename": "FR_2026-17374_TWEA_Continuation_2026.json",
+  "requested_url": "https://www.federalregister.gov/api/v1/documents/2026-17374.json",
+  "captured_at": "2026-12-30T05:50:03.466807+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.federalregister.gov/api/v1/documents/2026-17374.json",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 2931,
+  "sha256": "98126fee6ef7ee5f95f16b9f778626caa72fa5089acc3ce5c9d2fb7694f9a70f",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:49:57 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "1120"
+  }
+}

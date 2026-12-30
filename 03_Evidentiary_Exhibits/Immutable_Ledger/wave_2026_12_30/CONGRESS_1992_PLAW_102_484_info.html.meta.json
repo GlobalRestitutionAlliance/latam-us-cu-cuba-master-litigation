@@ -1,0 +1,18 @@
+{
+  "filename": "CONGRESS_1992_PLAW_102_484_info.html",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-106/html/STATUTE-106-Pg2315.htm",
+  "captured_at": "2026-12-30T05:50:14.004875+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.govinfo.gov/error",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 22869,
+  "sha256": "1ba8e234ff667e0aa3326aa28274a56d1e47fdc3fe4a0fd88ead164d83a22433",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:08 GMT",
+    "Content-Type": "text/html",
+    "Server": "cloudflare",
+    "Last-Modified": "Tue, 29 Dec 2026 19:15:03 GMT"
+  }
+}

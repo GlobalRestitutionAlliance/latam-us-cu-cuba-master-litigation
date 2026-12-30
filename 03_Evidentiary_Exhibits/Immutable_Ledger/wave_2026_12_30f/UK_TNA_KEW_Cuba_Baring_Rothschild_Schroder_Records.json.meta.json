@@ -1,0 +1,12 @@
+{
+  "filename": "UK_TNA_KEW_Cuba_Baring_Rothschild_Schroder_Records.json",
+  "requested_url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=Havana+Rothschild+OR+Baring",
+  "final_url": "https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.searchQuery=Havana+Rothschild+OR+Baring",
+  "http_status": 200,
+  "content_type": "application/json",
+  "bytes": 12977,
+  "captured_at": "2026-12-30T07:45:46.291306+00:00",
+  "custodian": "GRA Phase-F Wave 6B Gap-Closure & Public Registry Pull (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "3330c2f27ef297461ed695cb762ff7c9326f2a5ee6cec60a220ef05639ca91fb"
+}

@@ -4,7 +4,7 @@
 **Corpus Horizon:** 1805–2026 Continuum (221 Years) | **Corpus Status:** 100% Verified (`VERIFIED_EVIDENTIARY_HOOK`)  
 **Total International Arbitral Claims:** **$1,022,500,000,000.00** across 25 Premier Forums  
 **Enforcement Reach:** 172 Signatory States under the 1958 New York Convention  
-**Repository Anchor:** [`W:/Legal/US_CUBA`](file:///W:/Legal/US_CUBA)
+**Repository Anchor:** [`.`]
 
 ---
 
@@ -40,20 +40,20 @@ This **Master Multipolar Arbitrage & Transnational Treaty Dashboard** operationa
 ## 2. EXPANDED 14-AGENT SWARM COMMAND (FULL MULTIPOLAR ARCHITECTURE)
 The Swarm Command has been upgraded to 14 active agents with the deployment of 2 dedicated international treaty and arbitral plenipotentiaries:
 
-1. [`omni-counsel-architect`](file:///W:/Legal/US_CUBA/.antigravity/agents/omni-counsel-architect.yaml) — Supreme Strategic Command & Lead Litigation Architect.
-2. [`archival-sentinel`](file:///W:/Legal/US_CUBA/.antigravity/agents/archival-sentinel.yaml) — NARA/LOC Deep Archival Forensics & Treaty Authentication.
-3. [`procedural-blacksmith`](file:///W:/Legal/US_CUBA/.antigravity/agents/procedural-blacksmith.yaml) — FRCP, Tucker Act, FSIA & International Jurisdictional Hooks.
-4. [`red-team-adversary`](file:///W:/Legal/US_CUBA/.antigravity/agents/red-team-adversary.yaml) — DOJ/Executive Adversarial Simulation & Sovereign Immunity Stress-Testing.
-5. [`global-tribunals-envoy`](file:///W:/Legal/US_CUBA/.antigravity/agents/global-tribunals-envoy.yaml) — UNCITRAL, DIAC, SIAC & Transnational Exequatur Execution.
-6. [`sun-tzu-strategist`](file:///W:/Legal/US_CUBA/.antigravity/agents/sun-tzu-strategist.yaml) — Asymmetric Multipolar Flank & Geopolitical Entrapment Architect.
-7. [`agent-omega-harvester`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-omega-harvester.yaml) — SEC EDGAR CIK Ingestion & Corporate Succession Harvesting.
-8. [`agent-hydra-warden`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-hydra-warden.yaml) — Decentralized Systems, Cryptographic Escrow & OpSec Evasion.
-9. [`agent-fiduciary-liquidator`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-fiduciary-liquidator.yaml) — FRCP Rule 53 Special Master, Rule 70 Equity Receivership & Damages Valuation.
-10. [`agent-admiralty-marshal`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-admiralty-marshal.yaml) — Supplemental Rule C Maritime Arrest & London Mareva Freezing.
-11. [`agent-corporate-auditor`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-corporate-auditor.yaml) — Corporate Successor Forensic Accounting & Offshore Tax Haven Tracing.
-12. [`agent-prejudgment-attache`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-prejudgment-attache.yaml) — FRCP Rule 64, D.C. Code § 16-501 & Fedwire Prejudgment Attachment.
-13. [`agent-diplomatic-plenipotentiary`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-diplomatic-plenipotentiary.yaml) — **NEW:** Sovereign Coalition Warfare, UNGA Resolutions, Bilateral Investment Treaties & BRICS+ Diplomatic Accession Architect.
-14. [`agent-sovereign-arbitrageur`](file:///W:/Legal/US_CUBA/.antigravity/agents/agent-sovereign-arbitrageur.yaml) — **NEW:** UNCITRAL, ICSID, New York Convention Art. V Defense Demolition & Commercial Property Exequatur.
+1. [`omni-counsel-architect`](.antigravity/agents/omni-counsel-architect.yaml) — Supreme Strategic Command & Lead Litigation Architect.
+2. [`archival-sentinel`](.antigravity/agents/archival-sentinel.yaml) — NARA/LOC Deep Archival Forensics & Treaty Authentication.
+3. [`procedural-blacksmith`](.antigravity/agents/procedural-blacksmith.yaml) — FRCP, Tucker Act, FSIA & International Jurisdictional Hooks.
+4. [`red-team-adversary`](.antigravity/agents/red-team-adversary.yaml) — DOJ/Executive Adversarial Simulation & Sovereign Immunity Stress-Testing.
+5. [`global-tribunals-envoy`](.antigravity/agents/global-tribunals-envoy.yaml) — UNCITRAL, DIAC, SIAC & Transnational Exequatur Execution.
+6. [`sun-tzu-strategist`](.antigravity/agents/sun-tzu-strategist.yaml) — Asymmetric Multipolar Flank & Geopolitical Entrapment Architect.
+7. [`agent-omega-harvester`](.antigravity/agents/agent-omega-harvester.yaml) — SEC EDGAR CIK Ingestion & Corporate Succession Harvesting.
+8. [`agent-hydra-warden`](.antigravity/agents/agent-hydra-warden.yaml) — Decentralized Systems, Cryptographic Escrow & OpSec Evasion.
+9. [`agent-fiduciary-liquidator`](.antigravity/agents/agent-fiduciary-liquidator.yaml) — FRCP Rule 53 Special Master, Rule 70 Equity Receivership & Damages Valuation.
+10. [`agent-admiralty-marshal`](.antigravity/agents/agent-admiralty-marshal.yaml) — Supplemental Rule C Maritime Arrest & London Mareva Freezing.
+11. [`agent-corporate-auditor`](.antigravity/agents/agent-corporate-auditor.yaml) — Corporate Successor Forensic Accounting & Offshore Tax Haven Tracing.
+12. [`agent-prejudgment-attache`](.antigravity/agents/agent-prejudgment-attache.yaml) — FRCP Rule 64, D.C. Code § 16-501 & Fedwire Prejudgment Attachment.
+13. [`agent-diplomatic-plenipotentiary`](.antigravity/agents/agent-diplomatic-plenipotentiary.yaml) — **NEW:** Sovereign Coalition Warfare, UNGA Resolutions, Bilateral Investment Treaties & BRICS+ Diplomatic Accession Architect.
+14. [`agent-sovereign-arbitrageur`](.antigravity/agents/agent-sovereign-arbitrageur.yaml) — **NEW:** UNCITRAL, ICSID, New York Convention Art. V Defense Demolition & Commercial Property Exequatur.
 
 ---
 

@@ -1,0 +1,12 @@
+{
+  "filename": "GOVINFO_1898_Declaration_of_War_30Stat364.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg364.pdf",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-30/pdf/STATUTE-30-Pg364.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 417789,
+  "captured_at": "2026-12-30T07:27:56.798719+00:00",
+  "custodian": "GRA Phase-F Wave 5 (2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "sha256": "39984837ed2262db3f54a265a7ef896f6f5e7f66cf42e968de870b5091260f67"
+}

@@ -1,0 +1,18 @@
+{
+  "filename": "CONGRESS_1996_PLAW_104_114_Helms_Burton.html",
+  "requested_url": "https://www.congress.gov/104/plaws/publ114/PLAW-104publ114.htm",
+  "captured_at": "2026-12-30T05:50:13.213545+00:00",
+  "custodian": "GRA Automated Phase-F Public Harvester (Antigravity Session 2026-12-30)",
+  "evidentiary_status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "final_url": "https://www.congress.gov/104/plaws/publ114/PLAW-104publ114.htm",
+  "http_status": 200,
+  "content_type": "text/html",
+  "bytes": 138915,
+  "sha256": "a681936712519277ea3534103c92359655a45112a65f6bd496af7215e1988c42",
+  "response_headers": {
+    "Date": "Wed, 30 Dec 2026 05:50:07 GMT",
+    "Content-Type": "text/html",
+    "Server": "cloudflare",
+    "last-modified": "Sun, 04 Jan 2026 18:12:52 GMT"
+  }
+}

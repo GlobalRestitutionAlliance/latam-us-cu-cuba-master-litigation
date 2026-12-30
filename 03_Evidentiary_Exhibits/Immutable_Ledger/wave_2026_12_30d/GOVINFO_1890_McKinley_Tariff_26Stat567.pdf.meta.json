@@ -1,0 +1,11 @@
+{
+  "filename": "GOVINFO_1890_McKinley_Tariff_26Stat567.pdf",
+  "requested_url": "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg567.pdf",
+  "final_url": "https://www.govinfo.gov/content/pkg/STATUTE-26/pdf/STATUTE-26-Pg567.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "bytes": 12058624,
+  "captured_at": "2026-12-30T07:27:56.240215+00:00",
+  "custodian": "GRA Phase-F Wave 5 (2026-12-30)",
+  "evidentiary_status": "CAPTURE_SKIPPED_OVER_12MB"
+}
